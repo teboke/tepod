@@ -1,0 +1,23 @@
+{
+  "name": "tepod",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vue-tsc --noEmit && vite build",
+    "build:offline": "python3 scripts/build_offline.py",
+    "build:single": "python3 scripts/build_single.py",
+    "preview": "vite preview --host 0.0.0.0",
+    "build:data": "python3 scripts/build_data.py"
+  },
+  "dependencies": {
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5",
+    "vue-tsc": "^2.2.0"
+  }
+}

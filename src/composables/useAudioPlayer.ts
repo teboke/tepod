@@ -1,0 +1,152 @@
+import {ref, type Ref} from 'vue';
+import type {Episode} from '../types';
+
+const STORAGE_PREFIX = 'tepod';
+const SAVE_INTERVAL = 8;
+
+// 封装音频元素、播放状态、进度持久化与睡眠定时
+export function useAudioPlayer(episode: Ref<Episode | null>) {
+  const audioEl = ref<HTMLAudioElement | null>(null);
+  const currentTime = ref(0);
+  const duration = ref(0);
+  const playing = ref(false);
+  const speed = ref(1);
+
+  const sleepMinutes = ref(0);
+  const sleepRemaining = ref(0);
+  const sleepEndsAt = ref(0);
+  let saveTick = 0;
+
+  function storageKey(): string {
+    return `${STORAGE_PREFIX}:${episode.value?.meta.id ?? ''}:t`;
+  }
+
+  function saveProgress(): void {
+    try {
+      localStorage.setItem(storageKey(), String(Math.floor(currentTime.value)));
+    } catch {
+      // 某些 file:// 环境禁用存储，此时回退到 URL 深链
+    }
+  }
+
+  function updateUrl(): void {
+    try {
+      const url = new URL(window.location.href);
+      url.searchParams.set('t', String(Math.floor(currentTime.value)));
+      window.history.replaceState(null, '', url.toString());
+    } catch {
+      // file:// 页面可能拒绝 history 更新，深链只是离线可选项
+    }
+  }
+
+  function seek(time: number, play = false): void {
+    const audio = audioEl.value;
+    if (!audio || !Number.isFinite(audio.duration)) return;
+    const target = Math.min(audio.duration, Math.max(0, time));
+    audio.currentTime = target;
+    currentTime.value = target;
+    if (play) void audio.play();
+  }
+
+  function seekAndPlay(time: number): void {
+    seek(time, true);
+  }
+
+  function togglePlay(): void {
+    const audio = audioEl.value;
+    if (!audio) return;
+    if (audio.paused) void audio.play();
+    else audio.pause();
+  }
+
+  function skip(delta: number): void {
+    seek(currentTime.value + delta);
+  }
+
+  function applySpeed(value: number): void {
+    speed.value = value;
+    if (audioEl.value) audioEl.value.playbackRate = value;
+  }
+
+  function setSleep(minutes: number): void {
+    sleepMinutes.value = minutes;
+    sleepRemaining.value = minutes * 60;
+    sleepEndsAt.value =
+      playing.value && minutes > 0 ? Date.now() + sleepRemaining.value * 1000 : 0;
+  }
+
+  function onPlay(): void {
+    playing.value = true;
+    if (sleepMinutes.value > 0 && sleepEndsAt.value === 0) {
+      sleepEndsAt.value = Date.now() + sleepRemaining.value * 1000;
+    }
+  }
+
+  function onPause(): void {
+    playing.value = false;
+    if (sleepEndsAt.value > 0) {
+      sleepRemaining.value = Math.max(0, Math.ceil((sleepEndsAt.value - Date.now()) / 1000));
+      sleepEndsAt.value = 0;
+    }
+    saveProgress();
+  }
+
+  function onTimeUpdate(): void {
+    const audio = audioEl.value;
+    if (!audio) return;
+    currentTime.value = audio.currentTime;
+
+    if (sleepEndsAt.value > 0) {
+      sleepRemaining.value = Math.max(0, Math.ceil((sleepEndsAt.value - Date.now()) / 1000));
+      if (sleepRemaining.value <= 0) {
+        sleepEndsAt.value = 0;
+        sleepMinutes.value = 0;
+        audio.pause();
+      }
+    }
+
+    // 每若干次 timeupdate 才写一次存储，避免频繁 I/O
+    if (++saveTick % SAVE_INTERVAL === 0) {
+      updateUrl();
+      saveProgress();
+    }
+  }
+
+  function onLoadedMetadata(): void {
+    const audio = audioEl.value;
+    if (!audio) return;
+    duration.value = audio.duration;
+
+    const requested = Number(new URL(window.location.href).searchParams.get('t'));
+    let target = Number.isFinite(requested) && requested > 0 ? requested : 0;
+    if (target === 0) {
+      try {
+        target = Number(localStorage.getItem(storageKey())) || 0;
+      } catch {
+        target = 0;
+      }
+    }
+    if (target > 0) seek(Math.min(target, audio.duration));
+  }
+
+  return {
+    audioEl,
+    currentTime,
+    duration,
+    playing,
+    speed,
+    sleepMinutes,
+    sleepRemaining,
+    seek,
+    seekAndPlay,
+    togglePlay,
+    skip,
+    applySpeed,
+    setSleep,
+    onPlay,
+    onPause,
+    onTimeUpdate,
+    onLoadedMetadata,
+    saveProgress,
+  };
+}
