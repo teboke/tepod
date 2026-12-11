@@ -16,7 +16,7 @@ export function useEpisode() {
     if (inline) {
       loaded = JSON.parse(inline) as Episode;
     } else {
-      const response = await fetch('/data/episode.json');
+      const response = await fetch('./data/episode.json');
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       loaded = (await response.json()) as Episode;
     }
