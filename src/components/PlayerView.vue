@@ -1,0 +1,164 @@
+<script setup lang="ts">
+import {computed, nextTick, onBeforeUnmount, onMounted, ref} from 'vue';
+import type {Caption, Episode} from '../types';
+import {useAudioPlayer} from '../composables/useAudioPlayer';
+import {useMediaSession} from '../composables/useMediaSession';
+import {useWakeLock} from '../composables/useWakeLock';
+import PlayerBar from './PlayerBar.vue';
+import TranslationPanel from './TranslationPanel.vue';
+import TranscriptView from './TranscriptView.vue';
+
+const props = defineProps<{episode: Episode; audioSrc: string}>();
+const emit = defineEmits<{back: []}>();
+
+const episodeRef = computed(() => props.episode);
+const player = useAudioPlayer(episodeRef);
+// 模板中的 ref 必须是顶层绑定，嵌套路径不会被 Vue 解析
+const audioEl = player.audioEl;
+useWakeLock(player.playing);
+const media = useMediaSession(
+  episodeRef,
+  player.audioEl,
+  player.currentTime,
+  player.playing,
+  player.seek
+);
+
+const query = ref('');
+const searchVisible = ref(true);
+const searchFocused = ref(false);
+let lastScrollY = 0;
+
+const chapters = computed(() => props.episode.chapters);
+const captions = computed(() => props.episode.captions);
+
+// 二分查找定位当前播放的字幕，容差覆盖句尾的短暂间隙
+const activeIndex = computed(() => {
+  const list = captions.value;
+  let low = 0;
+  let high = list.length - 1;
+  let found = -1;
+  while (low <= high) {
+    const middle = (low + high) >> 1;
+    if (list[middle].start <= player.currentTime.value + 0.02) {
+      found = middle;
+      low = middle + 1;
+    } else {
+      high = middle - 1;
+    }
+  }
+  return found >= 0 && player.currentTime.value <= list[found].end + 0.4 ? found : -1;
+});
+
+const activeCaption = computed<Caption | null>(() =>
+  activeIndex.value >= 0 ? captions.value[activeIndex.value] : null
+);
+
+function onScroll(): void {
+  const y = window.scrollY;
+  const delta = y - lastScrollY;
+  if (delta > 4 && !searchFocused.value) searchVisible.value = false;
+  else if (delta < -4) searchVisible.value = true;
+  lastScrollY = y;
+}
+
+function onKeydown(event: KeyboardEvent): void {
+  const target = event.target as HTMLElement;
+  if (['INPUT', 'TEXTAREA', 'SELECT'].includes(target.tagName)) return;
+
+  if (event.code === 'Space') {
+    event.preventDefault();
+    player.togglePlay();
+  } else if (event.code === 'ArrowLeft') {
+    event.preventDefault();
+    player.skip(-5);
+  } else if (event.code === 'ArrowRight') {
+    event.preventDefault();
+    player.skip(5);
+  }
+}
+
+function goBack(): void {
+  player.saveProgress();
+  emit('back');
+}
+
+onMounted(async () => {
+  player.duration.value = props.episode.meta.duration;
+  window.scrollTo({top: 0});
+  lastScrollY = 0;
+  window.addEventListener('keydown', onKeydown);
+  window.addEventListener('scroll', onScroll, {passive: true});
+  await nextTick();
+  media.setup();
+});
+
+onBeforeUnmount(() => {
+  window.removeEventListener('keydown', onKeydown);
+  window.removeEventListener('scroll', onScroll);
+});
+</script>
+
+<template>
+  <div class="player-view" :class="{'search-off': !searchVisible}">
+    <button class="back-link" type="button" @click="goBack">
+      <span aria-hidden="true">←</span> 节目库
+    </button>
+
+    <div class="bottom-dock">
+      <TranslationPanel :caption="activeCaption" />
+      <PlayerBar
+        :playing="player.playing.value"
+        :current-time="player.currentTime.value"
+        :duration="player.duration.value"
+        :speed="player.speed.value"
+        :sleep-minutes="player.sleepMinutes.value"
+        :show="episode.meta.show"
+        :title="episode.meta.title"
+        @set:speed="player.applySpeed"
+        @toggle="player.togglePlay"
+        @seek="player.seek"
+        @set:sleep="player.setSleep"
+      />
+    </div>
+
+    <div class="tools">
+      <div class="search-wrap">
+        <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" />
+          <path d="M20 20l-4.5-4.5" />
+        </svg>
+        <input
+          v-model="query"
+          type="search"
+          placeholder="搜索字幕…"
+          @focus="searchFocused = true"
+          @blur="searchFocused = false"
+        />
+        <span class="hint">点字幕即播 · 空格暂停 · 方向键前后 5 秒</span>
+      </div>
+    </div>
+
+    <TranscriptView
+      :chapters="chapters"
+      :captions="captions"
+      :speakers="episode.meta.speakers"
+      :active-caption-id="activeCaption?.id ?? null"
+      :query="query"
+      :follow-enabled="!searchFocused"
+      @seek="player.seekAndPlay"
+    />
+
+    <audio
+      ref="audioEl"
+      :src="audioSrc"
+      preload="metadata"
+      @timeupdate="player.onTimeUpdate"
+      @play="player.onPlay"
+      @pause="player.onPause"
+      @loadedmetadata="player.onLoadedMetadata"
+      @seeked="player.saveProgress"
+      @ended="player.onPause"
+    />
+  </div>
+</template>

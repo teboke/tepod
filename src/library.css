@@ -1,0 +1,249 @@
+/* 节目库：以下尺寸互相耦合，改一处即可带动胶囊/竖线/内容对齐 */
+.library {
+  --lib-inset: 20px;
+  --pill-offset: 15px;
+  --pill-width: 54px;
+  --pill-height: 18px;
+  --rail-x: calc(var(--pill-offset) + var(--pill-width) / 2);
+  --body-x: calc(var(--rail-x) + 16px);
+
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+/* 顶部日期与标题在圆角卡片外 */
+.library-head {
+  margin-bottom: 16px;
+  padding: 0 4px;
+}
+
+.head-date {
+  margin: 0 0 6px;
+  color: var(--ember);
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+}
+
+.head-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.head-title-row h1 {
+  margin: 0;
+  color: var(--bright);
+  font-size: 44px;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  line-height: 1.05;
+}
+
+.head-menu {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: var(--upcoming);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+}
+
+.sheet {
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: rgba(42, 30, 33, 0.9);
+  box-shadow: var(--shadow-player);
+  overflow: hidden;
+}
+
+.timeline {
+  position: relative;
+  margin: 0;
+  padding: 16px var(--lib-inset) 22px;
+  list-style: none;
+}
+
+.tl-item {
+  position: relative;
+  padding-bottom: 20px;
+}
+
+.tl-item:last-child {
+  padding-bottom: 0;
+}
+
+/* 扁长虚线胶囊，--w/--passed 由滚动弹簧连续驱动 */
+.tl-item {
+  --w: 0;
+  --passed: 0;
+}
+
+.tl-date {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: var(--pill-offset);
+  height: var(--pill-height);
+  min-width: var(--pill-width);
+  padding: 0 9px;
+  border: 1px dashed color-mix(in srgb, var(--ember) calc(clamp(0, var(--w), 1) * 100%), var(--gold-a22));
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--ember-a14) calc(clamp(0, var(--w), 1) * 100%), var(--panel));
+  color: color-mix(in srgb, var(--bright) calc(clamp(0, var(--w), 1) * 100%), var(--gold));
+  font-family: var(--mono);
+  font-size: 10px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  /* 不用元素级 opacity：半透明会让下层竖线透出来看似穿透 */
+  /* 远近变化交给 color-mix 的颜色明暗，胶囊始终不透明遮住竖线 */
+  /* 齿轮咬合：缩放 + 位移由弹簧权重驱动 */
+  transform: translateX(calc((1 - clamp(0, var(--w), 1)) * 3px)) scale(calc(0.94 + 0.06 * clamp(0, var(--w), 1)));
+  transform-origin: left center;
+  will-change: transform;
+}
+
+/* 竖线挂在整行上：胶囊下方起、上下留白；颜色随已读弹簧连续变化 */
+.tl-item::before {
+  content: '';
+  position: absolute;
+  left: var(--rail-x);
+  top: 31px;
+  bottom: 6px;
+  border-left: 1px dashed color-mix(in srgb, var(--ember) calc(clamp(0, var(--passed), 1) * 100%), var(--line));
+}
+
+.tl-body {
+  min-width: 0;
+  margin: 20px 0 0 var(--body-x);
+}
+
+.tl-entry {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.tl-show {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 9px;
+  color: var(--gold);
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.progress-ring {
+  width: 15px;
+  height: 15px;
+  transform: rotate(-90deg);
+  flex: 0 0 auto;
+}
+
+.progress-ring circle {
+  fill: none;
+  stroke-width: 2;
+}
+
+.ring-track {
+  stroke: var(--line);
+}
+
+.ring-fill {
+  stroke: var(--ember);
+  stroke-linecap: round;
+  transition: stroke-dasharray 0.3s;
+}
+
+.tl-duration {
+  color: var(--upcoming);
+  letter-spacing: 0.06em;
+  text-transform: none;
+}
+
+.tl-entry h2 {
+  margin: 0;
+  color: color-mix(in srgb, var(--bright) calc(55% + 45% * clamp(0, var(--w), 1)), var(--upcoming));
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.4;
+  will-change: color;
+}
+
+.tl-entry:hover h2 {
+  color: var(--ember);
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+  padding: 6px 0;
+  border: 0;
+  background: transparent;
+  color: var(--gold);
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+}
+
+.back-link:hover {
+  color: var(--ember);
+}
+
+.app.library-view {
+  --app-pad-bottom: 80px;
+}
+
+@media (max-width: 760px) {
+  .app.library-view {
+    --app-pad-bottom: 48px;
+  }
+
+  .library {
+    --lib-inset: 14px;
+    --pill-offset: 0px;
+    --pill-width: 48px;
+    --pill-height: 17px;
+  }
+
+  .head-title-row h1 {
+    font-size: 36px;
+  }
+
+  .timeline {
+    padding: 14px var(--lib-inset) 20px;
+  }
+
+  .tl-item {
+    padding-bottom: 24px;
+  }
+
+  .tl-item::before {
+    top: 30px;
+    bottom: 6px;
+  }
+
+  .tl-date {
+    padding: 0 6px;
+    font-size: 9px;
+  }
+
+  .tl-entry h2 {
+    font-size: 16px;
+  }
+}

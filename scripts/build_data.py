@@ -12,6 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 TRANSCRIPT = ROOT / "source" / "episode.txt"
 AUDIO = ROOT / "source" / "episode.mp3"
+TRANSLATION_FILES = sorted((ROOT / "scripts").glob("translations_part*.json"))
 
 AUDIO_OUT = ROOT / "public" / "audio" / "drum-tower-social-security.mp3"
 DATA_DIR = ROOT / "public" / "data"
@@ -52,6 +53,17 @@ TEXT_FIXES = {
     "Joe Joe": "Jiaojiao",
     "Jiao Jiao": "Jiaojiao",
 }
+
+# 时间轴日期：项目无真实发布数据，这些仅为展示用的示例日期
+LIBRARY_DATES = ["2026-12-12", "2026-12-05", "2026-11-28", "2026-11-21", "2026-11-14"]
+
+# 演示剧集：复用真实音频与字幕，仅元数据不同；UI 会标记为示例，避免误认真内容
+DEMO_EPISODES = [
+    ("demo-slow-travel", "The Art of Slow Travel", "The Listening Room"),
+    ("demo-memory", "Why We Remember", "Mind Matters"),
+    ("demo-cities", "Cities After Dark", "Urban Notes"),
+    ("demo-sleep", "The Science of Sleep", "Night School"),
+]
 
 CHAPTERS = [
     (0, 88, "A driver's choice"),
@@ -219,6 +231,14 @@ def main() -> None:
             )
             cursor = cap_end
 
+    translations: dict[str, str] = {}
+    for path in TRANSLATION_FILES:
+        translations.update(json.loads(path.read_text(encoding="utf-8")))
+    for caption in captions:
+        translation = translations.get(caption["id"])
+        if translation:
+            caption["translation"] = translation
+
     speakers = [
         {"name": name, "color": color}
         for name, color in SPEAKER_COLORS.items()
@@ -239,17 +259,36 @@ def main() -> None:
             "id": "drum-tower-social-security",
             "title": "Why young Chinese are shunning social security",
             "show": "Drum Tower · The Economist",
-            "audioSrc": "/audio/drum-tower-social-security.mp3",
+            "audioSrc": f"./audio/{AUDIO_OUT.name}",
             "duration": round(duration, 3),
             "speakers": speakers,
+            "date": LIBRARY_DATES[0],
         },
         "chapters": chapters,
         "segments": segments,
         "captions": captions,
     }
 
-    (DATA_DIR / "episode.json").write_text(
-        json.dumps(episode, ensure_ascii=False, indent=2), encoding="utf-8"
+    def demo_of(index: int, identifier: str, title: str, show: str) -> dict:
+        clone = json.loads(json.dumps(episode))
+        clone["meta"].update(
+            {
+                "id": identifier,
+                "title": title,
+                "show": show,
+                "date": LIBRARY_DATES[index],
+                "demo": True,
+            }
+        )
+        return clone
+
+    library = {
+        "episodes": [episode]
+        + [demo_of(index + 1, *spec) for index, spec in enumerate(DEMO_EPISODES)]
+    }
+
+    (DATA_DIR / "library.json").write_text(
+        json.dumps(library, ensure_ascii=False, indent=2), encoding="utf-8"
     )
     print(
         f"Wrote {len(segments)} segments, {len(captions)} captions, "

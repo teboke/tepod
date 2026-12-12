@@ -1,7 +1,7 @@
 import {ref, type Ref} from 'vue';
 import type {Episode} from '../types';
+import {progressKey, readProgress} from '../utils';
 
-const STORAGE_PREFIX = 'tepod';
 const SAVE_INTERVAL = 8;
 
 // 封装音频元素、播放状态、进度持久化与睡眠定时
@@ -18,7 +18,7 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
   let saveTick = 0;
 
   function storageKey(): string {
-    return `${STORAGE_PREFIX}:${episode.value?.meta.id ?? ''}:t`;
+    return progressKey(episode.value?.meta.id ?? '');
   }
 
   function saveProgress(): void {
