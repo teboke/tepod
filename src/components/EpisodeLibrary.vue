@@ -186,9 +186,15 @@ function open(episode: Episode): void {
             <button class="tl-entry" type="button" @click="open(episode)">
               <p class="tl-show">
                 <span>{{ showName(episode) }}</span>
-                <template v-if="progress(episode) > 0">
-                  <span class="tl-dot">·</span>
-                  <svg class="progress-ring" viewBox="0 0 18 18" aria-hidden="true">
+                <span class="tl-dot">·</span>
+                <span class="tl-time">
+                  <span class="tl-duration">{{ formatDuration(episode.meta.duration) }}</span>
+                  <svg
+                    v-if="progress(episode) > 0"
+                    class="progress-ring"
+                    viewBox="0 0 18 18"
+                    aria-hidden="true"
+                  >
                     <circle class="ring-track" cx="9" cy="9" :r="RING_RADIUS" />
                     <circle
                       class="ring-fill"
@@ -198,9 +204,7 @@ function open(episode: Episode): void {
                       :stroke-dasharray="ringDash(episode)"
                     />
                   </svg>
-                </template>
-                <span class="tl-dot">·</span>
-                <span class="tl-duration">{{ formatDuration(episode.meta.duration) }}</span>
+                </span>
               </p>
               <h2>{{ episode.meta.title }}</h2>
             </button>

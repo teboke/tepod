@@ -148,9 +148,17 @@
   color: var(--upcoming);
 }
 
+/* 时长与进度环成组紧贴，作为整体跟在 · 后面 */
+.tl-time {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+}
+
 .progress-ring {
-  width: 15px;
-  height: 15px;
+  /* 外径贴近数字主体高度，避免空心环相对文字上下冒尖 */
+  width: 10px;
+  height: 10px;
   transform: rotate(-90deg);
   flex: 0 0 auto;
 }
