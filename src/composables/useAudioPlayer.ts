@@ -32,14 +32,18 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
     }
   }
 
-  // 统一的播放入口：置 loading，成功后由 onPlay 清除，失败静默复原。
-  // token 保证过期的失败回调不会误清新一次的加载状态。
+  // 统一的播放入口：置 loading，真正开始或失败时清除。
+  // 已在播放时 play() 不触发 play 事件而是立即 resolve，必须跳过 loading，
+  // 否则转圈无人清除（点字幕/章节跳转时 audio 往往已在播放）。
+  // token 保证过期的回调不会误清新一次的加载状态。
   function startPlay(audio: HTMLAudioElement): void {
+    if (!audio.paused) return;
     const token = ++playToken;
     loading.value = true;
-    void audio.play().catch(() => {
+    const settle = () => {
       if (token === playToken) loading.value = false;
-    });
+    };
+    void audio.play().then(settle, settle);
   }
 
   // 暂停/出错时取消在途播放：递增 token 让旧的失败回调失效
