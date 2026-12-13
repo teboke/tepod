@@ -81,12 +81,18 @@ function saveOnLeave(): void {
   player.saveProgress();
 }
 
+// 移动端 PWA 切后台或被系统回收时 pagehide 不一定触发，visibilitychange 更可靠
+function onVisibilityChange(): void {
+  if (document.visibilityState === 'hidden') player.saveProgress();
+}
+
 onMounted(async () => {
   player.duration.value = props.episode.meta.duration;
   window.scrollTo({top: 0});
   lastScrollY = 0;
   // 侧滑/系统返回等离开场景兜底保存进度
   window.addEventListener('pagehide', saveOnLeave);
+  document.addEventListener('visibilitychange', onVisibilityChange);
   window.addEventListener('keydown', onKeydown);
   window.addEventListener('scroll', onScroll, {passive: true});
   await nextTick();
@@ -96,6 +102,7 @@ onMounted(async () => {
 onBeforeUnmount(() => {
   saveOnLeave();
   window.removeEventListener('pagehide', saveOnLeave);
+  document.removeEventListener('visibilitychange', onVisibilityChange);
   window.removeEventListener('keydown', onKeydown);
   window.removeEventListener('scroll', onScroll);
 });

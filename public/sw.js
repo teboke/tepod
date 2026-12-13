@@ -1,6 +1,6 @@
 // TEPOD Service Worker：静态资源 cache-first，节目库数据 network-first。
 // 缓存键一律用绝对 URL，兼容 GitHub Pages 子路径部署。
-const CACHE = 'tepod-v3';
+const CACHE = 'tepod-v4';
 const SCOPE = self.registration.scope;
 const SHELL = [
   SCOPE,
@@ -32,6 +32,26 @@ self.addEventListener('fetch', (event) => {
 
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
+
+  // 导航请求网络优先：hash 路由的入口文档若走缓存优先，发布新版后 PWA 永远停在旧内容。
+  // 离线时回退到预缓存入口，内容页仍可正常打开。
+  if (request.mode === 'navigate') {
+    const shellUrl = `${SCOPE}index.html`;
+    event.respondWith(
+      fetch(request)
+        .then((response) => {
+          if (response.ok) {
+            const copy = response.clone();
+            caches.open(CACHE).then((cache) => cache.put(shellUrl, copy));
+          }
+          return response;
+        })
+        .catch(async () =>
+          (await caches.match(request)) || (await caches.match(shellUrl)) || Response.error()
+        )
+    );
+    return;
+  }
 
   // 音频与任意 Range 请求交回浏览器原生处理：Cache API 不接受 206 响应，
   // 且大文件 clone 会让缓冲和拖动进度卡顿

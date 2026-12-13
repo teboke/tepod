@@ -30,14 +30,17 @@ function syncView(): void {
 }
 
 function openEpisode(id: string, start?: number): void {
-  if (start !== undefined && Number.isFinite(start)) {
-    try {
-      const url = new URL(window.location.href);
+  try {
+    const url = new URL(window.location.href);
+    // 深链带来的 t 只属于被深链打开的那期，切换节目必须清掉，否则会串到别的进度
+    if (start !== undefined && Number.isFinite(start)) {
       url.searchParams.set('t', String(Math.floor(start)));
-      window.history.replaceState(null, '', url.toString());
-    } catch {
-      // file:// 页面可能拒绝 URL 更新，进度恢复仍可用
+    } else {
+      url.searchParams.delete('t');
     }
+    window.history.replaceState(null, '', url.toString());
+  } catch {
+    // file:// 页面可能拒绝 URL 更新，进度恢复仍可用
   }
   window.location.hash = `#/episode/${encodeURIComponent(id)}`;
 }

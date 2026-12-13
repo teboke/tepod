@@ -331,7 +331,6 @@
   transition: transform 0.25s ease, opacity 0.25s ease;
 }
 
-/* 状态源：.search-off 同时驱动搜索框隐藏与标题吸顶位置 */
 .player-view.search-off .tools {
   transform: translateY(calc(-100% - var(--sticky-gap)));
   opacity: 0;
@@ -414,7 +413,8 @@
   margin: 0 0 10px;
   border: 0;
   border-radius: var(--radius);
-  background: rgba(205, 135, 108, 0.85);
+  /* 章节头只是导航，降饱和避免盖过正文 */
+  background: rgba(185, 130, 120, 0.85);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   text-align: left;
@@ -423,7 +423,7 @@
 
 .chapter-head:hover,
 .chapter-head.open {
-  background: rgba(216, 149, 124, 0.9);
+  background: rgba(200, 143, 134, 0.9);
 }
 
 .chapter-head.open .chapter-caret {
@@ -535,17 +535,27 @@
   text-align: left;
   line-height: 1.5;
   cursor: pointer;
-  transition: background 0.2s, color 0.2s;
+  /* 非当前句降权，让 active 字幕与译文浮出；交互与聚焦时还原 */
+  opacity: 0.62;
+  transition: background 0.2s, color 0.2s, opacity 0.2s;
 }
 
-.caption:hover {
+.caption:hover,
+.caption:focus-visible {
+  opacity: 1;
   background: var(--gold-a08);
   color: var(--past);
 }
 
 .caption.active {
+  opacity: 1;
   color: var(--bright);
   background: linear-gradient(90deg, var(--ember-a12), transparent 70%);
+}
+
+/* 搜索命中行恢复亮度，但不铺背景，避免满屏色块 */
+.caption:has(mark) {
+  opacity: 1;
 }
 
 .speaker {
@@ -554,11 +564,22 @@
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+  /* 颜色由数据注入，用滤镜压饱和而不是改 color，避免覆盖内联样式 */
+  filter: saturate(0.55);
+  transition: filter 0.2s;
 }
 
+.caption:hover .speaker,
+.caption:focus-visible .speaker,
+.caption.active .speaker {
+  filter: saturate(1);
+}
+
+/* 时间戳是定位用的元数据，不再与正文同号同亮 */
 .stamp {
-  color: var(--ember);
-  font-size: var(--caption-text-size);
+  color: var(--upcoming);
+  font-family: var(--mono);
+  font-size: 12px;
   font-variant-numeric: tabular-nums;
 }
 

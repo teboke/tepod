@@ -86,7 +86,7 @@ select {
 .app {
   max-width: 1180px;
   margin: 0 auto;
-  padding: var(--app-pad-top) var(--app-pad-x) var(--app-pad-bottom);
+  padding: calc(var(--app-pad-top) + var(--safe-top)) var(--app-pad-x) var(--app-pad-bottom);
 }
 
 @media (max-width: 760px) {
