@@ -9,7 +9,6 @@ import TranslationPanel from './TranslationPanel.vue';
 import TranscriptView from './TranscriptView.vue';
 
 const props = defineProps<{episode: Episode; audioSrc: string}>();
-const emit = defineEmits<{back: []}>();
 
 const episodeRef = computed(() => props.episode);
 const player = useAudioPlayer(episodeRef);
@@ -78,15 +77,16 @@ function onKeydown(event: KeyboardEvent): void {
   }
 }
 
-function goBack(): void {
+function saveOnLeave(): void {
   player.saveProgress();
-  emit('back');
 }
 
 onMounted(async () => {
   player.duration.value = props.episode.meta.duration;
   window.scrollTo({top: 0});
   lastScrollY = 0;
+  // 侧滑/系统返回等离开场景兜底保存进度
+  window.addEventListener('pagehide', saveOnLeave);
   window.addEventListener('keydown', onKeydown);
   window.addEventListener('scroll', onScroll, {passive: true});
   await nextTick();
@@ -94,6 +94,8 @@ onMounted(async () => {
 });
 
 onBeforeUnmount(() => {
+  saveOnLeave();
+  window.removeEventListener('pagehide', saveOnLeave);
   window.removeEventListener('keydown', onKeydown);
   window.removeEventListener('scroll', onScroll);
 });
@@ -101,10 +103,6 @@ onBeforeUnmount(() => {
 
 <template>
   <div class="player-view" :class="{'search-off': !searchVisible}">
-    <button class="back-link" type="button" @click="goBack">
-      <span aria-hidden="true">←</span> 节目库
-    </button>
-
     <div class="bottom-dock">
       <TranslationPanel :caption="activeCaption" />
       <PlayerBar

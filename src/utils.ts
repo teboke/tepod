@@ -8,13 +8,14 @@ export function formatTime(seconds: number): string {
   return `${hours ? `${hours}:` : ''}${mm}:${String(secs).padStart(2, '0')}`;
 }
 
+// 节目库标签的紧凑时长
 export function formatDuration(seconds: number): string {
-  if (!Number.isFinite(seconds) || seconds < 0) return '0 分钟';
+  if (!Number.isFinite(seconds) || seconds < 0) return '0分';
   const minutes = Math.max(1, Math.round(seconds / 60));
   const hours = Math.floor(minutes / 60);
   const rest = minutes % 60;
-  if (!hours) return `${rest} 分钟`;
-  return rest ? `${hours} 小时 ${rest} 分钟` : `${hours} 小时`;
+  if (!hours) return `${rest}分`;
+  return rest ? `${hours}时${rest}分` : `${hours}时`;
 }
 
 export function formatDate(iso: string): string {

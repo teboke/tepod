@@ -42,10 +42,6 @@ function openEpisode(id: string, start?: number): void {
   window.location.hash = `#/episode/${encodeURIComponent(id)}`;
 }
 
-function goLibrary(): void {
-  window.location.hash = '#/library';
-}
-
 function onHashChange(): void {
   syncView();
 }
@@ -69,7 +65,6 @@ onBeforeUnmount(() => {
       :key="selectedEpisode.meta.id"
       :episode="selectedEpisode"
       :audio-src="audioSrc"
-      @back="goLibrary"
     />
   </div>
 </template>

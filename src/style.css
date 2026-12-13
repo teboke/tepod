@@ -71,10 +71,7 @@ body {
 }
 
 body {
-  background:
-    radial-gradient(1100px 620px at 12% -10%, var(--ember-a10), transparent 65%),
-    radial-gradient(900px 520px at 92% 8%, var(--gold-a05), transparent 60%),
-    var(--bg);
+  background: var(--bg);
   color: var(--past);
   font-family: var(--serif);
   -webkit-font-smoothing: antialiased;

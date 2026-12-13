@@ -52,7 +52,7 @@
 .sheet {
   border: 1px solid var(--line);
   border-radius: 18px;
-  background: rgba(42, 30, 33, 0.9);
+  background: var(--panel);
   box-shadow: var(--shadow-player);
   overflow: hidden;
 }
@@ -183,25 +183,6 @@
 }
 
 .tl-entry:hover h2 {
-  color: var(--ember);
-}
-
-.back-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  margin-bottom: 14px;
-  padding: 6px 0;
-  border: 0;
-  background: transparent;
-  color: var(--gold);
-  font-family: var(--mono);
-  font-size: 12px;
-  letter-spacing: 0.08em;
-  cursor: pointer;
-}
-
-.back-link:hover {
   color: var(--ember);
 }
 

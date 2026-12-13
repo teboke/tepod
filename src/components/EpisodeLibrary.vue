@@ -181,10 +181,14 @@ function open(episode: Episode): void {
             <button class="tl-entry" type="button" @click="open(episode)">
               <p class="tl-show">
                 <span>DRUM TOWER</span>
-                <svg class="progress-ring" viewBox="0 0 18 18" aria-hidden="true">
+                <svg
+                  v-if="progress(episode) > 0"
+                  class="progress-ring"
+                  viewBox="0 0 18 18"
+                  aria-hidden="true"
+                >
                   <circle class="ring-track" cx="9" cy="9" :r="RING_RADIUS" />
                   <circle
-                    v-if="progress(episode) > 0"
                     class="ring-fill"
                     cx="9"
                     cy="9"
