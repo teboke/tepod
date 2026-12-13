@@ -121,11 +121,11 @@ onBeforeUnmount(() => {
       <TranslationPanel :caption="activeCaption" />
       <PlayerBar
         :playing="player.playing.value"
+        :loading="player.loading.value"
         :current-time="player.currentTime.value"
         :duration="player.duration.value"
         :speed="player.speed.value"
         :sleep-minutes="player.sleepMinutes.value"
-        :show="episode.meta.show"
         :title="episode.meta.title"
         @set:speed="player.applySpeed"
         @toggle="player.togglePlay"
@@ -170,6 +170,7 @@ onBeforeUnmount(() => {
       @play="player.onPlay"
       @pause="player.onPause"
       @loadedmetadata="player.onLoadedMetadata"
+      @error="player.onError"
       @seeked="player.saveProgress"
       @ended="player.onPause"
     />

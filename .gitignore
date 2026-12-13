@@ -3,3 +3,6 @@ dist/
 dist-offline/
 dist-single/
 github-upload/
+
+# 加工用原始音频，本地留存即可，不推送（用转码后的 public/audio/*.mp3）
+source/*/episode.mp3

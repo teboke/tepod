@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "id": "jensen-huangs-china-problem",
+    "title": "Jensen Huang's China problem",
+    "show": "Money Talks · The Economist",
+    "audioSrc": "./audio/jensen-huangs-china-problem.mp3",
+    "date": "2026-11-29"
+  },
+  "speakers": [
+    {"name": "Ethan Wu", "color": "#fed370"},
+    {"name": "Alice Fulwood", "color": "#7fb2d9"},
+    {"name": "Shailesh Chitnis", "color": "#b9a7d8"}
+  ],
+  "textFixes": {
+    "Jensen Hwang": "Jensen Huang",
+    "Jensen Wong": "Jensen Huang",
+    "Janssen": "Jensen",
+    "Janssen's": "Jensen's",
+    "Jain Sen": "Jensen",
+    "Alice Forward": "Alice Fulwood",
+    "Alice Fullwood": "Alice Fulwood",
+    "Ethan Woo": "Ethan Wu",
+    "Shailesh Chitnes": "Shailesh Chitnis",
+    "ginseng IT phenomenon": "Jensen Huang phenomenon",
+    "dot converse": "dot-com crash",
+    "at mega speed": "Megaspeed",
+    "CXMC": "CXMT",
+    "CXmT": "CXMT",
+    "CxMT": "CXMT",
+    "AISML": "ASML",
+    "USO": "US",
+    "affaires": "affairs",
+    "the Jensen shagged an alleged spy": "the news that Jensen had slept with an alleged spy",
+    "chip making tools": "chip-making tools"
+  },
+  "chapters": [
+    {"id": "ch01", "title": "The Huang affair", "start": 0, "end": 150},
+    {"id": "ch02", "title": "A wild week for Nvidia", "start": 150, "end": 249},
+    {"id": "ch03", "title": "Enter the Jensen correspondent", "start": 249, "end": 403},
+    {"id": "ch04", "title": "What changed at Nvidia", "start": 403, "end": 476},
+    {"id": "ch05", "title": "The halo is gone", "start": 476, "end": 567},
+    {"id": "ch06", "title": "Have export controls worked?", "start": 567, "end": 689},
+    {"id": "ch07", "title": "How far behind is China", "start": 689, "end": 742},
+    {"id": "ch08", "title": "Route one: smuggling", "start": 742, "end": 953},
+    {"id": "ch09", "title": "Route two: remote access", "start": 953, "end": 1240},
+    {"id": "ch10", "title": "Route three: poaching talent", "start": 1240, "end": 1527},
+    {"id": "ch11", "title": "Can the leakage be stopped?", "start": 1527, "end": 1789},
+    {"id": "ch12", "title": "The cost to Nvidia", "start": 1789, "end": 1865},
+    {"id": "ch13", "title": "Stats of the week", "start": 1865, "end": 1961.69}
+  ]
+}

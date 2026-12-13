@@ -5,7 +5,6 @@ const SCOPE = self.registration.scope;
 const SHELL = [
   SCOPE,
   `${SCOPE}index.html`,
-  `${SCOPE}favicon.svg`,
   `${SCOPE}manifest.webmanifest`,
   `${SCOPE}icons/icon.svg`,
 ];

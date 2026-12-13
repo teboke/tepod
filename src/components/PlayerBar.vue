@@ -4,11 +4,11 @@ import {useOutsideClick} from '../composables/useOutsideClick';
 
 const props = defineProps<{
   playing: boolean;
+  loading: boolean;
   currentTime: number;
   duration: number;
   speed: number;
   sleepMinutes: number;
-  show: string;
   title: string;
 }>();
 
@@ -63,7 +63,7 @@ function chooseSleep(minutes: number): void {
 }
 
 function sleepText(minutes: number): string {
-  return minutes === 0 ? 'Off' : `${minutes} min`;
+  return minutes === 0 ? '关闭' : `${minutes}分`;
 }
 </script>
 
@@ -98,18 +98,24 @@ function sleepText(minutes: number): string {
               :key="option"
               :class="{on: speed === option}"
               @click="chooseSpeed(option)"
-            >{{ option }}×</button>
+            >{{ option.toFixed(2) }}×</button>
           </div>
         </div>
       </div>
 
       <div class="mp-center">
         <div class="mp-meta">
-          <span class="mp-show" :class="{faded: playing}">{{ show }}</span>
           <span class="mp-title">{{ title }}</span>
         </div>
-        <button class="mp-play" :aria-label="playing ? 'Pause' : 'Play'" @click="emit('toggle')">
-          <svg v-if="!playing" class="ic-fill" viewBox="0 0 24 24"><path d="M7 4l14 8-14 8z" /></svg>
+        <button
+          class="mp-play"
+          :aria-label="loading ? 'Loading' : playing ? 'Pause' : 'Play'"
+          @click="emit('toggle')"
+        >
+          <svg v-if="loading" class="ic-spinner" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" />
+          </svg>
+          <svg v-else-if="!playing" class="ic-fill" viewBox="0 0 24 24"><path d="M7 4l14 8-14 8z" /></svg>
           <svg v-else class="ic-fill" viewBox="0 0 24 24"><path d="M6 4h4v16H6zm8 0h4v16h-4z" /></svg>
         </button>
       </div>

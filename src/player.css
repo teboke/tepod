@@ -177,6 +177,23 @@
   fill: currentColor;
 }
 
+.ic-spinner {
+  width: 28px;
+  height: 28px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-dasharray: 42 15;
+  animation: spin 0.9s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
 .mp-meta {
   position: absolute;
   top: 7px;
@@ -188,22 +205,6 @@
   gap: 1px;
   width: calc(100% - 100px);
   min-width: 0;
-}
-
-.mp-show {
-  color: var(--gold);
-  font-family: var(--mono);
-  font-size: 9px;
-  letter-spacing: 0.06em;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  max-width: 100%;
-  transition: opacity 0.4s;
-}
-
-.mp-show.faded {
-  opacity: 0.5;
 }
 
 .mp-title {
@@ -596,7 +597,6 @@ mark {
 .empty {
   padding: 40px 0;
   color: var(--upcoming);
-  font-style: italic;
   text-align: center;
 }
 
@@ -609,8 +609,29 @@ mark {
     padding-right: 14px;
   }
 
+  /* 底栏贴到物理底边：原来的悬浮距离转成播放器底部内边距。
+     dock 增加的高度与 bottom 减少的量相同，顶边与按钮位置保持不变 */
+  .bottom-dock {
+    bottom: 0;
+    gap: 0;
+  }
+
+  .translation-panel {
+    display: flex;
+    align-items: center;
+    min-height: 76px;
+    font-size: 19px;
+  }
+
+  .translation-panel .panel-time {
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
   .mini-player {
-    padding: 38px 8px 10px;
+    padding: 38px 8px calc(10px + var(--dock-bottom) + var(--safe-bottom));
+    border-bottom-color: transparent;
+    border-radius: var(--radius) var(--radius) 0 0;
   }
 
   .mp-play {

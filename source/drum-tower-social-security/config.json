@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "id": "drum-tower-social-security",
+    "title": "China's safety-net furore",
+    "show": "Drum Tower · The Economist",
+    "audioSrc": "./audio/drum-tower-social-security.mp3",
+    "date": "2026-12-12"
+  },
+  "speakers": [
+    {
+      "name": "Sarah Wu",
+      "color": "#fed370"
+    },
+    {
+      "name": "Don Weinland",
+      "color": "#7fb2d9"
+    },
+    {
+      "name": "Liu Jie (delivery driver)",
+      "color": "#b9a7d8",
+      "aliases": [
+        "Speaker 3"
+      ]
+    },
+    {
+      "name": "Pan Kexing (barista)",
+      "color": "#d99a8f",
+      "aliases": [
+        "Speaker 4"
+      ]
+    },
+    {
+      "name": "Voice in clip",
+      "color": "#8fbfa8",
+      "aliases": [
+        "Speaker 5"
+      ]
+    },
+    {
+      "name": "A friend of Sarah's",
+      "color": "#c4b8a4",
+      "aliases": [
+        "Speaker 6"
+      ]
+    }
+  ],
+  "textFixes": {
+    "Changsia": "Changsha",
+    "Ben Luo Bo": "Benluobo",
+    "San Hadashin": "Sanhe Dashen",
+    "Sanha labour market": "Sanhe labour market",
+    "Cass": "CASS",
+    "social 30": "social security",
+    "He doesn' really": "He doesn't really",
+    "Leo J": "Liu Jie",
+    "the old thinks": "Liu Jie thinks",
+    "you tuition": "tuition",
+    "shrieky at": "shrieking at",
+    "Joe Joe": "Jiaojiao",
+    "Jiao Jiao": "Jiaojiao"
+  },
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "A driver's choice",
+      "start": 0,
+      "end": 88
+    },
+    {
+      "id": "ch02",
+      "title": "The conversation begins",
+      "start": 88,
+      "end": 140
+    },
+    {
+      "id": "ch03",
+      "title": "How the system works",
+      "start": 140,
+      "end": 528
+    },
+    {
+      "id": "ch04",
+      "title": "On the ground in Wuhan",
+      "start": 528,
+      "end": 1001
+    },
+    {
+      "id": "ch05",
+      "title": "Workarounds and the gap",
+      "start": 1001,
+      "end": 1283
+    },
+    {
+      "id": "ch06",
+      "title": "Two scenarios",
+      "start": 1283,
+      "end": 1551
+    },
+    {
+      "id": "ch07",
+      "title": "Credits",
+      "start": 1551,
+      "end": 1634.978
+    }
+  ]
+}

@@ -10,7 +10,10 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
   const currentTime = ref(0);
   const duration = ref(0);
   const playing = ref(false);
+  const loading = ref(false);
   const speed = ref(1);
+
+  let playToken = 0;
 
   const sleepMinutes = ref(0);
   const sleepRemaining = ref(0);
@@ -29,13 +32,29 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
     }
   }
 
+  // 统一的播放入口：置 loading，成功后由 onPlay 清除，失败静默复原。
+  // token 保证过期的失败回调不会误清新一次的加载状态。
+  function startPlay(audio: HTMLAudioElement): void {
+    const token = ++playToken;
+    loading.value = true;
+    void audio.play().catch(() => {
+      if (token === playToken) loading.value = false;
+    });
+  }
+
+  // 暂停/出错时取消在途播放：递增 token 让旧的失败回调失效
+  function cancelPlay(): void {
+    playToken++;
+    loading.value = false;
+  }
+
   function seek(time: number, play = false): void {
     const audio = audioEl.value;
     if (!audio || !Number.isFinite(audio.duration)) return;
     const target = Math.min(audio.duration, Math.max(0, time));
     audio.currentTime = target;
     currentTime.value = target;
-    if (play) void audio.play();
+    if (play) startPlay(audio);
   }
 
   function seekAndPlay(time: number): void {
@@ -45,8 +64,11 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
   function togglePlay(): void {
     const audio = audioEl.value;
     if (!audio) return;
-    if (audio.paused) void audio.play();
-    else audio.pause();
+    if (audio.paused) startPlay(audio);
+    else {
+      cancelPlay();
+      audio.pause();
+    }
   }
 
   function skip(delta: number): void {
@@ -66,6 +88,7 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
   }
 
   function onPlay(): void {
+    loading.value = false;
     playing.value = true;
     if (sleepMinutes.value > 0 && sleepEndsAt.value === 0) {
       sleepEndsAt.value = Date.now() + sleepRemaining.value * 1000;
@@ -73,12 +96,18 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
   }
 
   function onPause(): void {
+    loading.value = false;
     playing.value = false;
     if (sleepEndsAt.value > 0) {
       sleepRemaining.value = Math.max(0, Math.ceil((sleepEndsAt.value - Date.now()) / 1000));
       sleepEndsAt.value = 0;
     }
     saveProgress();
+  }
+
+  // <audio> 加载/解码失败：静默复原，让转圈停下、播放图标复原
+  function onError(): void {
+    cancelPlay();
   }
 
   function onTimeUpdate(): void {
@@ -123,6 +152,7 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
     currentTime,
     duration,
     playing,
+    loading,
     speed,
     sleepMinutes,
     sleepRemaining,
@@ -134,6 +164,7 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
     setSleep,
     onPlay,
     onPause,
+    onError,
     onTimeUpdate,
     onLoadedMetadata,
     saveProgress,

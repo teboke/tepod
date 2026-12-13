@@ -93,7 +93,7 @@ select {
   :root {
     --app-pad-x: 14px;
     --app-pad-top: 18px;
-    --app-pad-bottom: 250px;
+    --app-pad-bottom: 260px;
     --dock-bottom: 16px;
     --dock-inset: 20px;
     --caption-text-size: 20px;

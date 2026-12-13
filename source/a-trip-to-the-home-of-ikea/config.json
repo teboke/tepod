@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "id": "a-trip-to-the-home-of-ikea",
+    "title": "A trip to the home of IKEA",
+    "show": "Money Talks · The Economist",
+    "audioSrc": "./audio/a-trip-to-the-home-of-ikea.mp3",
+    "date": "2026-12-06"
+  },
+  "speakers": [
+    {"name": "Alice Fulwood", "color": "#fed370"},
+    {"name": "Avantika Chilkoti", "color": "#7fb2d9"},
+    {"name": "Jakub Jankowski", "color": "#b9a7d8"},
+    {"name": "Rob Kelly", "color": "#d99a8f"},
+    {"name": "David", "color": "#8fbfa8"},
+    {"name": "Fredrika Inger", "color": "#c4b8a4"}
+  ],
+  "textFixes": {
+    "Alice Fullwood": "Alice Fulwood",
+    "Alice Forward": "Alice Fulwood",
+    "Avantika Tulkati": "Avantika Chilkoti",
+    "Antica": "Avantika",
+    "start of the week": "Stat of the week",
+    "Saturday week": "Stat of the week",
+    "IKIA world": "IKEA world",
+    "Elm Halls": "Elmhult",
+    "Elmholt": "Elmhult",
+    "Elmult": "Elmhult",
+    "Calax": "Kallax",
+    "chest of rules": "chest of drawers",
+    "Tmoo": "Temu",
+    "Tmue": "Temu",
+    "Caoshi": "Kalshi",
+    "cyclicky": "cyclical",
+    "Inca, I-N-G-K-A": "INGKA",
+    "inter IKEA": "Inter IKEA",
+    "with demeaning": "with meaning"
+  },
+  "chapters": [
+    {"id": "ch01", "title": "IKEA's problem", "start": 0, "end": 151},
+    {"id": "ch02", "title": "Why this company, why now", "start": 151, "end": 356},
+    {"id": "ch03", "title": "The model under pressure", "start": 356, "end": 532},
+    {"id": "ch04", "title": "A family business, decoded", "start": 532, "end": 640},
+    {"id": "ch05", "title": "The town IKEA built", "start": 640, "end": 869},
+    {"id": "ch06", "title": "The CEO on a new strategy", "start": 869, "end": 1039},
+    {"id": "ch07", "title": "Rethinking the blue box", "start": 1039, "end": 1158},
+    {"id": "ch08", "title": "Designing for delivery", "start": 1158, "end": 1302},
+    {"id": "ch09", "title": "Inside the factory", "start": 1302, "end": 1390},
+    {"id": "ch10", "title": "The case for optimism", "start": 1390, "end": 1630},
+    {"id": "ch11", "title": "What IKEA has that rivals don't", "start": 1630, "end": 1736},
+    {"id": "ch12", "title": "Stats of the week", "start": 1736, "end": 1922.69}
+  ]
+}
