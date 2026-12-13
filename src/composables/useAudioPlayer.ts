@@ -29,16 +29,6 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
     }
   }
 
-  function updateUrl(): void {
-    try {
-      const url = new URL(window.location.href);
-      url.searchParams.set('t', String(Math.floor(currentTime.value)));
-      window.history.replaceState(null, '', url.toString());
-    } catch {
-      // file:// 页面可能拒绝 history 更新，深链只是离线可选项
-    }
-  }
-
   function seek(time: number, play = false): void {
     const audio = audioEl.value;
     if (!audio || !Number.isFinite(audio.duration)) return;
@@ -107,7 +97,6 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
 
     // 每若干次 timeupdate 才写一次存储，避免频繁 I/O
     if (++saveTick % SAVE_INTERVAL === 0) {
-      updateUrl();
       saveProgress();
     }
   }
