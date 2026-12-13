@@ -1,0 +1,3876 @@
+{
+  "captions": [
+    {
+      "id": "s001c01",
+      "speaker": "Ethan Wu",
+      "start": 25.25,
+      "end": 26.01,
+      "text": "Jensen Huang Affair.",
+      "translation": "黄仁勋事件。"
+    },
+    {
+      "id": "s001c02",
+      "speaker": "Ethan Wu",
+      "start": 26.49,
+      "end": 27.61,
+      "text": "It's a story that keeps on giving.",
+      "translation": "这故事真是没完没了。"
+    },
+    {
+      "id": "s001c03",
+      "speaker": "Ethan Wu",
+      "start": 27.61,
+      "end": 29.33,
+      "text": "It has absolutely everything in it.",
+      "translation": "什么元素都齐了。"
+    },
+    {
+      "id": "s001c04",
+      "speaker": "Ethan Wu",
+      "start": 29.33,
+      "end": 32.97,
+      "text": "It's got sex, it's got political intrigue, it has corruption.",
+      "translation": "有色情、有政治阴谋、还有贪腐。"
+    },
+    {
+      "id": "s001c05",
+      "speaker": "Ethan Wu",
+      "start": 33.81,
+      "end": 38.41,
+      "text": "And this week we got just the latest episode when Jensen Huang returned to Nvidia,",
+      "translation": "本周又上演了最新一集：黄仁勋回归英伟达，"
+    },
+    {
+      "id": "s001c06",
+      "speaker": "Ethan Wu",
+      "start": 38.77,
+      "end": 43.29,
+      "text": "a triumphant return that set off a 33% rally in the stock price.",
+      "translation": "这次凯旋让股价大涨了 33%。"
+    },
+    {
+      "id": "s001c07",
+      "speaker": "Ethan Wu",
+      "start": 44.19,
+      "end": 49.43,
+      "text": "But I think there is a risk of getting lost in all the noise, all the political noise, the market noise.",
+      "translation": "但我觉得，人很容易迷失在各种噪音里——政治噪音、市场噪音。"
+    },
+    {
+      "id": "s001c08",
+      "speaker": "Ethan Wu",
+      "start": 49.81,
+      "end": 53.85,
+      "text": "Because if you really zoom out and think about what the bigger picture is. It's not.",
+      "translation": "因为真要拉远看，大局到底是什么？不是。"
+    },
+    {
+      "id": "s001c09",
+      "speaker": "Ethan Wu",
+      "start": 54.49,
+      "end": 56.65,
+      "text": "Who did Jensen Huang sleep with?",
+      "translation": "黄仁勋跟谁睡过？不是这个。"
+    },
+    {
+      "id": "s001c10",
+      "speaker": "Ethan Wu",
+      "start": 56.79,
+      "end": 58.87,
+      "text": "It's not the political intrigue.",
+      "translation": "也不是那场政治阴谋。"
+    },
+    {
+      "id": "s001c11",
+      "speaker": "Ethan Wu",
+      "start": 58.87,
+      "end": 61.59,
+      "text": "It's the technology race between America and China.",
+      "translation": "是中美之间的技术竞赛。"
+    },
+    {
+      "id": "s001c12",
+      "speaker": "Ethan Wu",
+      "start": 62.57,
+      "end": 67.55,
+      "text": "Now, with this tawdry scandal having focused attention on how China is getting around US laws,",
+      "translation": "眼下这桩见不得光的丑闻，让大家的目光都转向中国怎么绕开美国法律，"
+    },
+    {
+      "id": "s001c13",
+      "speaker": "Ethan Wu",
+      "start": 69.31,
+      "end": 72.67,
+      "text": "Jensen Huang and America have a new set of problems.",
+      "translation": "黄仁勋和美国都摊上了一堆新问题。"
+    },
+    {
+      "id": "s001c14",
+      "speaker": "Ethan Wu",
+      "start": 81.85,
+      "end": 88.45,
+      "text": "You're listening to Money Talks from The Economist, our weekly podcast on the markets, the economy, and the world of business.",
+      "translation": "您收听的是《经济学人》的《谈钱说事》，我们每周聊聊市场、经济和商业世界。"
+    },
+    {
+      "id": "s001c15",
+      "speaker": "Ethan Wu",
+      "start": 88.93,
+      "end": 90.71,
+      "text": "In Singapore, I'm Ethan Wu.",
+      "translation": "我是新加坡的 Ethan Wu。"
+    },
+    {
+      "id": "s001c16",
+      "speaker": "Ethan Wu",
+      "start": 90.71,
+      "end": 93.59,
+      "text": "In Lexington, Kentucky, I am Alice Fulwood.",
+      "translation": "我是肯塔基州列克星敦的 Alice Fulwood。"
+    },
+    {
+      "id": "s001c17",
+      "speaker": "Ethan Wu",
+      "start": 93.59,
+      "end": 107.14,
+      "text": "And in today's show, Jensen's back, but his problems have only gotten bigger. Alice, hello!",
+      "translation": "今天这期，黄仁勋回来了，可他的麻烦反而更大了。Alice，你好！"
+    },
+    {
+      "id": "s001c18",
+      "speaker": "Ethan Wu",
+      "start": 107.14,
+      "end": 109,
+      "text": "Another, uh, Lexington show, I take it.",
+      "translation": "看来又是一期列克星敦现场啊。"
+    },
+    {
+      "id": "s002c01",
+      "speaker": "Alice Fulwood",
+      "start": 109.64,
+      "end": 110.2,
+      "text": "I was going to say,",
+      "translation": "我正想说呢，"
+    },
+    {
+      "id": "s002c02",
+      "speaker": "Alice Fulwood",
+      "start": 110.24,
+      "end": 114.2,
+      "text": "you're going to have to take up the mantle of roasting me about being in Lexington now",
+      "translation": "既然 Mike Bird 不在了，你可得接过吐槽我待在列克星敦这面旗了。"
+    },
+    {
+      "id": "s002c03",
+      "speaker": "Alice Fulwood",
+      "start": 114.2,
+      "end": 116.3,
+      "text": "that Mike Bird is no longer with us.",
+      "translation": "不过要说一年里什么时候待在肯塔基最合适，"
+    },
+    {
+      "id": "s002c04",
+      "speaker": "Alice Fulwood",
+      "start": 116.72,
+      "end": 120.26,
+      "text": "But I think of all the times of year that it's appropriate for me to be in Kentucky,",
+      "translation": "大概就是这周——感恩节这一周。"
+    },
+    {
+      "id": "s002c05",
+      "speaker": "Alice Fulwood",
+      "start": 120.38,
+      "end": 122.58,
+      "text": "it probably is this week, which is Thanksgiving week.",
+      "translation": "不过是啊，我又在我岳父岳母家了。"
+    },
+    {
+      "id": "s002c06",
+      "speaker": "Alice Fulwood",
+      "start": 122.78,
+      "end": 123.5,
+      "text": "But yeah, I'm at my in-laws again.",
+      "translation": "不过是啊，我又在我岳父岳母家了。"
+    },
+    {
+      "id": "s002c07",
+      "speaker": "Alice Fulwood",
+      "start": 124.7,
+      "end": 125.88,
+      "text": "Are you not coming to celebrate Thanksgiving?",
+      "translation": "你不过来一起过感恩节吗？"
+    },
+    {
+      "id": "s003c01",
+      "speaker": "Ethan Wu",
+      "start": 126.18,
+      "end": 130.0,
+      "text": "Indeed, this is going to be a sad, sad Thanksgiving spent outside of America.",
+      "translation": "确实，这个感恩节要在美国以外过，怪凄凉的。"
+    },
+    {
+      "id": "s003c02",
+      "speaker": "Ethan Wu",
+      "start": 130.3,
+      "end": 133.88,
+      "text": "However, this was actually my last show in Singapore.",
+      "translation": "不过这其实是我在新加坡的最后一期节目。"
+    },
+    {
+      "id": "s003c03",
+      "speaker": "Ethan Wu",
+      "start": 133.88,
+      "end": 137.294,
+      "text": "We'll soon be relocating to the Big Apple, taking up the New York seat from Mr. Bird.",
+      "translation": "我们很快要搬去大苹果（纽约），接手 Bird 先生的纽约位置。"
+    },
+    {
+      "id": "s003c04",
+      "speaker": "Ethan Wu",
+      "start": 139.68,
+      "end": 143.58,
+      "text": "But I feel like I'll be coming back to America at a particularly interesting time, because, Alice,",
+      "translation": "但我觉得我会在一个挺有意思的节骨眼上回美国，因为 Alice，"
+    },
+    {
+      "id": "s003c05",
+      "speaker": "Ethan Wu",
+      "start": 143.58,
+      "end": 148.22,
+      "text": "I don't know if you've noticed, but things have not been going quite so well in America of late. What is happening?",
+      "translation": "不知道你注意到没有，最近美国的日子可不太好过。这到底怎么回事？"
+    },
+    {
+      "id": "s003c06",
+      "speaker": "Ethan Wu",
+      "start": 148.32,
+      "end": 149.88,
+      "text": "What is happen with anything anywhere?",
+      "translation": "到底是什么跟什么啊？"
+    },
+    {
+      "id": "s004c01",
+      "speaker": "Alice Fulwood",
+      "start": 150.38,
+      "end": 153.34,
+      "text": "This story, it keeps on blowing my mind.",
+      "translation": "这故事，一次又一次把我惊到。"
+    },
+    {
+      "id": "s004c02",
+      "speaker": "Alice Fulwood",
+      "start": 153.42,
+      "end": 155.62,
+      "text": "It's blown my mind several times already, and again, now that he's back,",
+      "translation": "它已经让我震惊好几回了，现在他一回来，又是一回，"
+    },
+    {
+      "id": "s004c03",
+      "speaker": "Alice Fulwood",
+      "start": 157.1,
+      "end": 162.38,
+      "text": "it's just another time to put a fine point on this.",
+      "translation": "正好可以好好掰扯掰扯。"
+    },
+    {
+      "id": "s004c04",
+      "speaker": "Alice Fulwood",
+      "start": 162.96,
+      "end": 166.3,
+      "text": "At the start of October, Nvidia was the world's most valuable company.",
+      "translation": "十月初，英伟达还是全球市值最高的公司。"
+    },
+    {
+      "id": "s004c05",
+      "speaker": "Alice Fulwood",
+      "start": 166.48,
+      "end": 168.22,
+      "text": "It was worth around $520, $240 a share.",
+      "translation": "市值差不多 5.2 万亿美元，每股 240 美元。"
+    },
+    {
+      "id": "s004c06",
+      "speaker": "Alice Fulwood",
+      "start": 169.26,
+      "end": 170.74,
+      "text": "Apple, also worth roughly $5200.",
+      "translation": "苹果也差不多 5.2 万亿。"
+    },
+    {
+      "id": "s004c07",
+      "speaker": "Alice Fulwood",
+      "start": 171.44,
+      "end": 172.34,
+      "text": "They were sort of neck and neck.",
+      "translation": "两家几乎是并驾齐驱（neck and neck）。"
+    },
+    {
+      "id": "s004c08",
+      "speaker": "Alice Fulwood",
+      "start": 173.14,
+      "end": 173.78,
+      "text": "There was a bit of a sell-off for normal reasons.",
+      "translation": "后来出现了一波抛售（sell-off），倒也事出有因。"
+    },
+    {
+      "id": "s004c09",
+      "speaker": "Alice Fulwood",
+      "start": 176.32,
+      "end": 180.32,
+      "text": "Fears about overinvestment in chips, data centres, what the midterms might do to the build out.",
+      "translation": "大家担心芯片和数据中心投得太多，也担心中期选举会影响扩建。"
+    },
+    {
+      "id": "s004c10",
+      "speaker": "Alice Fulwood",
+      "start": 180.86,
+      "end": 185.84,
+      "text": "By the end of October, the share price was down 20%, so $420, 200 bucks a share.",
+      "translation": "到十月底，股价跌了两成，市值 4.2 万亿，每股 200 出头。"
+    },
+    {
+      "id": "s004c11",
+      "speaker": "Alice Fulwood",
+      "start": 186.06,
+      "end": 187.08,
+      "text": "Apple still $5 trillion.",
+      "translation": "苹果还是 5 万亿。"
+    },
+    {
+      "id": "s004c12",
+      "speaker": "Alice Fulwood",
+      "start": 187.48,
+      "end": 191.16,
+      "text": "Midterms happen, another 10% down, 180 bucks a share.",
+      "translation": "中期选举一过，又跌一成，每股 180 美元。"
+    },
+    {
+      "id": "s004c13",
+      "speaker": "Alice Fulwood",
+      "start": 191.25,
+      "end": 197.438,
+      "text": "Then that weekend, the news that Jensen had slept with an alleged spy. News came out. He resigns.",
+      "translation": "然后那个周末，爆出黄仁勋和一名涉嫌间谍的女子有染；消息一出，他辞职了。"
+    },
+    {
+      "id": "s004c14",
+      "speaker": "Alice Fulwood",
+      "start": 197.438,
+      "end": 200.531,
+      "text": "Things go down to like 160 bucks a shares.",
+      "translation": "股价跌到 160 美元上下。"
+    },
+    {
+      "id": "s004c15",
+      "speaker": "Alice Fulwood",
+      "start": 201.3,
+      "end": 203.4,
+      "text": "There's this almighty meltdown in AI stocks.",
+      "translation": "AI 板块随之全面崩盘。"
+    },
+    {
+      "id": "s004c16",
+      "speaker": "Alice Fulwood",
+      "start": 203.48,
+      "end": 207.76,
+      "text": "The price gets as low as $125, which is roughly half of what it was at the Trump intervenes Jensen's reinstated,",
+      "translation": "价格一度跌到 125 美元，差不多是高点的一半；这时特朗普出面干预，黄仁勋复职，"
+    },
+    {
+      "id": "s004c17",
+      "speaker": "Alice Fulwood",
+      "start": 210.156,
+      "end": 215.656,
+      "text": "there's a 30% surge back to 160 bucks a share before things sold off a bit.",
+      "translation": "股价又反弹了三成，回到 160 美元，之后略有回落。"
+    },
+    {
+      "id": "s004c18",
+      "speaker": "Alice Fulwood",
+      "start": 215.656,
+      "end": 220.812,
+      "text": "And as we start taping, we're at like 155-ish, which is like 3.7 trillion-ish say.",
+      "translation": "我们开录时大约是 155 美元，也就是市值 3.7 万亿上下。"
+    },
+    {
+      "id": "s004c19",
+      "speaker": "Alice Fulwood",
+      "start": 222.54,
+      "end": 228.36,
+      "text": "Apple, still 5 trillion, this whole time just done nothing. This is insane.",
+      "translation": "苹果始终是 5 万亿，这期间啥也没干。太疯狂了。"
+    },
+    {
+      "id": "s004c20",
+      "speaker": "Alice Fulwood",
+      "start": 228.56,
+      "end": 233.44,
+      "text": "There's no precedent at all outside of the Great Depression for the world's single most valuable company,",
+      "translation": "除了大萧条，全球市值第一的公司从没出现过"
+    },
+    {
+      "id": "s004c21",
+      "speaker": "Alice Fulwood",
+      "start": 233.8,
+      "end": 235.28,
+      "text": "halving in value in under two months.",
+      "translation": "不到两个月就腰斩的情况。"
+    },
+    {
+      "id": "s004c22",
+      "speaker": "Alice Fulwood",
+      "start": 235.28,
+      "end": 236.969,
+      "text": "Like not the dot-com crash, not the global financial crisis.",
+      "translation": "互联网泡沫破灭时没有，全球金融危机时也没有。"
+    },
+    {
+      "id": "s004c23",
+      "speaker": "Alice Fulwood",
+      "start": 238.54,
+      "end": 240.36,
+      "text": "That's just the share price side of things.",
+      "translation": "这还只是股价这一头。"
+    },
+    {
+      "id": "s004c24",
+      "speaker": "Alice Fulwood",
+      "start": 240.4,
+      "end": 244.48,
+      "text": "That's not even the insane politics, the insane corporate espionage stuff.",
+      "translation": "那些离谱的政治戏码、商业间谍勾当，还没算呢。"
+    },
+    {
+      "id": "s004c25",
+      "speaker": "Alice Fulwood",
+      "start": 244.7,
+      "end": 248.88,
+      "text": "We have never, and I would hazard never again, see anything like this in our lifetimes.",
+      "translation": "我们有生之年没见过，我甚至敢说（hazard）以后也不会再见。"
+    },
+    {
+      "id": "s005c01",
+      "speaker": "Ethan Wu",
+      "start": 249.4,
+      "end": 251.84,
+      "text": "Yeah, this is one of the most insane stories.",
+      "translation": "是啊，这是最离谱的故事之一。"
+    },
+    {
+      "id": "s005c02",
+      "speaker": "Ethan Wu",
+      "start": 251.84,
+      "end": 255.98,
+      "text": "I mean, I've seen it in my career in the media, but it's really hard to follow in a way.",
+      "translation": "我干媒体这么多年，什么没见过，可这事真是不太好跟。"
+    },
+    {
+      "id": "s005c03",
+      "speaker": "Ethan Wu",
+      "start": 255.98,
+      "end": 258.58,
+      "text": "There's so many moving parts. It keeps evolving.",
+      "translation": "变数太多，还在不停演变。"
+    },
+    {
+      "id": "s005c04",
+      "speaker": "Ethan Wu",
+      "start": 259.24,
+      "end": 263.92,
+      "text": "There's a tremendous amount of investigative reporting going on into many different aspects of the story.",
+      "translation": "各个角度都有大量的调查报道在跟进。"
+    },
+    {
+      "id": "s005c05",
+      "speaker": "Ethan Wu",
+      "start": 264.299,
+      "end": 265.52,
+      "text": "So today on the show,",
+      "translation": "所以今天，"
+    },
+    {
+      "id": "s005c06",
+      "speaker": "Ethan Wu",
+      "start": 265.52,
+      "end": 271.58,
+      "text": "I thought the perfect person to talk about all of this is someone who's followed NVIDIA probably closer than anyone at The Economist.",
+      "translation": "我想最合适聊这事的人，大概是《经济学人》里跟英伟达跟得最紧的那位。"
+    },
+    {
+      "id": "s005c07",
+      "speaker": "Ethan Wu",
+      "start": 271.98,
+      "end": 276.4,
+      "text": "It's Shailesh Chitnis, our chief Jensen Huang correspondent. Shailesh, welcome.",
+      "translation": "他就是 Shailesh Chitnis，我们的首席黄仁勋记者。Shailesh，欢迎。"
+    },
+    {
+      "id": "s005c08",
+      "speaker": "Ethan Wu",
+      "start": 276.58,
+      "end": 277.36,
+      "text": "Did I get your title right?",
+      "translation": "我这头衔说对了吗？"
+    },
+    {
+      "id": "s006c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 277.66,
+      "end": 281.04,
+      "text": "Yeah, I think it's close enough because that's all I've been doing for the past two weeks.",
+      "translation": "对，差不多啦，毕竟这两周我就光干这个了。"
+    },
+    {
+      "id": "s006c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 281.04,
+      "end": 282.143,
+      "text": "So I think that's a fair characterisation.",
+      "translation": "算是个贴切的说法。"
+    },
+    {
+      "id": "s006c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 283.06,
+      "end": 283.78,
+      "text": "Thanks for having me.",
+      "translation": "谢谢邀请。"
+    },
+    {
+      "id": "s007c01",
+      "speaker": "Ethan Wu",
+      "start": 284.02,
+      "end": 286.96,
+      "text": "But of course, you've actually met the guy, unlike me or Alice, who are just really, you know, armchair analysts of Mr. Huang.",
+      "translation": "不过你可是真见过本人，不像我和 Alice，只是纸上谈兵（armchair analysts）的看客。"
+    },
+    {
+      "id": "s008c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 289.02,
+      "end": 290.14,
+      "text": "Yeah, this June,",
+      "translation": "是啊，今年六月，"
+    },
+    {
+      "id": "s008c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 290.14,
+      "end": 293.25,
+      "text": "which I think seems almost like years ago now at this point where I spent a few days",
+      "translation": "现在回头看简直像好几年前了，那时我在台湾陪了他几天，"
+    },
+    {
+      "id": "s008c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 294.66,
+      "end": 297.0,
+      "text": "with him in Taiwan just to try to understand the Jensen Huang phenomenon.",
+      "translation": "就想弄明白黄仁勋这个现象到底怎么回事。"
+    },
+    {
+      "id": "s008c04",
+      "speaker": "Shailesh Chitnis",
+      "start": 298.4,
+      "end": 302.96,
+      "text": "I talked to him and I think at that time it just seemed like a more innocent world than where we are today.",
+      "translation": "我跟他聊过，当时感觉世界比现在单纯多了。"
+    },
+    {
+      "id": "s008c05",
+      "speaker": "Shailesh Chitnis",
+      "start": 303.16,
+      "end": 304.34,
+      "text": "So many things have changed since then.",
+      "translation": "从那以后，变了很多。"
+    },
+    {
+      "id": "s009c01",
+      "speaker": "Alice Fulwood",
+      "start": 304.78,
+      "end": 306.82,
+      "text": "And what did you make of the decision to bring him back?",
+      "translation": "你怎么看他回归的这个决定？"
+    },
+    {
+      "id": "s010c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 307.26,
+      "end": 309.48,
+      "text": "Honestly, same as everyone else, I was just shocked.",
+      "translation": "说实话，跟大家一样，我完全震惊了。"
+    },
+    {
+      "id": "s010c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 309.74,
+      "end": 311.04,
+      "text": "This was not something that I expected.",
+      "translation": "这事我压根没想到。"
+    },
+    {
+      "id": "s010c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 311.54,
+      "end": 316.44,
+      "text": "I did think that once the hearings happened, perhaps there would be a path back and things like that,",
+      "translation": "我本以为听证会之后，或许会有一条回归的路子什么的，"
+    },
+    {
+      "id": "s010c04",
+      "speaker": "Shailesh Chitnis",
+      "start": 316.5,
+      "end": 321.78,
+      "text": "but I had no way to know that just before Thanksgiving, before any of this has happened,",
+      "translation": "但我根本不可能知道，就在感恩节前、这一切都还没影的时候，"
+    },
+    {
+      "id": "s010c05",
+      "speaker": "Shailesh Chitnis",
+      "start": 321.98,
+      "end": 323.82,
+      "text": "the board would move so quickly to bring him back.",
+      "translation": "董事会会这么快就把他请回来。"
+    },
+    {
+      "id": "s011c01",
+      "speaker": "Ethan Wu",
+      "start": 323.82,
+      "end": 328.5,
+      "text": "But of course, there's no putting the toothpaste back in the tube with what's happened in the past few weeks.",
+      "translation": "当然，过去几周发生的事，已经覆水难收（no putting the toothpaste back in the tube）。"
+    },
+    {
+      "id": "s011c02",
+      "speaker": "Ethan Wu",
+      "start": 328.6,
+      "end": 333.56,
+      "text": "I mean, this is not the same Nvidia that he departed from just a couple of weeks ago.",
+      "translation": "我是说，这已经不是他几周前离开时的那家英伟达了。"
+    },
+    {
+      "id": "s011c03",
+      "speaker": "Ethan Wu",
+      "start": 334.776,
+      "end": 340.448,
+      "text": "I mean there's a whole new swath of like political and national security risks, like a whole range of investigations.",
+      "translation": "眼下多了一整片政治和国家安全风险，还有一连串调查。"
+    },
+    {
+      "id": "s011c04",
+      "speaker": "Ethan Wu",
+      "start": 340.7,
+      "end": 343.22,
+      "text": "How much has changed for Nvidia do you think?",
+      "translation": "你觉得英伟达变了多少？"
+    },
+    {
+      "id": "s012c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 343.46,
+      "end": 347.26,
+      "text": "I think a lot has changed, and as you said, it's been only two weeks, but in that time,",
+      "translation": "我觉得变了很多。你说的对，才两周，但就在这段时间里，"
+    },
+    {
+      "id": "s012c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 347.64,
+      "end": 349.02,
+      "text": "we can just start working through the challenges.",
+      "translation": "我们可以把挑战一项一项捋一捋。"
+    },
+    {
+      "id": "s012c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 350.397,
+      "end": 353.88,
+      "text": "So first and foremost, he's gonna be spending a lot of time talking to lawmakers in DC.",
+      "translation": "首先，他要花大量时间跟华盛顿的议员们谈。"
+    },
+    {
+      "id": "s012c04",
+      "speaker": "Shailesh Chitnis",
+      "start": 353.88,
+      "end": 355.54,
+      "text": "Some shareholder lawsuits have started.",
+      "translation": "已经有股东提起诉讼。"
+    },
+    {
+      "id": "s012c05",
+      "speaker": "Shailesh Chitnis",
+      "start": 355.64,
+      "end": 360.2,
+      "text": "You can expect a lot more because a lot of folks on either side of the bet have lost a lot money,",
+      "translation": "可以想见还会更多，因为押注两边的人都亏了不少钱，"
+    },
+    {
+      "id": "s012c06",
+      "speaker": "Shailesh Chitnis",
+      "start": 362.452,
+      "end": 363.96,
+      "text": "and I think they're gonna point fingers at the board. So there's that.",
+      "translation": "我想他们会指责（point fingers at）董事会。这是其一。"
+    },
+    {
+      "id": "s012c07",
+      "speaker": "Shailesh Chitnis",
+      "start": 363.96,
+      "end": 366.28,
+      "text": "I think there's also the issue around customers.",
+      "translation": "我觉得还有客户的问题。"
+    },
+    {
+      "id": "s012c08",
+      "speaker": "Shailesh Chitnis",
+      "start": 366.84,
+      "end": 371.14,
+      "text": "So even before this whole scandal happened, we did write about the fact that a lot customers would want to.",
+      "translation": "其实早在丑闻之前我们就写过，很多客户会想"
+    },
+    {
+      "id": "s012c09",
+      "speaker": "Shailesh Chitnis",
+      "start": 372.9,
+      "end": 375.88,
+      "text": "Move outside of Nvidia shadows and have an option.",
+      "translation": "走出英伟达的阴影，有个备选方案。"
+    },
+    {
+      "id": "s012c10",
+      "speaker": "Shailesh Chitnis",
+      "start": 375.88,
+      "end": 380.22,
+      "text": "I think this whole affair has given them kind of that reason. So there's that.",
+      "translation": "我认为这整件事给了他们这么做的理由。这是其二。"
+    },
+    {
+      "id": "s012c11",
+      "speaker": "Shailesh Chitnis",
+      "start": 380.66,
+      "end": 385.88,
+      "text": "And then I think he needs to rebuild his relationship with his employees, as well as suppliers,",
+      "translation": "再有，他得重建和员工、还有供应商的关系，"
+    },
+    {
+      "id": "s012c12",
+      "speaker": "Shailesh Chitnis",
+      "start": 385.96,
+      "end": 392.16,
+      "text": "which I know it kind of feels a little bit strange, but in semiconductors, relationship with suppliers is super critical.",
+      "translation": "我知道这听起来有点怪，但在半导体行业，跟供应商的关系极其关键。"
+    },
+    {
+      "id": "s012c13",
+      "speaker": "Shailesh Chitnis",
+      "start": 392.54,
+      "end": 395.04,
+      "text": "Having that kind of link, being able to lock up critical supply,",
+      "translation": "有这层关系，才能锁住关键供货，"
+    },
+    {
+      "id": "s012c14",
+      "speaker": "Shailesh Chitnis",
+      "start": 395.38,
+      "end": 398.4,
+      "text": "a lot of it is based on relationships which he's nurtured over the years.",
+      "translation": "很大程度上靠的是他这些年苦心经营的人脉。"
+    },
+    {
+      "id": "s012c15",
+      "speaker": "Shailesh Chitnis",
+      "start": 398.68,
+      "end": 403.38,
+      "text": "And I think you can definitely see, particularly in Taiwan, a lot of his image has taken a big beating.",
+      "translation": "我觉得你们看得到，尤其在台湾，他的形象受到了很大打击。"
+    },
+    {
+      "id": "s013c01",
+      "speaker": "Alice Fulwood",
+      "start": 403.38,
+      "end": 408.68,
+      "text": "Yeah, you didn't mention the biggest change in Jensen, which is that the jackets are gone, the leather jackets.",
+      "translation": "对，你没提他最大的变化——皮夹克没了，那些皮夹克。"
+    },
+    {
+      "id": "s013c02",
+      "speaker": "Alice Fulwood",
+      "start": 408.72,
+      "end": 412.96,
+      "text": "He came back in in a navy blue cotton number for his return.",
+      "translation": "他回归时穿的是一件藏青色棉质外套。"
+    },
+    {
+      "id": "s013c03",
+      "speaker": "Alice Fulwood",
+      "start": 413.24,
+      "end": 414.04,
+      "text": "Apparently it was by Dior.",
+      "translation": "据说是迪奥（Dior）的。"
+    },
+    {
+      "id": "s013c04",
+      "speaker": "Alice Fulwood",
+      "start": 414.38,
+      "end": 417.54,
+      "text": "So, you know, not not flashy, but I changed his style at least.",
+      "translation": "所以，不算张扬，但至少风格变了。"
+    },
+    {
+      "id": "s013c05",
+      "speaker": "Alice Fulwood",
+      "start": 418.2,
+      "end": 421.18,
+      "text": "I can't imagine being one of his employees with him coming back now.",
+      "translation": "我无法想象现在作为他的员工，看着他回来是什么心情。"
+    },
+    {
+      "id": "s013c06",
+      "speaker": "Alice Fulwood",
+      "start": 421.36,
+      "end": 424.32,
+      "text": "There's just so much that's happened and...",
+      "translation": "发生了太多事……"
+    },
+    {
+      "id": "s013c07",
+      "speaker": "Alice Fulwood",
+      "start": 424.32,
+      "end": 429.26,
+      "text": "A lot has come out about him as well, not just about all of the infidelity or whatever,",
+      "translation": "关于他也曝出了很多，不只是那些不忠的事，"
+    },
+    {
+      "id": "s013c08",
+      "speaker": "Alice Fulwood",
+      "start": 429.38,
+      "end": 433.06,
+      "text": "but also about his management style.",
+      "translation": "还有他的管理风格。"
+    },
+    {
+      "id": "s013c09",
+      "speaker": "Alice Fulwood",
+      "start": 433.06,
+      "end": 434.72,
+      "text": "A lot of the stuff that has made it into the newspapers seems pretty nasty.",
+      "translation": "见报的很多内容看起来相当难听。"
+    },
+    {
+      "id": "s013c10",
+      "speaker": "Alice Fulwood",
+      "start": 434.72,
+      "end": 437.94,
+      "text": "I think the halo over him is obviously gone.",
+      "translation": "我觉得他头上的光环（halo）显然没了。"
+    },
+    {
+      "id": "s013c11",
+      "speaker": "Alice Fulwood",
+      "start": 438.12,
+      "end": 440.7,
+      "text": "And now there's just this enormous cloud of suspicion.",
+      "translation": "如今只剩下一团巨大的疑云。"
+    },
+    {
+      "id": "s013c12",
+      "speaker": "Alice Fulwood",
+      "start": 440.76,
+      "end": 448.2,
+      "text": "And as you say, he's going to be bogged down with waves upon waves of investigations and inquiries from lawmakers.",
+      "translation": "正如你说的，他会被一波又一波的调查和议员质询缠住。"
+    },
+    {
+      "id": "s013c13",
+      "speaker": "Alice Fulwood",
+      "start": 448.84,
+      "end": 451.48,
+      "text": "He'll probably be spending more time in DC than apparently I am.",
+      "translation": "他待在华盛顿的时间，恐怕比我还多。"
+    },
+    {
+      "id": "s013c14",
+      "speaker": "Alice Fulwood",
+      "start": 451.56,
+      "end": 453.38,
+      "text": "You know, I'm always off in Lexington.",
+      "translation": "毕竟我老在列克星敦。"
+    },
+    {
+      "id": "s013c15",
+      "speaker": "Alice Fulwood",
+      "start": 453.86,
+      "end": 459.64,
+      "text": "The thing I think is interesting is the way in which the Trump administration has doubled down on him by bringing him back.",
+      "translation": "我觉得有意思的是，特朗普政府用请他回来的方式，加倍挺他。"
+    },
+    {
+      "id": "s013c16",
+      "speaker": "Alice Fulwood",
+      "start": 459.64,
+      "end": 463.74,
+      "text": "And it does mean that I guess a lot of the effort on the Jensen investigation stuff is going",
+      "translation": "这意味着，我想针对黄仁勋调查的很多压力"
+    },
+    {
+      "id": "s013c17",
+      "speaker": "Alice Fulwood",
+      "start": 463.74,
+      "end": 465.04,
+      "text": "to come from the Democrats,",
+      "translation": "会来自民主党人，"
+    },
+    {
+      "id": "s013c18",
+      "speaker": "Alice Fulwood",
+      "start": 465.74,
+      "end": 471.72,
+      "text": "but that doesn't mean the Trump administration is not now belatedly going to crack down on all of the exports of China",
+      "translation": "但这不代表特朗普政府现在不会迟来地动手，收紧对华出口"
+    },
+    {
+      "id": "s013c19",
+      "speaker": "Alice Fulwood",
+      "start": 471.72,
+      "end": 472.58,
+      "text": "and the chip smuggling.",
+      "translation": "和芯片走私。"
+    },
+    {
+      "id": "s013c20",
+      "speaker": "Alice Fulwood",
+      "start": 473.96,
+      "end": 476.0,
+      "text": "So yeah, massive, massive change.",
+      "translation": "所以是啊，天翻地覆的变化。"
+    },
+    {
+      "id": "s014c01",
+      "speaker": "Ethan Wu",
+      "start": 476.62,
+      "end": 482.18,
+      "text": "So, I mean, Shailesh, the US has long had a policy of export controls to try to restrict China's technological advance,",
+      "translation": "我是说，Shailesh，美国长期有一项出口管制政策，想限制中国的技术进步，"
+    },
+    {
+      "id": "s014c02",
+      "speaker": "Ethan Wu",
+      "start": 482.48,
+      "end": 486.96,
+      "text": "but I mean Jensen was probably the best known advocate that export controls weren't the way to go,",
+      "translation": "但黄仁勋大概是公开主张出口管制行不通的最有名的人，"
+    },
+    {
+      "id": "s014c03",
+      "speaker": "Ethan Wu",
+      "start": 487.04,
+      "end": 491.14,
+      "text": "that actually you wanted to make China dependent on American technology by selling them some stuff.",
+      "translation": "他主张卖给中国一些东西，让中国依赖美国技术。"
+    },
+    {
+      "id": "s014c04",
+      "speaker": "Ethan Wu",
+      "start": 491.64,
+      "end": 494.5,
+      "text": "Do you think export controls have worked so far?",
+      "translation": "你觉得出口管制到目前为止奏效了吗？"
+    },
+    {
+      "id": "s015c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 494.86,
+      "end": 496.68,
+      "text": "I think my short answer would be partly.",
+      "translation": "我的简短回答是：部分奏效。"
+    },
+    {
+      "id": "s015c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 497.26,
+      "end": 500.26,
+      "text": "To answer it in more depth, there are two parts to the export controls.",
+      "translation": "展开说，出口管制分两部分。"
+    },
+    {
+      "id": "s015c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 500.38,
+      "end": 505.16,
+      "text": "First and foremost is the fact that the US administration has limited China's access to advanced chip-making tools.",
+      "translation": "首先是美国政府限制中国获得先进的制芯设备。"
+    },
+    {
+      "id": "s015c04",
+      "speaker": "Shailesh Chitnis",
+      "start": 506.22,
+      "end": 508.12,
+      "text": "This is where you actually make those kind of tools.",
+      "translation": "就是真正用来造那些芯片的工具。"
+    },
+    {
+      "id": "s015c05",
+      "speaker": "Shailesh Chitnis",
+      "start": 508.6,
+      "end": 513.92,
+      "text": "The other part is giving China access to the most advanced AI chips, the kind made by Nvidia.",
+      "translation": "另一部分是让中国拿到最先进的 AI 芯片，也就是英伟达造的那种。"
+    },
+    {
+      "id": "s015c06",
+      "speaker": "Shailesh Chitnis",
+      "start": 513.92,
+      "end": 518.96,
+      "text": "Now on the first one, which is limiting China's ability to manufacture these chips at scale,",
+      "translation": "先说第一部分，限制中国大规模制造这些芯片的能力，"
+    },
+    {
+      "id": "s015c07",
+      "speaker": "Shailesh Chitnis",
+      "start": 519.26,
+      "end": 523.1,
+      "text": "that has been very effective because There's only one company that makes the chip-making tools, which is ASML out of Netherlands.",
+      "translation": "这一直很有效，因为造这种设备的公司只有一家——荷兰的阿斯麦（ASML）。"
+    },
+    {
+      "id": "s015c08",
+      "speaker": "Shailesh Chitnis",
+      "start": 526.14,
+      "end": 530.1,
+      "text": "And that policy, I would say, has been fairly stable since 2020.",
+      "translation": "这项政策从 2020 年起就相当稳定。"
+    },
+    {
+      "id": "s015c09",
+      "speaker": "Shailesh Chitnis",
+      "start": 530.26,
+      "end": 531.5,
+      "text": "It has not really changed.",
+      "translation": "基本没变过。"
+    },
+    {
+      "id": "s015c10",
+      "speaker": "Shailesh Chitnis",
+      "start": 532.5,
+      "end": 536.12,
+      "text": "The second part, which is giving access to American AI chips,",
+      "translation": "第二部分，也就是获取美国 AI 芯片，"
+    },
+    {
+      "id": "s015c11",
+      "speaker": "Shailesh Chitnis",
+      "start": 536.44,
+      "end": 541.24,
+      "text": "that policy has kept moving over the past two to three years. Initially, the U.S.",
+      "translation": "这项政策过去两三年一直在变。起初美国"
+    },
+    {
+      "id": "s015c12",
+      "speaker": "Shailesh Chitnis",
+      "start": 541.24,
+      "end": 542.94,
+      "text": "Only restricted certain AI chips.",
+      "translation": "只限制某些 AI 芯片。"
+    },
+    {
+      "id": "s015c13",
+      "speaker": "Shailesh Chitnis",
+      "start": 543.04,
+      "end": 545.42,
+      "text": "Later on, under Biden, that kept ramping up.",
+      "translation": "后来在拜登任内不断加码。"
+    },
+    {
+      "id": "s015c14",
+      "speaker": "Shailesh Chitnis",
+      "start": 545.48,
+      "end": 547.82,
+      "text": "And then when Trump came again, it moved in the other direction.",
+      "translation": "等到特朗普再度上台，方向又反过来了。"
+    },
+    {
+      "id": "s015c15",
+      "speaker": "Shailesh Chitnis",
+      "start": 547.84,
+      "end": 550.58,
+      "text": "So there was constant changes in policy. But.",
+      "translation": "所以政策一直在变。而且，"
+    },
+    {
+      "id": "s015c16",
+      "speaker": "Shailesh Chitnis",
+      "start": 550.58,
+      "end": 557.44,
+      "text": "I think it's also really hard to monitor and limit the misuse of these chips for a variety of reasons",
+      "translation": "出于种种原因，要监控和限制这些芯片被滥用非常难，"
+    },
+    {
+      "id": "s015c17",
+      "speaker": "Shailesh Chitnis",
+      "start": 557.5,
+      "end": 558.54,
+      "text": "as we'll probably talk about.",
+      "translation": "我们待会儿大概会聊到。"
+    },
+    {
+      "id": "s015c18",
+      "speaker": "Shailesh Chitnis",
+      "start": 558.72,
+      "end": 563.7,
+      "text": "And that has made it really hard to implement, so I would say the export control policies have worked for chip-making tools,",
+      "translation": "这让执行变得很难。所以我的判断是：出口管制在制芯设备上奏效了，"
+    },
+    {
+      "id": "s015c19",
+      "speaker": "Shailesh Chitnis",
+      "start": 564.44,
+      "end": 566.3,
+      "text": "but have not really worked in terms of giving them access to the advanced chips.",
+      "translation": "但在让他们拿到先进芯片这件事上，没怎么奏效。"
+    },
+    {
+      "id": "s016c01",
+      "speaker": "Alice Fulwood",
+      "start": 567.98,
+      "end": 574.22,
+      "text": "Okay, and given everything that you've just said, how far behind is China?",
+      "translation": "好，鉴于你刚才说的一切，中国落后多少？"
+    },
+    {
+      "id": "s017c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 575.26,
+      "end": 577.94,
+      "text": "So I think Chinese semiconductor industry has come a long way.",
+      "translation": "所以我觉得中国半导体产业已经走了很长一段路。"
+    },
+    {
+      "id": "s017c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 578.14,
+      "end": 584.26,
+      "text": "Huawei, for example, is now coming out with chips that are, while not as close to NVIDIAs, are pretty good.",
+      "translation": "比如华为现在出的芯片，虽然还比不上英伟达，但也相当不错。"
+    },
+    {
+      "id": "s017c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 584.66,
+      "end": 586.3,
+      "text": "But the challenge remains in manufacturing.",
+      "translation": "但挑战仍在制造环节。"
+    },
+    {
+      "id": "s017c04",
+      "speaker": "Shailesh Chitnis",
+      "start": 586.52,
+      "end": 593.72,
+      "text": "They still cannot make these chips at large enough volumes at the cost and price point that American companies can.",
+      "translation": "他们还是没法以美国公司那样的成本、价格和规模来量产这些芯片。"
+    },
+    {
+      "id": "s018c01",
+      "speaker": "Ethan Wu",
+      "start": 593.72,
+      "end": 597.96,
+      "text": "Yeah, I mean, Shailesh, as you say, the Chinese chip ecosystem, it's come a long way,",
+      "translation": "对，Shailesh，正如你说的，中国芯片生态已经走了很长一段路，"
+    },
+    {
+      "id": "s018c02",
+      "speaker": "Ethan Wu",
+      "start": 597.96,
+      "end": 600.32,
+      "text": "but it's not quite at the leading edge yet.",
+      "translation": "但还没真正站到最前沿。"
+    },
+    {
+      "id": "s018c03",
+      "speaker": "Ethan Wu",
+      "start": 600.36,
+      "end": 606.94,
+      "text": "And so I think that's created some powerful pressure on Chinese tech companies that want access to the latest chips,",
+      "translation": "所以我觉得，这给那些想拿到最新芯片、最强算力的中国科技公司"
+    },
+    {
+      "id": "s018c04",
+      "speaker": "Ethan Wu",
+      "start": 606.96,
+      "end": 610.38,
+      "text": "to the most advanced computing power to look for other options.",
+      "translation": "带来了很大压力，让它们另找出路。"
+    },
+    {
+      "id": "s018c05",
+      "speaker": "Ethan Wu",
+      "start": 610.72,
+      "end": 619.74,
+      "text": "And so today I wanted to talk about three different ways that Chinese companies are still getting their hands on the best chip capacity.",
+      "translation": "所以今天我想聊三种中国企业仍在获取顶级算力的方式。"
+    },
+    {
+      "id": "s018c06",
+      "speaker": "Ethan Wu",
+      "start": 620.22,
+      "end": 621.5,
+      "text": "One is through smuggling.",
+      "translation": "一是走私。"
+    },
+    {
+      "id": "s018c07",
+      "speaker": "Ethan Wu",
+      "start": 621.5,
+      "end": 624.88,
+      "text": "The second is through remote access, through data centres abroad.",
+      "translation": "二是远程访问，通过海外数据中心。"
+    },
+    {
+      "id": "s018c08",
+      "speaker": "Ethan Wu",
+      "start": 624.9,
+      "end": 628.68,
+      "text": "And the third is through poaching and other kinds of espionage tactics.",
+      "translation": "三是挖人，还有其他各种间谍手段。"
+    },
+    {
+      "id": "s018c09",
+      "speaker": "Ethan Wu",
+      "start": 629.18,
+      "end": 630.6,
+      "text": "And I was hoping we could take each of these in turn.",
+      "translation": "我希望咱们一个一个来聊。"
+    },
+    {
+      "id": "s018c10",
+      "speaker": "Ethan Wu",
+      "start": 630.8,
+      "end": 632.58,
+      "text": "I want to start just with smuggling.",
+      "translation": "先从走私说起。"
+    },
+    {
+      "id": "s018c11",
+      "speaker": "Ethan Wu",
+      "start": 633.2,
+      "end": 636.4,
+      "text": "Do we have a sense of what the scale is of this type of smuggling activity?",
+      "translation": "这类走私活动的规模，我们有概念吗？"
+    },
+    {
+      "id": "s019c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 636.88,
+      "end": 639.32,
+      "text": "Yeah, it's very hard to get exact numbers because obviously,",
+      "translation": "有，但很难拿到准确数字，因为显而易见，"
+    },
+    {
+      "id": "s019c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 639.32,
+      "end": 642.46,
+      "text": "you only see what you can see and you don't know how much is beneath the surface.",
+      "translation": "你只能看见看得见的，水下藏了多少根本不知道。"
+    },
+    {
+      "id": "s019c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 642.46,
+      "end": 648.96,
+      "text": "But by some estimates, China has around 1 million AI chips that it shouldn't have access to.",
+      "translation": "不过据估计，中国手里约有 100 万片本不该拿到的 AI 芯片。"
+    },
+    {
+      "id": "s019c04",
+      "speaker": "Shailesh Chitnis",
+      "start": 648.98,
+      "end": 650.6,
+      "text": "So it's quite a large number.",
+      "translation": "所以数量相当大。"
+    },
+    {
+      "id": "s019c05",
+      "speaker": "Shailesh Chitnis",
+      "start": 651.54,
+      "end": 656.78,
+      "text": "And smuggling AI chips has moved on a long way from the early days when you had stories of Chinese companies paying",
+      "translation": "走私 AI 芯片，比起早年那些故事已经前进了很远——那时有中国公司出钱，"
+    },
+    {
+      "id": "s019c06",
+      "speaker": "Shailesh Chitnis",
+      "start": 656.78,
+      "end": 661.36,
+      "text": "people to fly business class from San Francisco to Shenzhen with chips in their backpack.",
+      "translation": "雇人从旧金山坐头等舱飞到深圳，背包里塞着芯片。"
+    },
+    {
+      "id": "s019c07",
+      "speaker": "Shailesh Chitnis",
+      "start": 661.74,
+      "end": 662.62,
+      "text": "It's no longer that.",
+      "translation": "现在早不是那样了。"
+    },
+    {
+      "id": "s019c08",
+      "speaker": "Shailesh Chitnis",
+      "start": 662.64,
+      "end": 663.34,
+      "text": "It's a lot more institutionalised.",
+      "translation": "要制度化（institutionalised）得多。"
+    },
+    {
+      "id": "s019c09",
+      "speaker": "Shailesh Chitnis",
+      "start": 664.58,
+      "end": 671.42,
+      "text": "So for example you have cloud providers like Megaspeed, as well as computer equipment makers like Supermicro,",
+      "translation": "比如有 Megaspeed 这样的云服务商，还有 Supermicro 这样的设备厂商，"
+    },
+    {
+      "id": "s019c10",
+      "speaker": "Shailesh Chitnis",
+      "start": 671.86,
+      "end": 678.66,
+      "text": "where there have been suspicions that either these companies or employees of these companies have been implicated in rerouting chips",
+      "translation": "外界怀疑这些公司、或它们的员工卷入了把芯片改道——"
+    },
+    {
+      "id": "s019c11",
+      "speaker": "Shailesh Chitnis",
+      "start": 678.66,
+      "end": 680.44,
+      "text": "that were meant for some other country,",
+      "translation": "本该运往别国的芯片，"
+    },
+    {
+      "id": "s019c12",
+      "speaker": "Shailesh Chitnis",
+      "start": 680.82,
+      "end": 681.68,
+      "text": "shipping them off to China.",
+      "translation": "被转运到了中国。"
+    },
+    {
+      "id": "s019c13",
+      "speaker": "Shailesh Chitnis",
+      "start": 682.08,
+      "end": 689.16,
+      "text": "Now, to be clear, the companies have denied these, but there are active ongoing investigations related to these kinds of smuggling operations.",
+      "translation": "说清楚一点，这些公司都否认了，但针对这类走私活动确实有调查在进行。"
+    },
+    {
+      "id": "s020c01",
+      "speaker": "Ethan Wu",
+      "start": 689.16,
+      "end": 693.947,
+      "text": "Yeah, I mean, Shailesh, in particular, the Super Micro case is, like, quite startling.",
+      "translation": "对，Shailesh，尤其超微（Supermicro）这个案子，相当惊人。"
+    },
+    {
+      "id": "s020c02",
+      "speaker": "Ethan Wu",
+      "start": 694.64,
+      "end": 702.3,
+      "text": "There's this great Department of Justice indictment where they found security camera footage and all this other evidence of people working for Super Micro,",
+      "translation": "司法部有一份起诉书（indictment），里面找到了监控录像和其他证据，涉及超微的员工，"
+    },
+    {
+      "id": "s020c03",
+      "speaker": "Ethan Wu",
+      "start": 702.427,
+      "end": 706.313,
+      "text": "including one co-founder of the firm who does deny these allegations,",
+      "translation": "包括一位否认指控的公司联合创始人，"
+    },
+    {
+      "id": "s020c04",
+      "speaker": "Ethan Wu",
+      "start": 708.54,
+      "end": 713.28,
+      "text": "allegedly trying to obscure the destination of some of these server shipments,",
+      "translation": "他们涉嫌掩盖某些服务器出货的去向，"
+    },
+    {
+      "id": "s020c05",
+      "speaker": "Ethan Wu",
+      "start": 713.28,
+      "end": 717.42,
+      "text": "using a hairdryer to change the serial numbers on the box.",
+      "translation": "用吹风机改掉箱子上的序列号。"
+    },
+    {
+      "id": "s020c06",
+      "speaker": "Ethan Wu",
+      "start": 717.84,
+      "end": 722.62,
+      "text": "And if that is what's happened, it looks both very artisanal and kind of low brow,",
+      "translation": "如果真这么干了，看上去既很手工、又有点不上档次，"
+    },
+    {
+      "id": "s020c07",
+      "speaker": "Ethan Wu",
+      "start": 722.8,
+      "end": 728.9,
+      "text": "but also obviously like a pretty huge operation involving several people at a relatively important server maker.",
+      "translation": "但显然也是一起规模不小的行动，牵扯到一家相当重要的服务器厂商里的好几个人。"
+    },
+    {
+      "id": "s020c08",
+      "speaker": "Ethan Wu",
+      "start": 729.38,
+      "end": 733.3,
+      "text": "I mean, this stuff is all emerged because of the really powerful commercial incentives, right?",
+      "translation": "说到底，这些都是被巨大的商业利益催出来的，对吧？"
+    },
+    {
+      "id": "s020c09",
+      "speaker": "Ethan Wu",
+      "start": 733.34,
+      "end": 739.14,
+      "text": "There are Chinese buyers who desperately want this equipment and will pay quite a lot of money and middlemen",
+      "translation": "中国买家拼命想要这些设备，愿意出大价钱；而中间人"
+    },
+    {
+      "id": "s020c10",
+      "speaker": "Ethan Wu",
+      "start": 739.14,
+      "end": 742.0,
+      "text": "who can allegedly make a lot of money in the process.",
+      "translation": "据说在这过程中能赚个盆满钵满。"
+    },
+    {
+      "id": "s021c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 742,
+      "end": 742.276,
+      "text": "Absolutely,",
+      "translation": "完全同意，"
+    },
+    {
+      "id": "s021c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 742.76,
+      "end": 747.06,
+      "text": "and I think one of the things that doesn't get as well covered is the fact that the supply chain is so complex.",
+      "translation": "还有一点报道得不够——供应链实在太复杂了。"
+    },
+    {
+      "id": "s021c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 747.44,
+      "end": 752.86,
+      "text": "So when we say Nvidia chips are being smuggled, it's not that Nvidia's chips themselves are being smuggling.",
+      "translation": "我们说英伟达芯片被走私，并不是说英伟达的芯片本身被走私。"
+    },
+    {
+      "id": "s021c04",
+      "speaker": "Shailesh Chitnis",
+      "start": 753.24,
+      "end": 756.0,
+      "text": "Typically, what happens is Nvidia makes these chips at TSMC.",
+      "translation": "通常是这样：英伟达在台积电（TSMC）造出芯片。"
+    },
+    {
+      "id": "s021c05",
+      "speaker": "Shailesh Chitnis",
+      "start": 756.06,
+      "end": 758.9,
+      "text": "It goes to another component maker that then assembles it.",
+      "translation": "再交给另一家元件厂组装。"
+    },
+    {
+      "id": "s021c06",
+      "speaker": "Shailesh Chitnis",
+      "start": 758.98,
+      "end": 762.94,
+      "text": "From there, it goes to a company like Supermicro, then puts it into these kind of giant refrigerator-sized boxes.",
+      "translation": "然后到超微这样的公司，装进冰箱那么大的箱子里。"
+    },
+    {
+      "id": "s021c07",
+      "speaker": "Shailesh Chitnis",
+      "start": 764.86,
+      "end": 766.22,
+      "text": "Then it gets shipped to the cloud provider.",
+      "translation": "接着运给云服务商。"
+    },
+    {
+      "id": "s021c08",
+      "speaker": "Shailesh Chitnis",
+      "start": 766.34,
+      "end": 770.08,
+      "text": "So there are just layers and layers of companies and people involved.",
+      "translation": "中间一层又一层公司和人。"
+    },
+    {
+      "id": "s021c09",
+      "speaker": "Shailesh Chitnis",
+      "start": 771.16,
+      "end": 776.12,
+      "text": "And kind of visibility at that point starts to reduce at every point if you're taking a very charitable view of the operation.",
+      "translation": "如果你往好处想，每过一环，可追溯性都在下降。"
+    },
+    {
+      "id": "s021c10",
+      "speaker": "Shailesh Chitnis",
+      "start": 776.7,
+      "end": 781.08,
+      "text": "And so I think it's inherently a complex undertaking and now when you add some of the incentives that you mentioned,",
+      "translation": "所以这本身就是件复杂的事，再加上你提到的那些利益，"
+    },
+    {
+      "id": "s021c11",
+      "speaker": "Shailesh Chitnis",
+      "start": 781.64,
+      "end": 784.9,
+      "text": "there are just many areas of weakness that people can exploit.",
+      "translation": "就会出现很多能被利用的薄弱点。"
+    },
+    {
+      "id": "s022c01",
+      "speaker": "Alice Fulwood",
+      "start": 785.5,
+      "end": 790.78,
+      "text": "I guess the other thing is that these weaknesses were not entirely unknown.",
+      "translation": "我想另一件事是，这些漏洞并不是完全不为人知。"
+    },
+    {
+      "id": "s022c02",
+      "speaker": "Alice Fulwood",
+      "start": 790.98,
+      "end": 792.72,
+      "text": "They were not entirely hidden.",
+      "translation": "也并不是完全藏着掖着。"
+    },
+    {
+      "id": "s022c03",
+      "speaker": "Alice Fulwood",
+      "start": 793.96,
+      "end": 798.5,
+      "text": "You would think that if it was like the US's stated policy to try and crack down on this stuff",
+      "translation": "你可能会以为，既然美国明说要打击这类事、"
+    },
+    {
+      "id": "s022c04",
+      "speaker": "Alice Fulwood",
+      "start": 798.5,
+      "end": 801.28,
+      "text": "and make sure that these chips didn't make it into China,",
+      "translation": "确保这些芯片不流进中国，"
+    },
+    {
+      "id": "s022c05",
+      "speaker": "Alice Fulwood",
+      "start": 801.4,
+      "end": 806.9,
+      "text": "that they might try a bit harder to enforce that policy. I mean,",
+      "translation": "他们执行起来会更卖力些。我是说，"
+    },
+    {
+      "id": "s022c06",
+      "speaker": "Alice Fulwood",
+      "start": 807.2,
+      "end": 811.06,
+      "text": "you have people like Senator Tom Cotton saying that he'd written letter after letter after after letter",
+      "translation": "像参议员 Tom Cotton 这样的人说，他一封接一封接一封地写信"
+    },
+    {
+      "id": "s022c07",
+      "speaker": "Alice Fulwood",
+      "start": 811.06,
+      "end": 813.58,
+      "text": "to Howard Lutnick telling him Megaspeed.",
+      "translation": "给 Howard Lutnick，告诉他 Megaspeed"
+    },
+    {
+      "id": "s022c08",
+      "speaker": "Alice Fulwood",
+      "start": 814.58,
+      "end": 823.0,
+      "text": "Was involved potentially in this kind of smuggling of chips into China and that he was essentially ignored.",
+      "translation": "可能卷入了这种往中国走私芯片的活动，但他基本被无视了。"
+    },
+    {
+      "id": "s022c09",
+      "speaker": "Alice Fulwood",
+      "start": 824.02,
+      "end": 827.02,
+      "text": "So obviously it is a long supply chain,",
+      "translation": "所以供应链确实很长，"
+    },
+    {
+      "id": "s022c10",
+      "speaker": "Alice Fulwood",
+      "start": 827.24,
+      "end": 832.68,
+      "text": "but at the same time it's like the US was also completely asleep at the wheel and allowed this seemingly to happen.",
+      "translation": "但同时美国也完全玩忽职守（asleep at the wheel），任由这种事就这么发生。"
+    },
+    {
+      "id": "s023c01",
+      "speaker": "Ethan Wu",
+      "start": 833.14,
+      "end": 834.24,
+      "text": "That's a really good point, Alice. I mean,",
+      "translation": "这个点说得很好，Alice。我是说，"
+    },
+    {
+      "id": "s023c02",
+      "speaker": "Ethan Wu",
+      "start": 834.8,
+      "end": 840.78,
+      "text": "a lot of the smuggling has been routed through my part of the world in Southeast Asia over the past few years,",
+      "translation": "过去几年，大量走私都是经由我所在的东南亚转运，"
+    },
+    {
+      "id": "s023c03",
+      "speaker": "Ethan Wu",
+      "start": 840.78,
+      "end": 843.46,
+      "text": "seemingly with the knowledge of basically everyone.",
+      "translation": "似乎基本上人人都心知肚明。"
+    },
+    {
+      "id": "s023c04",
+      "speaker": "Ethan Wu",
+      "start": 843.76,
+      "end": 847.18,
+      "text": "And I think one of the confusing things for Southeast Asian governments, I mean particularly in Singapore and Malaysia,",
+      "translation": "我觉得让东南亚国家政府困惑的，尤其在新加坡和马来西亚，"
+    },
+    {
+      "id": "s023c05",
+      "speaker": "Ethan Wu",
+      "start": 848.8,
+      "end": 851.28,
+      "text": "is exactly the point you made, Alice, that the U.S.",
+      "translation": "正是你刚说的那点，Alice——美国的"
+    },
+    {
+      "id": "s023c06",
+      "speaker": "Ethan Wu",
+      "start": 851.28,
+      "end": 860.02,
+      "text": "Policy has been a bit ambiguous here, and there's been so much smuggling going on relatively openly, despite some ad hoc prosecutions.",
+      "translation": "政策在这里一直有点含糊，这么多走私相对公开地进行，尽管偶尔也有起诉。"
+    },
+    {
+      "id": "s023c07",
+      "speaker": "Ethan Wu",
+      "start": 860.02,
+      "end": 868.17,
+      "text": "That the Malaysian authorities and the Singaporean authorities sort of assumed that the US was tacitly okay with smuggling occurring,",
+      "translation": "马来西亚和新加坡当局于是以为，美国默认了走私的发生，"
+    },
+    {
+      "id": "s023c08",
+      "speaker": "Ethan Wu",
+      "start": 868.55,
+      "end": 871.79,
+      "text": "that they had one de jure policy and a different de facto policy.",
+      "translation": "名义上（de jure）是一套政策，实际上（de facto）又是另一套。"
+    },
+    {
+      "id": "s023c09",
+      "speaker": "Ethan Wu",
+      "start": 872.45,
+      "end": 875.45,
+      "text": "Now in the wake of the Jensen saga, this seems to have changed.",
+      "translation": "而在黄仁勋这桩风波之后，情况似乎变了。"
+    },
+    {
+      "id": "s023c10",
+      "speaker": "Ethan Wu",
+      "start": 875.59,
+      "end": 882.07,
+      "text": "I mean, there are new rules trying to limit what's going to go through Singapore, Malaysia, Thailand, a few other countries.",
+      "translation": "现在有了新规定，想限制经由新加坡、马来西亚、泰国等国的货物流动。"
+    },
+    {
+      "id": "s023c11",
+      "speaker": "Ethan Wu",
+      "start": 882.39,
+      "end": 888.07,
+      "text": "But it's been very confusing because the US has not had one consistent line about what they're doing about smuggling.",
+      "translation": "但一直很让人困惑，因为美国对走私该怎么做从没有统一的口径，"
+    },
+    {
+      "id": "s023c12",
+      "speaker": "Ethan Wu",
+      "start": 888.41,
+      "end": 889.75,
+      "text": "How much they care about it.",
+      "translation": "到底有多在意。"
+    },
+    {
+      "id": "s023c13",
+      "speaker": "Ethan Wu",
+      "start": 889.91,
+      "end": 891.53,
+      "text": "Diplomats that work for the U.S.",
+      "translation": "我想，为该地区美国政府工作的外交官"
+    },
+    {
+      "id": "s023c14",
+      "speaker": "Ethan Wu",
+      "start": 891.53,
+      "end": 891.8299999999999,
+      "text": "In this part of the region,",
+      "translation": "也非常沮丧——"
+    },
+    {
+      "id": "s023c15",
+      "speaker": "Ethan Wu",
+      "start": 891.8299999999999,
+      "end": 897,
+      "text": "I think also been very frustrated because they're obsessed with this issue and they can't get a clear steer from their bosses in DC.",
+      "translation": "他们死盯着这个问题，却从华盛顿的上级那里得不到明确的指示。"
+    },
+    {
+      "id": "s024c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 897.61,
+      "end": 901.87,
+      "text": "One of the things that has been striking to me is just how much of the onus the US government has put",
+      "translation": "让我印象很深的一点是，美国政府把多少责任"
+    },
+    {
+      "id": "s024c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 901.87,
+      "end": 903.65,
+      "text": "on the companies for compliance.",
+      "translation": "压到了公司的合规头上。"
+    },
+    {
+      "id": "s024c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 904.19,
+      "end": 909.69,
+      "text": "So for example, when you talk about export controls, the BIS, which is the Bureau of Industry and Security,",
+      "translation": "比如说到出口管制，BIS 也就是工业与安全局（Bureau of Industry and Security），"
+    },
+    {
+      "id": "s024c04",
+      "speaker": "Shailesh Chitnis",
+      "start": 909.69,
+      "end": 911.538,
+      "text": "which is agency under the Department of Commerce,",
+      "translation": "它是商务部下属的机构，"
+    },
+    {
+      "id": "s024c05",
+      "speaker": "Shailesh Chitnis",
+      "start": 912.31,
+      "end": 917.33,
+      "text": "and is tasked with actually enforcing these export controls publishes what it calls a red flag list.",
+      "translation": "负责真正执行这些管制，它发布了一份所谓的红旗清单（red flag list）。"
+    },
+    {
+      "id": "s024c06",
+      "speaker": "Shailesh Chitnis",
+      "start": 917.33,
+      "end": 922.038,
+      "text": "It has a list of different questions that each company must ask from its customer or customer's customer, and if they're satisfied,",
+      "translation": "上面列着一系列问题，每家公司都必须问客户、或客户的客户，如果他们满意了，"
+    },
+    {
+      "id": "s024c07",
+      "speaker": "Shailesh Chitnis",
+      "start": 923.79,
+      "end": 924.69,
+      "text": "then they can go ahead.",
+      "translation": "就可以继续。"
+    },
+    {
+      "id": "s024c08",
+      "speaker": "Shailesh Chitnis",
+      "start": 925.23,
+      "end": 929.73,
+      "text": "What that means is a lot of the owners on compliance has shifted from BIS onto companies.",
+      "translation": "这意味着大量合规责任从 BIS 转嫁到了公司身上。"
+    },
+    {
+      "id": "s024c09",
+      "speaker": "Shailesh Chitnis",
+      "start": 929.91,
+      "end": 931.05,
+      "text": "And when you talk to a lot these companies,",
+      "translation": "我跟很多这样的公司聊过，"
+    },
+    {
+      "id": "s024c10",
+      "speaker": "Shailesh Chitnis",
+      "start": 932.21,
+      "end": 936.43,
+      "text": "they'll admit that they are not actually built for these kinds of investigations to actually know",
+      "translation": "他们承认自己并不是为这类调查而建的，根本没法搞清楚"
+    },
+    {
+      "id": "s024c11",
+      "speaker": "Shailesh Chitnis",
+      "start": 936.43,
+      "end": 938.89,
+      "text": "which is the parent of a company that says buying chips from them.",
+      "translation": "说要从他们这里买芯片的那家公司，母公司到底是谁。"
+    },
+    {
+      "id": "s024c12",
+      "speaker": "Shailesh Chitnis",
+      "start": 940.25,
+      "end": 942.65,
+      "text": "So I'm also sympathetic to that point of view,",
+      "translation": "所以我也同情这种立场，"
+    },
+    {
+      "id": "s024c13",
+      "speaker": "Shailesh Chitnis",
+      "start": 942.97,
+      "end": 947.75,
+      "text": "which is companies are also being put in a position where they're not built to do those kinds of investigations or checks.",
+      "translation": "公司被放在一个并不擅长做这类调查或核查的位置上。"
+    },
+    {
+      "id": "s024c14",
+      "speaker": "Shailesh Chitnis",
+      "start": 948.93,
+      "end": 951.91,
+      "text": "This does not obviate the need that they have to be a lot more careful,",
+      "translation": "这并不能免除他们必须更加小心的责任，"
+    },
+    {
+      "id": "s024c15",
+      "speaker": "Shailesh Chitnis",
+      "start": 951.97,
+      "end": 953.49,
+      "text": "but there is that angle to it as well.",
+      "translation": "但确实有这一面的原因。"
+    },
+    {
+      "id": "s025c01",
+      "speaker": "Ethan Wu",
+      "start": 953.49,
+      "end": 953.79,
+      "text": "Right.",
+      "translation": "对。"
+    },
+    {
+      "id": "s025c02",
+      "speaker": "Ethan Wu",
+      "start": 954.15,
+      "end": 955.29,
+      "text": "So, I mean, that's smuggling.",
+      "translation": "所以，我是说，走私就是这么回事。"
+    },
+    {
+      "id": "s025c03",
+      "speaker": "Ethan Wu",
+      "start": 955.79,
+      "end": 956.81,
+      "text": "It's obviously not good.",
+      "translation": "它显然不好。"
+    },
+    {
+      "id": "s025c04",
+      "speaker": "Ethan Wu",
+      "start": 956.91,
+      "end": 959.07,
+      "text": "It's clearly like a violation of the law.",
+      "translation": "这明显是违法的。"
+    },
+    {
+      "id": "s025c05",
+      "speaker": "Ethan Wu",
+      "start": 959.25,
+      "end": 960.69,
+      "text": "It's been happening at some scale.",
+      "translation": "而且已经到了一定规模。"
+    },
+    {
+      "id": "s025c06",
+      "speaker": "Ethan Wu",
+      "start": 961.21,
+      "end": 965.29,
+      "text": "But then there's remote access to data centres outside of China.",
+      "translation": "但接下来是远程访问中国境外的数据中心。"
+    },
+    {
+      "id": "s025c07",
+      "speaker": "Ethan Wu",
+      "start": 965.35,
+      "end": 969.07,
+      "text": "And this is one of the weirder parts of this story, right, Shailesh?",
+      "translation": "这是整个故事里比较古怪的部分之一，对吧 Shailesh？"
+    },
+    {
+      "id": "s025c08",
+      "speaker": "Ethan Wu",
+      "start": 969.13,
+      "end": 973.11,
+      "text": "Because my understanding is it just hasn't been illegal to do this.",
+      "translation": "因为据我所知，这么做一直不违法。"
+    },
+    {
+      "id": "s026c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 973.11,
+      "end": 973.615,
+      "text": "Yeah, absolutely.",
+      "translation": "对，完全正确。"
+    },
+    {
+      "id": "s026c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 974.17,
+      "end": 976.43,
+      "text": "And I think until now, it has not been illegal.",
+      "translation": "我认为直到现在，这都不违法。"
+    },
+    {
+      "id": "s026c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 976.61,
+      "end": 978.93,
+      "text": "And even now, as we can discuss, it's still in a grey area.",
+      "translation": "即便到了今天，正如我们要讨论的，它仍处在灰色地带。"
+    },
+    {
+      "id": "s026c04",
+      "speaker": "Shailesh Chitnis",
+      "start": 979.03,
+      "end": 986.83,
+      "text": "So a lot of Chinese companies can legally rent AI chip capacity from overseas cloud providers in Malaysia and Singapore.",
+      "translation": "所以很多中国公司可以合法地从马来西亚、新加坡的海外云服务商租用 AI 芯片算力。"
+    },
+    {
+      "id": "s026c05",
+      "speaker": "Shailesh Chitnis",
+      "start": 987.09,
+      "end": 990.21,
+      "text": "That is giving them access to the latest NVIDIA chips to train their models.",
+      "translation": "这让它们能用上最新的英伟达芯片来训练模型。"
+    },
+    {
+      "id": "s026c06",
+      "speaker": "Shailesh Chitnis",
+      "start": 990.29,
+      "end": 994.17,
+      "text": "And just to give some numbers, Malaysia, which has become a big hub, as Ethan mentioned,",
+      "translation": "给几个数字：如 Ethan 所说，马来西亚已经成了"
+    },
+    {
+      "id": "s026c07",
+      "speaker": "Shailesh Chitnis",
+      "start": 996.077,
+      "end": 1001.14,
+      "text": "for a lot this overseas cloud compute capacity, now has roughly half the AI computing power as the EU.",
+      "translation": "海外云算力的一大枢纽，现在拥有的 AI 算力大约是欧盟的一半。"
+    },
+    {
+      "id": "s026c08",
+      "speaker": "Shailesh Chitnis",
+      "start": 1001.14,
+      "end": 1005.21,
+      "text": "So that's an enormous amount of computing power in one region,",
+      "translation": "一个地区就有这么大的算力，"
+    },
+    {
+      "id": "s026c09",
+      "speaker": "Shailesh Chitnis",
+      "start": 1005.63,
+      "end": 1008.93,
+      "text": "and you can bet most of it is geared towards Chinese demand.",
+      "translation": "而且可以肯定，其中大部分是冲着中国的需求去的。"
+    },
+    {
+      "id": "s027c01",
+      "speaker": "Alice Fulwood",
+      "start": 1009.53,
+      "end": 1013.91,
+      "text": "This is part of the story that I, I mean, maybe it just doesn't make sense,",
+      "translation": "这部分故事我，我是说，也许根本讲不通，"
+    },
+    {
+      "id": "s027c02",
+      "speaker": "Alice Fulwood",
+      "start": 1013.97,
+      "end": 1021.51,
+      "text": "but I just don't understand it in that the reason this works, quote unquote, for Chinese companies to get access to,",
+      "translation": "但我就是不明白：所谓“行得通”，对那些中国企业来说，"
+    },
+    {
+      "id": "s027c03",
+      "speaker": "Alice Fulwood",
+      "start": 1021.51,
+      "end": 1029.35,
+      "text": "you know, Nvidia's Blackwell chips or whatever the sort of latest and greatest are is because we have the internet, right?",
+      "translation": "能拿到英伟达的 Blackwell 芯片或诸如此类最新最好的东西，靠的是互联网，对吧？"
+    },
+    {
+      "id": "s027c04",
+      "speaker": "Alice Fulwood",
+      "start": 1029.79,
+      "end": 1031.15,
+      "text": "The internet is 30 years old.",
+      "translation": "互联网都有 30 年了。"
+    },
+    {
+      "id": "s027c05",
+      "speaker": "Alice Fulwood",
+      "start": 1031.17,
+      "end": 1032.71,
+      "text": "This is not like a new phenomenon.",
+      "translation": "这也不是什么新现象。"
+    },
+    {
+      "id": "s027c06",
+      "speaker": "Alice Fulwood",
+      "start": 1032.71,
+      "end": 1039.35,
+      "text": "Shall I just help me understand how nobody thought about this? Before now?",
+      "translation": "能不能帮我弄明白，为什么之前没人想到这一点？"
+    },
+    {
+      "id": "s027c07",
+      "speaker": "Alice Fulwood",
+      "start": 1039.35,
+      "end": 1040.69,
+      "text": "Or did they and they just didn't care?",
+      "translation": "还是说想到了，却根本不在乎？"
+    },
+    {
+      "id": "s027c08",
+      "speaker": "Alice Fulwood",
+      "start": 1040.91,
+      "end": 1041.95,
+      "text": "Like, what's going on?",
+      "translation": "到底是怎么回事？"
+    },
+    {
+      "id": "s028c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 1042.33,
+      "end": 1043.45,
+      "text": "So I have a different view on this.",
+      "translation": "我有一个不同的看法。"
+    },
+    {
+      "id": "s028c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 1043.63,
+      "end": 1044.93,
+      "text": "I don't think this has been a loophole.",
+      "translation": "我不认为这是个漏洞（loophole）。"
+    },
+    {
+      "id": "s028c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 1046.773,
+      "end": 1049.07,
+      "text": "This has been deliberate choice by successive administrations for a very particular reason,",
+      "translation": "这是历届政府出于一个很具体的考虑而做的刻意选择，"
+    },
+    {
+      "id": "s028c04",
+      "speaker": "Shailesh Chitnis",
+      "start": 1049.07,
+      "end": 1053.93,
+      "text": "which is they would like Chinese AI companies that are training or running a lot of their models to do",
+      "translation": "那就是他们希望那些在训练、运行大量模型的中国 AI 公司，"
+    },
+    {
+      "id": "s028c05",
+      "speaker": "Shailesh Chitnis",
+      "start": 1054.79,
+      "end": 1059.21,
+      "text": "so on cloud or data centre capacity overseas and not within China.",
+      "translation": "到海外的云或数据中心去搞，而不是在中国境内。"
+    },
+    {
+      "id": "s028c06",
+      "speaker": "Shailesh Chitnis",
+      "start": 1059.51,
+      "end": 1060.91,
+      "text": "And there are good reasons for that.",
+      "translation": "这么做有充分的理由。"
+    },
+    {
+      "id": "s028c07",
+      "speaker": "Shailesh Chitnis",
+      "start": 1061.77,
+      "end": 1069.85,
+      "text": "Now, the challenge has been sanctioned Chinese tech companies should not have had access to these kinds of cloud data centres, and they had.",
+      "translation": "问题在于，受制裁的中国科技公司本不该用上这类云数据中心，可它们用上了。"
+    },
+    {
+      "id": "s028c08",
+      "speaker": "Shailesh Chitnis",
+      "start": 1070.05,
+      "end": 1072.63,
+      "text": "I think that has been a miss, and that has been an issue.",
+      "translation": "我认为这是个疏漏，是个问题。"
+    },
+    {
+      "id": "s028c09",
+      "speaker": "Shailesh Chitnis",
+      "start": 1073.15,
+      "end": 1075.71,
+      "text": "But from my perspective, and I'd be interested in what Ethan thinks,",
+      "translation": "不过从我的角度看——我也想听听 Ethan 的想法，"
+    },
+    {
+      "id": "s028c10",
+      "speaker": "Shailesh Chitnis",
+      "start": 1076.906,
+      "end": 1082.05,
+      "text": "I think this has been deliberate choice to actually move some of that demand from the mainland to overseas.",
+      "translation": "这是把那部分需求从大陆挪到海外的刻意选择。"
+    },
+    {
+      "id": "s028c11",
+      "speaker": "Shailesh Chitnis",
+      "start": 1082.05,
+      "end": 1088.13,
+      "text": "And even now, with some of the new restrictions that the Department of Commerce has come in, American AI companies,",
+      "translation": "即便到现在，商务部出台了新限制，美国的 AI 公司，"
+    },
+    {
+      "id": "s028c12",
+      "speaker": "Shailesh Chitnis",
+      "start": 1088.43,
+      "end": 1093.39,
+      "text": "American cloud providers like Oracle can still rent their cloud computing capacity to Chinese companies,",
+      "translation": "像甲骨文（Oracle）这样的美国云服务商，仍可以把算力租给中国公司，"
+    },
+    {
+      "id": "s028c13",
+      "speaker": "Shailesh Chitnis",
+      "start": 1093.83,
+      "end": 1095.79,
+      "text": "provided they are not on the sanctions or entity list.",
+      "translation": "只要它们不在制裁名单或实体清单（entity list）上。"
+    },
+    {
+      "id": "s029c01",
+      "speaker": "Ethan Wu",
+      "start": 1096.15,
+      "end": 1099.97,
+      "text": "Yeah, I mean, I guess to understand this, you have to think about how recent this all is.",
+      "translation": "对，要理解这个，得想想这一切发生得有多近。"
+    },
+    {
+      "id": "s029c02",
+      "speaker": "Ethan Wu",
+      "start": 1100.15,
+      "end": 1104.57,
+      "text": "When I moved to Singapore in 2024, the Malaysian data centre boom was just beginning.",
+      "translation": "我 2024 年搬到新加坡时，马来西亚的数据中心热潮才刚起步。"
+    },
+    {
+      "id": "s029c03",
+      "speaker": "Ethan Wu",
+      "start": 1105.265,
+      "end": 1109.477,
+      "text": "And by the end of the Biden administration, they put in this AI diffusion rule,",
+      "translation": "到拜登政府末期，他们出台了 AI 扩散规则（AI diffusion rule），"
+    },
+    {
+      "id": "s029c04",
+      "speaker": "Ethan Wu",
+      "start": 1110.13,
+      "end": 1113.21,
+      "text": "which was sort of meant for this purpose, right?",
+      "translation": "多少就是冲着这个目的来的，对吧？"
+    },
+    {
+      "id": "s029c05",
+      "speaker": "Ethan Wu",
+      "start": 1113.21,
+      "end": 1119.09,
+      "text": "That they had a tiered system of different countries where the highest end chips could go or sort of throttled",
+      "translation": "搞了一套分级体系，规定高端芯片能流向哪些国家，或者被限制"
+    },
+    {
+      "id": "s029c06",
+      "speaker": "Ethan Wu",
+      "start": 1119.09,
+      "end": 1121.21,
+      "text": "to tier two and tier three countries.",
+      "translation": "到第二、第三级国家。"
+    },
+    {
+      "id": "s029c07",
+      "speaker": "Ethan Wu",
+      "start": 1121.59,
+      "end": 1123.71,
+      "text": "Malaysia and Singapore being in that kind of tier two.",
+      "translation": "马来西亚和新加坡就属于第二级。"
+    },
+    {
+      "id": "s029c08",
+      "speaker": "Ethan Wu",
+      "start": 1123.71,
+      "end": 1127.71,
+      "text": "Of medium restriction and China being in the kind of most restricted tier.",
+      "translation": "限制中等，中国则属于限制最严的那一档。"
+    },
+    {
+      "id": "s029c09",
+      "speaker": "Ethan Wu",
+      "start": 1127.99,
+      "end": 1132.39,
+      "text": "And this was an effort to cut off China, but then allow some access abroad,",
+      "translation": "这本是想切断对中国的供应，但同时允许海外有一些获取渠道，"
+    },
+    {
+      "id": "s029c10",
+      "speaker": "Ethan Wu",
+      "start": 1132.39,
+      "end": 1136.992,
+      "text": "which could then be cut off further in the future if the US decided there was some kind of policy in place with Biden.",
+      "translation": "将来如果美国按拜登那套政策拍板，还可以进一步切断。"
+    },
+    {
+      "id": "s029c11",
+      "speaker": "Ethan Wu",
+      "start": 1138.49,
+      "end": 1140.31,
+      "text": "Then when Trump too comes in,",
+      "translation": "后来特朗普上台，"
+    },
+    {
+      "id": "s029c12",
+      "speaker": "Ethan Wu",
+      "start": 1140.43,
+      "end": 1145.77,
+      "text": "they put out a guidance explicitly saying they're not going to enforce this Biden AI diffusion rule",
+      "translation": "他们明确发了一份指引，说不会执行拜登的 AI 扩散规则，"
+    },
+    {
+      "id": "s029c13",
+      "speaker": "Ethan Wu",
+      "start": 1145.77,
+      "end": 1147.91,
+      "text": "and they will replace it at some point.",
+      "translation": "以后会拿别的来替代。"
+    },
+    {
+      "id": "s029c14",
+      "speaker": "Ethan Wu",
+      "start": 1148.15,
+      "end": 1149.79,
+      "text": "Well, we got that replacement last week.",
+      "translation": "结果上周我们才看到替代方案。"
+    },
+    {
+      "id": "s029c15",
+      "speaker": "Ethan Wu",
+      "start": 1149.79,
+      "end": 1152.435,
+      "text": "Yeah So it's been like a year and a half and they just haven't really replaced it.",
+      "translation": "也就是说拖了一年半，他们都没真的换掉。"
+    },
+    {
+      "id": "s029c16",
+      "speaker": "Ethan Wu",
+      "start": 1154.63,
+      "end": 1157.43,
+      "text": "So whether or not it was deliberate, we can talk about, I mean,",
+      "translation": "至于是不是刻意的，我们可以讨论。我是说，"
+    },
+    {
+      "id": "s029c17",
+      "speaker": "Ethan Wu",
+      "start": 1157.43,
+      "end": 1162.69,
+      "text": "I think it has to do with the vagaries of Donald Trump himself and the kind of incoherence of this administration.",
+      "translation": "我觉得这跟特朗普本人的反复无常、跟这届政府的不连贯有关。"
+    },
+    {
+      "id": "s029c18",
+      "speaker": "Ethan Wu",
+      "start": 1163.05,
+      "end": 1167.57,
+      "text": "But there was a handoff of presidents that I think did affect how big this loophole became,",
+      "translation": "但总统换人，我想确实影响到了这个漏洞能变多大，"
+    },
+    {
+      "id": "s029c19",
+      "speaker": "Ethan Wu",
+      "start": 1167.81,
+      "end": 1168.89,
+      "text": "if you can even call it a loophole.",
+      "translation": "如果这还能叫漏洞的话。"
+    },
+    {
+      "id": "s030c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 1169.13,
+      "end": 1173.25,
+      "text": "And I think even now it's not like that door is fully closed because companies have to apply for a licence.",
+      "translation": "我觉得即便到今天，这扇门也没完全关上，因为公司得申请许可证。"
+    },
+    {
+      "id": "s030c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 1173.89,
+      "end": 1178.45,
+      "text": "So there again, potentially companies will get, can get access to the licence to get those chips.",
+      "translation": "所以还是有可能，公司能拿到许可、搞到那些芯片。"
+    },
+    {
+      "id": "s030c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 1178.55,
+      "end": 1184.83,
+      "text": "So it's still in the realm of decisions that are made by the administration in terms of who gets access and who doesn't.",
+      "translation": "这依然属于政府说了算的范畴——谁能用、谁不能用。"
+    },
+    {
+      "id": "s030c04",
+      "speaker": "Shailesh Chitnis",
+      "start": 1184.93,
+      "end": 1188.51,
+      "text": "It's not a codified policy that is there clearly for everyone to see.",
+      "translation": "并不是一条明文写在那里、人人都能看清的政策。"
+    },
+    {
+      "id": "s031c01",
+      "speaker": "Alice Fulwood",
+      "start": 1188.51,
+      "end": 1188.81,
+      "text": "Yeah,",
+      "translation": "对，"
+    },
+    {
+      "id": "s031c02",
+      "speaker": "Alice Fulwood",
+      "start": 1189.19,
+      "end": 1193.13,
+      "text": "I guess the thing that's a bit confusing to me about that being the policy is",
+      "translation": "我觉得这种作为政策让人有点想不通的地方在于，"
+    },
+    {
+      "id": "s031c03",
+      "speaker": "Alice Fulwood",
+      "start": 1193.13,
+      "end": 1196.47,
+      "text": "that it's not like all the big Chinese model makers are on the sanctions list, right?",
+      "translation": "又不是所有中国大模型厂商都在制裁名单上，对吧？"
+    },
+    {
+      "id": "s031c04",
+      "speaker": "Alice Fulwood",
+      "start": 1196.89,
+      "end": 1200.33,
+      "text": "DeepSeek is not on the US sanctions list.",
+      "translation": "深度求索（DeepSeek）就不在美国制裁名单上。"
+    },
+    {
+      "id": "s031c05",
+      "speaker": "Alice Fulwood",
+      "start": 1200.49,
+      "end": 1206.87,
+      "text": "And so if your theory of the race to build AGI or whatever is that it helps to have access",
+      "translation": "如果打造通用人工智能（AGI）那套竞赛的逻辑是：能拿到"
+    },
+    {
+      "id": "s031c06",
+      "speaker": "Alice Fulwood",
+      "start": 1206.87,
+      "end": 1208.33,
+      "text": "to the most cutting edge chips,",
+      "translation": "最前沿的芯片有好处，"
+    },
+    {
+      "id": "s031c07",
+      "speaker": "Alice Fulwood",
+      "start": 1208.33,
+      "end": 1215.31,
+      "text": "and you're not going to block the Chinese frontier model makers from having access to them, then what are we doing here?",
+      "translation": "而你又不打算挡着中国的前沿模型厂商拿到这些芯片，那我们到底在干嘛？"
+    },
+    {
+      "id": "s032c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 1215.31,
+      "end": 1221.962,
+      "text": "Proponents would argue it's better that these Chinese companies are training on American tech so that at some point in the future,",
+      "translation": "支持者会争辩说，让这些中国公司用美国技术来训练更好，"
+    },
+    {
+      "id": "s032c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 1222.69,
+      "end": 1224.21,
+      "text": "if something's needed, they can be cut off.",
+      "translation": "因为将来需要的时候，随时可以把它们断供。"
+    },
+    {
+      "id": "s032c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 1224.59,
+      "end": 1231.55,
+      "text": "There's also the fact that that increases their reliance on chips that are made by TSMC in Taiwan, which again,",
+      "translation": "还有一点，这会让它们更加依赖台湾台积电造的芯片，而这，"
+    },
+    {
+      "id": "s032c04",
+      "speaker": "Shailesh Chitnis",
+      "start": 1231.99,
+      "end": 1235.53,
+      "text": "because of geopolitics involved, gives a certain security blanket to Taiwan.",
+      "translation": "因为牵涉地缘政治，等于给台湾提供了一层安全保障。"
+    },
+    {
+      "id": "s032c05",
+      "speaker": "Shailesh Chitnis",
+      "start": 1235.59,
+      "end": 1239.75,
+      "text": "So there's that aspect of it as well, which is keeping China dependent on American and Taiwanese-made chips.",
+      "translation": "所以也有这一面：让中国持续依赖美国和台湾造的芯片。"
+    },
+    {
+      "id": "s033c01",
+      "speaker": "Ethan Wu",
+      "start": 1241.03,
+      "end": 1243.91,
+      "text": "I mean, if there's any impact of the Huang affair,",
+      "translation": "我是说，黄仁勋这件事如果有任何影响，"
+    },
+    {
+      "id": "s033c02",
+      "speaker": "Ethan Wu",
+      "start": 1244.07,
+      "end": 1248.93,
+      "text": "it's that the politics on this remote access stuff have shifted pretty drastically.",
+      "translation": "那就是远程访问这事上的政治风向转变得相当剧烈。"
+    },
+    {
+      "id": "s033c03",
+      "speaker": "Ethan Wu",
+      "start": 1249.67,
+      "end": 1251.01,
+      "text": "So, I mean Shailesh referred to it a second ago,",
+      "translation": "Shailesh 刚才提过，"
+    },
+    {
+      "id": "s033c04",
+      "speaker": "Ethan Wu",
+      "start": 1251.05,
+      "end": 1260.11,
+      "text": "but the BIS has put out these new regulations that are sort of meant to restrict remote access by requiring third countries,",
+      "translation": "但 BIS 出了这些新规定，似乎是想通过要求第三国"
+    },
+    {
+      "id": "s033c05",
+      "speaker": "Ethan Wu",
+      "start": 1260.25,
+      "end": 1262.27,
+      "text": "particularly Malaysia, Thailand, Singapore,",
+      "translation": "——尤其是马来西亚、泰国、新加坡——"
+    },
+    {
+      "id": "s033c06",
+      "speaker": "Ethan Wu",
+      "start": 1262.77,
+      "end": 1267.09,
+      "text": "to get a licence from the Commerce Department if they export the requisite amounts of high-end chips to China",
+      "translation": "如果向中国等地出口达到规定数量的高端芯片，就得从商务部拿许可证。"
+    },
+    {
+      "id": "s033c07",
+      "speaker": "Ethan Wu",
+      "start": 1269.17,
+      "end": 1270.23,
+      "text": "and a couple other places.",
+      "translation": "还有另外几个地方。"
+    },
+    {
+      "id": "s033c08",
+      "speaker": "Ethan Wu",
+      "start": 1270.97,
+      "end": 1276.47,
+      "text": "So that's still potentially room for discretion on the Commerce Department if they decide that they're happy",
+      "translation": "所以商务部这边仍可能有回旋余地，如果他们乐意"
+    },
+    {
+      "id": "s033c09",
+      "speaker": "Ethan Wu",
+      "start": 1276.47,
+      "end": 1277.65,
+      "text": "to give away the licences easily,",
+      "translation": "轻易就把许可证发出去，"
+    },
+    {
+      "id": "s033c10",
+      "speaker": "Ethan Wu",
+      "start": 1277.95,
+      "end": 1280.95,
+      "text": "but there's at least some legal architecture being put in place.",
+      "translation": "但至少已经搭起了某种法律架构。"
+    },
+    {
+      "id": "s033c11",
+      "speaker": "Ethan Wu",
+      "start": 1281.79,
+      "end": 1284.23,
+      "text": "In addition to that, there's a whole bunch of stuff moving through Congress.",
+      "translation": "除此之外，国会还有一堆东西在推进。"
+    },
+    {
+      "id": "s033c12",
+      "speaker": "Ethan Wu",
+      "start": 1284.39,
+      "end": 1287.55,
+      "text": "I count three potential laws, there might be more I'm missing,",
+      "translation": "我数到三项潜在的法案，可能还有我没注意到的，"
+    },
+    {
+      "id": "s033c13",
+      "speaker": "Ethan Wu",
+      "start": 1287.91,
+      "end": 1293.45,
+      "text": "that would in various ways enhance the U.S.'s ability to restrict the flow of tech to China,",
+      "translation": "它们会以各种方式增强美国限制技术流向中国的能力，"
+    },
+    {
+      "id": "s033c14",
+      "speaker": "Ethan Wu",
+      "start": 1293.89,
+      "end": 1300.73,
+      "text": "including one law that would create liability for companies like Nvidia to trace where their chips are ending up.",
+      "translation": "其中一项会让英伟达这样的公司承担责任，追踪自家芯片最终流向哪里。"
+    },
+    {
+      "id": "s034c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 1300.73,
+      "end": 1306.41,
+      "text": "Absolutely, and I think just the way you've described these regulations constantly changing for folks that are not in this field,",
+      "translation": "完全同意。就说你对这些法规不断变化的描述，"
+    },
+    {
+      "id": "s034c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 1306.53,
+      "end": 1307.47,
+      "text": "it's enough to give you a headache.",
+      "translation": "对外行来说，光听就够头疼了。"
+    },
+    {
+      "id": "s034c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 1308.39,
+      "end": 1314.79,
+      "text": "But precisely for that very reason, I think China has made a very concerted effort in the past three to four years,",
+      "translation": "但也正因为如此，我认为中国过去三四年"
+    },
+    {
+      "id": "s034c04",
+      "speaker": "Shailesh Chitnis",
+      "start": 1314.85,
+      "end": 1317.85,
+      "text": "especially to build their own homegrown chip industry.",
+      "translation": "下定决心、协同发力（concerted effort）建设自己的本土芯片产业。"
+    },
+    {
+      "id": "s035c01",
+      "speaker": "Ethan Wu",
+      "start": 1318.31,
+      "end": 1321.53,
+      "text": "I mean, Shailesh, that's the perfect pivot to the third bucket of ways that China has been getting around US export controls,",
+      "translation": "Shailesh，这正好顺理成章地转到中国绕开美国出口管制的第三类办法，"
+    },
+    {
+      "id": "s035c02",
+      "speaker": "Ethan Wu",
+      "start": 1324.07,
+      "end": 1327.89,
+      "text": "namely just stealing the talents that knows how to make these chips.",
+      "translation": "也就是直接偷走懂得造这些芯片的人才。"
+    },
+    {
+      "id": "s035c03",
+      "speaker": "Ethan Wu",
+      "start": 1327.89,
+      "end": 1331.37,
+      "text": "So we've got smuggling, pretty clear what that is, remote access,",
+      "translation": "所以我们有走私，这个很清楚；有远程访问，"
+    },
+    {
+      "id": "s035c04",
+      "speaker": "Ethan Wu",
+      "start": 1331.65,
+      "end": 1335.75,
+      "text": "this weird grey area of shifting regulations that maybe now is closing a little bit.",
+      "translation": "那种规定不断变的奇怪灰色地带，现在也许正慢慢收窄。"
+    },
+    {
+      "id": "s035c05",
+      "speaker": "Ethan Wu",
+      "start": 1336.21,
+      "end": 1341.43,
+      "text": "And then with poaching, it's almost like good old fashioned industrial espionage, no?",
+      "translation": "然后是挖人（poaching），这几乎就是老式的商业间谍行当了，对吧？"
+    },
+    {
+      "id": "s036c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 1341.43,
+      "end": 1341.73,
+      "text": "Absolutely,",
+      "translation": "完全同意，"
+    },
+    {
+      "id": "s036c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 1342.43,
+      "end": 1344.83,
+      "text": "and I think a lot of people don't realise that particularly with the semiconductor industry because you're dealing",
+      "translation": "我想很多人没意识到，尤其半导体这个行业，你要打交道的"
+    },
+    {
+      "id": "s036c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 1346.77,
+      "end": 1350.43,
+      "text": "with such high tech equipment and kind of latest advances,",
+      "translation": "是这么高科技的设备、这么前沿的进展，"
+    },
+    {
+      "id": "s036c04",
+      "speaker": "Shailesh Chitnis",
+      "start": 1351.29,
+      "end": 1356.15,
+      "text": "at the end of the day it's still reliant on knowledge that very, very few people have. For example,",
+      "translation": "但说到底，靠的还是极少数人才掌握的知识。比如，"
+    },
+    {
+      "id": "s036c05",
+      "speaker": "Shailesh Chitnis",
+      "start": 1356.25,
+      "end": 1362.05,
+      "text": "at TSMC there are maybe 20 or 30 people that know things that nobody else in the world knows about advanced manufacturing.",
+      "translation": "在台积电，可能只有二三十个人掌握着全世界没人懂的先进制造诀窍。"
+    },
+    {
+      "id": "s036c06",
+      "speaker": "Shailesh Chitnis",
+      "start": 1362.13,
+      "end": 1363.55,
+      "text": "So it's that few.",
+      "translation": "就那么少的人。"
+    },
+    {
+      "id": "s036c07",
+      "speaker": "Shailesh Chitnis",
+      "start": 1363.93,
+      "end": 1366.23,
+      "text": "And you may have the best equipment in place,",
+      "translation": "你就算把最好的设备都配齐了，"
+    },
+    {
+      "id": "s036c08",
+      "speaker": "Shailesh Chitnis",
+      "start": 1366.47,
+      "end": 1371.03,
+      "text": "but if you don't have the right people that know how to get the most out of it, it's essentially pointless.",
+      "translation": "可如果没有懂怎么把设备用到极致的人，那基本等于白搭。"
+    },
+    {
+      "id": "s036c09",
+      "speaker": "Shailesh Chitnis",
+      "start": 1371.35,
+      "end": 1375.33,
+      "text": "And so that's the reason I think there have been a lot of efforts from Chinese companies to be able",
+      "translation": "所以我认为，这正是中国公司下了很多功夫的原因——它们想能够"
+    },
+    {
+      "id": "s036c10",
+      "speaker": "Shailesh Chitnis",
+      "start": 1375.33,
+      "end": 1378.17,
+      "text": "to hire talent that can design the chips,",
+      "translation": "招到会设计芯片的人才，"
+    },
+    {
+      "id": "s036c11",
+      "speaker": "Shailesh Chitnis",
+      "start": 1378.51,
+      "end": 1382.71,
+      "text": "but then also can help them build up their manufacturing muscle.",
+      "translation": "同时也能帮它们把制造能力（manufacturing muscle）练出来。"
+    },
+    {
+      "id": "s036c12",
+      "speaker": "Shailesh Chitnis",
+      "start": 1382.79,
+      "end": 1384.71,
+      "text": "And that's been an area of focus for them as well.",
+      "translation": "这一直是它们的重点领域之一。"
+    },
+    {
+      "id": "s037c01",
+      "speaker": "Ethan Wu",
+      "start": 1384.71,
+      "end": 1392.13,
+      "text": "I mean, Shailesh, one of the more dramatic examples of poaching have come out of Taiwan and South Korea.",
+      "translation": "Shailesh，挖人的例子里比较戏剧性的，出自台湾和韩国。"
+    },
+    {
+      "id": "s037c02",
+      "speaker": "Ethan Wu",
+      "start": 1392.33,
+      "end": 1393.79,
+      "text": "Could you tell us some of those anecdotes?",
+      "translation": "能给我们讲讲那些例子吗？"
+    },
+    {
+      "id": "s038c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 1394.21,
+      "end": 1395.55,
+      "text": "Yeah, I mean, they're quite fascinating.",
+      "translation": "对，那些故事相当有意思。"
+    },
+    {
+      "id": "s038c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 1395.63,
+      "end": 1399.33,
+      "text": "Let's pick South Korea because that's the hub of making memory chips.",
+      "translation": "先说韩国吧，那里是存储芯片的制造中心。"
+    },
+    {
+      "id": "s038c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 1399.99,
+      "end": 1405.17,
+      "text": "And just recently there was a case that was finally made its way through the courts where Samsung,",
+      "translation": "最近有个案子终于走完了法院程序：三星，"
+    },
+    {
+      "id": "s038c04",
+      "speaker": "Shailesh Chitnis",
+      "start": 1405.43,
+      "end": 1407.77,
+      "text": "which is one of the largest makers of memory chips in the world,",
+      "translation": "全球最大的存储芯片制造商之一，"
+    },
+    {
+      "id": "s038c05",
+      "speaker": "Shailesh Chitnis",
+      "start": 1408.45,
+      "end": 1413.63,
+      "text": "they said that a few senior executives from their side had gone over to CXMT,",
+      "translation": "他们说有几名自家高管在 2016 年去了长鑫存储（CXMT），"
+    },
+    {
+      "id": "s038c06",
+      "speaker": "Shailesh Chitnis",
+      "start": 1413.75,
+      "end": 1417.35,
+      "text": "which is a Chinese memory chip manufacturer in 2016.",
+      "translation": "那是一家中国的存储芯片制造商。"
+    },
+    {
+      "id": "s038c07",
+      "speaker": "Shailesh Chitnis",
+      "start": 1417.99,
+      "end": 1421.17,
+      "text": "Now, at the time CXMT was basically an unknown, it was a startup.",
+      "translation": "当时长鑫存储基本默默无闻，就是家初创公司。"
+    },
+    {
+      "id": "s038c08",
+      "speaker": "Shailesh Chitnis",
+      "start": 1421.67,
+      "end": 1423.35,
+      "text": "And what Samsung alleged, and that is what the courts agreed with as well,",
+      "translation": "三星指控的事情——法院也认同——是，"
+    },
+    {
+      "id": "s038c09",
+      "speaker": "Shailesh Chitnis",
+      "start": 1425.03,
+      "end": 1428.11,
+      "text": "some of these people that went from Samsung to CXMT,",
+      "translation": "这些从三星跳槽到长鑫存储的人，"
+    },
+    {
+      "id": "s038c10",
+      "speaker": "Shailesh Chitnis",
+      "start": 1428.11,
+      "end": 1430.929,
+      "text": "they took actually notebooks where they hand-wrote all the different process steps to make these memory chips.",
+      "translation": "带走了笔记本，上面手写着制造这些存储芯片的每一道工艺步骤。"
+    },
+    {
+      "id": "s038c11",
+      "speaker": "Shailesh Chitnis",
+      "start": 1434.11,
+      "end": 1435.42,
+      "text": "Because memory is a very manufacturing-intensive process.",
+      "translation": "因为存储芯片制造是个非常吃工艺的流程。"
+    },
+    {
+      "id": "s038c12",
+      "speaker": "Shailesh Chitnis",
+      "start": 1437.47,
+      "end": 1441.43,
+      "text": "You have step one, step two, step three, and you have to actually precisely follow them.",
+      "translation": "第一步、第二步、第三步，你必须严格照着做。"
+    },
+    {
+      "id": "s038c13",
+      "speaker": "Shailesh Chitnis",
+      "start": 1441.57,
+      "end": 1445.73,
+      "text": "And apparently, they actually wrote it all down in their notebooks because they did not want to be, I assume,",
+      "translation": "据说他们把步骤全都手写在笔记本上，因为不想被——我猜是——"
+    },
+    {
+      "id": "s038c14",
+      "speaker": "Shailesh Chitnis",
+      "start": 1446.21,
+      "end": 1447.87,
+      "text": "caught by different electronic surveillance means.",
+      "translation": "各种电子监控手段抓到。"
+    },
+    {
+      "id": "s038c15",
+      "speaker": "Shailesh Chitnis",
+      "start": 1448.11,
+      "end": 1450.79,
+      "text": "And they took those recipes back to CXMT.",
+      "translation": "然后他们把这些配方（recipes）带回了长鑫存储。"
+    },
+    {
+      "id": "s038c16",
+      "speaker": "Shailesh Chitnis",
+      "start": 1451.15,
+      "end": 1456.61,
+      "text": "And in 2019, CXMT became the first Chinese company to be able to manufacture DRAM, which is a type of memory chip.",
+      "translation": "2019 年，长鑫存储成了中国第一家能造出 DRAM（动态随机存取存储器）的公司。"
+    },
+    {
+      "id": "s038c17",
+      "speaker": "Shailesh Chitnis",
+      "start": 1457.95,
+      "end": 1459.57,
+      "text": "And so it's been really successful at that.",
+      "translation": "在这一块他们做得相当成功。"
+    },
+    {
+      "id": "s038c18",
+      "speaker": "Shailesh Chitnis",
+      "start": 1459.75,
+      "end": 1464.65,
+      "text": "And today, I think CXMT is maybe the third or fourth largest listed company in China.",
+      "translation": "如今长鑫存储大概是中国第三或第四大上市公司。"
+    },
+    {
+      "id": "s038c19",
+      "speaker": "Shailesh Chitnis",
+      "start": 1464.67,
+      "end": 1465.81,
+      "text": "So it's a pretty big operation.",
+      "translation": "是个规模相当大的企业。"
+    },
+    {
+      "id": "s038c20",
+      "speaker": "Shailesh Chitnis",
+      "start": 1465.81,
+      "end": 1466.11,
+      "text": "Now, obviously, CXMT has not said anything about this.",
+      "translation": "当然，长鑫存储对此没做任何表态。"
+    },
+    {
+      "id": "s038c21",
+      "speaker": "Shailesh Chitnis",
+      "start": 1466.11,
+      "end": 1466.986,
+      "text": "I assume they would deny it.",
+      "translation": "我猜他们会否认。"
+    },
+    {
+      "id": "s038c22",
+      "speaker": "Shailesh Chitnis",
+      "start": 1469.91,
+      "end": 1473.91,
+      "text": "But the fact that it went through the courts in South Korea and this entire case was out there in public,",
+      "translation": "但案子走过了韩国法院、整个过程都公之于众，"
+    },
+    {
+      "id": "s038c23",
+      "speaker": "Shailesh Chitnis",
+      "start": 1474.21,
+      "end": 1476.49,
+      "text": "shows you just how big of an operation this is.",
+      "translation": "这本身就说明这种操作规模有多大。"
+    },
+    {
+      "id": "s039c01",
+      "speaker": "Ethan Wu",
+      "start": 1476.93,
+      "end": 1479.63,
+      "text": "In Taiwan, there's these like, incredible stories of one-man companies.",
+      "translation": "在台湾，有那种令人难以置信的“一人公司”故事。"
+    },
+    {
+      "id": "s039c02",
+      "speaker": "Ethan Wu",
+      "start": 1480.79,
+      "end": 1481.57,
+      "text": "Can you tell us about that, Shailesh?",
+      "translation": "能讲讲吗，Shailesh？"
+    },
+    {
+      "id": "s040c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 1482.21,
+      "end": 1485.13,
+      "text": "Yeah, so this was definitely a trend a few years ago,",
+      "translation": "对，这在几年前确实是个趋势，"
+    },
+    {
+      "id": "s040c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 1485.25,
+      "end": 1488.43,
+      "text": "and some of it has reduced because the Taiwanese authorities have become a lot more diligent.",
+      "translation": "后来少了一些，因为台湾当局查得严多了。"
+    },
+    {
+      "id": "s040c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 1488.85,
+      "end": 1494.47,
+      "text": "But essentially what would happen is a Chinese chip company would set up an operation in Taiwan under a shell company",
+      "translation": "基本套路是：一家中国芯片公司用空壳公司在台湾设个点，"
+    },
+    {
+      "id": "s040c04",
+      "speaker": "Shailesh Chitnis",
+      "start": 1494.51,
+      "end": 1496.15,
+      "text": "so it would not be traced back to China.",
+      "translation": "这样就不会被追到源头是中国。"
+    },
+    {
+      "id": "s040c05",
+      "speaker": "Shailesh Chitnis",
+      "start": 1496.15,
+      "end": 1498.41,
+      "text": "They'd hire one chip designer from a company,",
+      "translation": "他们先从别的公司挖一个芯片设计师，"
+    },
+    {
+      "id": "s040c06",
+      "speaker": "Shailesh Chitnis",
+      "start": 1498.89,
+      "end": 1501.57,
+      "text": "and then gradually this person would bring over the entire R&D team onto this company.",
+      "translation": "然后这人慢慢把整个研发团队都带过来。"
+    },
+    {
+      "id": "s040c07",
+      "speaker": "Shailesh Chitnis",
+      "start": 1503.85,
+      "end": 1506.39,
+      "text": "And so you start with one, you bring in many,",
+      "translation": "一开始是一个人，最后带来一群人，"
+    },
+    {
+      "id": "s040c08",
+      "speaker": "Shailesh Chitnis",
+      "start": 1506.75,
+      "end": 1510.53,
+      "text": "and the idea is they have this knowledge of being able to design chips in a certain way.",
+      "translation": "想法就是拿到他们掌握的那种以特定方式设计芯片的知识。"
+    },
+    {
+      "id": "s040c09",
+      "speaker": "Shailesh Chitnis",
+      "start": 1510.53,
+      "end": 1512.77,
+      "text": "That immediately this company gets access to.",
+      "translation": "这家公司立刻就能用上这些知识。"
+    },
+    {
+      "id": "s040c10",
+      "speaker": "Shailesh Chitnis",
+      "start": 1513.21,
+      "end": 1515.55,
+      "text": "Now obviously the Taiwanese have become a lot smarter about this,",
+      "translation": "当然，台湾人现在对此精明多了，"
+    },
+    {
+      "id": "s040c11",
+      "speaker": "Shailesh Chitnis",
+      "start": 1515.59,
+      "end": 1518.57,
+      "text": "they've introduced a new law under which these things can be prosecuted.",
+      "translation": "出台了一项新法律，这类事情可以被起诉。"
+    },
+    {
+      "id": "s040c12",
+      "speaker": "Shailesh Chitnis",
+      "start": 1519.17,
+      "end": 1521.85,
+      "text": "But it's not like these methods have gone away,",
+      "translation": "但这并不代表这些方法就消失了，"
+    },
+    {
+      "id": "s040c13",
+      "speaker": "Shailesh Chitnis",
+      "start": 1522.03,
+      "end": 1527.33,
+      "text": "it's that the Chinese companies have become a lot smart in terms of hiding the shell nature of these operations.",
+      "translation": "而是中国公司变得更擅长掩盖这些操作的空壳性质了。"
+    },
+    {
+      "id": "s041c01",
+      "speaker": "Alice Fulwood",
+      "start": 1527.95,
+      "end": 1531.95,
+      "text": "I guess one of the questions that I have that's probably clear in some of my baffled questions to you Shailesh is",
+      "translation": "我想问一个问题，从我刚才那些困惑的提问里大概也能看出来，Shailesh："
+    },
+    {
+      "id": "s041c02",
+      "speaker": "Alice Fulwood",
+      "start": 1534.41,
+      "end": 1536.21,
+      "text": "that obviously there is,",
+      "translation": "显然有，"
+    },
+    {
+      "id": "s041c03",
+      "speaker": "Alice Fulwood",
+      "start": 1536.21,
+      "end": 1543.77,
+      "text": "as we've talked about, this enormous economic incentive for Chinese companies to get access to the people, the technology, the chips, the data centres,",
+      "translation": "正如我们聊过的，中国企业想拿到人才、技术、芯片、数据中心，"
+    },
+    {
+      "id": "s041c04",
+      "speaker": "Alice Fulwood",
+      "start": 1544.37,
+      "end": 1547.69,
+      "text": "all of these things to try and build either their own tech stack or the cutting-edge models to compete with American AI.",
+      "translation": "所有这些，去搭建自己的技术栈或前沿模型，好跟美国 AI 竞争，这背后有巨大的经济激励。"
+    },
+    {
+      "id": "s041c05",
+      "speaker": "Alice Fulwood",
+      "start": 1551.53,
+      "end": 1556.39,
+      "text": "Even if you put to the side the idea that America has probably not had the most coherent or well-enforced policy on this issue,",
+      "translation": "就算先不谈美国在这个问题上可能一直没有最连贯、执行得最好的政策，"
+    },
+    {
+      "id": "s041c06",
+      "speaker": "Alice Fulwood",
+      "start": 1559.31,
+      "end": 1563.77,
+      "text": "how easy would it be to have a more watertight system?",
+      "translation": "要搞出一套滴水不漏（watertight）的体系，有多容易？"
+    },
+    {
+      "id": "s041c07",
+      "speaker": "Alice Fulwood",
+      "start": 1564.09,
+      "end": 1567.49,
+      "text": "Is this kind of leakage probably always going to happen just because those incentives are so big?",
+      "translation": "这种泄漏是不是光因为激励太大，就注定会一直发生？"
+    },
+    {
+      "id": "s041c08",
+      "speaker": "Alice Fulwood",
+      "start": 1567.67,
+      "end": 1572.57,
+      "text": "Or do you think there really can be a much more effective system that might have had an impact on where things are?",
+      "translation": "还是说你觉得真能有一套更有效的体系，扭转现在的局面？"
+    },
+    {
+      "id": "s042c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 1572.57,
+      "end": 1572.6,
+      "text": "Yeah, absolutely.",
+      "translation": "对，绝对可以。"
+    },
+    {
+      "id": "s042c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 1573.61,
+      "end": 1574.99,
+      "text": "I think a couple of things we need to recognise.",
+      "translation": "我觉得有几点得认清。"
+    },
+    {
+      "id": "s042c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 1575.6,
+      "end": 1579.8,
+      "text": "First and foremost is China's push towards self-reliance is not going to go away.",
+      "translation": "首先是，中国追求自力更生（self-reliance）的势头不会消失。"
+    },
+    {
+      "id": "s042c04",
+      "speaker": "Shailesh Chitnis",
+      "start": 1580.09,
+      "end": 1587.01,
+      "text": "However, if you have a consistent set of policies that both the industry as well as even folks in China know,",
+      "translation": "但如果有了一套前后一致的政策，业内、甚至中国方面都心里有数，"
+    },
+    {
+      "id": "s042c05",
+      "speaker": "Shailesh Chitnis",
+      "start": 1587.01,
+      "end": 1588.81,
+      "text": "for example, like we argued in our leader,",
+      "translation": "比如像我们社论（leader）里主张的，"
+    },
+    {
+      "id": "s042c06",
+      "speaker": "Shailesh Chitnis",
+      "start": 1589.11,
+      "end": 1595.55,
+      "text": "have a policy of only exporting chips that are a few generations behind and stick with that for a period of time,",
+      "translation": "只出口落后几代的芯片，并且坚持一段时间，"
+    },
+    {
+      "id": "s042c07",
+      "speaker": "Shailesh Chitnis",
+      "start": 1595.89,
+      "end": 1598.53,
+      "text": "that will help alleviate some of these issues that happen.",
+      "translation": "那会有助于缓解这类问题的发生。"
+    },
+    {
+      "id": "s042c08",
+      "speaker": "Shailesh Chitnis",
+      "start": 1598.53,
+      "end": 1601.7,
+      "text": "Now, smuggling is not gonna go away, that will continue to exist.",
+      "translation": "走私不会消失，它会一直存在。"
+    },
+    {
+      "id": "s042c09",
+      "speaker": "Shailesh Chitnis",
+      "start": 1602.15,
+      "end": 1606.67,
+      "text": "But you remove a lot of the incentives for normal players to engage in these kind of activities",
+      "translation": "但你能消解掉很多激励，让正常玩家不再参与这类活动，"
+    },
+    {
+      "id": "s042c10",
+      "speaker": "Shailesh Chitnis",
+      "start": 1606.69,
+      "end": 1609.49,
+      "text": "if you have a consistent policy that is telegraphed well in advance,",
+      "translation": "只要政策连贯、并且提前把风声放出去（telegraphed），"
+    },
+    {
+      "id": "s042c11",
+      "speaker": "Shailesh Chitnis",
+      "start": 1609.83,
+      "end": 1612.51,
+      "text": "and it's something that the industry can also stand behind.",
+      "translation": "而且是业内也能支持的。"
+    },
+    {
+      "id": "s042c12",
+      "speaker": "Shailesh Chitnis",
+      "start": 1612.83,
+      "end": 1618.23,
+      "text": "So I think a huge share of blame that I would put on would be towards the US administration in terms of",
+      "translation": "所以我认为，很大一份责任得算在美国政府头上——"
+    },
+    {
+      "id": "s042c13",
+      "speaker": "Shailesh Chitnis",
+      "start": 1618.23,
+      "end": 1621.11,
+      "text": "just the chaotic way they have approached export controls.",
+      "translation": "就是他们处理出口管制的那种混乱方式。"
+    },
+    {
+      "id": "s042c14",
+      "speaker": "Shailesh Chitnis",
+      "start": 1623.0,
+      "end": 1629.19,
+      "text": "And to give you a sense, we go back to chip-making tools, the EUV machines, which is extreme ultraviolet lithography tools.",
+      "translation": "给你个参照：回到制芯设备，EUV 机器，也就是极紫外光刻（extreme ultraviolet lithography）设备。"
+    },
+    {
+      "id": "s042c15",
+      "speaker": "Shailesh Chitnis",
+      "start": 1629.19,
+      "end": 1632.49,
+      "text": "These are the tools that are actually used do. Make those chips.",
+      "translation": "这些才是真正用来制造那些芯片的工具。"
+    },
+    {
+      "id": "s042c16",
+      "speaker": "Shailesh Chitnis",
+      "start": 1633.13,
+      "end": 1637.47,
+      "text": "EUV has been an example of a successful chip control policy.",
+      "translation": "EUV 一直是一个芯片管制政策成功的例子。"
+    },
+    {
+      "id": "s042c17",
+      "speaker": "Shailesh Chitnis",
+      "start": 1637.95,
+      "end": 1642.21,
+      "text": "I know ASML is not thrilled about it, but unfortunately that has been very successful.",
+      "translation": "我知道阿斯麦对此并不高兴，但不得不说它非常成功。"
+    },
+    {
+      "id": "s042c18",
+      "speaker": "Shailesh Chitnis",
+      "start": 1642.57,
+      "end": 1647.15,
+      "text": "And for the precise reason that it has been consistent, it is much easier to enforce,",
+      "translation": "恰恰因为它始终如一，执行起来就容易得多，"
+    },
+    {
+      "id": "s042c19",
+      "speaker": "Shailesh Chitnis",
+      "start": 1647.71,
+      "end": 1652.03,
+      "text": "and it is using a leverage at a point that China cannot easily overcome.",
+      "translation": "而且它在一个中国难以轻易突破的环节上用好了杠杆。"
+    },
+    {
+      "id": "s042c20",
+      "speaker": "Shailesh Chitnis",
+      "start": 1652.43,
+      "end": 1657.25,
+      "text": "So I think once you start working through those barriers, you can actually come towards a more sensible approach.",
+      "translation": "所以我认为，一旦你开始逐个处理这些关口，其实是能走向更合理的做法的。"
+    },
+    {
+      "id": "s042c21",
+      "speaker": "Shailesh Chitnis",
+      "start": 1657.25,
+      "end": 1658.61,
+      "text": "I fear that right now what's going to happen is the pendulum is going to swing from one extreme. To the other,",
+      "translation": "我担心的是，现在钟摆会从一端"
+    },
+    {
+      "id": "s042c22",
+      "speaker": "Shailesh Chitnis",
+      "start": 1658.61,
+      "end": 1667.17,
+      "text": "you'll come up with a sense of really long list of regulations and we all know",
+      "translation": "甩到另一端，搞出一份长得吓人的法规清单，而我们都清楚"
+    },
+    {
+      "id": "s042c23",
+      "speaker": "Shailesh Chitnis",
+      "start": 1667.17,
+      "end": 1669.57,
+      "text": "that the more complex the regulations are,",
+      "translation": "法规越复杂，"
+    },
+    {
+      "id": "s042c24",
+      "speaker": "Shailesh Chitnis",
+      "start": 1669.83,
+      "end": 1671.53,
+      "text": "the more probability there is for leakage.",
+      "translation": "出现泄漏的可能性就越大。"
+    },
+    {
+      "id": "s043c01",
+      "speaker": "Alice Fulwood",
+      "start": 1672.19,
+      "end": 1673.83,
+      "text": "The other big question I have, I guess,",
+      "translation": "我想还有个大问题，"
+    },
+    {
+      "id": "s043c02",
+      "speaker": "Alice Fulwood",
+      "start": 1673.93,
+      "end": 1681.25,
+      "text": "on the back end of all of this is if you do see a much more coherent and strict approach to export controls,",
+      "translation": "这一切的另一端是：如果真有一套更连贯、更严格的出口管制，"
+    },
+    {
+      "id": "s043c03",
+      "speaker": "Alice Fulwood",
+      "start": 1681.25,
+      "end": 1686.84,
+      "text": "sort of crack down on smuggling, maybe a reduction in Chinese companies' capabilities to use remote access,",
+      "translation": "比如打击走私、削弱中国企业远程访问的能力，诸如此类，"
+    },
+    {
+      "id": "s043c04",
+      "speaker": "Alice Fulwood",
+      "start": 1686.84,
+      "end": 1692.12,
+      "text": "all of these kinds of things, what impact is that going to have on NVIDIA's revenues?",
+      "translation": "这会对英伟达的收入造成什么影响？"
+    },
+    {
+      "id": "s043c05",
+      "speaker": "Alice Fulwood",
+      "start": 1693.29,
+      "end": 1699.81,
+      "text": "Has this been a really significant source of demand that has been helping to prop up their valuation and their revenues",
+      "translation": "这是否一直是支撑它们估值和收入的重要需求来源，"
+    },
+    {
+      "id": "s043c06",
+      "speaker": "Alice Fulwood",
+      "start": 1699.85,
+      "end": 1701.87,
+      "text": "and do you think we will see?",
+      "translation": "你觉得我们会看到吗？"
+    },
+    {
+      "id": "s043c07",
+      "speaker": "Alice Fulwood",
+      "start": 1701.87,
+      "end": 1704,
+      "text": "An impact, I guess, in their next earnings.",
+      "translation": "我想，会在它们下一季的财报里体现出来。"
+    },
+    {
+      "id": "s044c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 1704.37,
+      "end": 1705.79,
+      "text": "So I think that's a really good question.",
+      "translation": "我觉得这问题问得非常好。"
+    },
+    {
+      "id": "s044c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 1706.33,
+      "end": 1710.89,
+      "text": "And officially, if you look at Nvidia, they would say that their revenue from China, from AI chip sales,",
+      "translation": "官方说法是，你看英伟达，他们会说来自中国 AI 芯片销售的收入"
+    },
+    {
+      "id": "s044c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 1710.93,
+      "end": 1711.75,
+      "text": "has gone to zero.",
+      "translation": "已经归零。"
+    },
+    {
+      "id": "s044c04",
+      "speaker": "Shailesh Chitnis",
+      "start": 1713.377,
+      "end": 1713.677,
+      "text": "I don't think that is true.",
+      "translation": "我不相信这是真的。"
+    },
+    {
+      "id": "s044c05",
+      "speaker": "Shailesh Chitnis",
+      "start": 1713.47,
+      "end": 1717.93,
+      "text": "And the reason for that, as we've been discussing, is even though officially China has stopped buying these chips,",
+      "translation": "原因正如我们一直在讨论的：虽然中国官方已经停止购买这些芯片，"
+    },
+    {
+      "id": "s044c06",
+      "speaker": "Shailesh Chitnis",
+      "start": 1718.43,
+      "end": 1722.97,
+      "text": "a lot of the demand has now flowed through data centres in Malaysia, Singapore, Thailand, even Australia.",
+      "translation": "但大量需求现在转经马来西亚、新加坡、泰国、甚至澳大利亚的数据中心。"
+    },
+    {
+      "id": "s044c07",
+      "speaker": "Shailesh Chitnis",
+      "start": 1726.082,
+      "end": 1730.31,
+      "text": "And so a lot the shipments that go to those countries are actually going towards fulfilling demand for Chinese AI.",
+      "translation": "所以运到那些国家的货，很多其实是在满足中国 AI 的需求。"
+    },
+    {
+      "id": "s044c08",
+      "speaker": "Shailesh Chitnis",
+      "start": 1730.31,
+      "end": 1731.49,
+      "text": "So you need to include that.",
+      "translation": "所以你得把这个算进去。"
+    },
+    {
+      "id": "s044c09",
+      "speaker": "Shailesh Chitnis",
+      "start": 1732.01,
+      "end": 1737.11,
+      "text": "And if you start actually tracking GPU exports from Taiwan into these countries,",
+      "translation": "如果你真去追踪从台湾出口到这些国家的 GPU，"
+    },
+    {
+      "id": "s044c10",
+      "speaker": "Shailesh Chitnis",
+      "start": 1737.59,
+      "end": 1742.97,
+      "text": "you can come up with a number that is anywhere between 50 to 20% of the overall AI chip sales",
+      "translation": "你能算出一个数字，在英伟达 AI 芯片总销售额的 20% 到 50% 之间，"
+    },
+    {
+      "id": "s044c11",
+      "speaker": "Shailesh Chitnis",
+      "start": 1742.97,
+      "end": 1745.73,
+      "text": "that Nvidia has could be towards servicing Chinese demand.",
+      "translation": "可能都是在服务中国的需求。"
+    },
+    {
+      "id": "s044c12",
+      "speaker": "Shailesh Chitnis",
+      "start": 1746.31,
+      "end": 1749.07,
+      "text": "Now, to your second question about how would this impact Nvidia,",
+      "translation": "至于你的第二个问题——关闭这些会怎么影响英伟达，"
+    },
+    {
+      "id": "s044c13",
+      "speaker": "Shailesh Chitnis",
+      "start": 1749.979,
+      "end": 1757.541,
+      "text": "I think the short-term closing this off is not going to impact Nvidia because they've guided around 75% year-on-year growth excluding Chinese AI chips, right?",
+      "translation": "我认为短期关闭不会冲击英伟达，因为他们给出的业绩指引是约 75% 的同比增长，还不含中国 AI 芯片，对吧？"
+    },
+    {
+      "id": "s044c14",
+      "speaker": "Shailesh Chitnis",
+      "start": 1758.99,
+      "end": 1759.67,
+      "text": "So I think...",
+      "translation": "所以我觉得……"
+    },
+    {
+      "id": "s044c15",
+      "speaker": "Shailesh Chitnis",
+      "start": 1759.67,
+      "end": 1763.63,
+      "text": "They're fairly confident about that in the short term because they've just sold out all their inventory.",
+      "translation": "他们短期有信心，是因为库存刚卖光。"
+    },
+    {
+      "id": "s044c16",
+      "speaker": "Shailesh Chitnis",
+      "start": 1764.13,
+      "end": 1766.05,
+      "text": "I think the question comes, what happens after that?",
+      "translation": "问题在于，那之后怎么办？"
+    },
+    {
+      "id": "s044c17",
+      "speaker": "Shailesh Chitnis",
+      "start": 1766.29,
+      "end": 1772.95,
+      "text": "Because the market expects Nvidia to grow year on year.",
+      "translation": "因为市场期待英伟达同比增长。"
+    },
+    {
+      "id": "s044c18",
+      "speaker": "Shailesh Chitnis",
+      "start": 1772.95,
+      "end": 1773.25,
+      "text": "It's 50, 75, whatever the number you have.",
+      "translation": "50%、75%，随便哪个数字。"
+    },
+    {
+      "id": "s044c19",
+      "speaker": "Shailesh Chitnis",
+      "start": 1773.25,
+      "end": 1776.9,
+      "text": "And that's really hard for a company that's gonna reach around $700 billion in revenue next year.",
+      "translation": "可对一家明年营收要到约 7000 亿美元的公司来说，这太难了。"
+    },
+    {
+      "id": "s044c20",
+      "speaker": "Shailesh Chitnis",
+      "start": 1777.19,
+      "end": 1779.51,
+      "text": "It's simply impossible to grow at that pace.",
+      "translation": "按那个速度增长根本不可能。"
+    },
+    {
+      "id": "s044c21",
+      "speaker": "Shailesh Chitnis",
+      "start": 1780.07,
+      "end": 1785.09,
+      "text": "And at that point, if you completely cut off Chinese demand or you make it really hard to get,",
+      "translation": "到那个节点，如果你彻底切断中国需求、或让它变得极难获得，"
+    },
+    {
+      "id": "s044c22",
+      "speaker": "Shailesh Chitnis",
+      "start": 1785.53,
+      "end": 1788.63,
+      "text": "you will start to see that impact on Nvidia's revenue at that time.",
+      "translation": "那时你就会开始看到对英伟达收入的影响。"
+    },
+    {
+      "id": "s045c01",
+      "speaker": "Ethan Wu",
+      "start": 1789.37,
+      "end": 1789.89,
+      "text": "For sure. I mean,",
+      "translation": "肯定的。我是说，"
+    },
+    {
+      "id": "s045c02",
+      "speaker": "Ethan Wu",
+      "start": 1789.89,
+      "end": 1792.39,
+      "text": "this story is going to keep on rolling and I think we'll be coming back",
+      "translation": "这故事还会继续发酵，我想不用多久"
+    },
+    {
+      "id": "s045c03",
+      "speaker": "Ethan Wu",
+      "start": 1792.39,
+      "end": 1794.99,
+      "text": "to it before too long on this show.",
+      "translation": "我们节目里还会再聊回来。"
+    },
+    {
+      "id": "s045c04",
+      "speaker": "Ethan Wu",
+      "start": 1795.53,
+      "end": 1798.73,
+      "text": "But with that, I think it is time for our Stats of the Week.",
+      "translation": "不过说到这，我想该进入本周数据（Stats of the Week）了。"
+    },
+    {
+      "id": "s045c05",
+      "speaker": "Ethan Wu",
+      "start": 1799.13,
+      "end": 1801.87,
+      "text": "Shailesh, as our honoured guest on the show, have you brought a stat?",
+      "translation": "Shailesh，作为本期特邀嘉宾，你带数据来了吗？"
+    },
+    {
+      "id": "s046c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 1801.87,
+      "end": 1805.95,
+      "text": "Yes, I was actually thinking of some big numbers, but then I thought of something small, which is three.",
+      "translation": "有，我本来想的是个大数字，后来想到个小的：三。"
+    },
+    {
+      "id": "s046c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 1806.67,
+      "end": 1810.95,
+      "text": "That is the minimum number of affairs that we know Jensen Huang has had.",
+      "translation": "这是我们所知道的黄仁勋风流韵事的最少次数。"
+    },
+    {
+      "id": "s046c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 1812.61,
+      "end": 1817.09,
+      "text": "And I say that because I read that recently on Sunday when he had a chat with the board,",
+      "translation": "我这么说，是因为最近读到他周日和董事会谈话时，"
+    },
+    {
+      "id": "s046c04",
+      "speaker": "Shailesh Chitnis",
+      "start": 1817.13,
+      "end": 1818.85,
+      "text": "he admitted to a few more affairs.",
+      "translation": "承认了另外几段关系。"
+    },
+    {
+      "id": "s046c05",
+      "speaker": "Shailesh Chitnis",
+      "start": 1819.67,
+      "end": 1823.19,
+      "text": "So yeah, I know I'm supposed to write about business and the companies and all these things,",
+      "translation": "所以，我知道我本该写商业、公司这些正经事，"
+    },
+    {
+      "id": "s046c06",
+      "speaker": "Shailesh Chitnis",
+      "start": 1823.19,
+      "end": 1826.21,
+      "text": "but I think this whole thing has just been so sorted that I had to bring this tab.",
+      "translation": "但这整桩事实在太乌烟瘴气了，我忍不住要抖出这条料。"
+    },
+    {
+      "id": "s047c01",
+      "speaker": "Ethan Wu",
+      "start": 1826.75,
+      "end": 1830.47,
+      "text": "Are there prediction markets you can bet on, the number of affairs that's going to come out?",
+      "translation": "有没有那种可以下注的预测市场，赌还会爆出多少段关系？"
+    },
+    {
+      "id": "s047c02",
+      "speaker": "Ethan Wu",
+      "start": 1830.47,
+      "end": 1833.37,
+      "text": "I'd love to see what the market implied number of affairs is.",
+      "translation": "我很想看看市场隐含的那个数字是多少。"
+    },
+    {
+      "id": "s047c03",
+      "speaker": "Ethan Wu",
+      "start": 1833.41,
+      "end": 1834.83,
+      "text": "That would be very interesting to know.",
+      "translation": "知道的话一定很有意思。"
+    },
+    {
+      "id": "s048c01",
+      "speaker": "Alice Fulwood",
+      "start": 1835.29,
+      "end": 1839.33,
+      "text": "Yeah, what's the expression about, it's like if you see a cockroach in your house,",
+      "translation": "对，那句话怎么说的来着——如果你在家里看见一只蟑螂，"
+    },
+    {
+      "id": "s048c02",
+      "speaker": "Alice Fulwood",
+      "start": 1839.91,
+      "end": 1842.99,
+      "text": "the best estimate of the number of cockroaches in your houses is not one.",
+      "translation": "对蟑螂数量的最佳估计，绝不是一只。"
+    },
+    {
+      "id": "s049c01",
+      "speaker": "Ethan Wu",
+      "start": 1843.89,
+      "end": 1847.63,
+      "text": "Well, I have also brought a small number stats and my set is five.",
+      "translation": "我也带了个小数字，我的是五。"
+    },
+    {
+      "id": "s049c02",
+      "speaker": "Ethan Wu",
+      "start": 1847.85,
+      "end": 1854.85,
+      "text": "This is the amount of streaming services that the average American household is subscribed to, which to me,",
+      "translation": "这是普通美国家庭订阅的流媒体服务数量。对我来说，"
+    },
+    {
+      "id": "s049c03",
+      "speaker": "Ethan Wu",
+      "start": 1854.91,
+      "end": 1857.57,
+      "text": "I'm a bit of a cord cutter and don't have that many streaming subscriptions,",
+      "translation": "我算是个剪线族（cord cutter），没订那么多流媒体，"
+    },
+    {
+      "id": "s049c04",
+      "speaker": "Ethan Wu",
+      "start": 1857.61,
+      "end": 1862.07,
+      "text": "but why get five streaming services when you can watch the Jensen Saga for free?",
+      "translation": "但既然能免费看黄仁勋大戏，干嘛还要订五个流媒体？"
+    },
+    {
+      "id": "s049c05",
+      "speaker": "Ethan Wu",
+      "start": 1862.33,
+      "end": 1865.61,
+      "text": "I mean, this is, you know, it's like infinite entertainment. It's amazing.",
+      "translation": "我是说，这简直是无尽的娱乐，太精彩了。"
+    },
+    {
+      "id": "s050c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 1865.61,
+      "end": 1869,
+      "text": "Well, I guess for one, the Jainsen saga is not child-friendly, so I think.",
+      "translation": "不过我想说，黄仁勋大戏可不适合小孩看。"
+    },
+    {
+      "id": "s051c01",
+      "speaker": "Alice Fulwood",
+      "start": 1869.81,
+      "end": 1871.93,
+      "text": "Yeah, we've got to be able to show the kids bluey somehow.",
+      "translation": "对，我们总得给孩子们放点《布鲁伊》（Bluey）之类的。"
+    },
+    {
+      "id": "s051c02",
+      "speaker": "Alice Fulwood",
+      "start": 1873.31,
+      "end": 1875.49,
+      "text": "All right, my stat of the week this week is 16.1 million,",
+      "translation": "好，我本周的数据是 1610 万，"
+    },
+    {
+      "id": "s051c03",
+      "speaker": "Alice Fulwood",
+      "start": 1876.95,
+      "end": 1881.33,
+      "text": "which is the number of barrels of bourbon that are ageing in Kentucky.",
+      "translation": "这是在肯塔基州陈酿的波本威士忌桶数。"
+    },
+    {
+      "id": "s051c04",
+      "speaker": "Alice Fulwood",
+      "start": 1881.33,
+      "end": 1884.549,
+      "text": "It transpires that's almost four times the number people that actually live in Kentucky,",
+      "translation": "结果是，这差不多是肯塔基实际人口的四倍——"
+    },
+    {
+      "id": "s051c05",
+      "speaker": "Alice Fulwood",
+      "start": 1884.549,
+      "end": 1887.293,
+      "text": "there are only 4.6 million people in residence here.",
+      "translation": "这里常住人口只有 460 万。"
+    },
+    {
+      "id": "s051c06",
+      "speaker": "Alice Fulwood",
+      "start": 1888.75,
+      "end": 1894.27,
+      "text": "So yeah, maybe not that many cutting edge AI chips in Kentucky but an awful lot of liquor, if that's your bag.",
+      "translation": "所以，肯塔基也许没那么多前沿 AI 芯片，但酒多的是——如果你好这口（if that's your bag）。"
+    },
+    {
+      "id": "s052c01",
+      "speaker": "Ethan Wu",
+      "start": 1894.79,
+      "end": 1899.35,
+      "text": "Well, I mean, what do you think the chip engineers doing, you know, 16 hours of the fabric drinking?",
+      "translation": "我是说，你猜那些芯片工程师怎么着，一天下来喝个不停？"
+    },
+    {
+      "id": "s052c02",
+      "speaker": "Ethan Wu",
+      "start": 1899.57,
+      "end": 1904.83,
+      "text": "It's a crucial part of the semiconductor supply chain. KFC, yeah. Whiskey and KFC.",
+      "translation": "这是半导体供应链的关键一环。肯德基，没错。威士忌配肯德基。"
+    },
+    {
+      "id": "s052c03",
+      "speaker": "Ethan Wu",
+      "start": 1905.59,
+      "end": 1906.59,
+      "text": "Who says Kentucky's not a high-tech economy?",
+      "translation": "谁说肯塔基不算高科技经济体？"
+    },
+    {
+      "id": "s052c04",
+      "speaker": "Ethan Wu",
+      "start": 1908.29,
+      "end": 1912.37,
+      "text": "Well, with that, I think all that's left to do is to say a big thank you to Shailesh Chitnis.",
+      "translation": "好了，我想剩下的就是好好感谢一下 Shailesh Chitnis。"
+    },
+    {
+      "id": "s052c05",
+      "speaker": "Ethan Wu",
+      "start": 1912.89,
+      "end": 1913.41,
+      "text": "Thank you for having us.",
+      "translation": "谢谢你们邀请我。"
+    },
+    {
+      "id": "s053c01",
+      "speaker": "Alice Fulwood",
+      "start": 1914.17,
+      "end": 1915.85,
+      "text": "And thank you for listening to Money Talks.",
+      "translation": "也谢谢你收听《谈钱说事》。"
+    },
+    {
+      "id": "s053c02",
+      "speaker": "Alice Fulwood",
+      "start": 1916.01,
+      "end": 1919.35,
+      "text": "If you know someone who might enjoy this podcast who is not an Economist subscriber,",
+      "translation": "如果你认识什么人可能会喜欢这档播客、但又不是《经济学人》订户，"
+    },
+    {
+      "id": "s053c03",
+      "speaker": "Alice Fulwood",
+      "start": 1919.65,
+      "end": 1921.01,
+      "text": "there is a way to share it with them.",
+      "translation": "有个办法可以把节目分享给他们。"
+    },
+    {
+      "id": "s053c04",
+      "speaker": "Alice Fulwood",
+      "start": 1921.41,
+      "end": 1925.17,
+      "text": "Find the episode on the Economist app, click the share button, then select give as a gift.",
+      "translation": "在《经济学人》App 里找到这期，点分享按钮，然后选“作为礼物赠送”。"
+    },
+    {
+      "id": "s054c01",
+      "speaker": "Ethan Wu",
+      "start": 1925.77,
+      "end": 1927.01,
+      "text": "You can always write to us at podcasts and economist.com.",
+      "translation": "你也可以随时写信到 podcasts at economist.com。"
+    },
+    {
+      "id": "s055c01",
+      "speaker": "Alice Fulwood",
+      "start": 1929.29,
+      "end": 1931.19,
+      "text": "Today's show was produced by Tom Wolfenden.",
+      "translation": "本期节目由 Tom Wolfenden 制作。"
+    },
+    {
+      "id": "s056c01",
+      "speaker": "Ethan Wu",
+      "start": 1932.27,
+      "end": 1933.33,
+      "text": "Engineer is Tingley Lim.",
+      "translation": "工程师是 Tingley Lim。"
+    },
+    {
+      "id": "s057c01",
+      "speaker": "Alice Fulwood",
+      "start": 1933.81,
+      "end": 1937.05,
+      "text": "Dan Asher is our editor and the executive producer is Hannah Mourinho.",
+      "translation": "Dan Asher 是编辑，执行制片人是 Hannah Mourinho。"
+    },
+    {
+      "id": "s058c01",
+      "speaker": "Ethan Wu",
+      "start": 1938.05,
+      "end": 1938.81,
+      "text": "I'm Ethan Wu.",
+      "translation": "我是 Ethan Wu。"
+    },
+    {
+      "id": "s059c01",
+      "speaker": "Alice Fulwood",
+      "start": 1939,
+      "end": 1940,
+      "text": "I'm Alice Fulwood.",
+      "translation": "我是 Alice Fulwood。"
+    },
+    {
+      "id": "s060c01",
+      "speaker": "Ethan Wu",
+      "start": 1940.37,
+      "end": 1941.99,
+      "text": "And this is The Economist.",
+      "translation": "这里是《经济学人》。"
+    }
+  ]
+}

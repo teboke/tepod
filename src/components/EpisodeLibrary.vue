@@ -147,6 +147,11 @@ function progress(episode: Episode): number {
   return progressPercent(readProgress(episode.meta.id), episode.meta.duration);
 }
 
+// 节目标签只取栏目前缀，去掉 "· The Economist"
+function showName(episode: Episode): string {
+  return episode.meta.show.split('·')[0].trim();
+}
+
 function ringDash(episode: Episode): string {
   const filled = RING_CIRCUMFERENCE * (progress(episode) / 100);
   return `${filled} ${RING_CIRCUMFERENCE - filled}`;
@@ -180,22 +185,21 @@ function open(episode: Episode): void {
           <div class="tl-body">
             <button class="tl-entry" type="button" @click="open(episode)">
               <p class="tl-show">
-                <span>{{ episode.meta.show }}</span>
-                <svg
-                  v-if="progress(episode) > 0"
-                  class="progress-ring"
-                  viewBox="0 0 18 18"
-                  aria-hidden="true"
-                >
-                  <circle class="ring-track" cx="9" cy="9" :r="RING_RADIUS" />
-                  <circle
-                    class="ring-fill"
-                    cx="9"
-                    cy="9"
-                    :r="RING_RADIUS"
-                    :stroke-dasharray="ringDash(episode)"
-                  />
-                </svg>
+                <span>{{ showName(episode) }}</span>
+                <template v-if="progress(episode) > 0">
+                  <span class="tl-dot">·</span>
+                  <svg class="progress-ring" viewBox="0 0 18 18" aria-hidden="true">
+                    <circle class="ring-track" cx="9" cy="9" :r="RING_RADIUS" />
+                    <circle
+                      class="ring-fill"
+                      cx="9"
+                      cy="9"
+                      :r="RING_RADIUS"
+                      :stroke-dasharray="ringDash(episode)"
+                    />
+                  </svg>
+                </template>
+                <span class="tl-dot">·</span>
                 <span class="tl-duration">{{ formatDuration(episode.meta.duration) }}</span>
               </p>
               <h2>{{ episode.meta.title }}</h2>

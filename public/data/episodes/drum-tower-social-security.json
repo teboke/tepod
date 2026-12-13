@@ -2,7 +2,6 @@
   "captions": [
     {
       "id": "s001c01",
-      "segmentId": "s001",
       "speaker": "Sarah Wu",
       "start": 16,
       "end": 23.615,
@@ -11,7 +10,6 @@
     },
     {
       "id": "s001c02",
-      "segmentId": "s001",
       "speaker": "Sarah Wu",
       "start": 23.615,
       "end": 27,
@@ -20,7 +18,6 @@
     },
     {
       "id": "s002c01",
-      "segmentId": "s002",
       "speaker": "Don Weinland",
       "start": 27,
       "end": 30.176,
@@ -29,7 +26,6 @@
     },
     {
       "id": "s002c02",
-      "segmentId": "s002",
       "speaker": "Don Weinland",
       "start": 30.176,
       "end": 34.941,
@@ -38,7 +34,6 @@
     },
     {
       "id": "s002c03",
-      "segmentId": "s002",
       "speaker": "Don Weinland",
       "start": 34.941,
       "end": 45,
@@ -47,7 +42,6 @@
     },
     {
       "id": "s003c01",
-      "segmentId": "s003",
       "speaker": "Sarah Wu",
       "start": 45,
       "end": 47.333,
@@ -56,7 +50,6 @@
     },
     {
       "id": "s003c02",
-      "segmentId": "s003",
       "speaker": "Sarah Wu",
       "start": 47.333,
       "end": 51.667,
@@ -65,7 +58,6 @@
     },
     {
       "id": "s003c03",
-      "segmentId": "s003",
       "speaker": "Sarah Wu",
       "start": 51.667,
       "end": 57,
@@ -74,7 +66,6 @@
     },
     {
       "id": "s004c01",
-      "segmentId": "s004",
       "speaker": "Don Weinland",
       "start": 57,
       "end": 59.25,
@@ -83,7 +74,6 @@
     },
     {
       "id": "s004c02",
-      "segmentId": "s004",
       "speaker": "Don Weinland",
       "start": 59.25,
       "end": 67.5,
@@ -92,7 +82,6 @@
     },
     {
       "id": "s004c03",
-      "segmentId": "s004",
       "speaker": "Don Weinland",
       "start": 67.5,
       "end": 69,
@@ -101,7 +90,6 @@
     },
     {
       "id": "s005c01",
-      "segmentId": "s005",
       "speaker": "Sarah Wu",
       "start": 69,
       "end": 73,
@@ -110,7 +98,6 @@
     },
     {
       "id": "s006c01",
-      "segmentId": "s006",
       "speaker": "Don Weinland",
       "start": 73,
       "end": 77,
@@ -119,7 +106,6 @@
     },
     {
       "id": "s007c01",
-      "segmentId": "s007",
       "speaker": "Sarah Wu",
       "start": 77,
       "end": 82.31,
@@ -128,7 +114,6 @@
     },
     {
       "id": "s007c02",
-      "segmentId": "s007",
       "speaker": "Sarah Wu",
       "start": 82.31,
       "end": 86.483,
@@ -137,7 +122,6 @@
     },
     {
       "id": "s007c03",
-      "segmentId": "s007",
       "speaker": "Sarah Wu",
       "start": 86.483,
       "end": 88,
@@ -146,7 +130,6 @@
     },
     {
       "id": "s008c01",
-      "segmentId": "s008",
       "speaker": "Don Weinland",
       "start": 88,
       "end": 93,
@@ -155,7 +138,6 @@
     },
     {
       "id": "s009c01",
-      "segmentId": "s009",
       "speaker": "Sarah Wu",
       "start": 93,
       "end": 98,
@@ -164,7 +146,6 @@
     },
     {
       "id": "s010c01",
-      "segmentId": "s010",
       "speaker": "Don Weinland",
       "start": 98,
       "end": 99.944,
@@ -173,7 +154,6 @@
     },
     {
       "id": "s010c02",
-      "segmentId": "s010",
       "speaker": "Don Weinland",
       "start": 99.944,
       "end": 102.278,
@@ -182,7 +162,6 @@
     },
     {
       "id": "s010c03",
-      "segmentId": "s010",
       "speaker": "Don Weinland",
       "start": 102.278,
       "end": 105,
@@ -191,7 +170,6 @@
     },
     {
       "id": "s011c01",
-      "segmentId": "s011",
       "speaker": "Sarah Wu",
       "start": 105,
       "end": 106.636,
@@ -200,7 +178,6 @@
     },
     {
       "id": "s011c02",
-      "segmentId": "s011",
       "speaker": "Sarah Wu",
       "start": 106.636,
       "end": 108,
@@ -209,7 +186,6 @@
     },
     {
       "id": "s012c01",
-      "segmentId": "s012",
       "speaker": "Don Weinland",
       "start": 108,
       "end": 111.115,
@@ -218,7 +194,6 @@
     },
     {
       "id": "s012c02",
-      "segmentId": "s012",
       "speaker": "Don Weinland",
       "start": 111.115,
       "end": 113.192,
@@ -227,7 +202,6 @@
     },
     {
       "id": "s012c03",
-      "segmentId": "s012",
       "speaker": "Don Weinland",
       "start": 113.192,
       "end": 115.962,
@@ -236,7 +210,6 @@
     },
     {
       "id": "s012c04",
-      "segmentId": "s012",
       "speaker": "Don Weinland",
       "start": 115.962,
       "end": 120.115,
@@ -245,7 +218,6 @@
     },
     {
       "id": "s012c05",
-      "segmentId": "s012",
       "speaker": "Don Weinland",
       "start": 120.115,
       "end": 126,
@@ -254,7 +226,6 @@
     },
     {
       "id": "s013c01",
-      "segmentId": "s013",
       "speaker": "Sarah Wu",
       "start": 126,
       "end": 127,
@@ -263,7 +234,6 @@
     },
     {
       "id": "s014c01",
-      "segmentId": "s014",
       "speaker": "Don Weinland",
       "start": 127,
       "end": 132,
@@ -272,7 +242,6 @@
     },
     {
       "id": "s015c01",
-      "segmentId": "s015",
       "speaker": "Sarah Wu",
       "start": 132,
       "end": 134.154,
@@ -281,7 +250,6 @@
     },
     {
       "id": "s015c02",
-      "segmentId": "s015",
       "speaker": "Sarah Wu",
       "start": 134.154,
       "end": 140,
@@ -290,7 +258,6 @@
     },
     {
       "id": "s016c01",
-      "segmentId": "s016",
       "speaker": "Don Weinland",
       "start": 140,
       "end": 140.806,
@@ -299,7 +266,6 @@
     },
     {
       "id": "s016c02",
-      "segmentId": "s016",
       "speaker": "Don Weinland",
       "start": 140.806,
       "end": 148.866,
@@ -308,7 +274,6 @@
     },
     {
       "id": "s016c03",
-      "segmentId": "s016",
       "speaker": "Don Weinland",
       "start": 148.866,
       "end": 150.881,
@@ -317,7 +282,6 @@
     },
     {
       "id": "s016c04",
-      "segmentId": "s016",
       "speaker": "Don Weinland",
       "start": 150.881,
       "end": 154.507,
@@ -326,7 +290,6 @@
     },
     {
       "id": "s016c05",
-      "segmentId": "s016",
       "speaker": "Don Weinland",
       "start": 154.507,
       "end": 157.731,
@@ -335,7 +298,6 @@
     },
     {
       "id": "s016c06",
-      "segmentId": "s016",
       "speaker": "Don Weinland",
       "start": 157.731,
       "end": 161.358,
@@ -344,7 +306,6 @@
     },
     {
       "id": "s016c07",
-      "segmentId": "s016",
       "speaker": "Don Weinland",
       "start": 161.358,
       "end": 167,
@@ -353,7 +314,6 @@
     },
     {
       "id": "s017c01",
-      "segmentId": "s017",
       "speaker": "Sarah Wu",
       "start": 167,
       "end": 173.329,
@@ -362,7 +322,6 @@
     },
     {
       "id": "s017c02",
-      "segmentId": "s017",
       "speaker": "Sarah Wu",
       "start": 173.329,
       "end": 178.301,
@@ -371,7 +330,6 @@
     },
     {
       "id": "s017c03",
-      "segmentId": "s017",
       "speaker": "Sarah Wu",
       "start": 178.301,
       "end": 185.082,
@@ -380,7 +338,6 @@
     },
     {
       "id": "s017c04",
-      "segmentId": "s017",
       "speaker": "Sarah Wu",
       "start": 185.082,
       "end": 190.055,
@@ -389,7 +346,6 @@
     },
     {
       "id": "s017c05",
-      "segmentId": "s017",
       "speaker": "Sarah Wu",
       "start": 190.055,
       "end": 193.671,
@@ -398,7 +354,6 @@
     },
     {
       "id": "s017c06",
-      "segmentId": "s017",
       "speaker": "Sarah Wu",
       "start": 193.671,
       "end": 200,
@@ -407,7 +362,6 @@
     },
     {
       "id": "s018c01",
-      "segmentId": "s018",
       "speaker": "Don Weinland",
       "start": 200,
       "end": 202.906,
@@ -416,7 +370,6 @@
     },
     {
       "id": "s018c02",
-      "segmentId": "s018",
       "speaker": "Don Weinland",
       "start": 202.906,
       "end": 207.925,
@@ -425,7 +378,6 @@
     },
     {
       "id": "s018c03",
-      "segmentId": "s018",
       "speaker": "Don Weinland",
       "start": 207.925,
       "end": 212.151,
@@ -434,7 +386,6 @@
     },
     {
       "id": "s018c04",
-      "segmentId": "s018",
       "speaker": "Don Weinland",
       "start": 212.151,
       "end": 214,
@@ -443,7 +394,6 @@
     },
     {
       "id": "s019c01",
-      "segmentId": "s019",
       "speaker": "Sarah Wu",
       "start": 214,
       "end": 222.045,
@@ -452,7 +402,6 @@
     },
     {
       "id": "s019c02",
-      "segmentId": "s019",
       "speaker": "Sarah Wu",
       "start": 222.045,
       "end": 230.473,
@@ -461,7 +410,6 @@
     },
     {
       "id": "s019c03",
-      "segmentId": "s019",
       "speaker": "Sarah Wu",
       "start": 230.473,
       "end": 238.134,
@@ -470,7 +418,6 @@
     },
     {
       "id": "s019c04",
-      "segmentId": "s019",
       "speaker": "Sarah Wu",
       "start": 238.134,
       "end": 240.433,
@@ -479,7 +426,6 @@
     },
     {
       "id": "s019c05",
-      "segmentId": "s019",
       "speaker": "Sarah Wu",
       "start": 240.433,
       "end": 247.711,
@@ -488,7 +434,6 @@
     },
     {
       "id": "s019c06",
-      "segmentId": "s019",
       "speaker": "Sarah Wu",
       "start": 247.711,
       "end": 253.458,
@@ -497,7 +442,6 @@
     },
     {
       "id": "s019c07",
-      "segmentId": "s019",
       "speaker": "Sarah Wu",
       "start": 253.458,
       "end": 260.736,
@@ -506,7 +450,6 @@
     },
     {
       "id": "s019c08",
-      "segmentId": "s019",
       "speaker": "Sarah Wu",
       "start": 260.736,
       "end": 264.184,
@@ -515,7 +458,6 @@
     },
     {
       "id": "s019c09",
-      "segmentId": "s019",
       "speaker": "Sarah Wu",
       "start": 264.184,
       "end": 269.164,
@@ -524,7 +466,6 @@
     },
     {
       "id": "s019c10",
-      "segmentId": "s019",
       "speaker": "Sarah Wu",
       "start": 269.164,
       "end": 277.592,
@@ -533,7 +474,6 @@
     },
     {
       "id": "s019c11",
-      "segmentId": "s019",
       "speaker": "Sarah Wu",
       "start": 277.592,
       "end": 279.124,
@@ -542,7 +482,6 @@
     },
     {
       "id": "s019c12",
-      "segmentId": "s019",
       "speaker": "Sarah Wu",
       "start": 279.124,
       "end": 287.552,
@@ -551,7 +490,6 @@
     },
     {
       "id": "s019c13",
-      "segmentId": "s019",
       "speaker": "Sarah Wu",
       "start": 287.552,
       "end": 291,
@@ -560,7 +498,6 @@
     },
     {
       "id": "s020c01",
-      "segmentId": "s020",
       "speaker": "Don Weinland",
       "start": 291,
       "end": 292.941,
@@ -569,7 +506,6 @@
     },
     {
       "id": "s020c02",
-      "segmentId": "s020",
       "speaker": "Don Weinland",
       "start": 292.941,
       "end": 299.735,
@@ -578,7 +514,6 @@
     },
     {
       "id": "s020c03",
-      "segmentId": "s020",
       "speaker": "Don Weinland",
       "start": 299.735,
       "end": 303.941,
@@ -587,7 +522,6 @@
     },
     {
       "id": "s020c04",
-      "segmentId": "s020",
       "speaker": "Don Weinland",
       "start": 303.941,
       "end": 311.059,
@@ -596,7 +530,6 @@
     },
     {
       "id": "s020c05",
-      "segmentId": "s020",
       "speaker": "Don Weinland",
       "start": 311.059,
       "end": 315.265,
@@ -605,7 +538,6 @@
     },
     {
       "id": "s020c06",
-      "segmentId": "s020",
       "speaker": "Don Weinland",
       "start": 315.265,
       "end": 320.118,
@@ -614,7 +546,6 @@
     },
     {
       "id": "s020c07",
-      "segmentId": "s020",
       "speaker": "Don Weinland",
       "start": 320.118,
       "end": 324.647,
@@ -623,7 +554,6 @@
     },
     {
       "id": "s020c08",
-      "segmentId": "s020",
       "speaker": "Don Weinland",
       "start": 324.647,
       "end": 329.824,
@@ -632,7 +562,6 @@
     },
     {
       "id": "s020c09",
-      "segmentId": "s020",
       "speaker": "Don Weinland",
       "start": 329.824,
       "end": 332.088,
@@ -641,7 +570,6 @@
     },
     {
       "id": "s020c10",
-      "segmentId": "s020",
       "speaker": "Don Weinland",
       "start": 332.088,
       "end": 335,
@@ -650,7 +578,6 @@
     },
     {
       "id": "s021c01",
-      "segmentId": "s021",
       "speaker": "Sarah Wu",
       "start": 335,
       "end": 338.889,
@@ -659,7 +586,6 @@
     },
     {
       "id": "s021c02",
-      "segmentId": "s021",
       "speaker": "Sarah Wu",
       "start": 338.889,
       "end": 343.944,
@@ -668,7 +594,6 @@
     },
     {
       "id": "s021c03",
-      "segmentId": "s021",
       "speaker": "Sarah Wu",
       "start": 343.944,
       "end": 349,
@@ -677,7 +602,6 @@
     },
     {
       "id": "s022c01",
-      "segmentId": "s022",
       "speaker": "Don Weinland",
       "start": 349,
       "end": 354.879,
@@ -686,7 +610,6 @@
     },
     {
       "id": "s022c02",
-      "segmentId": "s022",
       "speaker": "Don Weinland",
       "start": 354.879,
       "end": 361.449,
@@ -695,7 +618,6 @@
     },
     {
       "id": "s022c03",
-      "segmentId": "s022",
       "speaker": "Don Weinland",
       "start": 361.449,
       "end": 363.178,
@@ -704,7 +626,6 @@
     },
     {
       "id": "s022c04",
-      "segmentId": "s022",
       "speaker": "Don Weinland",
       "start": 363.178,
       "end": 370.093,
@@ -713,7 +634,6 @@
     },
     {
       "id": "s022c05",
-      "segmentId": "s022",
       "speaker": "Don Weinland",
       "start": 370.093,
       "end": 375.972,
@@ -722,7 +642,6 @@
     },
     {
       "id": "s022c06",
-      "segmentId": "s022",
       "speaker": "Don Weinland",
       "start": 375.972,
       "end": 377.355,
@@ -731,7 +650,6 @@
     },
     {
       "id": "s022c07",
-      "segmentId": "s022",
       "speaker": "Don Weinland",
       "start": 377.355,
       "end": 381.505,
@@ -740,7 +658,6 @@
     },
     {
       "id": "s022c08",
-      "segmentId": "s022",
       "speaker": "Don Weinland",
       "start": 381.505,
       "end": 386,
@@ -749,7 +666,6 @@
     },
     {
       "id": "s023c01",
-      "segmentId": "s023",
       "speaker": "Sarah Wu",
       "start": 386,
       "end": 388.438,
@@ -758,7 +674,6 @@
     },
     {
       "id": "s023c02",
-      "segmentId": "s023",
       "speaker": "Sarah Wu",
       "start": 388.438,
       "end": 397.781,
@@ -767,7 +682,6 @@
     },
     {
       "id": "s023c03",
-      "segmentId": "s023",
       "speaker": "Sarah Wu",
       "start": 397.781,
       "end": 401.031,
@@ -776,7 +690,6 @@
     },
     {
       "id": "s023c04",
-      "segmentId": "s023",
       "speaker": "Sarah Wu",
       "start": 401.031,
       "end": 408.75,
@@ -785,7 +698,6 @@
     },
     {
       "id": "s023c05",
-      "segmentId": "s023",
       "speaker": "Sarah Wu",
       "start": 408.75,
       "end": 412.0,
@@ -794,7 +706,6 @@
     },
     {
       "id": "s023c06",
-      "segmentId": "s023",
       "speaker": "Sarah Wu",
       "start": 412.0,
       "end": 416.875,
@@ -803,7 +714,6 @@
     },
     {
       "id": "s023c07",
-      "segmentId": "s023",
       "speaker": "Sarah Wu",
       "start": 416.875,
       "end": 420.125,
@@ -812,7 +722,6 @@
     },
     {
       "id": "s023c08",
-      "segmentId": "s023",
       "speaker": "Sarah Wu",
       "start": 420.125,
       "end": 425.812,
@@ -821,7 +730,6 @@
     },
     {
       "id": "s023c09",
-      "segmentId": "s023",
       "speaker": "Sarah Wu",
       "start": 425.812,
       "end": 429.469,
@@ -830,7 +738,6 @@
     },
     {
       "id": "s023c10",
-      "segmentId": "s023",
       "speaker": "Sarah Wu",
       "start": 429.469,
       "end": 438,
@@ -839,7 +746,6 @@
     },
     {
       "id": "s024c01",
-      "segmentId": "s024",
       "speaker": "Don Weinland",
       "start": 438,
       "end": 448.389,
@@ -848,7 +754,6 @@
     },
     {
       "id": "s024c02",
-      "segmentId": "s024",
       "speaker": "Don Weinland",
       "start": 448.389,
       "end": 452.167,
@@ -857,7 +762,6 @@
     },
     {
       "id": "s024c03",
-      "segmentId": "s024",
       "speaker": "Don Weinland",
       "start": 452.167,
       "end": 455,
@@ -866,7 +770,6 @@
     },
     {
       "id": "s025c01",
-      "segmentId": "s025",
       "speaker": "Sarah Wu",
       "start": 455,
       "end": 457.591,
@@ -875,7 +778,6 @@
     },
     {
       "id": "s025c02",
-      "segmentId": "s025",
       "speaker": "Sarah Wu",
       "start": 457.591,
       "end": 461.333,
@@ -884,7 +786,6 @@
     },
     {
       "id": "s025c03",
-      "segmentId": "s025",
       "speaker": "Sarah Wu",
       "start": 461.333,
       "end": 466.227,
@@ -893,7 +794,6 @@
     },
     {
       "id": "s025c04",
-      "segmentId": "s025",
       "speaker": "Sarah Wu",
       "start": 466.227,
       "end": 467.955,
@@ -902,7 +802,6 @@
     },
     {
       "id": "s025c05",
-      "segmentId": "s025",
       "speaker": "Sarah Wu",
       "start": 467.955,
       "end": 474,
@@ -911,7 +810,6 @@
     },
     {
       "id": "s026c01",
-      "segmentId": "s026",
       "speaker": "Don Weinland",
       "start": 474,
       "end": 479.514,
@@ -920,7 +818,6 @@
     },
     {
       "id": "s026c02",
-      "segmentId": "s026",
       "speaker": "Don Weinland",
       "start": 479.514,
       "end": 481.784,
@@ -929,7 +826,6 @@
     },
     {
       "id": "s026c03",
-      "segmentId": "s026",
       "speaker": "Don Weinland",
       "start": 481.784,
       "end": 486,
@@ -938,7 +834,6 @@
     },
     {
       "id": "s027c01",
-      "segmentId": "s027",
       "speaker": "Sarah Wu",
       "start": 486,
       "end": 486.377,
@@ -947,7 +842,6 @@
     },
     {
       "id": "s027c02",
-      "segmentId": "s027",
       "speaker": "Sarah Wu",
       "start": 486.377,
       "end": 494.667,
@@ -956,7 +850,6 @@
     },
     {
       "id": "s027c03",
-      "segmentId": "s027",
       "speaker": "Sarah Wu",
       "start": 494.667,
       "end": 498.058,
@@ -965,7 +858,6 @@
     },
     {
       "id": "s027c04",
-      "segmentId": "s027",
       "speaker": "Sarah Wu",
       "start": 498.058,
       "end": 505.594,
@@ -974,7 +866,6 @@
     },
     {
       "id": "s027c05",
-      "segmentId": "s027",
       "speaker": "Sarah Wu",
       "start": 505.594,
       "end": 512,
@@ -983,7 +874,6 @@
     },
     {
       "id": "s028c01",
-      "segmentId": "s028",
       "speaker": "Don Weinland",
       "start": 512,
       "end": 513.633,
@@ -992,7 +882,6 @@
     },
     {
       "id": "s028c02",
-      "segmentId": "s028",
       "speaker": "Don Weinland",
       "start": 513.633,
       "end": 517.224,
@@ -1001,7 +890,6 @@
     },
     {
       "id": "s028c03",
-      "segmentId": "s028",
       "speaker": "Don Weinland",
       "start": 517.224,
       "end": 521.796,
@@ -1010,7 +898,6 @@
     },
     {
       "id": "s028c04",
-      "segmentId": "s028",
       "speaker": "Don Weinland",
       "start": 521.796,
       "end": 524.735,
@@ -1019,7 +906,6 @@
     },
     {
       "id": "s028c05",
-      "segmentId": "s028",
       "speaker": "Don Weinland",
       "start": 524.735,
       "end": 528,
@@ -1028,7 +914,6 @@
     },
     {
       "id": "s029c01",
-      "segmentId": "s029",
       "speaker": "Sarah Wu",
       "start": 528,
       "end": 536.0,
@@ -1037,7 +922,6 @@
     },
     {
       "id": "s029c02",
-      "segmentId": "s029",
       "speaker": "Sarah Wu",
       "start": 536.0,
       "end": 548.5,
@@ -1046,7 +930,6 @@
     },
     {
       "id": "s029c03",
-      "segmentId": "s029",
       "speaker": "Sarah Wu",
       "start": 548.5,
       "end": 551,
@@ -1055,7 +938,6 @@
     },
     {
       "id": "s030c01",
-      "segmentId": "s030",
       "speaker": "Don Weinland",
       "start": 551,
       "end": 555.378,
@@ -1064,7 +946,6 @@
     },
     {
       "id": "s030c02",
-      "segmentId": "s030",
       "speaker": "Don Weinland",
       "start": 555.378,
       "end": 563.405,
@@ -1073,7 +954,6 @@
     },
     {
       "id": "s030c03",
-      "segmentId": "s030",
       "speaker": "Don Weinland",
       "start": 563.405,
       "end": 568.878,
@@ -1082,7 +962,6 @@
     },
     {
       "id": "s030c04",
-      "segmentId": "s030",
       "speaker": "Don Weinland",
       "start": 568.878,
       "end": 572.527,
@@ -1091,7 +970,6 @@
     },
     {
       "id": "s030c05",
-      "segmentId": "s030",
       "speaker": "Don Weinland",
       "start": 572.527,
       "end": 578,
@@ -1100,7 +978,6 @@
     },
     {
       "id": "s031c01",
-      "segmentId": "s031",
       "speaker": "Sarah Wu",
       "start": 578,
       "end": 578.568,
@@ -1109,7 +986,6 @@
     },
     {
       "id": "s031c02",
-      "segmentId": "s031",
       "speaker": "Sarah Wu",
       "start": 578.568,
       "end": 582.541,
@@ -1118,7 +994,6 @@
     },
     {
       "id": "s031c03",
-      "segmentId": "s031",
       "speaker": "Sarah Wu",
       "start": 582.541,
       "end": 594.459,
@@ -1127,7 +1002,6 @@
     },
     {
       "id": "s031c04",
-      "segmentId": "s031",
       "speaker": "Sarah Wu",
       "start": 594.459,
       "end": 599,
@@ -1136,7 +1010,6 @@
     },
     {
       "id": "s032c01",
-      "segmentId": "s032",
       "speaker": "Don Weinland",
       "start": 599,
       "end": 601,
@@ -1145,7 +1018,6 @@
     },
     {
       "id": "s033c01",
-      "segmentId": "s033",
       "speaker": "Sarah Wu",
       "start": 601,
       "end": 608.68,
@@ -1154,7 +1026,6 @@
     },
     {
       "id": "s033c02",
-      "segmentId": "s033",
       "speaker": "Sarah Wu",
       "start": 608.68,
       "end": 612.52,
@@ -1163,7 +1034,6 @@
     },
     {
       "id": "s033c03",
-      "segmentId": "s033",
       "speaker": "Sarah Wu",
       "start": 612.52,
       "end": 621.907,
@@ -1172,7 +1042,6 @@
     },
     {
       "id": "s033c04",
-      "segmentId": "s033",
       "speaker": "Sarah Wu",
       "start": 621.907,
       "end": 628.733,
@@ -1181,7 +1050,6 @@
     },
     {
       "id": "s033c05",
-      "segmentId": "s033",
       "speaker": "Sarah Wu",
       "start": 628.733,
       "end": 633,
@@ -1190,7 +1058,6 @@
     },
     {
       "id": "s034c01",
-      "segmentId": "s034",
       "speaker": "Don Weinland",
       "start": 633,
       "end": 635.69,
@@ -1199,7 +1066,6 @@
     },
     {
       "id": "s034c02",
-      "segmentId": "s034",
       "speaker": "Don Weinland",
       "start": 635.69,
       "end": 643.31,
@@ -1208,7 +1074,6 @@
     },
     {
       "id": "s034c03",
-      "segmentId": "s034",
       "speaker": "Don Weinland",
       "start": 643.31,
       "end": 646,
@@ -1217,7 +1082,6 @@
     },
     {
       "id": "s035c01",
-      "segmentId": "s035",
       "speaker": "Sarah Wu",
       "start": 646,
       "end": 651.476,
@@ -1226,7 +1090,6 @@
     },
     {
       "id": "s035c02",
-      "segmentId": "s035",
       "speaker": "Sarah Wu",
       "start": 651.476,
       "end": 655.492,
@@ -1235,7 +1098,6 @@
     },
     {
       "id": "s035c03",
-      "segmentId": "s035",
       "speaker": "Sarah Wu",
       "start": 655.492,
       "end": 663.524,
@@ -1244,7 +1106,6 @@
     },
     {
       "id": "s035c04",
-      "segmentId": "s035",
       "speaker": "Sarah Wu",
       "start": 663.524,
       "end": 669,
@@ -1253,7 +1114,6 @@
     },
     {
       "id": "s036c01",
-      "segmentId": "s036",
       "speaker": "Pan Kexing (barista)",
       "start": 669,
       "end": 673.737,
@@ -1262,7 +1122,6 @@
     },
     {
       "id": "s036c02",
-      "segmentId": "s036",
       "speaker": "Pan Kexing (barista)",
       "start": 673.737,
       "end": 675.632,
@@ -1271,7 +1130,6 @@
     },
     {
       "id": "s036c03",
-      "segmentId": "s036",
       "speaker": "Pan Kexing (barista)",
       "start": 675.632,
       "end": 678,
@@ -1280,7 +1138,6 @@
     },
     {
       "id": "s037c01",
-      "segmentId": "s037",
       "speaker": "Don Weinland",
       "start": 678,
       "end": 682.462,
@@ -1289,7 +1146,6 @@
     },
     {
       "id": "s037c02",
-      "segmentId": "s037",
       "speaker": "Don Weinland",
       "start": 682.462,
       "end": 687.295,
@@ -1298,7 +1154,6 @@
     },
     {
       "id": "s037c03",
-      "segmentId": "s037",
       "speaker": "Don Weinland",
       "start": 687.295,
       "end": 694.731,
@@ -1307,7 +1162,6 @@
     },
     {
       "id": "s037c04",
-      "segmentId": "s037",
       "speaker": "Don Weinland",
       "start": 694.731,
       "end": 698.449,
@@ -1316,7 +1170,6 @@
     },
     {
       "id": "s037c05",
-      "segmentId": "s037",
       "speaker": "Don Weinland",
       "start": 698.449,
       "end": 707,
@@ -1325,7 +1178,6 @@
     },
     {
       "id": "s038c01",
-      "segmentId": "s038",
       "speaker": "Sarah Wu",
       "start": 707,
       "end": 707.375,
@@ -1334,7 +1186,6 @@
     },
     {
       "id": "s038c02",
-      "segmentId": "s038",
       "speaker": "Sarah Wu",
       "start": 707.375,
       "end": 713.375,
@@ -1343,7 +1194,6 @@
     },
     {
       "id": "s038c03",
-      "segmentId": "s038",
       "speaker": "Sarah Wu",
       "start": 713.375,
       "end": 716.375,
@@ -1352,7 +1202,6 @@
     },
     {
       "id": "s038c04",
-      "segmentId": "s038",
       "speaker": "Sarah Wu",
       "start": 716.375,
       "end": 723.875,
@@ -1361,7 +1210,6 @@
     },
     {
       "id": "s038c05",
-      "segmentId": "s038",
       "speaker": "Sarah Wu",
       "start": 723.875,
       "end": 729.5,
@@ -1370,7 +1218,6 @@
     },
     {
       "id": "s038c06",
-      "segmentId": "s038",
       "speaker": "Sarah Wu",
       "start": 729.5,
       "end": 738.125,
@@ -1379,7 +1226,6 @@
     },
     {
       "id": "s038c07",
-      "segmentId": "s038",
       "speaker": "Sarah Wu",
       "start": 738.125,
       "end": 743.75,
@@ -1388,7 +1234,6 @@
     },
     {
       "id": "s038c08",
-      "segmentId": "s038",
       "speaker": "Sarah Wu",
       "start": 743.75,
       "end": 749.75,
@@ -1397,7 +1242,6 @@
     },
     {
       "id": "s038c09",
-      "segmentId": "s038",
       "speaker": "Sarah Wu",
       "start": 749.75,
       "end": 752.75,
@@ -1406,7 +1250,6 @@
     },
     {
       "id": "s038c10",
-      "segmentId": "s038",
       "speaker": "Sarah Wu",
       "start": 752.75,
       "end": 756.875,
@@ -1415,7 +1258,6 @@
     },
     {
       "id": "s038c11",
-      "segmentId": "s038",
       "speaker": "Sarah Wu",
       "start": 756.875,
       "end": 764,
@@ -1424,7 +1266,6 @@
     },
     {
       "id": "s039c01",
-      "segmentId": "s039",
       "speaker": "Pan Kexing (barista)",
       "start": 764,
       "end": 769,
@@ -1433,7 +1274,6 @@
     },
     {
       "id": "s040c01",
-      "segmentId": "s040",
       "speaker": "Don Weinland",
       "start": 769,
       "end": 776.952,
@@ -1442,7 +1282,6 @@
     },
     {
       "id": "s040c02",
-      "segmentId": "s040",
       "speaker": "Don Weinland",
       "start": 776.952,
       "end": 779.482,
@@ -1451,7 +1290,6 @@
     },
     {
       "id": "s040c03",
-      "segmentId": "s040",
       "speaker": "Don Weinland",
       "start": 779.482,
       "end": 786.349,
@@ -1460,7 +1298,6 @@
     },
     {
       "id": "s040c04",
-      "segmentId": "s040",
       "speaker": "Don Weinland",
       "start": 786.349,
       "end": 791.41,
@@ -1469,7 +1306,6 @@
     },
     {
       "id": "s040c05",
-      "segmentId": "s040",
       "speaker": "Don Weinland",
       "start": 791.41,
       "end": 799,
@@ -1478,7 +1314,6 @@
     },
     {
       "id": "s041c01",
-      "segmentId": "s041",
       "speaker": "Sarah Wu",
       "start": 799,
       "end": 805.355,
@@ -1487,7 +1322,6 @@
     },
     {
       "id": "s041c02",
-      "segmentId": "s041",
       "speaker": "Sarah Wu",
       "start": 805.355,
       "end": 808.532,
@@ -1496,7 +1330,6 @@
     },
     {
       "id": "s041c03",
-      "segmentId": "s041",
       "speaker": "Sarah Wu",
       "start": 808.532,
       "end": 815.681,
@@ -1505,7 +1338,6 @@
     },
     {
       "id": "s041c04",
-      "segmentId": "s041",
       "speaker": "Sarah Wu",
       "start": 815.681,
       "end": 817.667,
@@ -1514,7 +1346,6 @@
     },
     {
       "id": "s041c05",
-      "segmentId": "s041",
       "speaker": "Sarah Wu",
       "start": 817.667,
       "end": 822.433,
@@ -1523,7 +1354,6 @@
     },
     {
       "id": "s041c06",
-      "segmentId": "s041",
       "speaker": "Sarah Wu",
       "start": 822.433,
       "end": 827.993,
@@ -1532,7 +1362,6 @@
     },
     {
       "id": "s041c07",
-      "segmentId": "s041",
       "speaker": "Sarah Wu",
       "start": 827.993,
       "end": 834.745,
@@ -1541,7 +1370,6 @@
     },
     {
       "id": "s041c08",
-      "segmentId": "s041",
       "speaker": "Sarah Wu",
       "start": 834.745,
       "end": 842.291,
@@ -1550,7 +1378,6 @@
     },
     {
       "id": "s041c09",
-      "segmentId": "s041",
       "speaker": "Sarah Wu",
       "start": 842.291,
       "end": 847.454,
@@ -1559,7 +1386,6 @@
     },
     {
       "id": "s041c10",
-      "segmentId": "s041",
       "speaker": "Sarah Wu",
       "start": 847.454,
       "end": 852.22,
@@ -1568,7 +1394,6 @@
     },
     {
       "id": "s041c11",
-      "segmentId": "s041",
       "speaker": "Sarah Wu",
       "start": 852.22,
       "end": 855,
@@ -1577,7 +1402,6 @@
     },
     {
       "id": "s042c01",
-      "segmentId": "s042",
       "speaker": "Voice in clip",
       "start": 855,
       "end": 859.889,
@@ -1586,7 +1410,6 @@
     },
     {
       "id": "s042c02",
-      "segmentId": "s042",
       "speaker": "Voice in clip",
       "start": 859.889,
       "end": 863,
@@ -1595,7 +1418,6 @@
     },
     {
       "id": "s043c01",
-      "segmentId": "s043",
       "speaker": "Don Weinland",
       "start": 863,
       "end": 865.694,
@@ -1604,7 +1426,6 @@
     },
     {
       "id": "s043c02",
-      "segmentId": "s043",
       "speaker": "Don Weinland",
       "start": 865.694,
       "end": 871.418,
@@ -1613,7 +1434,6 @@
     },
     {
       "id": "s043c03",
-      "segmentId": "s043",
       "speaker": "Don Weinland",
       "start": 871.418,
       "end": 877.816,
@@ -1622,7 +1442,6 @@
     },
     {
       "id": "s043c04",
-      "segmentId": "s043",
       "speaker": "Don Weinland",
       "start": 877.816,
       "end": 882.531,
@@ -1631,7 +1450,6 @@
     },
     {
       "id": "s043c05",
-      "segmentId": "s043",
       "speaker": "Don Weinland",
       "start": 882.531,
       "end": 884.214,
@@ -1640,7 +1458,6 @@
     },
     {
       "id": "s043c06",
-      "segmentId": "s043",
       "speaker": "Don Weinland",
       "start": 884.214,
       "end": 887.582,
@@ -1649,7 +1466,6 @@
     },
     {
       "id": "s043c07",
-      "segmentId": "s043",
       "speaker": "Don Weinland",
       "start": 887.582,
       "end": 888.929,
@@ -1658,7 +1474,6 @@
     },
     {
       "id": "s043c08",
-      "segmentId": "s043",
       "speaker": "Don Weinland",
       "start": 888.929,
       "end": 896,
@@ -1667,7 +1482,6 @@
     },
     {
       "id": "s044c01",
-      "segmentId": "s044",
       "speaker": "Sarah Wu",
       "start": 896,
       "end": 903.312,
@@ -1676,7 +1490,6 @@
     },
     {
       "id": "s044c02",
-      "segmentId": "s044",
       "speaker": "Sarah Wu",
       "start": 903.312,
       "end": 905.892,
@@ -1685,7 +1498,6 @@
     },
     {
       "id": "s044c03",
-      "segmentId": "s044",
       "speaker": "Sarah Wu",
       "start": 905.892,
       "end": 911.054,
@@ -1694,7 +1506,6 @@
     },
     {
       "id": "s044c04",
-      "segmentId": "s044",
       "speaker": "Sarah Wu",
       "start": 911.054,
       "end": 918.796,
@@ -1703,7 +1514,6 @@
     },
     {
       "id": "s044c05",
-      "segmentId": "s044",
       "speaker": "Sarah Wu",
       "start": 918.796,
       "end": 926.968,
@@ -1712,7 +1522,6 @@
     },
     {
       "id": "s044c06",
-      "segmentId": "s044",
       "speaker": "Sarah Wu",
       "start": 926.968,
       "end": 936,
@@ -1721,7 +1530,6 @@
     },
     {
       "id": "s045c01",
-      "segmentId": "s045",
       "speaker": "Don Weinland",
       "start": 936,
       "end": 936.348,
@@ -1730,7 +1538,6 @@
     },
     {
       "id": "s045c02",
-      "segmentId": "s045",
       "speaker": "Don Weinland",
       "start": 936.348,
       "end": 938.435,
@@ -1739,7 +1546,6 @@
     },
     {
       "id": "s045c03",
-      "segmentId": "s045",
       "speaker": "Don Weinland",
       "start": 938.435,
       "end": 944,
@@ -1748,7 +1554,6 @@
     },
     {
       "id": "s046c01",
-      "segmentId": "s046",
       "speaker": "Sarah Wu",
       "start": 944,
       "end": 951.723,
@@ -1757,7 +1562,6 @@
     },
     {
       "id": "s046c02",
-      "segmentId": "s046",
       "speaker": "Sarah Wu",
       "start": 951.723,
       "end": 955.768,
@@ -1766,7 +1570,6 @@
     },
     {
       "id": "s046c03",
-      "segmentId": "s046",
       "speaker": "Sarah Wu",
       "start": 955.768,
       "end": 963.123,
@@ -1775,7 +1578,6 @@
     },
     {
       "id": "s046c04",
-      "segmentId": "s046",
       "speaker": "Sarah Wu",
       "start": 963.123,
       "end": 967.535,
@@ -1784,7 +1586,6 @@
     },
     {
       "id": "s046c05",
-      "segmentId": "s046",
       "speaker": "Sarah Wu",
       "start": 967.535,
       "end": 969.742,
@@ -1793,7 +1594,6 @@
     },
     {
       "id": "s046c06",
-      "segmentId": "s046",
       "speaker": "Sarah Wu",
       "start": 969.742,
       "end": 977.097,
@@ -1802,7 +1602,6 @@
     },
     {
       "id": "s046c07",
-      "segmentId": "s046",
       "speaker": "Sarah Wu",
       "start": 977.097,
       "end": 982.245,
@@ -1811,7 +1610,6 @@
     },
     {
       "id": "s046c08",
-      "segmentId": "s046",
       "speaker": "Sarah Wu",
       "start": 982.245,
       "end": 989.6,
@@ -1820,7 +1618,6 @@
     },
     {
       "id": "s046c09",
-      "segmentId": "s046",
       "speaker": "Sarah Wu",
       "start": 989.6,
       "end": 992.91,
@@ -1829,7 +1626,6 @@
     },
     {
       "id": "s046c10",
-      "segmentId": "s046",
       "speaker": "Sarah Wu",
       "start": 992.91,
       "end": 998.058,
@@ -1838,7 +1634,6 @@
     },
     {
       "id": "s046c11",
-      "segmentId": "s046",
       "speaker": "Sarah Wu",
       "start": 998.058,
       "end": 1001,
@@ -1847,7 +1642,6 @@
     },
     {
       "id": "s047c01",
-      "segmentId": "s047",
       "speaker": "A friend of Sarah's",
       "start": 1001,
       "end": 1003.333,
@@ -1856,7 +1650,6 @@
     },
     {
       "id": "s047c02",
-      "segmentId": "s047",
       "speaker": "A friend of Sarah's",
       "start": 1003.333,
       "end": 1006,
@@ -1865,7 +1658,6 @@
     },
     {
       "id": "s048c01",
-      "segmentId": "s048",
       "speaker": "Don Weinland",
       "start": 1006,
       "end": 1013.27,
@@ -1874,7 +1666,6 @@
     },
     {
       "id": "s048c02",
-      "segmentId": "s048",
       "speaker": "Don Weinland",
       "start": 1013.27,
       "end": 1016.904,
@@ -1883,7 +1674,6 @@
     },
     {
       "id": "s048c03",
-      "segmentId": "s048",
       "speaker": "Don Weinland",
       "start": 1016.904,
       "end": 1023.183,
@@ -1892,7 +1682,6 @@
     },
     {
       "id": "s048c04",
-      "segmentId": "s048",
       "speaker": "Don Weinland",
       "start": 1023.183,
       "end": 1026.157,
@@ -1901,7 +1690,6 @@
     },
     {
       "id": "s048c05",
-      "segmentId": "s048",
       "speaker": "Don Weinland",
       "start": 1026.157,
       "end": 1033.096,
@@ -1910,7 +1698,6 @@
     },
     {
       "id": "s048c06",
-      "segmentId": "s048",
       "speaker": "Don Weinland",
       "start": 1033.096,
       "end": 1039.043,
@@ -1919,7 +1706,6 @@
     },
     {
       "id": "s048c07",
-      "segmentId": "s048",
       "speaker": "Don Weinland",
       "start": 1039.043,
       "end": 1041.026,
@@ -1928,7 +1714,6 @@
     },
     {
       "id": "s048c08",
-      "segmentId": "s048",
       "speaker": "Don Weinland",
       "start": 1041.026,
       "end": 1044,
@@ -1937,7 +1722,6 @@
     },
     {
       "id": "s049c01",
-      "segmentId": "s049",
       "speaker": "Sarah Wu",
       "start": 1044,
       "end": 1049.667,
@@ -1946,7 +1730,6 @@
     },
     {
       "id": "s049c02",
-      "segmentId": "s049",
       "speaker": "Sarah Wu",
       "start": 1049.667,
       "end": 1056,
@@ -1955,7 +1738,6 @@
     },
     {
       "id": "s050c01",
-      "segmentId": "s050",
       "speaker": "Don Weinland",
       "start": 1056,
       "end": 1062,
@@ -1964,7 +1746,6 @@
     },
     {
       "id": "s051c01",
-      "segmentId": "s051",
       "speaker": "Sarah Wu",
       "start": 1062,
       "end": 1066.491,
@@ -1973,7 +1754,6 @@
     },
     {
       "id": "s051c02",
-      "segmentId": "s051",
       "speaker": "Sarah Wu",
       "start": 1066.491,
       "end": 1073.4,
@@ -1982,7 +1762,6 @@
     },
     {
       "id": "s051c03",
-      "segmentId": "s051",
       "speaker": "Sarah Wu",
       "start": 1073.4,
       "end": 1077.2,
@@ -1991,7 +1770,6 @@
     },
     {
       "id": "s051c04",
-      "segmentId": "s051",
       "speaker": "Sarah Wu",
       "start": 1077.2,
       "end": 1081,
@@ -2000,7 +1778,6 @@
     },
     {
       "id": "s052c01",
-      "segmentId": "s052",
       "speaker": "Liu Jie (delivery driver)",
       "start": 1081,
       "end": 1084.08,
@@ -2009,7 +1786,6 @@
     },
     {
       "id": "s052c02",
-      "segmentId": "s052",
       "speaker": "Liu Jie (delivery driver)",
       "start": 1084.08,
       "end": 1085.76,
@@ -2018,7 +1794,6 @@
     },
     {
       "id": "s052c03",
-      "segmentId": "s052",
       "speaker": "Liu Jie (delivery driver)",
       "start": 1085.76,
       "end": 1088,
@@ -2027,7 +1802,6 @@
     },
     {
       "id": "s053c01",
-      "segmentId": "s053",
       "speaker": "Don Weinland",
       "start": 1088,
       "end": 1095.826,
@@ -2036,7 +1810,6 @@
     },
     {
       "id": "s053c02",
-      "segmentId": "s053",
       "speaker": "Don Weinland",
       "start": 1095.826,
       "end": 1100.609,
@@ -2045,7 +1818,6 @@
     },
     {
       "id": "s053c03",
-      "segmentId": "s053",
       "speaker": "Don Weinland",
       "start": 1100.609,
       "end": 1104.957,
@@ -2054,7 +1826,6 @@
     },
     {
       "id": "s053c04",
-      "segmentId": "s053",
       "speaker": "Don Weinland",
       "start": 1104.957,
       "end": 1111.043,
@@ -2063,7 +1834,6 @@
     },
     {
       "id": "s053c05",
-      "segmentId": "s053",
       "speaker": "Don Weinland",
       "start": 1111.043,
       "end": 1115.391,
@@ -2072,7 +1842,6 @@
     },
     {
       "id": "s053c06",
-      "segmentId": "s053",
       "speaker": "Don Weinland",
       "start": 1115.391,
       "end": 1118,
@@ -2081,7 +1850,6 @@
     },
     {
       "id": "s054c01",
-      "segmentId": "s054",
       "speaker": "Sarah Wu",
       "start": 1118,
       "end": 1126,
@@ -2090,7 +1858,6 @@
     },
     {
       "id": "s055c01",
-      "segmentId": "s055",
       "speaker": "Liu Jie (delivery driver)",
       "start": 1126,
       "end": 1132,
@@ -2099,7 +1866,6 @@
     },
     {
       "id": "s056c01",
-      "segmentId": "s056",
       "speaker": "Don Weinland",
       "start": 1132,
       "end": 1135.714,
@@ -2108,7 +1874,6 @@
     },
     {
       "id": "s056c02",
-      "segmentId": "s056",
       "speaker": "Don Weinland",
       "start": 1135.714,
       "end": 1140,
@@ -2117,7 +1882,6 @@
     },
     {
       "id": "s057c01",
-      "segmentId": "s057",
       "speaker": "Sarah Wu",
       "start": 1140,
       "end": 1145.878,
@@ -2126,7 +1890,6 @@
     },
     {
       "id": "s057c02",
-      "segmentId": "s057",
       "speaker": "Sarah Wu",
       "start": 1145.878,
       "end": 1151.102,
@@ -2135,7 +1898,6 @@
     },
     {
       "id": "s057c03",
-      "segmentId": "s057",
       "speaker": "Sarah Wu",
       "start": 1151.102,
       "end": 1156,
@@ -2144,7 +1906,6 @@
     },
     {
       "id": "s058c01",
-      "segmentId": "s058",
       "speaker": "Don Weinland",
       "start": 1156,
       "end": 1157,
@@ -2153,7 +1914,6 @@
     },
     {
       "id": "s059c01",
-      "segmentId": "s059",
       "speaker": "Sarah Wu",
       "start": 1157,
       "end": 1163.632,
@@ -2162,7 +1922,6 @@
     },
     {
       "id": "s059c02",
-      "segmentId": "s059",
       "speaker": "Sarah Wu",
       "start": 1163.632,
       "end": 1166.474,
@@ -2171,7 +1930,6 @@
     },
     {
       "id": "s059c03",
-      "segmentId": "s059",
       "speaker": "Sarah Wu",
       "start": 1166.474,
       "end": 1169,
@@ -2180,7 +1938,6 @@
     },
     {
       "id": "s060c01",
-      "segmentId": "s060",
       "speaker": "Don Weinland",
       "start": 1169,
       "end": 1175,
@@ -2189,7 +1946,6 @@
     },
     {
       "id": "s061c01",
-      "segmentId": "s061",
       "speaker": "Sarah Wu",
       "start": 1175,
       "end": 1179.935,
@@ -2198,7 +1954,6 @@
     },
     {
       "id": "s061c02",
-      "segmentId": "s061",
       "speaker": "Sarah Wu",
       "start": 1179.935,
       "end": 1183.327,
@@ -2207,7 +1962,6 @@
     },
     {
       "id": "s061c03",
-      "segmentId": "s061",
       "speaker": "Sarah Wu",
       "start": 1183.327,
       "end": 1184.869,
@@ -2216,7 +1970,6 @@
     },
     {
       "id": "s061c04",
-      "segmentId": "s061",
       "speaker": "Sarah Wu",
       "start": 1184.869,
       "end": 1189.495,
@@ -2225,7 +1978,6 @@
     },
     {
       "id": "s061c05",
-      "segmentId": "s061",
       "speaker": "Sarah Wu",
       "start": 1189.495,
       "end": 1191.963,
@@ -2234,7 +1986,6 @@
     },
     {
       "id": "s061c06",
-      "segmentId": "s061",
       "speaker": "Sarah Wu",
       "start": 1191.963,
       "end": 1198.131,
@@ -2243,7 +1994,6 @@
     },
     {
       "id": "s061c07",
-      "segmentId": "s061",
       "speaker": "Sarah Wu",
       "start": 1198.131,
       "end": 1201.832,
@@ -2252,7 +2002,6 @@
     },
     {
       "id": "s061c08",
-      "segmentId": "s061",
       "speaker": "Sarah Wu",
       "start": 1201.832,
       "end": 1208,
@@ -2261,7 +2010,6 @@
     },
     {
       "id": "s062c01",
-      "segmentId": "s062",
       "speaker": "Don Weinland",
       "start": 1208,
       "end": 1210.937,
@@ -2270,7 +2018,6 @@
     },
     {
       "id": "s062c02",
-      "segmentId": "s062",
       "speaker": "Don Weinland",
       "start": 1210.937,
       "end": 1215.048,
@@ -2279,7 +2026,6 @@
     },
     {
       "id": "s062c03",
-      "segmentId": "s062",
       "speaker": "Don Weinland",
       "start": 1215.048,
       "end": 1221.214,
@@ -2288,16 +2034,14 @@
     },
     {
       "id": "s062c04",
-      "segmentId": "s062",
       "speaker": "Don Weinland",
       "start": 1221.214,
       "end": 1225.619,
-      "text": "He doesn't really think that the government’s going to be able to do that. Right.",
+      "text": "He doesn’ really think that the government’s going to be able to do that. Right.",
       "translation": "他其实不认为政府能做到这一点。对。"
     },
     {
       "id": "s062c05",
-      "segmentId": "s062",
       "speaker": "Don Weinland",
       "start": 1225.619,
       "end": 1229.73,
@@ -2306,7 +2050,6 @@
     },
     {
       "id": "s062c06",
-      "segmentId": "s062",
       "speaker": "Don Weinland",
       "start": 1229.73,
       "end": 1232.96,
@@ -2315,7 +2058,6 @@
     },
     {
       "id": "s062c07",
-      "segmentId": "s062",
       "speaker": "Don Weinland",
       "start": 1232.96,
       "end": 1235.897,
@@ -2324,7 +2066,6 @@
     },
     {
       "id": "s062c08",
-      "segmentId": "s062",
       "speaker": "Don Weinland",
       "start": 1235.897,
       "end": 1237.659,
@@ -2333,7 +2074,6 @@
     },
     {
       "id": "s062c09",
-      "segmentId": "s062",
       "speaker": "Don Weinland",
       "start": 1237.659,
       "end": 1239.421,
@@ -2342,7 +2082,6 @@
     },
     {
       "id": "s062c10",
-      "segmentId": "s062",
       "speaker": "Don Weinland",
       "start": 1239.421,
       "end": 1245,
@@ -2351,7 +2090,6 @@
     },
     {
       "id": "s063c01",
-      "segmentId": "s063",
       "speaker": "Sarah Wu",
       "start": 1245,
       "end": 1245.418,
@@ -2360,7 +2098,6 @@
     },
     {
       "id": "s063c02",
-      "segmentId": "s063",
       "speaker": "Sarah Wu",
       "start": 1245.418,
       "end": 1255.857,
@@ -2369,7 +2106,6 @@
     },
     {
       "id": "s063c03",
-      "segmentId": "s063",
       "speaker": "Sarah Wu",
       "start": 1255.857,
       "end": 1261.703,
@@ -2378,7 +2114,6 @@
     },
     {
       "id": "s063c04",
-      "segmentId": "s063",
       "speaker": "Sarah Wu",
       "start": 1261.703,
       "end": 1272.143,
@@ -2387,7 +2122,6 @@
     },
     {
       "id": "s063c05",
-      "segmentId": "s063",
       "speaker": "Sarah Wu",
       "start": 1272.143,
       "end": 1281.33,
@@ -2396,7 +2130,6 @@
     },
     {
       "id": "s063c06",
-      "segmentId": "s063",
       "speaker": "Sarah Wu",
       "start": 1281.33,
       "end": 1283,
@@ -2405,7 +2138,6 @@
     },
     {
       "id": "s064c01",
-      "segmentId": "s064",
       "speaker": "Don Weinland",
       "start": 1283,
       "end": 1287.689,
@@ -2414,7 +2146,6 @@
     },
     {
       "id": "s064c02",
-      "segmentId": "s064",
       "speaker": "Don Weinland",
       "start": 1287.689,
       "end": 1295.894,
@@ -2423,7 +2154,6 @@
     },
     {
       "id": "s064c03",
-      "segmentId": "s064",
       "speaker": "Don Weinland",
       "start": 1295.894,
       "end": 1299.02,
@@ -2432,7 +2162,6 @@
     },
     {
       "id": "s064c04",
-      "segmentId": "s064",
       "speaker": "Don Weinland",
       "start": 1299.02,
       "end": 1304.49,
@@ -2441,7 +2170,6 @@
     },
     {
       "id": "s064c05",
-      "segmentId": "s064",
       "speaker": "Don Weinland",
       "start": 1304.49,
       "end": 1308.397,
@@ -2450,7 +2178,6 @@
     },
     {
       "id": "s064c06",
-      "segmentId": "s064",
       "speaker": "Don Weinland",
       "start": 1308.397,
       "end": 1313.086,
@@ -2459,7 +2186,6 @@
     },
     {
       "id": "s064c07",
-      "segmentId": "s064",
       "speaker": "Don Weinland",
       "start": 1313.086,
       "end": 1320.51,
@@ -2468,7 +2194,6 @@
     },
     {
       "id": "s064c08",
-      "segmentId": "s064",
       "speaker": "Don Weinland",
       "start": 1320.51,
       "end": 1328.325,
@@ -2477,7 +2202,6 @@
     },
     {
       "id": "s064c09",
-      "segmentId": "s064",
       "speaker": "Don Weinland",
       "start": 1328.325,
       "end": 1332.232,
@@ -2486,7 +2210,6 @@
     },
     {
       "id": "s064c10",
-      "segmentId": "s064",
       "speaker": "Don Weinland",
       "start": 1332.232,
       "end": 1335.358,
@@ -2495,7 +2218,6 @@
     },
     {
       "id": "s064c11",
-      "segmentId": "s064",
       "speaker": "Don Weinland",
       "start": 1335.358,
       "end": 1342,
@@ -2504,7 +2226,6 @@
     },
     {
       "id": "s065c01",
-      "segmentId": "s065",
       "speaker": "Sarah Wu",
       "start": 1342,
       "end": 1344.658,
@@ -2513,7 +2234,6 @@
     },
     {
       "id": "s065c02",
-      "segmentId": "s065",
       "speaker": "Sarah Wu",
       "start": 1344.658,
       "end": 1350.733,
@@ -2522,7 +2242,6 @@
     },
     {
       "id": "s065c03",
-      "segmentId": "s065",
       "speaker": "Sarah Wu",
       "start": 1350.733,
       "end": 1355.668,
@@ -2531,7 +2250,6 @@
     },
     {
       "id": "s065c04",
-      "segmentId": "s065",
       "speaker": "Sarah Wu",
       "start": 1355.668,
       "end": 1362.503,
@@ -2540,7 +2258,6 @@
     },
     {
       "id": "s065c05",
-      "segmentId": "s065",
       "speaker": "Sarah Wu",
       "start": 1362.503,
       "end": 1367.439,
@@ -2549,7 +2266,6 @@
     },
     {
       "id": "s065c06",
-      "segmentId": "s065",
       "speaker": "Sarah Wu",
       "start": 1367.439,
       "end": 1372.754,
@@ -2558,7 +2274,6 @@
     },
     {
       "id": "s065c07",
-      "segmentId": "s065",
       "speaker": "Sarah Wu",
       "start": 1372.754,
       "end": 1381.107,
@@ -2567,7 +2282,6 @@
     },
     {
       "id": "s065c08",
-      "segmentId": "s065",
       "speaker": "Sarah Wu",
       "start": 1381.107,
       "end": 1385.663,
@@ -2576,7 +2290,6 @@
     },
     {
       "id": "s065c09",
-      "segmentId": "s065",
       "speaker": "Sarah Wu",
       "start": 1385.663,
       "end": 1391.358,
@@ -2585,7 +2298,6 @@
     },
     {
       "id": "s065c10",
-      "segmentId": "s065",
       "speaker": "Sarah Wu",
       "start": 1391.358,
       "end": 1396.294,
@@ -2594,7 +2306,6 @@
     },
     {
       "id": "s065c11",
-      "segmentId": "s065",
       "speaker": "Sarah Wu",
       "start": 1396.294,
       "end": 1400.091,
@@ -2603,7 +2314,6 @@
     },
     {
       "id": "s065c12",
-      "segmentId": "s065",
       "speaker": "Sarah Wu",
       "start": 1400.091,
       "end": 1405.786,
@@ -2612,7 +2322,6 @@
     },
     {
       "id": "s065c13",
-      "segmentId": "s065",
       "speaker": "Sarah Wu",
       "start": 1405.786,
       "end": 1411.102,
@@ -2621,7 +2330,6 @@
     },
     {
       "id": "s065c14",
-      "segmentId": "s065",
       "speaker": "Sarah Wu",
       "start": 1411.102,
       "end": 1413,
@@ -2630,7 +2338,6 @@
     },
     {
       "id": "s066c01",
-      "segmentId": "s066",
       "speaker": "Don Weinland",
       "start": 1413,
       "end": 1420.324,
@@ -2639,7 +2346,6 @@
     },
     {
       "id": "s066c02",
-      "segmentId": "s066",
       "speaker": "Don Weinland",
       "start": 1420.324,
       "end": 1422.155,
@@ -2648,7 +2354,6 @@
     },
     {
       "id": "s066c03",
-      "segmentId": "s066",
       "speaker": "Don Weinland",
       "start": 1422.155,
       "end": 1427.648,
@@ -2657,7 +2362,6 @@
     },
     {
       "id": "s066c04",
-      "segmentId": "s066",
       "speaker": "Don Weinland",
       "start": 1427.648,
       "end": 1431.31,
@@ -2666,7 +2370,6 @@
     },
     {
       "id": "s066c05",
-      "segmentId": "s066",
       "speaker": "Don Weinland",
       "start": 1431.31,
       "end": 1433.141,
@@ -2675,7 +2378,6 @@
     },
     {
       "id": "s066c06",
-      "segmentId": "s066",
       "speaker": "Don Weinland",
       "start": 1433.141,
       "end": 1435.338,
@@ -2684,7 +2386,6 @@
     },
     {
       "id": "s066c07",
-      "segmentId": "s066",
       "speaker": "Don Weinland",
       "start": 1435.338,
       "end": 1439,
@@ -2693,7 +2394,6 @@
     },
     {
       "id": "s067c01",
-      "segmentId": "s067",
       "speaker": "Sarah Wu",
       "start": 1439,
       "end": 1445.137,
@@ -2702,7 +2402,6 @@
     },
     {
       "id": "s067c02",
-      "segmentId": "s067",
       "speaker": "Sarah Wu",
       "start": 1445.137,
       "end": 1450.89,
@@ -2711,7 +2410,6 @@
     },
     {
       "id": "s067c03",
-      "segmentId": "s067",
       "speaker": "Sarah Wu",
       "start": 1450.89,
       "end": 1457.027,
@@ -2720,7 +2418,6 @@
     },
     {
       "id": "s067c04",
-      "segmentId": "s067",
       "speaker": "Sarah Wu",
       "start": 1457.027,
       "end": 1462.014,
@@ -2729,7 +2426,6 @@
     },
     {
       "id": "s067c05",
-      "segmentId": "s067",
       "speaker": "Sarah Wu",
       "start": 1462.014,
       "end": 1469.301,
@@ -2738,7 +2434,6 @@
     },
     {
       "id": "s067c06",
-      "segmentId": "s067",
       "speaker": "Sarah Wu",
       "start": 1469.301,
       "end": 1477.356,
@@ -2747,7 +2442,6 @@
     },
     {
       "id": "s067c07",
-      "segmentId": "s067",
       "speaker": "Sarah Wu",
       "start": 1477.356,
       "end": 1480.425,
@@ -2756,7 +2450,6 @@
     },
     {
       "id": "s067c08",
-      "segmentId": "s067",
       "speaker": "Sarah Wu",
       "start": 1480.425,
       "end": 1485.795,
@@ -2765,7 +2458,6 @@
     },
     {
       "id": "s067c09",
-      "segmentId": "s067",
       "speaker": "Sarah Wu",
       "start": 1485.795,
       "end": 1493.466,
@@ -2774,7 +2466,6 @@
     },
     {
       "id": "s067c10",
-      "segmentId": "s067",
       "speaker": "Sarah Wu",
       "start": 1493.466,
       "end": 1497.685,
@@ -2783,7 +2474,6 @@
     },
     {
       "id": "s067c11",
-      "segmentId": "s067",
       "speaker": "Sarah Wu",
       "start": 1497.685,
       "end": 1503.055,
@@ -2792,7 +2482,6 @@
     },
     {
       "id": "s067c12",
-      "segmentId": "s067",
       "speaker": "Sarah Wu",
       "start": 1503.055,
       "end": 1511.493,
@@ -2801,7 +2490,6 @@
     },
     {
       "id": "s067c13",
-      "segmentId": "s067",
       "speaker": "Sarah Wu",
       "start": 1511.493,
       "end": 1516.863,
@@ -2810,7 +2498,6 @@
     },
     {
       "id": "s067c14",
-      "segmentId": "s067",
       "speaker": "Sarah Wu",
       "start": 1516.863,
       "end": 1523,
@@ -2819,7 +2506,6 @@
     },
     {
       "id": "s068c01",
-      "segmentId": "s068",
       "speaker": "Don Weinland",
       "start": 1523,
       "end": 1530.677,
@@ -2828,7 +2514,6 @@
     },
     {
       "id": "s068c02",
-      "segmentId": "s068",
       "speaker": "Don Weinland",
       "start": 1530.677,
       "end": 1539.258,
@@ -2837,7 +2522,6 @@
     },
     {
       "id": "s068c03",
-      "segmentId": "s068",
       "speaker": "Don Weinland",
       "start": 1539.258,
       "end": 1547.387,
@@ -2846,7 +2530,6 @@
     },
     {
       "id": "s068c04",
-      "segmentId": "s068",
       "speaker": "Don Weinland",
       "start": 1547.387,
       "end": 1551,
@@ -2855,7 +2538,6 @@
     },
     {
       "id": "s069c01",
-      "segmentId": "s069",
       "speaker": "Sarah Wu",
       "start": 1551,
       "end": 1556.937,
@@ -2864,7 +2546,6 @@
     },
     {
       "id": "s069c02",
-      "segmentId": "s069",
       "speaker": "Sarah Wu",
       "start": 1556.937,
       "end": 1562.524,
@@ -2873,7 +2554,6 @@
     },
     {
       "id": "s069c03",
-      "segmentId": "s069",
       "speaker": "Sarah Wu",
       "start": 1562.524,
       "end": 1564.968,
@@ -2882,7 +2562,6 @@
     },
     {
       "id": "s069c04",
-      "segmentId": "s069",
       "speaker": "Sarah Wu",
       "start": 1564.968,
       "end": 1567.063,
@@ -2891,7 +2570,6 @@
     },
     {
       "id": "s069c05",
-      "segmentId": "s069",
       "speaker": "Sarah Wu",
       "start": 1567.063,
       "end": 1573.349,
@@ -2900,7 +2578,6 @@
     },
     {
       "id": "s069c06",
-      "segmentId": "s069",
       "speaker": "Sarah Wu",
       "start": 1573.349,
       "end": 1579.984,
@@ -2909,7 +2586,6 @@
     },
     {
       "id": "s069c07",
-      "segmentId": "s069",
       "speaker": "Sarah Wu",
       "start": 1579.984,
       "end": 1582.079,
@@ -2918,7 +2594,6 @@
     },
     {
       "id": "s069c08",
-      "segmentId": "s069",
       "speaker": "Sarah Wu",
       "start": 1582.079,
       "end": 1585.921,
@@ -2927,7 +2602,6 @@
     },
     {
       "id": "s069c09",
-      "segmentId": "s069",
       "speaker": "Sarah Wu",
       "start": 1585.921,
       "end": 1591.159,
@@ -2936,7 +2610,6 @@
     },
     {
       "id": "s069c10",
-      "segmentId": "s069",
       "speaker": "Sarah Wu",
       "start": 1591.159,
       "end": 1595,
@@ -2945,7 +2618,6 @@
     },
     {
       "id": "s070c01",
-      "segmentId": "s070",
       "speaker": "Don Weinland",
       "start": 1595,
       "end": 1598,
@@ -2954,7 +2626,6 @@
     },
     {
       "id": "s071c01",
-      "segmentId": "s071",
       "speaker": "Sarah Wu",
       "start": 1598,
       "end": 1603,
@@ -2963,7 +2634,6 @@
     },
     {
       "id": "s072c01",
-      "segmentId": "s072",
       "speaker": "Don Weinland",
       "start": 1603,
       "end": 1605,
@@ -2972,7 +2642,6 @@
     },
     {
       "id": "s073c01",
-      "segmentId": "s073",
       "speaker": "Sarah Wu",
       "start": 1605,
       "end": 1611.517,
@@ -2981,7 +2650,6 @@
     },
     {
       "id": "s073c02",
-      "segmentId": "s073",
       "speaker": "Sarah Wu",
       "start": 1611.517,
       "end": 1618.034,
@@ -2990,7 +2658,6 @@
     },
     {
       "id": "s073c03",
-      "segmentId": "s073",
       "speaker": "Sarah Wu",
       "start": 1618.034,
       "end": 1621.292,
@@ -2999,7 +2666,6 @@
     },
     {
       "id": "s073c04",
-      "segmentId": "s073",
       "speaker": "Sarah Wu",
       "start": 1621.292,
       "end": 1625.202,
@@ -3008,7 +2674,6 @@
     },
     {
       "id": "s073c05",
-      "segmentId": "s073",
       "speaker": "Sarah Wu",
       "start": 1625.202,
       "end": 1629.764,
@@ -3017,7 +2682,6 @@
     },
     {
       "id": "s073c06",
-      "segmentId": "s073",
       "speaker": "Sarah Wu",
       "start": 1629.764,
       "end": 1634.978,

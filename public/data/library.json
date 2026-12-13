@@ -7,6 +7,7 @@
         "title": "Why young Chinese are shunning social security",
         "show": "Drum Tower · The Economist",
         "audioSrc": "./audio/drum-tower-social-security.mp3",
+        "date": "2026-12-12",
         "duration": 1634.978,
         "speakers": [
           {
@@ -33,8 +34,7 @@
             "name": "A friend of Sarah's",
             "color": "#c4b8a4"
           }
-        ],
-        "date": "2026-12-12"
+        ]
       },
       "chapters": [
         {
@@ -78,6 +78,222 @@
           "title": "Credits",
           "start": 1551,
           "end": 1634.978
+        }
+      ]
+    },
+    {
+      "id": "a-trip-to-the-home-of-ikea",
+      "meta": {
+        "id": "a-trip-to-the-home-of-ikea",
+        "title": "A trip to the home of IKEA",
+        "show": "Money Talks · The Economist",
+        "audioSrc": "./audio/a-trip-to-the-home-of-ikea.mp3",
+        "date": "2026-12-06",
+        "duration": 1922.69,
+        "speakers": [
+          {
+            "name": "Alice Fulwood",
+            "color": "#fed370"
+          },
+          {
+            "name": "Avantika Chilkoti",
+            "color": "#7fb2d9"
+          },
+          {
+            "name": "Jakub Jankowski",
+            "color": "#b9a7d8"
+          },
+          {
+            "name": "Rob Kelly",
+            "color": "#d99a8f"
+          },
+          {
+            "name": "David",
+            "color": "#8fbfa8"
+          },
+          {
+            "name": "Fredrika Inger",
+            "color": "#c4b8a4"
+          }
+        ]
+      },
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "IKEA's problem",
+          "start": 0,
+          "end": 151
+        },
+        {
+          "id": "ch02",
+          "title": "Why this company, why now",
+          "start": 151,
+          "end": 356
+        },
+        {
+          "id": "ch03",
+          "title": "The model under pressure",
+          "start": 356,
+          "end": 532
+        },
+        {
+          "id": "ch04",
+          "title": "A family business, decoded",
+          "start": 532,
+          "end": 640
+        },
+        {
+          "id": "ch05",
+          "title": "The town IKEA built",
+          "start": 640,
+          "end": 869
+        },
+        {
+          "id": "ch06",
+          "title": "The CEO on a new strategy",
+          "start": 869,
+          "end": 1039
+        },
+        {
+          "id": "ch07",
+          "title": "Rethinking the blue box",
+          "start": 1039,
+          "end": 1158
+        },
+        {
+          "id": "ch08",
+          "title": "Designing for delivery",
+          "start": 1158,
+          "end": 1302
+        },
+        {
+          "id": "ch09",
+          "title": "Inside the factory",
+          "start": 1302,
+          "end": 1390
+        },
+        {
+          "id": "ch10",
+          "title": "The case for optimism",
+          "start": 1390,
+          "end": 1630
+        },
+        {
+          "id": "ch11",
+          "title": "What IKEA has that rivals don't",
+          "start": 1630,
+          "end": 1736
+        },
+        {
+          "id": "ch12",
+          "title": "Stats of the week",
+          "start": 1736,
+          "end": 1922.69
+        }
+      ]
+    },
+    {
+      "id": "jensen-huangs-china-problem",
+      "meta": {
+        "id": "jensen-huangs-china-problem",
+        "title": "Jensen Huang's China problem",
+        "show": "Money Talks · The Economist",
+        "audioSrc": "./audio/jensen-huangs-china-problem.mp3",
+        "date": "2026-11-29",
+        "duration": 1961.691,
+        "speakers": [
+          {
+            "name": "Ethan Wu",
+            "color": "#fed370"
+          },
+          {
+            "name": "Alice Fulwood",
+            "color": "#7fb2d9"
+          },
+          {
+            "name": "Shailesh Chitnis",
+            "color": "#b9a7d8"
+          }
+        ]
+      },
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "The Huang affair",
+          "start": 0,
+          "end": 150
+        },
+        {
+          "id": "ch02",
+          "title": "A wild week for Nvidia",
+          "start": 150,
+          "end": 249
+        },
+        {
+          "id": "ch03",
+          "title": "Enter the Jensen correspondent",
+          "start": 249,
+          "end": 403
+        },
+        {
+          "id": "ch04",
+          "title": "What changed at Nvidia",
+          "start": 403,
+          "end": 476
+        },
+        {
+          "id": "ch05",
+          "title": "The halo is gone",
+          "start": 476,
+          "end": 567
+        },
+        {
+          "id": "ch06",
+          "title": "Have export controls worked?",
+          "start": 567,
+          "end": 689
+        },
+        {
+          "id": "ch07",
+          "title": "How far behind is China",
+          "start": 689,
+          "end": 742
+        },
+        {
+          "id": "ch08",
+          "title": "Route one: smuggling",
+          "start": 742,
+          "end": 953
+        },
+        {
+          "id": "ch09",
+          "title": "Route two: remote access",
+          "start": 953,
+          "end": 1240
+        },
+        {
+          "id": "ch10",
+          "title": "Route three: poaching talent",
+          "start": 1240,
+          "end": 1527
+        },
+        {
+          "id": "ch11",
+          "title": "Can the leakage be stopped?",
+          "start": 1527,
+          "end": 1789
+        },
+        {
+          "id": "ch12",
+          "title": "The cost to Nvidia",
+          "start": 1789,
+          "end": 1865
+        },
+        {
+          "id": "ch13",
+          "title": "Stats of the week",
+          "start": 1865,
+          "end": 1961.69
         }
       ]
     }

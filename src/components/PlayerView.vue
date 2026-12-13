@@ -36,7 +36,9 @@ let lastScrollY = 0;
 const chapters = computed(() => props.episode.chapters);
 const captions = computed(() => props.captions);
 
-// 二分查找定位当前播放的字幕，容差覆盖句尾的短暂间隙
+// 二分查找定位当前字幕：取 start 已过、且最靠近当前时间的一句。
+// 不再用 end+容差判断——Whisper 真实对齐后句间有真实停顿（最长10秒），
+// 停顿期间保持上一句，直到下一句开始才切换，避免译文面板闪回占位符。
 const activeIndex = computed(() => {
   const list = captions.value;
   let low = 0;
@@ -51,7 +53,7 @@ const activeIndex = computed(() => {
       high = middle - 1;
     }
   }
-  return found >= 0 && player.currentTime.value <= list[found].end + 0.4 ? found : -1;
+  return found;
 });
 
 const activeCaption = computed<Caption | null>(() =>

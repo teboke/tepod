@@ -12,7 +12,6 @@ export interface Chapter {
 
 export interface Caption {
   id: string;
-  segmentId: string;
   speaker: string;
   start: number;
   end: number;
