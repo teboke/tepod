@@ -7,6 +7,7 @@ import {useOutsideClick} from '../composables/useOutsideClick';
 const props = defineProps<{
   chapters: Chapter[];
   captions: Caption[];
+  loading: boolean;
   speakers: Speaker[];
   activeCaptionId: string | null;
   query: string;
@@ -123,7 +124,8 @@ watch(
         <span class="text" v-html="highlightHtml(caption.text, query)"></span>
       </button>
     </section>
-    <p v-if="!filtered.length" class="empty">No captions match “{{ query }}”.</p>
+    <p v-if="props.loading" class="empty">正在加载字幕…</p>
+    <p v-else-if="!filtered.length" class="empty">No captions match “{{ query }}”.</p>
   </div>
 
   <Teleport to="body">

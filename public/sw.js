@@ -1,6 +1,6 @@
-// TEPOD Service Worker：静态资源 cache-first，节目库数据 network-first。
+// TEPOD Service Worker：静态资源 cache-first，节目库索引与字幕详情 network-first。
 // 缓存键一律用绝对 URL，兼容 GitHub Pages 子路径部署。
-const CACHE = 'tepod-v4';
+const CACHE = 'tepod-v5';
 const SCOPE = self.registration.scope;
 const SHELL = [
   SCOPE,
@@ -9,7 +9,13 @@ const SHELL = [
   `${SCOPE}manifest.webmanifest`,
   `${SCOPE}icons/icon.svg`,
 ];
-const DATA_URL = new URL('data/library.json', SCOPE).href;
+const INDEX_URL = new URL('data/library.json', SCOPE).href;
+const DETAILS_PREFIX = new URL('data/episodes/', SCOPE).href;
+
+// 索引与字幕详情：先问网络，拿到最新就用；离线才回退缓存
+function isDataRequest(url) {
+  return url.href === INDEX_URL || url.href.startsWith(DETAILS_PREFIX);
+}
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -57,18 +63,18 @@ self.addEventListener('fetch', (event) => {
   // 且大文件 clone 会让缓冲和拖动进度卡顿
   if (request.headers.has('range') || url.pathname.endsWith('.mp3')) return;
 
-  // 节目库数据：每次打开先问网络，拿到最新就用；离线才回退缓存
-  if (url.href === DATA_URL) {
+  // 节目库索引与字幕详情：每次先问网络，拿到最新就用；离线才回退缓存
+  if (isDataRequest(url)) {
     event.respondWith(
       fetch(request)
         .then((response) => {
           if (response.ok) {
             const copy = response.clone();
-            caches.open(CACHE).then((cache) => cache.put(DATA_URL, copy));
+            caches.open(CACHE).then((cache) => cache.put(request, copy));
           }
           return response;
         })
-        .catch(() => caches.match(DATA_URL).then((cached) => cached || Response.error()))
+        .catch(() => caches.match(request).then((cached) => cached || Response.error()))
     );
     return;
   }

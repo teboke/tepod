@@ -20,14 +20,7 @@ export interface Caption {
   translation?: string;
 }
 
-export interface Segment {
-  id: string;
-  speaker: string;
-  start: number;
-  end: number;
-  text: string;
-}
-
+// 索引条目：主页只需这些字段，字幕按需从详情文件加载
 export interface Episode {
   meta: {
     id: string;
@@ -36,17 +29,16 @@ export interface Episode {
     audioSrc: string;
     duration: number;
     speakers: Speaker[];
-    demo?: boolean;
-    // 节目库时间轴日期（YYYY-MM-DD）；项目无真实发布数据，演示用
     date?: string;
   };
   chapters: Chapter[];
-  segments: Segment[];
+}
+
+// 单集详情：进入内容页时按 id 加载
+export interface EpisodeDetail {
   captions: Caption[];
 }
 
 export interface Library {
   episodes: Episode[];
-  // 单文件构建时内联的音频数据，键为剧集的 audioSrc；共享音频只存一份
-  audioData?: Record<string, string>;
 }

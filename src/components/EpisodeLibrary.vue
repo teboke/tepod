@@ -180,7 +180,7 @@ function open(episode: Episode): void {
           <div class="tl-body">
             <button class="tl-entry" type="button" @click="open(episode)">
               <p class="tl-show">
-                <span>DRUM TOWER</span>
+                <span>{{ episode.meta.show }}</span>
                 <svg
                   v-if="progress(episode) > 0"
                   class="progress-ring"

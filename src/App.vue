@@ -7,7 +7,9 @@ import PlayerView from './components/PlayerView.vue';
 const library = useLibrary();
 const episodes = library.episodes;
 const selectedEpisode = library.selectedEpisode;
+const captions = library.captions;
 const view = ref<'library' | 'player'>('library');
+const captionsLoading = ref(false);
 
 const audioSrc = computed(() =>
   selectedEpisode.value ? library.audioSrcOf(selectedEpisode.value) : ''
@@ -18,12 +20,27 @@ function hashTarget(): string | null {
   return match ? decodeURIComponent(match[1]) : null;
 }
 
+let detailToken = 0;
+
+// 先切视图再取字幕（B 方案）：播放器立即可用，字幕到位后自动填入
 function syncView(): void {
   const id = hashTarget();
   if (id && episodes.value.some((item) => item.meta.id === id)) {
     library.select(id);
     view.value = 'player';
+    const token = ++detailToken;
+    captionsLoading.value = true;
+    void library
+      .loadDetail(id)
+      .catch(() => {
+        // 字幕加载失败时保留空列表，播放器仍可用
+      })
+      .finally(() => {
+        if (token === detailToken) captionsLoading.value = false;
+      });
   } else {
+    detailToken++;
+    captionsLoading.value = false;
     library.select(null);
     view.value = 'library';
   }
@@ -67,6 +84,8 @@ onBeforeUnmount(() => {
       v-else-if="selectedEpisode"
       :key="selectedEpisode.meta.id"
       :episode="selectedEpisode"
+      :captions="captions"
+      :captions-loading="captionsLoading"
       :audio-src="audioSrc"
     />
   </div>

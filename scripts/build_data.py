@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Build TEPOD episode data: parse a timestamped transcript into sentence-level
-aligned JSON, and extract a waveform envelope from the matching audio."""
+aligned JSON. Emits a lightweight library index plus one detail file per episode."""
 
 from __future__ import annotations
 
@@ -54,16 +54,8 @@ TEXT_FIXES = {
     "Jiao Jiao": "Jiaojiao",
 }
 
-# 时间轴日期：项目无真实发布数据，这些仅为展示用的示例日期
-LIBRARY_DATES = ["2026-12-12", "2026-12-05", "2026-11-28", "2026-11-21", "2026-11-14"]
-
-# 演示剧集：复用真实音频与字幕，仅元数据不同；UI 会标记为示例，避免误认真内容
-DEMO_EPISODES = [
-    ("demo-slow-travel", "The Art of Slow Travel", "The Listening Room"),
-    ("demo-memory", "Why We Remember", "Mind Matters"),
-    ("demo-cities", "Cities After Dark", "Urban Notes"),
-    ("demo-sleep", "The Science of Sleep", "Night School"),
-]
+# 真实发布时间由源数据给出，不再用示例日期填充主页时间轴
+PUBLISH_DATE = "2026-12-12"
 
 CHAPTERS = [
     (0, 88, "A driver's choice"),
@@ -196,20 +188,10 @@ def main() -> None:
         speaker = SPEAKER_ALIASES.get(raw_name.strip(), raw_name.strip())
         raw_segments.append((speaker, to_seconds(h, m, s), clean_text(text)))
 
-    segments = []
     captions = []
     for index, (speaker, start, text) in enumerate(raw_segments):
         end = raw_segments[index + 1][1] if index + 1 < len(raw_segments) else duration
         segment_id = f"s{index + 1:03d}"
-        segments.append(
-            {
-                "id": segment_id,
-                "speaker": speaker,
-                "start": round(start, 3),
-                "end": round(end, 3),
-                "text": text,
-            }
-        )
 
         parts = split_captions(text)
         if not parts:
@@ -239,10 +221,11 @@ def main() -> None:
         if translation:
             caption["translation"] = translation
 
+    speaker_names = {segment[0] for segment in raw_segments}
     speakers = [
         {"name": name, "color": color}
         for name, color in SPEAKER_COLORS.items()
-        if any(seg["speaker"] == name for seg in segments)
+        if name in speaker_names
     ]
     chapters = [
         {
@@ -254,44 +237,31 @@ def main() -> None:
         for index, (start, end, title) in enumerate(CHAPTERS)
     ]
 
-    episode = {
+    episode_id = "drum-tower-social-security"
+    summary = {
+        "id": episode_id,
         "meta": {
-            "id": "drum-tower-social-security",
+            "id": episode_id,
             "title": "Why young Chinese are shunning social security",
             "show": "Drum Tower · The Economist",
             "audioSrc": f"./audio/{AUDIO_OUT.name}",
             "duration": round(duration, 3),
             "speakers": speakers,
-            "date": LIBRARY_DATES[0],
+            "date": PUBLISH_DATE,
         },
         "chapters": chapters,
-        "segments": segments,
-        "captions": captions,
     }
 
-    def demo_of(index: int, identifier: str, title: str, show: str) -> dict:
-        clone = json.loads(json.dumps(episode))
-        clone["meta"].update(
-            {
-                "id": identifier,
-                "title": title,
-                "show": show,
-                "date": LIBRARY_DATES[index],
-                "demo": True,
-            }
-        )
-        return clone
-
-    library = {
-        "episodes": [episode]
-        + [demo_of(index + 1, *spec) for index, spec in enumerate(DEMO_EPISODES)]
-    }
-
+    details_dir = DATA_DIR / "episodes"
+    details_dir.mkdir(parents=True, exist_ok=True)
     (DATA_DIR / "library.json").write_text(
-        json.dumps(library, ensure_ascii=False, indent=2), encoding="utf-8"
+        json.dumps({"episodes": [summary]}, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
+    (details_dir / f"{episode_id}.json").write_text(
+        json.dumps({"captions": captions}, ensure_ascii=False, indent=2), encoding="utf-8"
     )
     print(
-        f"Wrote {len(segments)} segments, {len(captions)} captions, "
+        f"Wrote index + {len(captions)} captions for {episode_id}, "
         f"{len(chapters)} chapters, duration {duration:.1f}s"
     )
 

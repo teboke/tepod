@@ -8,7 +8,12 @@ import PlayerBar from './PlayerBar.vue';
 import TranslationPanel from './TranslationPanel.vue';
 import TranscriptView from './TranscriptView.vue';
 
-const props = defineProps<{episode: Episode; audioSrc: string}>();
+const props = defineProps<{
+  episode: Episode;
+  audioSrc: string;
+  captions: Caption[];
+  captionsLoading: boolean;
+}>();
 
 const episodeRef = computed(() => props.episode);
 const player = useAudioPlayer(episodeRef);
@@ -29,7 +34,7 @@ const searchFocused = ref(false);
 let lastScrollY = 0;
 
 const chapters = computed(() => props.episode.chapters);
-const captions = computed(() => props.episode.captions);
+const captions = computed(() => props.captions);
 
 // 二分查找定位当前播放的字幕，容差覆盖句尾的短暂间隙
 const activeIndex = computed(() => {
@@ -147,6 +152,7 @@ onBeforeUnmount(() => {
     <TranscriptView
       :chapters="chapters"
       :captions="captions"
+      :loading="captionsLoading"
       :speakers="episode.meta.speakers"
       :active-caption-id="activeCaption?.id ?? null"
       :query="query"
