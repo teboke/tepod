@@ -121,7 +121,7 @@
   max-width: 520px;
   min-height: calc(100vh - var(--app-pad-top) - var(--safe-top) - var(--app-pad-bottom) - 24px);
   margin: 0 auto;
-  padding: calc(var(--safe-top) + 24px) 20px 0;
+  padding: 0 20px;
 }
 
 .editor-title-row {
