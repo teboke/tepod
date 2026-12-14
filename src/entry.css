@@ -28,8 +28,9 @@
   padding: 0 20px;
   border: 1px solid color-mix(in srgb, var(--bright) 12%, transparent);
   border-radius: 999px;
-  background: color-mix(in srgb, var(--panel) 12%, transparent);
-  backdrop-filter: blur(18px);
+  background: color-mix(in srgb, var(--panel) 40%, transparent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
   color: var(--upcoming);
   font-family: var(--sans-zh);
   font-size: 13px;
@@ -60,47 +61,45 @@
   transition: transform 0.25s ease;
 }
 
-.dock-plus.is-open svg {
-  transform: rotate(45deg);
-}
-
 .dock-hint {
   flex: 1;
 }
 
-.dock-menu {
-  width: 100%;
-  padding: 6px;
-  border: 1px solid var(--line);
-  border-radius: 16px;
-  background: var(--panel-solid);
-  box-shadow: var(--shadow-pop);
-}
-
-.dock-menu-item {
+/* 裂开：一条胶囊分成并排两半，保持同一套视觉 */
+.dock-split {
   display: flex;
-  align-items: center;
-  gap: 12px;
+  gap: 8px;
   width: 100%;
-  padding: 12px 14px;
-  border: 0;
-  border-radius: 10px;
-  background: transparent;
-  color: var(--past);
+}
+
+.dock-half {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  height: 52px;
+  padding: 0;
+  border: 1px solid color-mix(in srgb, var(--bright) 12%, transparent);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--panel) 40%, transparent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  color: var(--upcoming);
   font-family: var(--sans-zh);
-  font-size: 14px;
-  text-align: left;
+  font-size: 13px;
   cursor: pointer;
+  transition: border-color 0.2s, color 0.2s;
 }
 
-.dock-menu-item:hover {
-  background: var(--ember-a10);
-  color: var(--bright);
+.dock-half:hover {
+  border-color: var(--ember-a70);
+  color: var(--ember);
 }
 
-.dock-menu-icon {
-  width: 18px;
-  height: 18px;
+.dock-half-icon {
+  width: 17px;
+  height: 17px;
   flex: 0 0 auto;
   fill: none;
   stroke: var(--ember);
@@ -109,15 +108,14 @@
   stroke-width: 1.6;
 }
 
-.dock-menu-enter-active,
-.dock-menu-leave-active {
-  transition: opacity 0.18s, transform 0.18s;
+.dock-split-enter-active,
+.dock-split-leave-active {
+  transition: opacity 0.16s;
 }
 
-.dock-menu-enter-from,
-.dock-menu-leave-to {
+.dock-split-enter-from,
+.dock-split-leave-to {
   opacity: 0;
-  transform: translateY(8px) scale(0.97);
 }
 
 /* ── 编辑页 ── */
