@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import {computed, nextTick, ref, watch} from 'vue';
+import {computed, nextTick, onBeforeUnmount, ref, watch} from 'vue';
 import type {Caption, Chapter, Speaker} from '../types';
 import {formatTime, highlightHtml} from '../utils';
 import {useOutsideClick} from '../composables/useOutsideClick';
@@ -20,9 +20,13 @@ const pickerOpen = ref(false);
 const pickerStyle = ref({left: '0px', top: '0px', width: '0px'});
 const openChapterId = ref<string | null>(null);
 
-const colorMap = computed(() =>
-  Object.fromEntries(props.speakers.map((speaker) => [speaker.name, speaker.color]))
-);
+const SPEAKER_TONE_COUNT = 6;
+
+// 话题颜色由主题调色板决定，数据里的 color 仅作兼容字段，不再直接注入样式
+function toneClass(name: string): string {
+  const index = props.speakers.findIndex((speaker) => speaker.name === name);
+  return index < 0 ? '' : `speaker-tone-${(index % SPEAKER_TONE_COUNT) + 1}`;
+}
 
 const filtered = computed(() => {
   const term = props.query.trim().toLowerCase();
@@ -82,11 +86,14 @@ function scrollToChapter(chapter: Chapter) {
 
 useOutsideClick(container, closePicker, ['.chapter-picker', '.chapter-head']);
 
+let unmounted = false;
+
 watch(
   () => props.activeCaptionId,
   async (id) => {
-    if (!id || !props.followEnabled) return;
+    if (!id || !props.followEnabled || unmounted) return;
     await nextTick();
+    if (unmounted) return;
     const element = document.querySelector<HTMLElement>(`[data-caption-id="${id}"]`);
     if (!element) return;
     const offset = element.getBoundingClientRect().top + window.scrollY - window.innerHeight * 0.38;
@@ -94,6 +101,10 @@ watch(
     window.scrollTo({top: Math.max(0, offset), behavior});
   }
 );
+
+onBeforeUnmount(() => {
+  unmounted = true;
+});
 </script>
 
 <template>
@@ -117,7 +128,7 @@ watch(
         :data-caption-id="caption.id"
         @click="emit('seek', caption.start)"
       >
-        <span class="speaker" :style="{color: colorMap[caption.speaker] || '#a4b8c4'}">
+        <span class="speaker" :class="toneClass(caption.speaker)">
           {{ caption.speaker }}
         </span>
         <span class="stamp">{{ formatTime(caption.start) }}</span>

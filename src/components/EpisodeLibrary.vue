@@ -19,6 +19,7 @@ const today = computed(() => {
 const timelineEl = ref<HTMLElement | null>(null);
 let loopId = 0;
 let settled = true;
+let unmounted = false;
 
 // 弹簧参数：stiffness 越大越跟手，damping 越大越快停稳
 const STIFFNESS = 0.14;
@@ -41,7 +42,9 @@ function sample(): void {
   const range = window.innerHeight * 0.5;
   const vh = window.innerHeight;
   const root = timelineEl.value ?? document.querySelector<HTMLElement>('.timeline');
-  const items = root ? Array.from(root.querySelectorAll<HTMLElement>('.tl-item')) : [];
+  const items = root
+    ? Array.from(root.querySelectorAll<HTMLElement>('.tl-item')).filter((el) => el.isConnected)
+    : [];
 
   springs = items.map((el, index) => {
     const previous = springs[index];
@@ -78,6 +81,7 @@ function tick(): void {
   let moving = false;
 
   for (const spring of springs) {
+    if (!spring.el.isConnected) continue;
     const force = (spring.target - spring.value) * STIFFNESS;
     spring.velocity = (spring.velocity + force) * DAMPING;
     spring.value += spring.velocity;
@@ -113,6 +117,7 @@ function tick(): void {
 }
 
 function scheduleUpdate(): void {
+  if (unmounted) return;
   sample();
   if (settled) {
     settled = false;
@@ -123,6 +128,7 @@ function scheduleUpdate(): void {
 onMounted(async () => {
   // 等模板 ref 与布局就绪后再算；双重 rAF 确保在绘制帧之后
   await nextTick();
+  if (unmounted) return;
   requestAnimationFrame(() => requestAnimationFrame(scheduleUpdate));
   window.addEventListener('scroll', scheduleUpdate, {passive: true});
   window.addEventListener('resize', scheduleUpdate);
@@ -138,6 +144,8 @@ watch(
 );
 
 onBeforeUnmount(() => {
+  unmounted = true;
+  springs = [];
   if (loopId) cancelAnimationFrame(loopId);
   window.removeEventListener('scroll', scheduleUpdate);
   window.removeEventListener('resize', scheduleUpdate);

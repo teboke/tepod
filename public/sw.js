@@ -1,6 +1,6 @@
 // TEPOD Service Worker：静态资源 cache-first，节目库索引与字幕详情 network-first。
 // 缓存键一律用绝对 URL，兼容 GitHub Pages 子路径部署。
-const CACHE = 'tepod-v5';
+const CACHE = 'tepod-v6';
 const SCOPE = self.registration.scope;
 const SHELL = [
   SCOPE,

@@ -1,14 +1,18 @@
 import {watch, type Ref} from 'vue';
 import type {Episode} from '../types';
 
-const ARTWORK =
-  'data:image/svg+xml,' +
-  encodeURIComponent(
+// 媒体封面从页面 Token 取色，避免锁屏界面与页面配色分离。
+// CSS 在 main.ts 同步注入，setup 于 onMounted 调用，取色时样式必然就绪，无需硬编码兜底。
+function artwork(): string {
+  const style = getComputedStyle(document.documentElement);
+  const token = (name: string) => style.getPropertyValue(name).trim();
+  const svg =
     '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">' +
-      '<rect width="240" height="240" fill="#191113"/>' +
-      '<circle cx="120" cy="120" r="54" fill="none" stroke="#a08a8e" stroke-width="8"/>' +
-      '<circle cx="120" cy="120" r="14" fill="#e0949e"/></svg>'
-  );
+    `<rect width="240" height="240" fill="${token('--bg')}"/>` +
+    `<circle cx="120" cy="120" r="54" fill="none" stroke="${token('--upcoming')}" stroke-width="8"/>` +
+    `<circle cx="120" cy="120" r="14" fill="${token('--ember')}"/></svg>`;
+  return 'data:image/svg+xml,' + encodeURIComponent(svg);
+}
 
 // 封装系统媒体控制：锁屏/通知栏的元数据与操作
 export function useMediaSession(
@@ -39,7 +43,7 @@ export function useMediaSession(
       title: episode.value.meta.title,
       artist: episode.value.meta.show,
       album: 'TEPOD',
-      artwork: [{src: ARTWORK, sizes: '240x240', type: 'image/svg+xml'}],
+      artwork: [{src: artwork(), sizes: '240x240', type: 'image/svg+xml'}],
     });
 
     registerAction('play', () => {

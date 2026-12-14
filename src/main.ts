@@ -3,8 +3,10 @@ import App from './App.vue';
 import './style.css';
 import './library.css';
 import './player.css';
+import {syncPlatformColors} from './platformColors';
 
 createApp(App).mount('#app');
+syncPlatformColors();
 
 // PWA：仅在安全上下文注册；file:// 的离线/单文件版本跳过
 if ('serviceWorker' in navigator && location.protocol !== 'file:') {

@@ -19,7 +19,7 @@
   padding-right: calc(var(--panel-time-w) + var(--panel-time-inset) + 2px);
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  background: rgba(42, 30, 33, 0.96);
+  background: var(--panel-solid);
   box-shadow: var(--shadow-player);
   font-size: var(--panel-time-size);
   line-height: 1.55;
@@ -81,7 +81,7 @@
   padding: 38px 10px 10px;
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  background: rgba(42, 30, 33, 0.96);
+  background: var(--panel-solid);
   box-shadow: var(--shadow-player);
 }
 
@@ -413,18 +413,19 @@
   padding: 10px 12px 8px;
   margin: 0 0 10px;
   border: 0;
+  border-bottom: 1px solid var(--line);
   border-radius: var(--radius);
-  /* 章节头只是导航，降饱和避免盖过正文 */
-  background: rgba(185, 130, 120, 0.85);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  /* 章节头只是导航，中性面板 + 毛玻璃，不抢正文 */
+  background: color-mix(in srgb, var(--panel) 78%, transparent);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
   text-align: left;
   cursor: pointer;
 }
 
 .chapter-head:hover,
 .chapter-head.open {
-  background: rgba(200, 143, 134, 0.9);
+  background: color-mix(in srgb, var(--panel) 92%, transparent);
 }
 
 .chapter-head.open .chapter-caret {
@@ -432,7 +433,7 @@
 }
 
 .chapter-number {
-  color: #3d1c12;
+  color: var(--chapter-head-number);
   font-family: var(--mono);
   font-size: 13px;
   letter-spacing: 0.14em;
@@ -441,14 +442,14 @@
 .chapter-head h2 {
   flex: 1;
   margin: 0;
-  color: #1a0d09;
+  color: var(--chapter-head-fg);
   font-size: 19px;
   font-weight: 500;
   letter-spacing: 0.02em;
 }
 
 .chapter-time {
-  color: #5a3020;
+  color: var(--chapter-head-muted);
   font-size: 12px;
   font-variant-numeric: tabular-nums;
 }
@@ -457,7 +458,7 @@
   width: 16px;
   height: 16px;
   fill: none;
-  stroke: #5a3020;
+  stroke: var(--chapter-head-muted);
   stroke-width: 2;
   stroke-linecap: round;
   stroke-linejoin: round;
@@ -534,46 +535,49 @@
   background: transparent;
   color: var(--upcoming);
   text-align: left;
-  line-height: 1.5;
+  line-height: 1.7;
   cursor: pointer;
-  /* 非当前句降权，让 active 字幕与译文浮出；交互与聚焦时还原 */
-  opacity: 0.62;
-  transition: background 0.2s, color 0.2s, opacity 0.2s;
+  /* 全文不降透明度，靠明度分层；行距放宽便于久读 */
+  transition: background 0.2s, color 0.2s;
 }
 
 .caption:hover,
 .caption:focus-visible {
-  opacity: 1;
   background: var(--gold-a08);
   color: var(--past);
 }
 
 .caption.active {
-  opacity: 1;
   color: var(--bright);
-  background: linear-gradient(90deg, var(--ember-a12), transparent 70%);
-}
-
-/* 搜索命中行恢复亮度，但不铺背景，避免满屏色块 */
-.caption:has(mark) {
-  opacity: 1;
+  background: var(--ember-a10);
 }
 
 .speaker {
+  color: var(--upcoming);
   font-size: 12px;
   letter-spacing: 0.05em;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
-  /* 颜色由数据注入，用滤镜压饱和而不是改 color，避免覆盖内联样式 */
-  filter: saturate(0.55);
-  transition: filter 0.2s;
 }
 
-.caption:hover .speaker,
-.caption:focus-visible .speaker,
-.caption.active .speaker {
-  filter: saturate(1);
+/* 说话人识别交给名字前的小色点，文字保持中性不干扰阅读 */
+.speaker-tone-1 { --tone: var(--speaker-1); }
+.speaker-tone-2 { --tone: var(--speaker-2); }
+.speaker-tone-3 { --tone: var(--speaker-3); }
+.speaker-tone-4 { --tone: var(--speaker-4); }
+.speaker-tone-5 { --tone: var(--speaker-5); }
+.speaker-tone-6 { --tone: var(--speaker-6); }
+
+.speaker::before {
+  content: '';
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin-right: 6px;
+  border-radius: 50%;
+  background: var(--tone, var(--speaker-fallback));
+  vertical-align: 1px;
 }
 
 /* 时间戳是定位用的元数据，不再与正文同号同亮 */

@@ -1,24 +1,41 @@
 :root {
   color-scheme: dark;
 
-  /* 颜色 */
-  --bg: #191113;
-  --panel: #2a1e21;
-  --line: #3d2d31;
-  --upcoming: #a08a8e;
-  --past: #e8d9db;
-  --bright: #f5eaec;
-  --gold: #d7a8b0;
-  --ember: #e0949e;
+  /* ── 主题色板：改配色只需动这一段 ── */
 
-  /* 透明色阶 */
-  --gold-a05: rgba(215, 168, 176, 0.05);
-  --gold-a08: rgba(215, 168, 176, 0.08);
-  --gold-a22: rgba(215, 168, 176, 0.22);
-  --ember-a10: rgba(224, 148, 158, 0.1);
-  --ember-a12: rgba(224, 148, 158, 0.12);
-  --ember-a14: rgba(224, 148, 158, 0.14);
-  --ember-a70: rgba(224, 148, 158, 0.7);
+  /* 基础色 */
+  --bg: #1e1e1e;
+  --panel: #252526;
+  --line: #3c3c3c;
+  --upcoming: #858585;
+  --past: #d4d4d4;
+  --bright: #ffffff;
+  --gold: #d4a0ae;
+  --ember: #e890a8;
+
+  /* 派生透明色：由基础色生成，改基色时自动跟随 */
+  --gold-a08: color-mix(in srgb, var(--gold) 8%, transparent);
+  --gold-a22: color-mix(in srgb, var(--gold) 22%, transparent);
+  --ember-a10: color-mix(in srgb, var(--ember) 10%, transparent);
+  --ember-a14: color-mix(in srgb, var(--ember) 14%, transparent);
+  --ember-a70: color-mix(in srgb, var(--ember) 70%, transparent);
+
+  /* 组件语义色 */
+  --panel-solid: color-mix(in srgb, var(--panel) 96%, var(--bg));
+  --chapter-head-number: #858585;
+  --chapter-head-fg: #cccccc;
+  --chapter-head-muted: #858585;
+  --speaker-fallback: #9cdcfe;
+
+  /* 说话人调色板：颜色由这里统一定义，与节目数据无关 */
+  --speaker-1: #d7ba7d;
+  --speaker-2: #4ec9b0;
+  --speaker-3: #c586c0;
+  --speaker-4: #9cdcfe;
+  --speaker-5: #b5cea8;
+  --speaker-6: #ce9178;
+
+  /* ── 布局与尺寸：与配色无关 ── */
 
   /* 圆角 */
   --radius: 12px;
@@ -31,8 +48,8 @@
   --mono: ui-monospace, SFMono-Regular, Consolas, monospace;
 
   /* 阴影 */
-  --shadow-player: 0 10px 34px rgba(0, 0, 0, 0.5);
-  --shadow-pop: 0 8px 26px rgba(0, 0, 0, 0.5);
+  --shadow-player: 0 10px 34px rgba(0, 0, 0, 0.6);
+  --shadow-pop: 0 8px 26px rgba(0, 0, 0, 0.6);
 
   /* 安全区与吸顶 */
   --safe-top: env(safe-area-inset-top, 0px);
@@ -56,7 +73,7 @@
   --panel-time-inset: 16px;
 
   /* 字幕 */
-  --caption-text-size: 21px;
+  --caption-text-size: 22px;
 }
 
 * {

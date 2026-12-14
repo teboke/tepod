@@ -1,5 +1,6 @@
 export interface Speaker {
   name: string;
+  // 兼容旧数据：对话生成脚本仍会写入该字段，但 UI 颜色已改由主题的说话人调色板决定
   color: string;
 }
 
