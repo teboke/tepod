@@ -106,7 +106,7 @@ watch(
       'change',
       props.kind === 'todo'
         ? {title: title.value, items: items.value}
-        : {title: title.value, body: body.value, episodeId: linked.value || undefined}
+        : {title: title.value, body: body.value, episodeId: linked.value}
     );
   },
   {deep: true}
