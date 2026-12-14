@@ -34,18 +34,18 @@
     "chip making tools": "chip-making tools"
   },
   "chapters": [
-    {"id": "ch01", "title": "The Huang affair", "start": 0, "end": 150},
-    {"id": "ch02", "title": "A wild week for Nvidia", "start": 150, "end": 249},
-    {"id": "ch03", "title": "Enter the Jensen correspondent", "start": 249, "end": 403},
-    {"id": "ch04", "title": "What changed at Nvidia", "start": 403, "end": 476},
-    {"id": "ch05", "title": "The halo is gone", "start": 476, "end": 567},
-    {"id": "ch06", "title": "Have export controls worked?", "start": 567, "end": 689},
-    {"id": "ch07", "title": "How far behind is China", "start": 689, "end": 742},
-    {"id": "ch08", "title": "Route one: smuggling", "start": 742, "end": 953},
-    {"id": "ch09", "title": "Route two: remote access", "start": 953, "end": 1240},
-    {"id": "ch10", "title": "Route three: poaching talent", "start": 1240, "end": 1527},
-    {"id": "ch11", "title": "Can the leakage be stopped?", "start": 1527, "end": 1789},
-    {"id": "ch12", "title": "The cost to Nvidia", "start": 1789, "end": 1865},
-    {"id": "ch13", "title": "Stats of the week", "start": 1865, "end": 1961.69}
+    {"id": "ch01", "title": "黄仁勋风波始末", "start": 0, "end": 150},
+    {"id": "ch02", "title": "英伟达惊心动魄的一周", "start": 150, "end": 249},
+    {"id": "ch03", "title": "黄仁勋专职记者登场", "start": 249, "end": 403},
+    {"id": "ch04", "title": "英伟达内部变了什么", "start": 403, "end": 476},
+    {"id": "ch05", "title": "光环褪去", "start": 476, "end": 567},
+    {"id": "ch06", "title": "出口管制起作用了吗", "start": 567, "end": 689},
+    {"id": "ch07", "title": "中国落后多少", "start": 689, "end": 742},
+    {"id": "ch08", "title": "路径一：走私", "start": 742, "end": 953},
+    {"id": "ch09", "title": "路径二：远程访问", "start": 953, "end": 1240},
+    {"id": "ch10", "title": "路径三：挖走人才", "start": 1240, "end": 1527},
+    {"id": "ch11", "title": "技术外泄能堵住吗", "start": 1527, "end": 1789},
+    {"id": "ch12", "title": "英伟达付出的代价", "start": 1789, "end": 1865},
+    {"id": "ch13", "title": "本周数据", "start": 1865, "end": 1961.69}
   ]
 }

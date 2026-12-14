@@ -36,17 +36,17 @@
     "with demeaning": "with meaning"
   },
   "chapters": [
-    {"id": "ch01", "title": "IKEA's problem", "start": 0, "end": 151},
-    {"id": "ch02", "title": "Why this company, why now", "start": 151, "end": 356},
-    {"id": "ch03", "title": "The model under pressure", "start": 356, "end": 532},
-    {"id": "ch04", "title": "A family business, decoded", "start": 532, "end": 640},
-    {"id": "ch05", "title": "The town IKEA built", "start": 640, "end": 869},
-    {"id": "ch06", "title": "The CEO on a new strategy", "start": 869, "end": 1039},
-    {"id": "ch07", "title": "Rethinking the blue box", "start": 1039, "end": 1158},
-    {"id": "ch08", "title": "Designing for delivery", "start": 1158, "end": 1302},
-    {"id": "ch09", "title": "Inside the factory", "start": 1302, "end": 1390},
-    {"id": "ch10", "title": "The case for optimism", "start": 1390, "end": 1630},
-    {"id": "ch11", "title": "What IKEA has that rivals don't", "start": 1630, "end": 1736},
-    {"id": "ch12", "title": "Stats of the week", "start": 1736, "end": 1922.69}
+    {"id": "ch01", "title": "宜家遇到了什么难题", "start": 0, "end": 151},
+    {"id": "ch02", "title": "为什么现在关注宜家", "start": 151, "end": 356},
+    {"id": "ch03", "title": "承压的商业模式", "start": 356, "end": 532},
+    {"id": "ch04", "title": "宜家的家族生意", "start": 532, "end": 640},
+    {"id": "ch05", "title": "宜家塑造的小镇", "start": 640, "end": 869},
+    {"id": "ch06", "title": "CEO 的新战略", "start": 869, "end": 1039},
+    {"id": "ch07", "title": "重思蓝盒子大店", "start": 1039, "end": 1158},
+    {"id": "ch08", "title": "平板包装的设计逻辑", "start": 1158, "end": 1302},
+    {"id": "ch09", "title": "探访宜家工厂", "start": 1302, "end": 1390},
+    {"id": "ch10", "title": "为什么依然看好宜家", "start": 1390, "end": 1630},
+    {"id": "ch11", "title": "宜家的独特优势", "start": 1630, "end": 1736},
+    {"id": "ch12", "title": "本周数据", "start": 1736, "end": 1922.69}
   ]
 }

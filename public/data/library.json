@@ -39,43 +39,43 @@
       "chapters": [
         {
           "id": "ch01",
-          "title": "A driver's choice",
+          "title": "骑手刘杰的两难",
           "start": 0,
           "end": 88
         },
         {
           "id": "ch02",
-          "title": "The conversation begins",
+          "title": "社保为何上了热搜",
           "start": 88,
           "end": 140
         },
         {
           "id": "ch03",
-          "title": "How the system works",
+          "title": "社保体系怎么运作",
           "start": 140,
           "end": 528
         },
         {
           "id": "ch04",
-          "title": "On the ground in Wuhan",
+          "title": "武汉街头的退休焦虑",
           "start": 528,
           "end": 1001
         },
         {
           "id": "ch05",
-          "title": "Workarounds and the gap",
+          "title": "避缴与保障缺口",
           "start": 1001,
           "end": 1283
         },
         {
           "id": "ch06",
-          "title": "Two scenarios",
+          "title": "养老基金还能撑多久",
           "start": 1283,
           "end": 1551
         },
         {
           "id": "ch07",
-          "title": "Credits",
+          "title": "片尾",
           "start": 1551,
           "end": 1634.978
         }
@@ -120,73 +120,73 @@
       "chapters": [
         {
           "id": "ch01",
-          "title": "IKEA's problem",
+          "title": "宜家遇到了什么难题",
           "start": 0,
           "end": 151
         },
         {
           "id": "ch02",
-          "title": "Why this company, why now",
+          "title": "为什么现在关注宜家",
           "start": 151,
           "end": 356
         },
         {
           "id": "ch03",
-          "title": "The model under pressure",
+          "title": "承压的商业模式",
           "start": 356,
           "end": 532
         },
         {
           "id": "ch04",
-          "title": "A family business, decoded",
+          "title": "宜家的家族生意",
           "start": 532,
           "end": 640
         },
         {
           "id": "ch05",
-          "title": "The town IKEA built",
+          "title": "宜家塑造的小镇",
           "start": 640,
           "end": 869
         },
         {
           "id": "ch06",
-          "title": "The CEO on a new strategy",
+          "title": "CEO 的新战略",
           "start": 869,
           "end": 1039
         },
         {
           "id": "ch07",
-          "title": "Rethinking the blue box",
+          "title": "重思蓝盒子大店",
           "start": 1039,
           "end": 1158
         },
         {
           "id": "ch08",
-          "title": "Designing for delivery",
+          "title": "平板包装的设计逻辑",
           "start": 1158,
           "end": 1302
         },
         {
           "id": "ch09",
-          "title": "Inside the factory",
+          "title": "探访宜家工厂",
           "start": 1302,
           "end": 1390
         },
         {
           "id": "ch10",
-          "title": "The case for optimism",
+          "title": "为什么依然看好宜家",
           "start": 1390,
           "end": 1630
         },
         {
           "id": "ch11",
-          "title": "What IKEA has that rivals don't",
+          "title": "宜家的独特优势",
           "start": 1630,
           "end": 1736
         },
         {
           "id": "ch12",
-          "title": "Stats of the week",
+          "title": "本周数据",
           "start": 1736,
           "end": 1922.69
         }
@@ -219,79 +219,79 @@
       "chapters": [
         {
           "id": "ch01",
-          "title": "The Huang affair",
+          "title": "黄仁勋风波始末",
           "start": 0,
           "end": 150
         },
         {
           "id": "ch02",
-          "title": "A wild week for Nvidia",
+          "title": "英伟达惊心动魄的一周",
           "start": 150,
           "end": 249
         },
         {
           "id": "ch03",
-          "title": "Enter the Jensen correspondent",
+          "title": "黄仁勋专职记者登场",
           "start": 249,
           "end": 403
         },
         {
           "id": "ch04",
-          "title": "What changed at Nvidia",
+          "title": "英伟达内部变了什么",
           "start": 403,
           "end": 476
         },
         {
           "id": "ch05",
-          "title": "The halo is gone",
+          "title": "光环褪去",
           "start": 476,
           "end": 567
         },
         {
           "id": "ch06",
-          "title": "Have export controls worked?",
+          "title": "出口管制起作用了吗",
           "start": 567,
           "end": 689
         },
         {
           "id": "ch07",
-          "title": "How far behind is China",
+          "title": "中国落后多少",
           "start": 689,
           "end": 742
         },
         {
           "id": "ch08",
-          "title": "Route one: smuggling",
+          "title": "路径一：走私",
           "start": 742,
           "end": 953
         },
         {
           "id": "ch09",
-          "title": "Route two: remote access",
+          "title": "路径二：远程访问",
           "start": 953,
           "end": 1240
         },
         {
           "id": "ch10",
-          "title": "Route three: poaching talent",
+          "title": "路径三：挖走人才",
           "start": 1240,
           "end": 1527
         },
         {
           "id": "ch11",
-          "title": "Can the leakage be stopped?",
+          "title": "技术外泄能堵住吗",
           "start": 1527,
           "end": 1789
         },
         {
           "id": "ch12",
-          "title": "The cost to Nvidia",
+          "title": "英伟达付出的代价",
           "start": 1789,
           "end": 1865
         },
         {
           "id": "ch13",
-          "title": "Stats of the week",
+          "title": "本周数据",
           "start": 1865,
           "end": 1961.69
         }
