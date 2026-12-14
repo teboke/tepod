@@ -215,6 +215,7 @@ function open(episode: Episode): void {
                 </span>
               </p>
               <h2>{{ episode.meta.title }}</h2>
+              <p v-if="episode.meta.summary" class="tl-summary">{{ episode.meta.summary }}</p>
             </button>
           </div>
         </article>

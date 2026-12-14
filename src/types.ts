@@ -30,6 +30,7 @@ export interface Episode {
     duration: number;
     speakers: Speaker[];
     date?: string;
+    summary?: string;
   };
   chapters: Chapter[];
 }

@@ -197,6 +197,18 @@
   color: var(--ember);
 }
 
+.tl-summary {
+  display: -webkit-box;
+  margin: 6px 0 0;
+  overflow: hidden;
+  color: var(--upcoming);
+  font-family: var(--sans-zh);
+  font-size: 13px;
+  line-height: 1.55;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
 .app.library-view {
   --app-pad-bottom: 80px;
 }

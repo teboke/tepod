@@ -4,7 +4,8 @@
     "title": "A trip to the home of IKEA",
     "show": "Money Talks · The Economist",
     "audioSrc": "./audio/a-trip-to-the-home-of-ikea.mp3",
-    "date": "2026-12-06"
+    "date": "2026-12-06",
+    "summary": "一张纸、一支笔，钻进宜家的平板家具生意"
   },
   "speakers": [
     {"name": "Alice Fulwood", "color": "#fed370"},

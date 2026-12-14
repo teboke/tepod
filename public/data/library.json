@@ -8,6 +8,7 @@
         "show": "Drum Tower · The Economist",
         "audioSrc": "./audio/drum-tower-social-security.mp3",
         "date": "2026-12-12",
+        "summary": "月入六千的武汉骑手，为什么对社保不买账？",
         "duration": 1634.978,
         "speakers": [
           {
@@ -89,6 +90,7 @@
         "show": "Money Talks · The Economist",
         "audioSrc": "./audio/a-trip-to-the-home-of-ikea.mp3",
         "date": "2026-12-06",
+        "summary": "一张纸、一支笔，钻进宜家的平板家具生意",
         "duration": 1922.69,
         "speakers": [
           {
@@ -200,6 +202,7 @@
         "show": "Money Talks · The Economist",
         "audioSrc": "./audio/jensen-huangs-china-problem.mp3",
         "date": "2026-11-29",
+        "summary": "走私、挖人、远程访问：英伟达的中国困局",
         "duration": 1961.691,
         "speakers": [
           {
