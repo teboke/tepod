@@ -12,31 +12,14 @@ useOutsideClick(root, () => {
   open.value = false;
 });
 
-// 滚动时让胶囊淡出：往下浏览（手指上划/页面下滚）时消失，往回看时出现，停手后延迟恢复
-const HIDDEN_DELAY = 600;
+// 滚动方向控制显隐：往下浏览（手指上划/页面下滚）时淡出，只有主动往回划才出现。
+// 不用定时器自动恢复——没有非交互时的动画，更跟手也不会掉帧。
 const SWIPE_MIN = 8;
 let lastTouchY = 0;
 let lastScrollY = 0;
-let showTimer: ReturnType<typeof setTimeout> | null = null;
-
-function clearShowTimer(): void {
-  if (showTimer !== null) {
-    clearTimeout(showTimer);
-    showTimer = null;
-  }
-}
-
-function scheduleShow(): void {
-  clearShowTimer();
-  showTimer = setTimeout(() => {
-    hidden.value = false;
-    showTimer = null;
-  }, HIDDEN_DELAY);
-}
 
 function onTouchStart(event: TouchEvent): void {
   lastTouchY = event.touches[0]?.clientY ?? 0;
-  clearShowTimer();
 }
 
 function onTouchMove(event: TouchEvent): void {
@@ -45,17 +28,7 @@ function onTouchMove(event: TouchEvent): void {
   if (Math.abs(dy) < SWIPE_MIN) return;
   lastTouchY = y;
   if (open.value) return;
-  if (dy > 0) {
-    hidden.value = true;
-    scheduleShow();
-  } else {
-    hidden.value = false;
-    clearShowTimer();
-  }
-}
-
-function onTouchEnd(): void {
-  scheduleShow();
+  hidden.value = dy > 0;
 }
 
 function onScroll(): void {
@@ -64,17 +37,10 @@ function onScroll(): void {
   lastScrollY = y;
   if (y <= 1) {
     hidden.value = false;
-    clearShowTimer();
     return;
   }
   if (Math.abs(dy) < 2 || open.value) return;
-  if (dy > 0) {
-    hidden.value = true;
-    scheduleShow();
-  } else {
-    hidden.value = false;
-    clearShowTimer();
-  }
+  hidden.value = dy > 0;
 }
 
 onMounted(() => {
@@ -82,23 +48,17 @@ onMounted(() => {
   window.addEventListener('scroll', onScroll, {passive: true});
   window.addEventListener('touchstart', onTouchStart, {passive: true});
   window.addEventListener('touchmove', onTouchMove, {passive: true});
-  window.addEventListener('touchend', onTouchEnd, {passive: true});
 });
 
 onBeforeUnmount(() => {
-  clearShowTimer();
   window.removeEventListener('scroll', onScroll);
   window.removeEventListener('touchstart', onTouchStart);
   window.removeEventListener('touchmove', onTouchMove);
-  window.removeEventListener('touchend', onTouchEnd);
 });
 
 function toggle(): void {
   open.value = !open.value;
-  if (open.value) {
-    hidden.value = false;
-    clearShowTimer();
-  }
+  if (open.value) hidden.value = false;
 }
 
 function choose(kind: 'todo' | 'note'): void {
