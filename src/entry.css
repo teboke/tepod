@@ -4,13 +4,18 @@
   left: 50%;
   bottom: calc(var(--dock-bottom) + var(--safe-bottom));
   z-index: 30;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 10px;
   width: min(210px, calc(100vw - 2 * var(--dock-inset)));
+  /* 固定高度让胶囊与两半重叠定位，切换时不撑开容器 */
+  height: 52px;
   transform: translateX(-50%);
   transition: opacity 0.25s ease;
+}
+
+/* 两种形态占满容器、彼此重叠，交叉淡入淡出 */
+.action-dock > .dock-pill,
+.action-dock > .dock-split {
+  position: absolute;
+  inset: 0;
 }
 
 /* 往下浏览时淡出让开内容；菜单打开时始终可见 */
@@ -110,12 +115,14 @@
 
 .dock-split-enter-active,
 .dock-split-leave-active {
-  transition: opacity 0.16s;
+  transition: opacity 0.18s ease, transform 0.18s ease;
+  will-change: opacity, transform;
 }
 
 .dock-split-enter-from,
 .dock-split-leave-to {
   opacity: 0;
+  transform: scale(0.94) translateY(6px);
 }
 
 /* ── 编辑页 ── */

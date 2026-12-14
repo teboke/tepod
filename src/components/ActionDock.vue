@@ -81,7 +81,7 @@ function onKeydown(event: KeyboardEvent): void {
     :class="{'is-hidden': hidden && !open}"
     @keydown="onKeydown"
   >
-    <Transition name="dock-split" mode="out-in">
+    <Transition name="dock-split">
       <div v-if="open" key="split" class="dock-split" role="menu" aria-label="新增内容">
         <button type="button" class="dock-half" role="menuitem" @click="choose('todo')">
           <svg class="dock-half-icon" viewBox="0 0 24 24" aria-hidden="true">
