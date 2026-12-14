@@ -10,6 +10,13 @@
   gap: 10px;
   width: min(210px, calc(100vw - 2 * var(--dock-inset)));
   transform: translateX(-50%);
+  transition: opacity 0.25s ease;
+}
+
+/* 往下浏览时淡出让开内容；菜单打开时始终可见 */
+.action-dock.is-hidden {
+  opacity: 0;
+  pointer-events: none;
 }
 
 .dock-pill {
@@ -21,8 +28,7 @@
   padding: 0 20px;
   border: 1px solid color-mix(in srgb, var(--bright) 12%, transparent);
   border-radius: 999px;
-  background: color-mix(in srgb, var(--panel) 88%, transparent);
-  box-shadow: var(--shadow-pop);
+  background: color-mix(in srgb, var(--panel) 25%, transparent);
   backdrop-filter: blur(18px);
   color: var(--upcoming);
   font-family: var(--sans-zh);
