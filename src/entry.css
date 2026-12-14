@@ -376,6 +376,10 @@
   font-size: 16px;
   line-height: 1.5;
   outline: none;
+  resize: none;
+  overflow: hidden;
+  white-space: pre-wrap;
+  word-break: break-word;
 }
 
 .edit-item-input.is-done {

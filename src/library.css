@@ -235,7 +235,7 @@
 }
 
 .tl-link:hover {
-  color: var(--bright);
+  color: var(--link);
 }
 
 /* 勾选框 */

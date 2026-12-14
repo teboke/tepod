@@ -133,11 +133,27 @@ watch(
   }
 );
 
+// 所有清单输入框（textarea），用于聚焦与自动撑高
+function itemInputs(): HTMLTextAreaElement[] {
+  return Array.from(document.querySelectorAll<HTMLTextAreaElement>('.edit-item-input'));
+}
+
+// textarea 随内容自动变高，长文本折行不被截断
+function autoGrow(el: HTMLTextAreaElement): void {
+  el.style.height = 'auto';
+  el.style.height = `${el.scrollHeight}px`;
+}
+
+function growAll(): void {
+  itemInputs().forEach(autoGrow);
+}
+
 // 光标：指定了子项就落那一行，否则待办落首行、笔记落正文
 onMounted(() => {
   nextTick(() => {
+    growAll();
     if (props.focusItemId) {
-      const el = document.querySelector<HTMLInputElement>(
+      const el = document.querySelector<HTMLTextAreaElement>(
         `.edit-item-input[data-item-id="${CSS.escape(props.focusItemId)}"]`
       );
       el?.focus();
@@ -149,8 +165,7 @@ onMounted(() => {
 });
 
 function focusFirstItem(): void {
-  const first = document.querySelector<HTMLInputElement>('.edit-item-input');
-  first?.focus();
+  itemInputs()[0]?.focus();
 }
 
 function addItem(): void {
@@ -198,12 +213,13 @@ function onTitleEnter(): void {
   else bodyEl.value?.focus();
 }
 
-// 清单回车新增一行并聚焦
+// 清单回车新增一行并聚焦（不换行，长文本靠自动折行）
 async function onItemEnter(event: KeyboardEvent): Promise<void> {
   event.preventDefault();
   addItem();
   await nextTick();
-  const inputs = document.querySelectorAll<HTMLInputElement>('.edit-item-input');
+  growAll();
+  const inputs = itemInputs();
   inputs[inputs.length - 1]?.focus();
 }
 
@@ -218,8 +234,13 @@ async function onItemBackspace(index: number, event: KeyboardEvent): Promise<voi
   event.preventDefault();
   removeItem(items.value[index].id);
   await nextTick();
-  const inputs = document.querySelectorAll<HTMLInputElement>('.edit-item-input');
+  growAll();
+  const inputs = itemInputs();
   inputs[Math.max(0, index - 1)]?.focus();
+}
+
+function onItemInput(event: Event): void {
+  autoGrow(event.target as HTMLTextAreaElement);
 }
 </script>
 
@@ -281,16 +302,17 @@ async function onItemBackspace(index: number, event: KeyboardEvent): Promise<voi
           >
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7" /></svg>
           </button>
-          <input
+          <textarea
             v-model="item.text"
             class="edit-item-input"
             :class="{'is-done': item.done}"
             :data-item-id="item.id"
-            type="text"
+            rows="1"
             aria-label="待办项"
+            @input="onItemInput"
             @keydown.enter="onItemEnter"
             @keydown.backspace="onItemBackspace(index, $event)"
-          />
+          ></textarea>
           <div class="edit-item-tools">
             <button
               type="button"
