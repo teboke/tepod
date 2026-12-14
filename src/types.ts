@@ -43,3 +43,42 @@ export interface EpisodeDetail {
 export interface Library {
   episodes: Episode[];
 }
+
+// 时间线新增条目：待办可勾选完成，笔记是自由文本
+interface EntryBase {
+  id: string;
+  createdAt: number;
+  updatedAt: number;
+}
+
+// 待办子项是一等公民：每行独立决定关联节目与截止日期
+export interface TodoItem {
+  id: string;
+  text: string;
+  done: boolean;
+  // 勾选完成的时刻，取消勾选时清除
+  completedAt?: number;
+  // 每项各自关联到某一期节目
+  episodeId?: string;
+  // 截止日期 'YYYY-MM-DD'，可空
+  dueDate?: string;
+}
+
+// 标题只是分组名，容器本身不带关联与截止
+export interface TodoEntry extends EntryBase {
+  kind: 'todo';
+  title: string;
+  items: TodoItem[];
+}
+
+export interface NoteEntry extends EntryBase {
+  kind: 'note';
+  title: string;
+  body: string;
+  // 笔记的关联仍在整条上
+  episodeId?: string;
+  // 播放器标记：记下产生这条笔记时的播放秒数
+  at?: number;
+}
+
+export type Entry = TodoEntry | NoteEntry;

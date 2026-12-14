@@ -527,24 +527,35 @@
 }
 
 .caption {
-  display: grid;
-  grid-template-columns: 165px 54px 1fr;
-  gap: 12px;
+  display: flex;
+  align-items: stretch;
+  gap: 4px;
   width: 100%;
   padding: 8px 12px;
-  border: 0;
   border-radius: var(--radius);
-  background: transparent;
   color: var(--upcoming);
-  text-align: left;
   line-height: 1.7;
-  cursor: pointer;
   /* 全文不降透明度，靠明度分层；行距放宽便于久读 */
   transition: background 0.2s, color 0.2s;
 }
 
+.caption-main {
+  display: grid;
+  grid-template-columns: 165px 54px 1fr;
+  gap: 12px;
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
 .caption:hover,
-.caption:focus-visible {
+.caption:focus-within {
   background: var(--gold-a08);
   color: var(--past);
 }
@@ -552,6 +563,45 @@
 .caption.active {
   color: var(--bright);
   background: var(--ember-a10);
+}
+
+.caption-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: 28px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--upcoming);
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.2s, color 0.2s;
+}
+
+.caption:hover .caption-mark,
+.caption:focus-within .caption-mark {
+  opacity: 1;
+}
+
+.caption-mark:hover,
+.caption-mark.is-marked {
+  color: var(--ember);
+}
+
+.caption-mark.is-marked {
+  opacity: 1;
+}
+
+.caption-mark svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.6;
 }
 
 .speaker {
@@ -651,9 +701,12 @@ mark {
   }
 
   .caption {
+    padding: 9px 10px;
+  }
+
+  .caption-main {
     grid-template-columns: 1fr auto;
     gap: 0 10px;
-    padding: 9px 10px;
   }
 
   .speaker {
@@ -668,6 +721,11 @@ mark {
 
   .text {
     grid-column: 1 / -1;
+  }
+
+  /* 手机上标记常驻可见（无 hover） */
+  .caption-mark {
+    opacity: 1;
   }
 
   .caption:active,

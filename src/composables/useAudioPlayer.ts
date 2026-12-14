@@ -139,8 +139,10 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
     if (!audio) return;
     duration.value = audio.duration;
 
-    const requested = Number(new URL(window.location.href).searchParams.get('t'));
-    let target = Number.isFinite(requested) && requested > 0 ? requested : 0;
+    const raw = new URL(window.location.href).searchParams.get('t');
+    const requested = Number(raw);
+    const fromMark = raw !== null && Number.isFinite(requested) && requested > 0;
+    let target = fromMark ? requested : 0;
     if (target === 0) {
       try {
         target = Number(localStorage.getItem(storageKey())) || 0;
@@ -148,7 +150,8 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
         target = 0;
       }
     }
-    if (target > 0) seek(Math.min(target, audio.duration));
+    // 标记跳转带 ?t=：定位后直接开始播放；仅恢复上次进度时保持暂停
+    if (target > 0) seek(Math.min(target, audio.duration), fromMark);
   }
 
   return {

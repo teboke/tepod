@@ -12,8 +12,10 @@ const props = defineProps<{
   activeCaptionId: string | null;
   query: string;
   followEnabled: boolean;
+  markedTimes: number[];
 }>();
-const emit = defineEmits<{seek: [time: number]}>();
+const emit = defineEmits<{seek: [time: number]; mark: [time: number]}>();
+const markedSet = computed(() => new Set(props.markedTimes));
 
 const container = ref<HTMLElement | null>(null);
 const pickerOpen = ref(false);
@@ -120,20 +122,33 @@ onBeforeUnmount(() => {
         <span class="chapter-time">{{ formatTime(chapter.start) }}</span>
         <svg class="chapter-caret" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5" /></svg>
       </button>
-      <button
+      <div
         v-for="caption in chapter.items"
         :key="caption.id"
         class="caption"
         :class="{active: caption.id === activeCaptionId}"
         :data-caption-id="caption.id"
-        @click="emit('seek', caption.start)"
       >
-        <span class="speaker" :class="toneClass(caption.speaker)">
-          {{ caption.speaker }}
-        </span>
-        <span class="stamp">{{ formatTime(caption.start) }}</span>
-        <span class="text" v-html="highlightHtml(caption.text, query)"></span>
-      </button>
+        <button type="button" class="caption-main" @click="emit('seek', caption.start)">
+          <span class="speaker" :class="toneClass(caption.speaker)">
+            {{ caption.speaker }}
+          </span>
+          <span class="stamp">{{ formatTime(caption.start) }}</span>
+          <span class="text" v-html="highlightHtml(caption.text, query)"></span>
+        </button>
+        <button
+          type="button"
+          class="caption-mark"
+          :class="{'is-marked': markedSet.has(caption.start)}"
+          :aria-label="markedSet.has(caption.start) ? `已标记 ${formatTime(caption.start)}，再点可新增标记` : `标记 ${formatTime(caption.start)}`"
+          @click="emit('mark', caption.start)"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1" />
+            <circle cx="12" cy="12" r="3.5" />
+          </svg>
+        </button>
+      </div>
     </section>
     <p v-if="props.loading" class="empty">正在加载字幕…</p>
     <p v-else-if="!filtered.length" class="empty">No captions match “{{ query }}”.</p>

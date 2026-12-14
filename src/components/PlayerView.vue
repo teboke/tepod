@@ -13,7 +13,13 @@ const props = defineProps<{
   audioSrc: string;
   captions: Caption[];
   captionsLoading: boolean;
+  markedTimes: number[];
 }>();
+
+const emit = defineEmits<{mark: [at: number]}>();
+function onMark(at: number): void {
+  emit('mark', at);
+}
 
 const episodeRef = computed(() => props.episode);
 const player = useAudioPlayer(episodeRef);
@@ -147,7 +153,7 @@ onBeforeUnmount(() => {
           @focus="searchFocused = true"
           @blur="searchFocused = false"
         />
-        <span class="hint">点字幕即播 · 空格暂停 · 方向键前后 5 秒</span>
+        <span class="hint">点字幕即播 · 句尾标记 · 空格暂停 · 方向键前后 5 秒</span>
       </div>
     </div>
 
@@ -159,7 +165,9 @@ onBeforeUnmount(() => {
       :active-caption-id="activeCaption?.id ?? null"
       :query="query"
       :follow-enabled="!searchFocused"
+      :marked-times="markedTimes"
       @seek="player.seekAndPlay"
+      @mark="onMark"
     />
 
     <audio

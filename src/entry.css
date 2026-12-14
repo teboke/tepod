@@ -1,0 +1,705 @@
+/* ── 底部胶囊：整条可点，+ 号展开二级菜单 ── */
+.action-dock {
+  position: fixed;
+  left: 50%;
+  bottom: calc(var(--dock-bottom) + var(--safe-bottom));
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: min(210px, calc(100vw - 2 * var(--dock-inset)));
+  transform: translateX(-50%);
+}
+
+.dock-pill {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  height: 52px;
+  padding: 0 20px;
+  border: 1px solid color-mix(in srgb, var(--bright) 12%, transparent);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--panel) 88%, transparent);
+  box-shadow: var(--shadow-pop);
+  backdrop-filter: blur(18px);
+  color: var(--upcoming);
+  font-family: var(--sans-zh);
+  font-size: 13px;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.dock-pill:hover {
+  border-color: var(--ember-a70);
+}
+
+.dock-plus {
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  flex: 0 0 auto;
+  color: var(--ember);
+}
+
+.dock-plus svg {
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-width: 2;
+  transition: transform 0.25s ease;
+}
+
+.dock-plus.is-open svg {
+  transform: rotate(45deg);
+}
+
+.dock-hint {
+  flex: 1;
+}
+
+.dock-menu {
+  width: 100%;
+  padding: 6px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--panel-solid);
+  box-shadow: var(--shadow-pop);
+}
+
+.dock-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 12px 14px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--past);
+  font-family: var(--sans-zh);
+  font-size: 14px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.dock-menu-item:hover {
+  background: var(--ember-a10);
+  color: var(--bright);
+}
+
+.dock-menu-icon {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 auto;
+  fill: none;
+  stroke: var(--ember);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.6;
+}
+
+.dock-menu-enter-active,
+.dock-menu-leave-active {
+  transition: opacity 0.18s, transform 0.18s;
+}
+
+.dock-menu-enter-from,
+.dock-menu-leave-to {
+  opacity: 0;
+  transform: translateY(8px) scale(0.97);
+}
+
+/* ── 编辑页 ── */
+.editor {
+  display: flex;
+  flex-direction: column;
+  max-width: 520px;
+  min-height: calc(100vh - var(--app-pad-top) - var(--safe-top) - var(--app-pad-bottom) - 24px);
+  margin: 0 auto;
+  padding: calc(var(--safe-top) + 24px) 20px 0;
+}
+
+.editor-title-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line);
+}
+
+.editor-title-input {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--bright);
+  font-family: var(--sans-zh);
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.35;
+  outline: none;
+}
+
+.editor-title-input::placeholder {
+  color: var(--upcoming);
+}
+
+/* 日期选择器 */
+.date-picker {
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.date-trigger {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  max-width: 160px;
+  padding: 6px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--upcoming);
+  cursor: pointer;
+  transition: color 0.2s, background 0.2s;
+}
+
+.date-trigger:hover,
+.date-trigger.has-value {
+  background: var(--ember-a10);
+  color: var(--ember);
+}
+
+.date-icon {
+  width: 17px;
+  height: 17px;
+  flex: 0 0 auto;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.6;
+}
+
+.date-value {
+  font-family: var(--sans-zh);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.date-panel {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 8px);
+  z-index: 10;
+  width: 260px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--panel-solid);
+  box-shadow: var(--shadow-pop);
+}
+
+/* 内嵌模式：容器不生成盒子，触发按钮与面板直接参与浮层行布局 */
+.date-picker.is-inline {
+  display: contents;
+}
+
+/* grid 0fr↔1fr 让互斥切换时浮层高度平滑变化 */
+.panel-collapse {
+  display: grid;
+  grid-template-rows: 0fr;
+  flex: 1 1 100%;
+  transition: grid-template-rows 0.26s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.panel-collapse.is-open {
+  grid-template-rows: 1fr;
+}
+
+.panel-collapse-inner {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.date-panel-inline {
+  position: static;
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px;
+  box-shadow: none;
+}
+
+.date-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.date-head button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--upcoming);
+  cursor: pointer;
+}
+
+.date-head button:hover {
+  background: var(--ember-a10);
+  color: var(--ember);
+}
+
+.date-head svg {
+  width: 15px;
+  height: 15px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+}
+
+.date-month {
+  color: var(--bright);
+  font-family: var(--sans-zh);
+  font-size: 13px;
+}
+
+.date-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 2px;
+}
+
+.date-weekday {
+  padding: 4px 0;
+  color: var(--upcoming);
+  font-family: var(--sans-zh);
+  font-size: 11px;
+  text-align: center;
+}
+
+.date-cell {
+  aspect-ratio: 1;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--past);
+  font-family: var(--mono);
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.date-cell:hover:not(:disabled) {
+  background: var(--ember-a10);
+  color: var(--bright);
+}
+
+.date-cell.is-today {
+  color: var(--ember);
+}
+
+.date-cell.is-selected {
+  background: var(--ember);
+  color: var(--bg);
+}
+
+.date-clear {
+  display: block;
+  margin: 10px auto 0;
+  padding: 4px 12px;
+  border: 0;
+  background: transparent;
+  color: var(--upcoming);
+  font-family: var(--sans-zh);
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.date-clear:hover {
+  color: var(--ember);
+}
+
+/* 清单 */
+.edit-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.edit-item {
+  position: relative;
+}
+
+.edit-item + .edit-item {
+  margin-top: 2px;
+}
+
+.edit-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* 编辑页的勾选框单独放大加粗，深色背景上才看得清 */
+.edit-row .tl-check {
+  width: 20px;
+  height: 20px;
+  border-width: 2px;
+  border-radius: 5px;
+}
+
+.edit-item-input {
+  flex: 1;
+  min-width: 0;
+  padding: 8px 0;
+  border: 0;
+  background: transparent;
+  color: var(--past);
+  font-family: var(--sans-zh);
+  font-size: 16px;
+  line-height: 1.5;
+  outline: none;
+}
+
+.edit-item-input.is-done {
+  color: var(--upcoming);
+  text-decoration: line-through;
+}
+
+.edit-item-tools {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 2px;
+}
+
+.edit-item-more {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--upcoming);
+  cursor: pointer;
+  transition: color 0.2s, background 0.2s;
+}
+
+.edit-item-more svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+}
+
+.edit-item-more:hover,
+.edit-item-more.is-active {
+  color: var(--ember);
+  background: var(--ember-a10);
+}
+
+.edit-item-more.has-attrs:not(.is-active) {
+  color: var(--ember);
+}
+
+.edit-item-move {
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.edit-item-move button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 16px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--upcoming);
+  cursor: pointer;
+}
+
+.edit-item-move button:hover:not(:disabled) {
+  color: var(--ember);
+}
+
+.edit-item-move svg {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+}
+
+/* 子项属性浮层 */
+.edit-item-panel {
+  position: absolute;
+  top: calc(100% + 4px);
+  right: 0;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 280px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--panel-solid);
+  box-shadow: var(--shadow-pop);
+  transform-origin: top right;
+}
+
+.panel-enter-active {
+  transition: opacity 0.18s ease, transform 0.22s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.panel-leave-active {
+  transition: opacity 0.14s ease, transform 0.14s ease-in;
+}
+
+.panel-enter-from,
+.panel-leave-to {
+  opacity: 0;
+  transform: translateY(-6px) scale(0.96);
+}
+
+.panel-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  min-height: 32px;
+}
+
+.panel-label {
+  width: 28px;
+  flex: 0 0 auto;
+  color: var(--upcoming);
+  font-family: var(--sans-zh);
+  font-size: 12px;
+}
+
+.panel-pill {
+  max-width: 200px;
+  padding: 5px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--upcoming);
+  font-family: var(--sans-zh);
+  font-size: 12px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+
+.panel-pill.has-link {
+  border-color: var(--ember-a70);
+  color: var(--ember);
+}
+
+.panel-remove {
+  align-self: flex-start;
+  margin-top: 4px;
+  padding: 4px 0;
+  border: 0;
+  background: transparent;
+  color: var(--upcoming);
+  font-family: var(--sans-zh);
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.panel-remove:hover {
+  color: var(--ember);
+}
+
+/* 节目选择器 */
+.episode-picker {
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.episode-picker.is-inline {
+  display: contents;
+}
+
+.picker-trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--upcoming);
+  cursor: pointer;
+  transition: color 0.2s, background 0.2s;
+}
+
+.picker-trigger svg {
+  width: 17px;
+  height: 17px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
+.picker-trigger.has-link {
+  color: var(--ember);
+  background: var(--ember-a10);
+}
+
+.picker-menu {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 8px);
+  z-index: 5;
+  min-width: 220px;
+  max-height: 220px;
+  overflow-y: auto;
+  padding: 6px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--panel-solid);
+  box-shadow: var(--shadow-pop);
+}
+
+.picker-menu-inline {
+  position: static;
+  min-width: 0;
+  width: 100%;
+  max-height: 200px;
+  margin-top: 6px;
+  box-shadow: none;
+}
+
+.picker-option {
+  display: block;
+  width: 100%;
+  padding: 10px 12px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--past);
+  font-family: var(--sans-zh);
+  font-size: 14px;
+  white-space: nowrap;
+  text-align: left;
+  cursor: pointer;
+}
+
+.picker-option:hover,
+.picker-option.is-selected {
+  background: var(--ember-a10);
+  color: var(--bright);
+}
+
+.picker-enter-active {
+  transition: opacity 0.18s ease, transform 0.2s cubic-bezier(0.2, 0.8, 0.2, 1);
+  transform-origin: top right;
+}
+
+.picker-leave-active {
+  transition: opacity 0.14s ease, transform 0.14s ease-in;
+}
+
+.picker-enter-from,
+.picker-leave-to {
+  opacity: 0;
+  transform: translateY(-6px);
+}
+
+/* 笔记正文与删除 */
+.editor-note-area {
+  width: 100%;
+  min-height: 240px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--past);
+  font-family: var(--sans-zh);
+  font-size: 16px;
+  line-height: 1.7;
+  outline: none;
+  resize: none;
+}
+
+.editor-note-area::placeholder {
+  color: var(--upcoming);
+}
+
+.editor-delete-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.editor-delete,
+.editor-delete-cancel {
+  padding: 8px 0;
+  border: 0;
+  background: transparent;
+  font-family: var(--sans-zh);
+  font-size: 13px;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.editor-delete,
+.editor-delete-cancel {
+  color: var(--upcoming);
+}
+
+.editor-delete:hover,
+.editor-delete.is-confirming {
+  color: var(--ember);
+}
+
+.editor-delete-cancel:hover {
+  color: var(--bright);
+}
+
+@media (max-width: 760px) {
+  .editor {
+    padding-inline: 14px;
+  }
+
+  .editor-title-input {
+    font-size: 22px;
+  }
+
+  .editor-title-row {
+    margin-bottom: 16px;
+  }
+}

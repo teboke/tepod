@@ -7,8 +7,12 @@ export function useOutsideClick(
   ignoreSelectors: string[] = []
 ): void {
   function onClick(event: MouseEvent): void {
+    // root 未挂载时（条件渲染的浮层尚未出现）不算“外部点击”，
+    // 否则任意点击都会触发回调，误关同一状态里的其它弹层
+    const el = root.value;
+    if (!el) return;
     const target = event.target as HTMLElement;
-    if (root.value?.contains(target)) return;
+    if (el.contains(target)) return;
     if (ignoreSelectors.some((selector) => target.closest(selector))) return;
     callback();
   }

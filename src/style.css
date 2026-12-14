@@ -21,6 +21,8 @@
   --ember-a70: color-mix(in srgb, var(--ember) 70%, transparent);
 
   /* 组件语义色 */
+  --link: #c9a7e0;
+  --link-a45: color-mix(in srgb, var(--link) 45%, transparent);
   --panel-solid: color-mix(in srgb, var(--panel) 96%, var(--bg));
   --chapter-head-number: #858585;
   --chapter-head-fg: #cccccc;
