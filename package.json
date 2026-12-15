@@ -6,8 +6,7 @@
   "scripts": {
     "dev": "vite --host 0.0.0.0",
     "build": "vue-tsc --noEmit && vite build",
-    "preview": "vite preview --host 0.0.0.0",
-    "build:data": "python3 scripts/build_data.py"
+    "preview": "vite preview --host 0.0.0.0"
   },
   "dependencies": {
     "vue": "^3.5.13"

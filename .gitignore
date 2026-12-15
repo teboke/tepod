@@ -4,8 +4,10 @@ dist-offline/
 dist-single/
 github-upload/
 
-# 加工用原始音频，本地留存即可，不推送（用转码后的 public/audio/*.mp3）
-source/*/episode.mp3
+# 本地加工与协作资料，仅保留在工作区，不入库
+source/
+scripts/
+.codebuddy/rules/collaboration.md
 
 # 根目录散落的原始素材（音频副本、随手照片），加工后入库的才是正式产物
 /*.mp3
