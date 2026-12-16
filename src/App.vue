@@ -142,13 +142,11 @@ function editEntry(id: string, itemId?: string): void {
   window.location.hash = `#/edit/${encodeURIComponent(id)}${query}`;
 }
 
-// 播放器标记：记住时间点，打开编辑页让用户写内容
+// 播放器标记：同一时间点复用已有笔记，否则新建；都打开编辑页让用户写内容
 function markAt(at: number): void {
   if (!selectedEpisode.value) return;
-  const created = entries.addMarker(selectedEpisode.value.meta.id, at);
-  editorKind.value = 'note';
-  window.history.pushState(null, '', `#/edit/${encodeURIComponent(created.id)}`);
-  syncView();
+  const target = entries.findOrCreateMarker(selectedEpisode.value.meta.id, at);
+  editEntry(target.id);
 }
 
 // 格式非法时导出损坏原文：外部备份，不声称已备份到本地

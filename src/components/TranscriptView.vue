@@ -140,7 +140,7 @@ onBeforeUnmount(() => {
           type="button"
           class="caption-mark"
           :class="{'is-marked': markedSet.has(caption.start)}"
-          :aria-label="markedSet.has(caption.start) ? `已标记 ${formatTime(caption.start)}，再点可新增标记` : `标记 ${formatTime(caption.start)}`"
+          :aria-label="markedSet.has(caption.start) ? `已标记 ${formatTime(caption.start)}，再点可查看笔记` : `标记 ${formatTime(caption.start)}`"
           @click="emit('mark', caption.start)"
         >
           <svg viewBox="0 0 24 24" aria-hidden="true">

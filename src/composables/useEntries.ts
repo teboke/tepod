@@ -124,6 +124,15 @@ export function useEntries(storage?: EntryStorage) {
     return entry;
   }
 
+  // 播放器书签：同一期同一时间点复用已有笔记，避免重复点标记堆出多条
+  function findOrCreateMarker(episodeId: string, at: number): NoteEntry {
+    const existing = entries.value.find(
+      (item): item is NoteEntry =>
+        item.kind === 'note' && item.episodeId === episodeId && item.at === at
+    );
+    return existing ?? addMarker(episodeId, at);
+  }
+
   function byId(id: string): Entry | null {
     return entries.value.find((item) => item.id === id) ?? null;
   }
@@ -217,6 +226,7 @@ export function useEntries(storage?: EntryStorage) {
     addTodo,
     addNote,
     addMarker,
+    findOrCreateMarker,
     byId,
     update,
     toggleItem,
