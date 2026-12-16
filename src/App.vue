@@ -151,6 +151,24 @@ function markAt(at: number): void {
   syncView();
 }
 
+// 格式非法时导出损坏原文：外部备份，不声称已备份到本地
+function downloadDamaged(): void {
+  const text = entries.exportDamaged();
+  if (!text) return;
+  const blob = new Blob([text], {type: 'application/json'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'tepod-entries-damaged.json';
+  a.click();
+  URL.revokeObjectURL(url);
+}
+
+// 确认后清空损坏数据回到空列表
+function resetDamaged(): void {
+  if (window.confirm('本地数据格式损坏，清空后无法恢复。确定继续？')) entries.resetDamaged();
+}
+
 // 编辑页输入即保存，不跳转
 function onEditorChange(fields: {
   title?: string;
@@ -159,6 +177,15 @@ function onEditorChange(fields: {
   episodeId?: string;
 }): void {
   if (editorId.value) entries.update(editorId.value, fields);
+}
+
+// 页面被关闭或切到后台时立即写盘：补上防抖定时器来不及触发的兜底。
+// 格式非法时 flush 会被写保护 gate 拦截，不会覆盖损坏原文。
+function onVisibilityChange(): void {
+  if (document.visibilityState === 'hidden') entries.flush();
+}
+function onPageHide(): void {
+  entries.flush();
 }
 
 // 删除后回主页，替换掉编辑页那条历史，侧滑不会弹回已删条目
@@ -183,6 +210,9 @@ function onHashChange(): void {
 onMounted(async () => {
   window.addEventListener('hashchange', onHashChange);
   window.addEventListener('popstate', onHashChange);
+  // 关页面/切后台兜底：防抖未触发时也要把最后输入写盘
+  window.addEventListener('pagehide', onPageHide);
+  document.addEventListener('visibilitychange', onVisibilityChange);
   await library.load();
   syncView();
 });
@@ -190,11 +220,22 @@ onMounted(async () => {
 onBeforeUnmount(() => {
   window.removeEventListener('hashchange', onHashChange);
   window.removeEventListener('popstate', onHashChange);
+  window.removeEventListener('pagehide', onPageHide);
+  document.removeEventListener('visibilitychange', onVisibilityChange);
 });
 </script>
 
 <template>
-  <div class="app" :class="{'library-view': view === 'library'}">
+  <div class="app" :class="{'library-view': view === 'library', 'is-locked': entries.formatInvalid.value}">
+    <div v-if="entries.formatInvalid.value" class="data-notice data-notice--danger" role="alert">
+      <span>本地数据格式损坏，已暂停写入以保护原始内容。此时无法编辑或新增内容，写的内容不会保存。请先导出原文留存，或清空后重新开始。</span>
+      <button type="button" @click="downloadDamaged">导出损坏原文</button>
+      <button type="button" @click="resetDamaged">清空并重来</button>
+    </div>
+    <div v-else-if="entries.writeError.value" class="data-notice" role="status">
+      <span>{{ entries.writeError.value }}</span>
+      <button type="button" @click="entries.retryWrite()">重试保存</button>
+    </div>
     <template v-if="view === 'library'">
       <EpisodeLibrary
         :episodes="episodes"

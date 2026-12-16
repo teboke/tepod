@@ -140,7 +140,7 @@
       "id": "s001c18",
       "speaker": "Ethan Wu",
       "start": 107.14,
-      "end": 109,
+      "end": 109.64,
       "text": "Another, uh, Lexington show, I take it.",
       "translation": "看来又是一期列克星敦现场啊。"
     },
@@ -220,7 +220,7 @@
       "id": "s003c03",
       "speaker": "Ethan Wu",
       "start": 133.88,
-      "end": 137.294,
+      "end": 139.68,
       "text": "We'll soon be relocating to the Big Apple, taking up the New York seat from Mr. Bird.",
       "translation": "我们很快要搬去大苹果（纽约），接手 Bird 先生的纽约位置。"
     },
@@ -347,16 +347,16 @@
     {
       "id": "s004c13",
       "speaker": "Alice Fulwood",
-      "start": 191.25,
-      "end": 197.438,
+      "start": 191.16,
+      "end": 197.92072836978772,
       "text": "Then that weekend, the news that Jensen had slept with an alleged spy. News came out. He resigns.",
       "translation": "然后那个周末，爆出黄仁勋和一名涉嫌间谍的女子有染；消息一出，他辞职了。"
     },
     {
       "id": "s004c14",
       "speaker": "Alice Fulwood",
-      "start": 197.438,
-      "end": 200.531,
+      "start": 197.92072836978772,
+      "end": 201.3,
       "text": "Things go down to like 160 bucks a shares.",
       "translation": "股价跌到 160 美元上下。"
     },
@@ -379,16 +379,16 @@
     {
       "id": "s004c17",
       "speaker": "Alice Fulwood",
-      "start": 210.156,
-      "end": 215.656,
+      "start": 207.76,
+      "end": 215.38856606606606,
       "text": "there's a 30% surge back to 160 bucks a share before things sold off a bit.",
       "translation": "股价又反弹了三成，回到 160 美元，之后略有回落。"
     },
     {
       "id": "s004c18",
       "speaker": "Alice Fulwood",
-      "start": 215.656,
-      "end": 220.812,
+      "start": 215.38856606606606,
+      "end": 222.54,
       "text": "And as we start taping, we're at like 155-ish, which is like 3.7 trillion-ish say.",
       "translation": "我们开录时大约是 155 美元，也就是市值 3.7 万亿上下。"
     },
@@ -420,7 +420,7 @@
       "id": "s004c22",
       "speaker": "Alice Fulwood",
       "start": 235.28,
-      "end": 236.969,
+      "end": 238.54,
       "text": "Like not the dot-com crash, not the global financial crisis.",
       "translation": "互联网泡沫破灭时没有，全球金融危机时也没有。"
     },
@@ -483,7 +483,7 @@
     {
       "id": "s005c05",
       "speaker": "Ethan Wu",
-      "start": 264.299,
+      "start": 263.92,
       "end": 265.52,
       "text": "So today on the show,",
       "translation": "所以今天，"
@@ -524,7 +524,7 @@
       "id": "s006c02",
       "speaker": "Shailesh Chitnis",
       "start": 281.04,
-      "end": 282.143,
+      "end": 283.06,
       "text": "So I think that's a fair characterisation.",
       "translation": "算是个贴切的说法。"
     },
@@ -556,7 +556,7 @@
       "id": "s008c02",
       "speaker": "Shailesh Chitnis",
       "start": 290.14,
-      "end": 293.25,
+      "end": 294.66,
       "text": "which I think seems almost like years ago now at this point where I spent a few days",
       "translation": "现在回头看简直像好几年前了，那时我在台湾陪了他几天，"
     },
@@ -651,8 +651,8 @@
     {
       "id": "s011c03",
       "speaker": "Ethan Wu",
-      "start": 334.776,
-      "end": 340.448,
+      "start": 333.56,
+      "end": 340.7,
       "text": "I mean there's a whole new swath of like political and national security risks, like a whole range of investigations.",
       "translation": "眼下多了一整片政治和国家安全风险，还有一连串调查。"
     },
@@ -683,7 +683,7 @@
     {
       "id": "s012c03",
       "speaker": "Shailesh Chitnis",
-      "start": 350.397,
+      "start": 349.02,
       "end": 353.88,
       "text": "So first and foremost, he's gonna be spending a lot of time talking to lawmakers in DC.",
       "translation": "首先，他要花大量时间跟华盛顿的议员们谈。"
@@ -707,7 +707,7 @@
     {
       "id": "s012c06",
       "speaker": "Shailesh Chitnis",
-      "start": 362.452,
+      "start": 360.2,
       "end": 363.96,
       "text": "and I think they're gonna point fingers at the board. So there's that.",
       "translation": "我想他们会指责（point fingers at）董事会。这是其一。"
@@ -1364,7 +1364,7 @@
       "id": "s020c01",
       "speaker": "Ethan Wu",
       "start": 689.16,
-      "end": 693.947,
+      "end": 694.64,
       "text": "Yeah, I mean, Shailesh, in particular, the Super Micro case is, like, quite startling.",
       "translation": "对，Shailesh，尤其超微（Supermicro）这个案子，相当惊人。"
     },
@@ -1379,8 +1379,8 @@
     {
       "id": "s020c03",
       "speaker": "Ethan Wu",
-      "start": 702.427,
-      "end": 706.313,
+      "start": 702.3,
+      "end": 708.54,
       "text": "including one co-founder of the firm who does deny these allegations,",
       "translation": "包括一位否认指控的公司联合创始人，"
     },
@@ -1443,8 +1443,8 @@
     {
       "id": "s021c01",
       "speaker": "Shailesh Chitnis",
-      "start": 742,
-      "end": 742.276,
+      "start": 742.0,
+      "end": 742.76,
       "text": "Absolutely,",
       "translation": "完全同意，"
     },
@@ -1716,15 +1716,15 @@
       "id": "s023c14",
       "speaker": "Ethan Wu",
       "start": 891.53,
-      "end": 891.8299999999999,
+      "end": 892.7462748643761,
       "text": "In this part of the region,",
       "translation": "也非常沮丧——"
     },
     {
       "id": "s023c15",
       "speaker": "Ethan Wu",
-      "start": 891.8299999999999,
-      "end": 897,
+      "start": 892.7462748643761,
+      "end": 897.61,
       "text": "I think also been very frustrated because they're obsessed with this issue and they can't get a clear steer from their bosses in DC.",
       "translation": "他们死盯着这个问题，却从华盛顿的上级那里得不到明确的指示。"
     },
@@ -1756,7 +1756,7 @@
       "id": "s024c04",
       "speaker": "Shailesh Chitnis",
       "start": 909.69,
-      "end": 911.538,
+      "end": 912.31,
       "text": "which is agency under the Department of Commerce,",
       "translation": "它是商务部下属的机构，"
     },
@@ -1772,7 +1772,7 @@
       "id": "s024c06",
       "speaker": "Shailesh Chitnis",
       "start": 917.33,
-      "end": 922.038,
+      "end": 923.79,
       "text": "It has a list of different questions that each company must ask from its customer or customer's customer, and if they're satisfied,",
       "translation": "上面列着一系列问题，每家公司都必须问客户、或客户的客户，如果他们满意了，"
     },
@@ -1852,7 +1852,7 @@
       "id": "s025c01",
       "speaker": "Ethan Wu",
       "start": 953.49,
-      "end": 953.79,
+      "end": 954.15,
       "text": "Right.",
       "translation": "对。"
     },
@@ -1916,7 +1916,7 @@
       "id": "s026c01",
       "speaker": "Shailesh Chitnis",
       "start": 973.11,
-      "end": 973.615,
+      "end": 974.17,
       "text": "Yeah, absolutely.",
       "translation": "对，完全正确。"
     },
@@ -1963,7 +1963,7 @@
     {
       "id": "s026c07",
       "speaker": "Shailesh Chitnis",
-      "start": 996.077,
+      "start": 994.17,
       "end": 1001.14,
       "text": "for a lot this overseas cloud compute capacity, now has roughly half the AI computing power as the EU.",
       "translation": "海外云算力的一大枢纽，现在拥有的 AI 算力大约是欧盟的一半。"
@@ -2067,7 +2067,7 @@
     {
       "id": "s028c03",
       "speaker": "Shailesh Chitnis",
-      "start": 1046.773,
+      "start": 1044.93,
       "end": 1049.07,
       "text": "This has been deliberate choice by successive administrations for a very particular reason,",
       "translation": "这是历届政府出于一个很具体的考虑而做的刻意选择，"
@@ -2123,7 +2123,7 @@
     {
       "id": "s028c10",
       "speaker": "Shailesh Chitnis",
-      "start": 1076.906,
+      "start": 1075.71,
       "end": 1082.05,
       "text": "I think this has been deliberate choice to actually move some of that demand from the mainland to overseas.",
       "translation": "这是把那部分需求从大陆挪到海外的刻意选择。"
@@ -2171,8 +2171,8 @@
     {
       "id": "s029c03",
       "speaker": "Ethan Wu",
-      "start": 1105.265,
-      "end": 1109.477,
+      "start": 1104.57,
+      "end": 1110.13,
       "text": "And by the end of the Biden administration, they put in this AI diffusion rule,",
       "translation": "到拜登政府末期，他们出台了 AI 扩散规则（AI diffusion rule），"
     },
@@ -2228,7 +2228,7 @@
       "id": "s029c10",
       "speaker": "Ethan Wu",
       "start": 1132.39,
-      "end": 1136.992,
+      "end": 1138.49,
       "text": "which could then be cut off further in the future if the US decided there was some kind of policy in place with Biden.",
       "translation": "将来如果美国按拜登那套政策拍板，还可以进一步切断。"
     },
@@ -2268,7 +2268,7 @@
       "id": "s029c15",
       "speaker": "Ethan Wu",
       "start": 1149.79,
-      "end": 1152.435,
+      "end": 1154.63,
       "text": "Yeah So it's been like a year and a half and they just haven't really replaced it.",
       "translation": "也就是说拖了一年半，他们都没真的换掉。"
     },
@@ -2340,7 +2340,7 @@
       "id": "s031c01",
       "speaker": "Alice Fulwood",
       "start": 1188.51,
-      "end": 1188.81,
+      "end": 1189.19,
       "text": "Yeah,",
       "translation": "对，"
     },
@@ -2396,7 +2396,7 @@
       "id": "s032c01",
       "speaker": "Shailesh Chitnis",
       "start": 1215.31,
-      "end": 1221.962,
+      "end": 1222.69,
       "text": "Proponents would argue it's better that these Chinese companies are training on American tech so that at some point in the future,",
       "translation": "支持者会争辩说，让这些中国公司用美国技术来训练更好，"
     },
@@ -2620,7 +2620,7 @@
       "id": "s036c01",
       "speaker": "Shailesh Chitnis",
       "start": 1341.43,
-      "end": 1341.73,
+      "end": 1342.43,
       "text": "Absolutely,",
       "translation": "完全同意，"
     },
@@ -2804,7 +2804,7 @@
       "id": "s038c10",
       "speaker": "Shailesh Chitnis",
       "start": 1428.11,
-      "end": 1430.929,
+      "end": 1434.11,
       "text": "they took actually notebooks where they hand-wrote all the different process steps to make these memory chips.",
       "translation": "带走了笔记本，上面手写着制造这些存储芯片的每一道工艺步骤。"
     },
@@ -2884,15 +2884,15 @@
       "id": "s038c20",
       "speaker": "Shailesh Chitnis",
       "start": 1465.81,
-      "end": 1466.11,
+      "end": 1468.2698120128382,
       "text": "Now, obviously, CXMT has not said anything about this.",
       "translation": "当然，长鑫存储对此没做任何表态。"
     },
     {
       "id": "s038c21",
       "speaker": "Shailesh Chitnis",
-      "start": 1466.11,
-      "end": 1466.986,
+      "start": 1468.2698120128382,
+      "end": 1469.91,
       "text": "I assume they would deny it.",
       "translation": "我猜他们会否认。"
     },
@@ -3100,7 +3100,7 @@
       "id": "s042c01",
       "speaker": "Shailesh Chitnis",
       "start": 1572.57,
-      "end": 1572.6,
+      "end": 1573.61,
       "text": "Yeah, absolutely.",
       "translation": "对，绝对可以。"
     },
@@ -3115,8 +3115,8 @@
     {
       "id": "s042c03",
       "speaker": "Shailesh Chitnis",
-      "start": 1575.6,
-      "end": 1579.8,
+      "start": 1574.99,
+      "end": 1580.09,
       "text": "First and foremost is China's push towards self-reliance is not going to go away.",
       "translation": "首先是，中国追求自力更生（self-reliance）的势头不会消失。"
     },
@@ -3156,7 +3156,7 @@
       "id": "s042c08",
       "speaker": "Shailesh Chitnis",
       "start": 1598.53,
-      "end": 1601.7,
+      "end": 1602.15,
       "text": "Now, smuggling is not gonna go away, that will continue to exist.",
       "translation": "走私不会消失，它会一直存在。"
     },
@@ -3203,7 +3203,7 @@
     {
       "id": "s042c14",
       "speaker": "Shailesh Chitnis",
-      "start": 1623.0,
+      "start": 1621.11,
       "end": 1629.19,
       "text": "And to give you a sense, we go back to chip-making tools, the EUV machines, which is extreme ultraviolet lithography tools.",
       "translation": "给你个参照：回到制芯设备，EUV 机器，也就是极紫外光刻（extreme ultraviolet lithography）设备。"
@@ -3308,15 +3308,15 @@
       "id": "s043c03",
       "speaker": "Alice Fulwood",
       "start": 1681.25,
-      "end": 1686.84,
+      "end": 1687.4524242424243,
       "text": "sort of crack down on smuggling, maybe a reduction in Chinese companies' capabilities to use remote access,",
       "translation": "比如打击走私、削弱中国企业远程访问的能力，诸如此类，"
     },
     {
       "id": "s043c04",
       "speaker": "Alice Fulwood",
-      "start": 1686.84,
-      "end": 1692.12,
+      "start": 1687.4524242424243,
+      "end": 1693.29,
       "text": "all of these kinds of things, what impact is that going to have on NVIDIA's revenues?",
       "translation": "这会对英伟达的收入造成什么影响？"
     },
@@ -3340,7 +3340,7 @@
       "id": "s043c07",
       "speaker": "Alice Fulwood",
       "start": 1701.87,
-      "end": 1704,
+      "end": 1704.37,
       "text": "An impact, I guess, in their next earnings.",
       "translation": "我想，会在它们下一季的财报里体现出来。"
     },
@@ -3371,8 +3371,8 @@
     {
       "id": "s044c04",
       "speaker": "Shailesh Chitnis",
-      "start": 1713.377,
-      "end": 1713.677,
+      "start": 1711.75,
+      "end": 1713.47,
       "text": "I don't think that is true.",
       "translation": "我不相信这是真的。"
     },
@@ -3395,7 +3395,7 @@
     {
       "id": "s044c07",
       "speaker": "Shailesh Chitnis",
-      "start": 1726.082,
+      "start": 1722.97,
       "end": 1730.31,
       "text": "And so a lot the shipments that go to those countries are actually going towards fulfilling demand for Chinese AI.",
       "translation": "所以运到那些国家的货，很多其实是在满足中国 AI 的需求。"
@@ -3443,8 +3443,8 @@
     {
       "id": "s044c13",
       "speaker": "Shailesh Chitnis",
-      "start": 1749.979,
-      "end": 1757.541,
+      "start": 1749.07,
+      "end": 1758.99,
       "text": "I think the short-term closing this off is not going to impact Nvidia because they've guided around 75% year-on-year growth excluding Chinese AI chips, right?",
       "translation": "我认为短期关闭不会冲击英伟达，因为他们给出的业绩指引是约 75% 的同比增长，还不含中国 AI 芯片，对吧？"
     },
@@ -3484,15 +3484,15 @@
       "id": "s044c18",
       "speaker": "Shailesh Chitnis",
       "start": 1772.95,
-      "end": 1773.25,
+      "end": 1774.3068897117166,
       "text": "It's 50, 75, whatever the number you have.",
       "translation": "50%、75%，随便哪个数字。"
     },
     {
       "id": "s044c19",
       "speaker": "Shailesh Chitnis",
-      "start": 1773.25,
-      "end": 1776.9,
+      "start": 1774.3068897117166,
+      "end": 1777.19,
       "text": "And that's really hard for a company that's gonna reach around $700 billion in revenue next year.",
       "translation": "可对一家明年营收要到约 7000 亿美元的公司来说，这太难了。"
     },
@@ -3692,7 +3692,7 @@
       "id": "s050c01",
       "speaker": "Shailesh Chitnis",
       "start": 1865.61,
-      "end": 1869,
+      "end": 1869.81,
       "text": "Well, I guess for one, the Jainsen saga is not child-friendly, so I think.",
       "translation": "不过我想说，黄仁勋大戏可不适合小孩看。"
     },
@@ -3724,15 +3724,15 @@
       "id": "s051c04",
       "speaker": "Alice Fulwood",
       "start": 1881.33,
-      "end": 1884.549,
+      "end": 1885.8467517467561,
       "text": "It transpires that's almost four times the number people that actually live in Kentucky,",
       "translation": "结果是，这差不多是肯塔基实际人口的四倍——"
     },
     {
       "id": "s051c05",
       "speaker": "Alice Fulwood",
-      "start": 1884.549,
-      "end": 1887.293,
+      "start": 1885.8467517467561,
+      "end": 1888.75,
       "text": "there are only 4.6 million people in residence here.",
       "translation": "这里常住人口只有 460 万。"
     },
@@ -3859,8 +3859,8 @@
     {
       "id": "s059c01",
       "speaker": "Alice Fulwood",
-      "start": 1939,
-      "end": 1940,
+      "start": 1938.81,
+      "end": 1940.37,
       "text": "I'm Alice Fulwood.",
       "translation": "我是 Alice Fulwood。"
     },

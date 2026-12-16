@@ -182,7 +182,7 @@
   height: 28px;
   fill: none;
   stroke: currentColor;
-  stroke-width: 2.5;
+  stroke-width: var(--icon-stroke-compact);
   stroke-linecap: round;
   stroke-dasharray: 42 15;
   animation: spin 0.9s linear infinite;
@@ -247,7 +247,7 @@
   height: 16px;
   fill: none;
   stroke: currentColor;
-  stroke-width: 1.8;
+  stroke-width: var(--icon-stroke);
   stroke-linecap: round;
   stroke-linejoin: round;
 }
@@ -305,7 +305,7 @@
 }
 
 .mp-pop button:hover {
-  background: var(--ember-a10);
+  background: var(--hover-bg);
 }
 
 .mp-pop button.on {
@@ -362,7 +362,7 @@
   height: 16px;
   fill: none;
   stroke: var(--ember);
-  stroke-width: 2;
+  stroke-width: var(--icon-stroke);
   stroke-linecap: round;
   pointer-events: none;
 }
@@ -423,9 +423,12 @@
   cursor: pointer;
 }
 
-.chapter-head:hover,
-.chapter-head.open {
+.chapter-head:hover {
   background: color-mix(in srgb, var(--panel) 92%, transparent);
+}
+
+.chapter-head.open {
+  background: var(--active-bg);
 }
 
 .chapter-head.open .chapter-caret {
@@ -460,7 +463,7 @@
   height: 16px;
   fill: none;
   stroke: var(--chapter-head-muted);
-  stroke-width: 2;
+  stroke-width: var(--icon-stroke);
   stroke-linecap: round;
   stroke-linejoin: round;
   transition: transform 0.18s;
@@ -498,12 +501,12 @@
 
 .chapter-picker-row:hover {
   color: var(--bright);
-  background: var(--ember-a10);
+  background: var(--hover-bg);
 }
 
 .chapter-picker-row.current {
   color: var(--bright);
-  background: var(--ember-a14);
+  background: var(--active-bg);
 }
 
 .chapter-picker-row .num {
@@ -566,18 +569,28 @@
 }
 
 .caption-mark {
+  position: relative;
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  align-self: flex-start;
   flex: 0 0 auto;
-  width: 28px;
+  width: 36px;
+  height: 20px;
   padding: 0;
   border: 0;
   background: transparent;
   color: var(--upcoming);
   cursor: pointer;
   opacity: 0;
-  transition: opacity 0.2s, color 0.2s;
+  transition: opacity 0.2s, color 0.2s, background 0.2s;
+}
+
+/* 视觉盒与时间戳同高，触控区向外扩展，避免图标中心下沉 */
+.caption-mark::before {
+  content: '';
+  position: absolute;
+  inset: -8px 0;
 }
 
 .caption:hover .caption-mark,
@@ -585,23 +598,29 @@
   opacity: 1;
 }
 
-.caption-mark:hover,
-.caption-mark.is-marked {
-  color: var(--ember);
+.caption-mark:hover {
+  color: var(--hover-fg);
 }
 
 .caption-mark.is-marked {
+  color: var(--ember);
   opacity: 1;
+  background: var(--active-bg);
+  border-radius: var(--radius-xs);
 }
 
 .caption-mark svg {
-  width: 16px;
-  height: 16px;
+  width: 18px;
+  height: 18px;
   fill: none;
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
-  stroke-width: 1.6;
+  stroke-width: var(--icon-stroke);
+}
+
+.caption-mark.is-marked svg {
+  fill: currentColor;
 }
 
 .speaker {
@@ -638,6 +657,7 @@
   font-family: var(--mono);
   font-size: 12px;
   font-variant-numeric: tabular-nums;
+  line-height: 20px;
 }
 
 .text {
@@ -723,9 +743,19 @@ mark {
     grid-column: 1 / -1;
   }
 
-  /* 手机上标记常驻可见（无 hover） */
+  /* 手机上标记常驻可见（无 hover），并放大触控区 */
   .caption-mark {
+    width: 40px;
     opacity: 1;
+  }
+
+  .caption-mark::before {
+    inset: -10px 0;
+  }
+
+  .caption-mark svg {
+    width: 20px;
+    height: 20px;
   }
 
   .caption:active,

@@ -20,6 +20,12 @@
   --ember-a14: color-mix(in srgb, var(--ember) 14%, transparent);
   --ember-a70: color-mix(in srgb, var(--ember) 70%, transparent);
 
+  /* 交互反馈：hover 是临时指向，active-bg 用于已选中/已展开/确认中 */
+  --hover-fg: var(--ember);
+  --hover-bg: var(--ember-a10);
+  --hover-border: var(--ember-a70);
+  --active-bg: var(--ember-a14);
+
   /* 组件语义色 */
   --link: #c9a7e0;
   --link-a45: color-mix(in srgb, var(--link) 45%, transparent);
@@ -77,6 +83,11 @@
 
   /* 字幕 */
   --caption-text-size: 22px;
+
+  /* 图标线宽：按 viewBox 24 归一化，常规 / 小尺寸或加载态 / 极小勾选 */
+  --icon-stroke: 1.8;
+  --icon-stroke-compact: 2.4;
+  --icon-stroke-strong: 3;
 }
 
 * {
@@ -103,10 +114,56 @@ select {
   font: inherit;
 }
 
+/* 键盘焦点：与 hover 平行的可见反馈，触屏不依赖它 */
+:focus-visible {
+  outline: 2px solid var(--ember);
+  outline-offset: 2px;
+}
+
 .app {
   max-width: 1180px;
   margin: 0 auto;
   padding: calc(var(--app-pad-top) + var(--safe-top)) var(--app-pad-x) var(--app-pad-bottom);
+}
+
+/* 数据写保护提示：格式损坏或写失败时置顶显示 */
+/* 格式非法时锁住内容区，只留恢复出口；此时输入不会被写入，必须让用户无法误输入 */
+.app.is-locked > *:not(.data-notice) {
+  pointer-events: none;
+  opacity: 0.45;
+}
+
+.data-notice {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+  color: var(--past);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.data-notice span {
+  flex: 1 1 240px;
+}
+
+.data-notice button {
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--bright);
+  cursor: pointer;
+}
+
+.data-notice--danger {
+  border-color: var(--ember-a70);
+  background: var(--ember-a10);
 }
 
 @media (max-width: 760px) {

@@ -180,7 +180,7 @@
       "id": "s001c23",
       "speaker": "Alice Fulwood",
       "start": 147.23,
-      "end": 151,
+      "end": 151.31,
       "text": "Did as a child, were you an IKEA kid, or why did you get interested in the company?",
       "translation": "你曾是宜家小孩吗，还是为什么对它产生了兴趣？"
     },
@@ -219,15 +219,15 @@
     {
       "id": "s002c05",
       "speaker": "Avantika Chilkoti",
-      "start": 167.739,
-      "end": 174.016,
+      "start": 164.45,
+      "end": 172.25999999999996,
       "text": "it sort of where you get your basics when you're moving into student dorms or your first home with your partner,",
       "translation": "就是搬进学生宿舍或和伴侣的第一个家时买基本款（basics）的地方，"
     },
     {
       "id": "s002c06",
       "speaker": "Avantika Chilkoti",
-      "start": 174.016,
+      "start": 172.25999999999996,
       "end": 180.07,
       "text": "whereas actually places like India, it is kind of an exciting thing for a middle-class couple middle-class family to go there.",
       "translation": "而在印度这样的地方，中产家庭去宜家反而是一件令人兴奋的事。"
@@ -331,7 +331,7 @@
     {
       "id": "s004c03",
       "speaker": "Avantika Chilkoti",
-      "start": 225.313,
+      "start": 224.47,
       "end": 227.71,
       "text": "You know, sales are down three years in a row.",
       "translation": "你知道吗，销售额连续三年下滑。"
@@ -428,7 +428,7 @@
       "id": "s005c05",
       "speaker": "Alice Fulwood",
       "start": 274.41,
-      "end": 275.374,
+      "end": 276.61,
       "text": "and it has not been as slick as an experience as, um...",
       "translation": "体验却没有……嗯……"
     },
@@ -483,8 +483,8 @@
     {
       "id": "s006c05",
       "speaker": "Avantika Chilkoti",
-      "start": 296.723,
-      "end": 302.795,
+      "start": 296.11,
+      "end": 302.81,
       "text": "And I think what's particularly interesting as a retailer is that, you know, what they produce is tough to move around.",
       "translation": "我觉得作为零售商特别有意思的是，他们生产的东西很难搬动（tough to move around）。"
     },
@@ -596,7 +596,7 @@
       "id": "s007c01",
       "speaker": "Alice Fulwood",
       "start": 356.61,
-      "end": 360.577,
+      "end": 362.71,
       "text": "In some ways, offering assembly services, it sounds like a potentially small change,",
       "translation": "从某种意义上说，提供组装服务听起来是个小变化，"
     },
@@ -620,15 +620,15 @@
       "id": "s007c04",
       "speaker": "Alice Fulwood",
       "start": 375.65,
-      "end": 379.592,
+      "end": 381.2504677971765,
       "text": "Shipping large finished things is extremely expensive, and so instead you get people to assemble it themselves.",
       "translation": "运输大型成品非常贵，所以就让你自己组装。"
     },
     {
       "id": "s007c05",
       "speaker": "Alice Fulwood",
-      "start": 379.592,
-      "end": 385.577,
+      "start": 381.2504677971765,
+      "end": 386.85,
       "text": "Like these are the core things that sort of made Ikea what it is today. So yeah.",
       "translation": "这些正是造就今日宜家的核心。"
     },
@@ -707,8 +707,8 @@
     {
       "id": "s008c06",
       "speaker": "Avantika Chilkoti",
-      "start": 430.405,
-      "end": 433.381,
+      "start": 427.99,
+      "end": 433.89,
       "text": "There is Inter IKEA, and then there's something called INGKA.",
       "translation": "一个是 Inter IKEA，另一个叫 INGKA。"
     },
@@ -804,7 +804,7 @@
       "id": "s008c18",
       "speaker": "Avantika Chilkoti",
       "start": 477.71,
-      "end": 481,
+      "end": 482.15,
       "text": "frankly, how much they're gonna cost and how you're gonna put them together and where they're going to come from.",
       "translation": "价格、组装方式和产地的部门。"
     },
@@ -827,16 +827,16 @@
     {
       "id": "s009c03",
       "speaker": "Alice Fulwood",
-      "start": 491.611,
-      "end": 494.853,
+      "start": 491.61,
+      "end": 494.9566666666667,
       "text": "against each other in a sort of bloody battle for control,",
       "translation": "打一场血腥的控制权争夺战，"
     },
     {
       "id": "s009c04",
       "speaker": "Alice Fulwood",
-      "start": 494.853,
-      "end": 501.337,
+      "start": 494.9566666666667,
+      "end": 501.65,
       "text": "he tried to everything he could to make sure that everyone had enough of a piece but not any control such that",
       "translation": "他想尽办法确保每个人分到足够多的份额，但没有控制权，这样"
     },
@@ -867,7 +867,7 @@
     {
       "id": "s010c01",
       "speaker": "Avantika Chilkoti",
-      "start": 509,
+      "start": 508.91,
       "end": 513.03,
       "text": "Yeah, it really was the town that Ikea built, you know, we stayed at the Ikea hotel,",
       "translation": "对，那真的是宜家建的小镇，我们住在宜家酒店，"
@@ -900,7 +900,7 @@
       "id": "s011c01",
       "speaker": "Alice Fulwood",
       "start": 522.17,
-      "end": 522.526,
+      "end": 522.85,
       "text": "Great.",
       "translation": "太棒了。"
     },
@@ -1091,7 +1091,7 @@
     {
       "id": "s013c06",
       "speaker": "Jakub Jankowski",
-      "start": 630.274,
+      "start": 624.39,
       "end": 637.87,
       "text": "And then from Sweden it evolved to other countries in Europe, then North America, Asia, 64 countries, around 800 different stores.",
       "translation": "然后从瑞典扩展到欧洲其他国家，再到北美、亚洲，64 个国家，约 800 家门店。"
@@ -1107,7 +1107,7 @@
     {
       "id": "s014c01",
       "speaker": "Avantika Chilkoti",
-      "start": 646,
+      "start": 645.59,
       "end": 650.25,
       "text": "At this moment in retail, we've seen multiple years of sales are down,",
       "translation": "在当前这个零售时刻，我们看到销售已经下滑了好几年，"
@@ -1123,7 +1123,7 @@
     {
       "id": "s014c03",
       "speaker": "Avantika Chilkoti",
-      "start": 654.621,
+      "start": 653.07,
       "end": 659.37,
       "text": "Me as a shopper, I used to go into an out-of-town centre, but nowadays young people, they don't have cars,",
       "translation": "作为顾客，我过去常去城外的卖场，但如今年轻人没有车，"
@@ -1228,7 +1228,7 @@
       "id": "s015c05",
       "speaker": "Jakub Jankowski",
       "start": 705.55,
-      "end": 706.849,
+      "end": 709.25,
       "text": "I think that we can do it better online.",
       "translation": "我觉得我们在线上还能做得更好。"
     },
@@ -1244,7 +1244,7 @@
       "id": "s015c07",
       "speaker": "Jakub Jankowski",
       "start": 713.21,
-      "end": 716.472,
+      "end": 718.61,
       "text": "My 20-year-old daughter and any of her friends, no one has the driving licence even.",
       "translation": "我 20 岁的女儿和她的朋友们，甚至没有一个有驾照（driving licence）。"
     },
@@ -1283,16 +1283,16 @@
     {
       "id": "s015c12",
       "speaker": "Jakub Jankowski",
-      "start": 731.547,
-      "end": 737,
+      "start": 731.29,
+      "end": 737.2135844057532,
       "text": "And I think if we want it to be relevant, we need to be close with affordability.",
       "translation": "我认为要想保持相关性，就必须在价格亲民（affordability）上贴近人们。"
     },
     {
       "id": "s016c01",
       "speaker": "Avantika Chilkoti",
-      "start": 737,
-      "end": 742.115,
+      "start": 737.2135844057532,
+      "end": 742.77,
       "text": "So if I zoom out for a second and think about what I think of as Ikea historically,",
       "translation": "如果我退一步，想想我印象中历史上的宜家，"
     },
@@ -1308,7 +1308,7 @@
       "id": "s016c03",
       "speaker": "Avantika Chilkoti",
       "start": 747.19,
-      "end": 752.628,
+      "end": 752.69,
       "text": "So if needed a chest of drawers because I've just moved into my house and I don't want a suitcase on the floor,",
       "translation": "比如我刚搬进新家，需要一个五斗柜，不想让行李箱摊在地上，"
     },
@@ -1403,8 +1403,8 @@
     {
       "id": "s016c15",
       "speaker": "Avantika Chilkoti",
-      "start": 782.18,
-      "end": 783.601,
+      "start": 781.23,
+      "end": 784.41,
       "text": "Is that assembly delivery services?",
       "translation": "是组装和配送服务吗？"
     },
@@ -1508,7 +1508,7 @@
       "id": "s018c05",
       "speaker": "Avantika Chilkoti",
       "start": 827.39,
-      "end": 828,
+      "end": 829.19,
       "text": "I don't know, I think... ...Kallax in the back.",
       "translation": "我也不知道，我想……一个 Kallax（Kallax） 放在后座。"
     },
@@ -1644,7 +1644,7 @@
       "id": "s023c05",
       "speaker": "Rob Kelly",
       "start": 902.51,
-      "end": 905.217,
+      "end": 906.85,
       "text": "It's not just, okay, it's retail experience and that's it.",
       "translation": "不只是，好吧，就是一次购物体验而已。"
     },
@@ -1756,7 +1756,7 @@
       "id": "s025c09",
       "speaker": "Rob Kelly",
       "start": 953.31,
-      "end": 955.655,
+      "end": 956.81,
       "text": "And I mean, of course they want to something that is closer, but they still want good quality.",
       "translation": "我的意思是，当然他们想要更近的，但仍旧想要好质量。"
     },
@@ -1796,7 +1796,7 @@
       "id": "s025c14",
       "speaker": "Rob Kelly",
       "start": 967.29,
-      "end": 970.902,
+      "end": 971.25,
       "text": "You know, I wish I had the crystal ball to say, this is what it will look like five years from now,",
       "translation": "你知道，我希望自己有水晶球能说，五年后它会变成这样，"
     },
@@ -1867,7 +1867,7 @@
     {
       "id": "s027c04",
       "speaker": "Rob Kelly",
-      "start": 1002.151,
+      "start": 1001.11,
       "end": 1006.99,
       "text": "So, you know, can't speak for Ingvar, but I think probably pretty clear then that we had a successful recipe.",
       "translation": "所以，你知道，我不能替 Ingvar 说话，但我想那时很清楚，我们有一套成功的配方。"
@@ -1884,7 +1884,7 @@
       "id": "s027c06",
       "speaker": "Rob Kelly",
       "start": 1010.69,
-      "end": 1015.027,
+      "end": 1015.11,
       "text": "So I think the hesitation, I don't think, is put us, I want to say behind,",
       "translation": "所以我认为当初的犹豫，我不觉得让我们落后了——我想说不是落后，"
     },
@@ -1948,7 +1948,7 @@
       "id": "s031c01",
       "speaker": "Fredrika Inger",
       "start": 1055.08,
-      "end": 1064.429,
+      "end": 1066.62,
       "text": "So in IKEA, we have approximately a total range portfolio of 25,000 base items, where every country have around 10,000 articles.",
       "translation": "在宜家，我们总共大约有 25,000 个基础产品，每个国家大约有 10,000 个。"
     },
@@ -1971,8 +1971,8 @@
     {
       "id": "s032c01",
       "speaker": "Avantika Chilkoti",
-      "start": 1077,
-      "end": 1080.977,
+      "start": 1075.56,
+      "end": 1082.24,
       "text": "So a quarter of the stuff in an Ikea every year is new? Yes.",
       "translation": "所以宜家每年有四分之一的东西是新的？对。"
     },
@@ -2163,15 +2163,15 @@
     {
       "id": "s034c03",
       "speaker": "Avantika Chilkoti",
-      "start": 1166.776,
-      "end": 1171.373,
+      "start": 1166.01,
+      "end": 1169.1656963696369,
       "text": "And this is really where the cost-cutting efforts come into play.",
       "translation": "这正是削减成本的努力真正发挥作用的地方。"
     },
     {
       "id": "s034c04",
       "speaker": "Avantika Chilkoti",
-      "start": 1171.373,
+      "start": 1169.1656963696369,
       "end": 1174.33,
       "text": "You know, everyone keeps saying we wanna bring prices down, that's gonna boost sales, but to do that,",
       "translation": "你知道，大家一直在说我们要降价，这会提振销量，但要做到这一点，"
@@ -2187,16 +2187,16 @@
     {
       "id": "s034c06",
       "speaker": "Avantika Chilkoti",
-      "start": 1182.239,
-      "end": 1186,
+      "start": 1175.51,
+      "end": 1184.2291419919245,
       "text": "So we gonna see how they're going about that.",
       "translation": "我们来看看他们是怎么做的。"
     },
     {
       "id": "s035c01",
       "speaker": "David",
-      "start": 1186,
-      "end": 1188.183,
+      "start": 1184.2291419919245,
+      "end": 1189.29,
       "text": "Hi, so this is David.",
       "translation": "你好，我是 David。"
     },
@@ -2227,7 +2227,7 @@
     {
       "id": "s035c05",
       "speaker": "David",
-      "start": 1200.845,
+      "start": 1199.11,
       "end": 1203.79,
       "text": "and somewhat around 140,000 packages each week.",
       "translation": "每周大约 14 万件包装。"
@@ -2267,8 +2267,8 @@
     {
       "id": "s037c01",
       "speaker": "David",
-      "start": 1221,
-      "end": 1221.675,
+      "start": 1220.57,
+      "end": 1222.69,
       "text": "Great, great.",
       "translation": "好，好。"
     },
@@ -2419,15 +2419,15 @@
     {
       "id": "s042c02",
       "speaker": "Avantika Chilkoti",
-      "start": 1307.55,
-      "end": 1315.477,
+      "start": 1306.57,
+      "end": 1314.6497961449188,
       "text": "there's stacks and stacks of MDF of different sizes, there are incredibly loud machines, there is saw dust flying everywhere,",
       "translation": "一堆堆不同尺寸的 MDF（MDF） 板，机器吵得要命，木屑到处飞，"
     },
     {
       "id": "s042c03",
       "speaker": "Avantika Chilkoti",
-      "start": 1315.477,
+      "start": 1314.6497961449188,
       "end": 1316.67,
       "text": "there aren't that many people,",
       "translation": "人并不多，"
@@ -2556,14 +2556,14 @@
       "id": "s043c03",
       "speaker": "Alice Fulwood",
       "start": 1402.22,
-      "end": 1404,
+      "end": 1405.0260008722198,
       "text": "Why don't you tell me a little more about what you think now?",
       "translation": "再多说说你现在怎么想？"
     },
     {
       "id": "s044c01",
       "speaker": "Avantika Chilkoti",
-      "start": 1404,
+      "start": 1405.0260008722198,
       "end": 1408.3,
       "text": "I think the thing that it really got me thinking about is the competition for IKEA.",
       "translation": "我觉得真正引发我思考的是宜家的竞争对手。"
@@ -2612,7 +2612,7 @@
       "id": "s044c07",
       "speaker": "Avantika Chilkoti",
       "start": 1433.78,
-      "end": 1435.487,
+      "end": 1439.96,
       "text": "They do exist and I think being there, I just really understood how important brand is.",
       "translation": "它们确实存在，而我在那里待过之后，才真正理解品牌有多重要。"
     },
@@ -2636,23 +2636,23 @@
       "id": "s044c10",
       "speaker": "Avantika Chilkoti",
       "start": 1449.78,
-      "end": 1450.304,
+      "end": 1453.2114160247643,
       "text": "And I think the power of the brand is incredibly important.",
       "translation": "我觉得品牌的力量极其重要。"
     },
     {
       "id": "s044c11",
       "speaker": "Avantika Chilkoti",
-      "start": 1450.304,
-      "end": 1456.17,
+      "start": 1453.2114160247643,
+      "end": 1459.14033690879,
       "text": "And also speaking to the employees that I spoke to, the idea of this company having a long-term outlook,",
       "translation": "还有，跟我聊过的员工提到这家公司有长远眼光（long-term outlook），"
     },
     {
       "id": "s044c12",
       "speaker": "Avantika Chilkoti",
-      "start": 1456.17,
-      "end": 1460.8,
+      "start": 1459.14033690879,
+      "end": 1463.82,
       "text": "they're not looking quarter to quarter, frankly, they are not even looking year to year.",
       "translation": "他们不是一季一季地看，坦白说，甚至不是一年一年地看。"
     },
@@ -2668,7 +2668,7 @@
       "id": "s044c14",
       "speaker": "Avantika Chilkoti",
       "start": 1466.76,
-      "end": 1472.53,
+      "end": 1473.38,
       "text": "they have this flexibility to really change that model and they are thinking about it in a way that isn't clear",
       "translation": "就有这种灵活性去真正改变模式，而且他们思考这件事的方式，是单看"
     },
@@ -2683,8 +2683,8 @@
     {
       "id": "s045c01",
       "speaker": "Alice Fulwood",
-      "start": 1475,
-      "end": 1481.526,
+      "start": 1474.94,
+      "end": 1482.66,
       "text": "Yeah, I think one of the things that does really stand out about IKEA is that in general furniture retailers,",
       "translation": "对，我觉得宜家有一个真正突出的地方：一般来说家具零售商，"
     },
@@ -2811,15 +2811,15 @@
     {
       "id": "s045c17",
       "speaker": "Alice Fulwood",
-      "start": 1551.35,
-      "end": 1556.245,
+      "start": 1550.68,
+      "end": 1555.190662580577,
       "text": "The stuff you get on Temu, can you imagine like sleeping on a Temu bed,",
       "translation": "你在 Temu 上买的那种东西，你能想象睡在一张 Temu 的床上吗，"
     },
     {
       "id": "s045c18",
       "speaker": "Alice Fulwood",
-      "start": 1556.245,
+      "start": 1555.190662580577,
       "end": 1559.4,
       "text": "like it's just going to collapse underneath you after like three nights or whatever?",
       "translation": "大概睡三个晚上就在你身下塌掉了吧？"
@@ -2860,7 +2860,7 @@
       "id": "s045c23",
       "speaker": "Alice Fulwood",
       "start": 1577.82,
-      "end": 1583,
+      "end": 1583.28,
       "text": "So yeah, my sense is also that IKEA can weather these challenges once it has its plan in place.",
       "translation": "所以是的，我也觉得只要宜家把计划定好，就能挺过这些挑战。"
     },
@@ -2876,7 +2876,7 @@
       "id": "s046c02",
       "speaker": "Avantika Chilkoti",
       "start": 1589.16,
-      "end": 1593.027,
+      "end": 1594.22,
       "text": "You hear that, you know, even for clothing and small items, actually, that retailers,",
       "translation": "你听我说，即使是服装和小件商品，实际上，零售商们，"
     },
@@ -2963,7 +2963,7 @@
     {
       "id": "s047c03",
       "speaker": "Alice Fulwood",
-      "start": 1635.946,
+      "start": 1634.08,
       "end": 1636.78,
       "text": "And I guess the other point I would make is that,",
       "translation": "我想说的另一点是，"
@@ -2979,7 +2979,7 @@
     {
       "id": "s047c05",
       "speaker": "Alice Fulwood",
-      "start": 1645.959,
+      "start": 1644.24,
       "end": 1649.52,
       "text": "But because Ikea doesn't have like a real clear competitor or comparator,",
       "translation": "但因为宜家没有一个真正明确的竞争对手或参照物，"
@@ -2996,7 +2996,7 @@
       "id": "s047c07",
       "speaker": "Alice Fulwood",
       "start": 1655.7,
-      "end": 1656.599,
+      "end": 1657.78,
       "text": "Market share, obviously sort of the post-pandemic,",
       "translation": "市场份额，显然某种程度上是后疫情时期，"
     },
@@ -3012,7 +3012,7 @@
       "id": "s047c09",
       "speaker": "Alice Fulwood",
       "start": 1662.6,
-      "end": 1667.864,
+      "end": 1670.46,
       "text": "Some of that has tapered off since, so it does seem like they are thinking really seriously about these challenges,",
       "translation": "后来有些回落了，所以看起来他们确实在认真思考这些挑战，"
     },
@@ -3028,23 +3028,23 @@
       "id": "s047c11",
       "speaker": "Alice Fulwood",
       "start": 1674.9,
-      "end": 1676,
+      "end": 1676.8611940298508,
       "text": "I think it is not just IKEA.",
       "translation": "我觉得不只是宜家。"
     },
     {
       "id": "s048c01",
       "speaker": "Avantika Chilkoti",
-      "start": 1676,
-      "end": 1676.261,
+      "start": 1676.8611940298508,
+      "end": 1677.1298507462686,
       "text": "Yeah,",
       "translation": "对，"
     },
     {
       "id": "s048c02",
       "speaker": "Avantika Chilkoti",
-      "start": 1676.261,
-      "end": 1681.744,
+      "start": 1677.1298507462686,
+      "end": 1682.04,
       "text": "I guess you really can't in the world of business underestimate what you get from a head start because the fact",
       "translation": "我想在商业世界里，你真的不能低估先发优势（head start），因为事实上"
     },
@@ -3059,7 +3059,7 @@
     {
       "id": "s048c04",
       "speaker": "Avantika Chilkoti",
-      "start": 1684.094,
+      "start": 1683.68,
       "end": 1689.72,
       "text": "but it has customer data seems to really matter to me and a lot of people we spoke to talked about going",
       "translation": "但它握有客户数据（customer data），这对我来说似乎真的很重要，我们采访的很多人也谈到走进消费者家里、"
@@ -3100,7 +3100,7 @@
       "id": "s048c09",
       "speaker": "Avantika Chilkoti",
       "start": 1706.02,
-      "end": 1706.811,
+      "end": 1708.98,
       "text": "Like you say, there was a burst of renovation post-COVID.",
       "translation": "就像你说的，疫情后有一波装修潮。"
     },
@@ -3124,7 +3124,7 @@
       "id": "s048c12",
       "speaker": "Avantika Chilkoti",
       "start": 1715.2,
-      "end": 1717.517,
+      "end": 1719.8,
       "text": "So this could be also be in part a cyclically downturn, a cyclical thing in the results,",
       "translation": "所以这也可能部分是周期性（cyclical）的下滑，是业绩里的周期因素，"
     },
@@ -3260,7 +3260,7 @@
       "id": "s052c01",
       "speaker": "Avantika Chilkoti",
       "start": 1785.38,
-      "end": 1789.093,
+      "end": 1789.96,
       "text": "I think at the timing of their fundraising is probably unfortunate as well because I think",
       "translation": "我觉得它们融资的时机可能也不太走运，因为我认为"
     },
@@ -3276,7 +3276,7 @@
       "id": "s052c03",
       "speaker": "Avantika Chilkoti",
       "start": 1792.14,
-      "end": 1796.0,
+      "end": 1796.08,
       "text": "the view is that if the Democrats get more and more power in the next couple of years,",
       "translation": "大家的看法是，如果民主党在未来几年获得更多权力，"
     },
@@ -3339,7 +3339,7 @@
     {
       "id": "s053c04",
       "speaker": "Alice Fulwood",
-      "start": 1817.294,
+      "start": 1814.54,
       "end": 1819.62,
       "text": "My Stat of the week this week is borrowed from the subject of the show, which is flat pack furniture.",
       "translation": "我这周的本周数据借用了本期节目的主题，就是平板（flat pack）家具。"
@@ -3388,7 +3388,7 @@
       "id": "s053c10",
       "speaker": "Alice Fulwood",
       "start": 1846.28,
-      "end": 1853,
+      "end": 1853.22,
       "text": "This is the sort of first example of anyone doing anything vaguely flat-packy and it was a long time before IKEA came around.",
       "translation": "这是人们做类似平板包装（flat-pack）的最早例子之一，而宜家的出现还要晚得多。"
     },
@@ -3419,8 +3419,8 @@
     {
       "id": "s055c01",
       "speaker": "Alice Fulwood",
-      "start": 1863,
-      "end": 1867.615,
+      "start": 1862.66,
+      "end": 1868.2,
       "text": "Yeah, maybe in the 1870s or whatever, they were all French, but by now they must be made in China.",
       "translation": "对，也许在 1870 年代左右它们都是法国造的，但到现在肯定是中国造的了。"
     },
@@ -3436,7 +3436,7 @@
       "id": "s056c01",
       "speaker": "Avantika Chilkoti",
       "start": 1872.64,
-      "end": 1874,
+      "end": 1874.22,
       "text": "I'm having me.",
       "translation": "谢谢你们邀请我。"
     },

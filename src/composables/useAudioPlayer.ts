@@ -32,6 +32,18 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
     }
   }
 
+  // ?t= 只用于一次性跳播，消费后清掉，避免刷新/重试重复跳到同一时间点
+  function clearDeepLinkTime(): void {
+    try {
+      const url = new URL(window.location.href);
+      if (!url.searchParams.has('t')) return;
+      url.searchParams.delete('t');
+      window.history.replaceState(null, '', url.toString());
+    } catch {
+      // file:// 下 replaceState 可能被拒绝，忽略即可，不影响播放
+    }
+  }
+
   // 统一的播放入口：置 loading，真正开始或失败时清除。
   // 已在播放时 play() 不触发 play 事件而是立即 resolve，必须跳过 loading，
   // 否则转圈无人清除（点字幕/章节跳转时 audio 往往已在播放）。
@@ -112,6 +124,7 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
   // <audio> 加载/解码失败：静默复原，让转圈停下、播放图标复原
   function onError(): void {
     cancelPlay();
+    clearDeepLinkTime();
   }
 
   function onTimeUpdate(): void {
@@ -152,6 +165,7 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
     }
     // 标记跳转带 ?t=：定位后直接开始播放；仅恢复上次进度时保持暂停
     if (target > 0) seek(Math.min(target, audio.duration), fromMark);
+    if (fromMark) clearDeepLinkTime();
   }
 
   return {

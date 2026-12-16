@@ -11,8 +11,8 @@
     {
       "id": "s001c02",
       "speaker": "Sarah Wu",
-      "start": 23.615,
-      "end": 27,
+      "start": 22.75,
+      "end": 27.11,
       "text": "and makes about 6,000 yuan $900 a month",
       "translation": "月收入约6000元（900美元）。"
     },
@@ -43,8 +43,8 @@
     {
       "id": "s003c01",
       "speaker": "Sarah Wu",
-      "start": 45,
-      "end": 47.333,
+      "start": 37.43,
+      "end": 48.09,
       "text": "It’s just too much money, Liu says.",
       "translation": "刘杰说，这钱实在太多了。"
     },
@@ -139,8 +139,8 @@
     {
       "id": "s009c01",
       "speaker": "Sarah Wu",
-      "start": 93,
-      "end": 98,
+      "start": 89.75,
+      "end": 98.55,
       "text": "Hi Don, it’s good to see you, but I’m sad that Jiaojiao is not in your screen.",
       "translation": "嗨 Don，很高兴见到你，不过有点遗憾，娇娇没出现在你的画面里。"
     },
@@ -260,7 +260,7 @@
       "id": "s016c01",
       "speaker": "Don Weinland",
       "start": 140.11,
-      "end": 140.806,
+      "end": 141.91,
       "text": "Gotta go.",
       "translation": "必须去。"
     },
@@ -476,7 +476,7 @@
       "id": "s019c11",
       "speaker": "Sarah Wu",
       "start": 280.27,
-      "end": 280.57,
+      "end": 282.53,
       "text": "this rapidly ageing population.",
       "translation": "在这个快速老龄化的社会里。"
     },
@@ -556,7 +556,7 @@
       "id": "s020c08",
       "speaker": "Don Weinland",
       "start": 326.41,
-      "end": 329.824,
+      "end": 330.67,
       "text": "And you know, when they have that money, they often just stop working for a while.",
       "translation": "你知道，一旦赚到钱，他们常常就停下来不干了。"
     },
@@ -572,7 +572,7 @@
       "id": "s020c10",
       "speaker": "Don Weinland",
       "start": 332.85,
-      "end": 335,
+      "end": 336.17,
       "text": "We’re kind of famous for this type of lifestyle.",
       "translation": "他们因这种生活方式而出了名。"
     },
@@ -636,7 +636,7 @@
       "id": "s022c05",
       "speaker": "Don Weinland",
       "start": 372.21,
-      "end": 375.972,
+      "end": 378.05,
       "text": "And you know, this is specifically the type of people that don’t want to be paying money.",
       "translation": "而你知道，这正是那种不想交钱的人。"
     },
@@ -835,8 +835,8 @@
     {
       "id": "s027c01",
       "speaker": "Sarah Wu",
-      "start": 486,
-      "end": 486.377,
+      "start": 485.85,
+      "end": 486.63,
       "text": "Yeah,",
       "translation": "嗯，"
     },
@@ -884,7 +884,7 @@
       "id": "s028c02",
       "speaker": "Don Weinland",
       "start": 514.63,
-      "end": 517.224,
+      "end": 518.11,
       "text": "And right now in China, you know, the economy is slowing.",
       "translation": "而且现在中国经济在放缓，"
     },
@@ -947,8 +947,8 @@
     {
       "id": "s030c02",
       "speaker": "Don Weinland",
-      "start": 555.378,
-      "end": 563.405,
+      "start": 555.37,
+      "end": 564.63,
       "text": "And, you know, often when we’re there, we’re reporting on the fast part of the two speed economy is like robo taxis.",
       "translation": "我们在那儿常常报道的是经济“双速”中快的那一面，比如无人驾驶出租车（robo taxis）。"
     },
@@ -964,7 +964,7 @@
       "id": "s030c04",
       "speaker": "Don Weinland",
       "start": 570.81,
-      "end": 572.527,
+      "end": 572.85,
       "text": "we are talking about the slow side of the economy.",
       "translation": "我们谈的是经济中慢的那一面。"
     },
@@ -980,7 +980,7 @@
       "id": "s031c01",
       "speaker": "Sarah Wu",
       "start": 578.51,
-      "end": 578.568,
+      "end": 579.69,
       "text": "Yeah.",
       "translation": "是的。"
     },
@@ -996,7 +996,7 @@
       "id": "s031c03",
       "speaker": "Sarah Wu",
       "start": 583.35,
-      "end": 594.459,
+      "end": 596.71,
       "text": "a netizen’s back of the envelope calculation estimating that Wuhan University’s retired staff receive $135 million in annual pensions went viral.",
       "translation": "一位网友粗略估算（back of the envelope calculation）武汉大学退休教职工每年领1.35亿美元养老金，这个帖子传遍了网络（went viral）。"
     },
@@ -1051,8 +1051,8 @@
     {
       "id": "s033c05",
       "speaker": "Sarah Wu",
-      "start": 628.733,
-      "end": 633,
+      "start": 627.83,
+      "end": 634.15,
       "text": "She’s 25 and also makes about 6,000 yuan per month.",
       "translation": "她25岁，月收入也是约6000元。"
     },
@@ -1068,7 +1068,7 @@
       "id": "s034c02",
       "speaker": "Don Weinland",
       "start": 636.51,
-      "end": 643.31,
+      "end": 643.61,
       "text": "It’s below the average for Wuhan, but I guess it’s a pretty standard amount for service workers.",
       "translation": "低于武汉平均水平，但我想对服务业工作者来说算挺标准的。"
     },
@@ -1100,7 +1100,7 @@
       "id": "s035c03",
       "speaker": "Sarah Wu",
       "start": 656.19,
-      "end": 663.524,
+      "end": 665.05,
       "text": "Every month she pays about ¥1,000 in contributions, so she doesn’t have a choice about whether to pay social security or not.",
       "translation": "她每月缴约1000元，所以她没得选，交不交由不得她。"
     },
@@ -1116,23 +1116,23 @@
       "id": "s036c01",
       "speaker": "Pan Kexing (barista)",
       "start": 669.13,
-      "end": 673.737,
+      "end": 673.83542,
       "text": "If I had a choice, I don’t think I would.",
       "translation": "如果有得选，我想我不会。"
     },
     {
       "id": "s036c02",
       "speaker": "Pan Kexing (barista)",
-      "start": 673.737,
-      "end": 675.632,
+      "start": 673.83542,
+      "end": 675.7177866666667,
       "text": "Because my previous job...",
       "translation": "因为我之前的工作……"
     },
     {
       "id": "s036c03",
       "speaker": "Pan Kexing (barista)",
-      "start": 675.632,
-      "end": 678,
+      "start": 675.7177866666667,
+      "end": 678.07,
       "text": "Oh, I’ve already taught it.",
       "translation": "哦，这个我已经提过了。"
     },
@@ -1180,7 +1180,7 @@
       "id": "s038c01",
       "speaker": "Sarah Wu",
       "start": 707.05,
-      "end": 707.375,
+      "end": 708.65,
       "text": "Yeah.",
       "translation": "是的。"
     },
@@ -1236,7 +1236,7 @@
       "id": "s038c08",
       "speaker": "Sarah Wu",
       "start": 747.31,
-      "end": 749.75,
+      "end": 753.19,
       "text": "Pan told me that her parents are self-employed hairdressers who don’t need to join the scheme,",
       "translation": "Pan 告诉我她父母是个体户理发师，不需要参保，"
     },
@@ -1260,14 +1260,14 @@
       "id": "s038c11",
       "speaker": "Sarah Wu",
       "start": 761.07,
-      "end": 764,
+      "end": 765.63,
       "text": "When I was a kid, I thought it had something to do with the construction of the construction site.",
       "translation": "我小时候，我以为这跟工地上的事有关。"
     },
     {
       "id": "s039c01",
       "speaker": "Pan Kexing (barista)",
-      "start": 764,
+      "start": 765.63,
       "end": 768.83,
       "text": "Because I don’t think young people are as happy as they seem to be when they work.",
       "translation": "因为我不认为年轻人工作时像看上去那么开心。"
@@ -1403,32 +1403,32 @@
     {
       "id": "s042c01",
       "speaker": "Voice in clip",
-      "start": 855,
-      "end": 859.889,
+      "start": 853.81,
+      "end": 859.1939152150079,
       "text": "Don’t go! Don’t leave here! That’s pretty crazy. Don’t you leave!",
       "translation": "别走！别离开这儿！太疯狂了。你别走！"
     },
     {
       "id": "s042c02",
       "speaker": "Voice in clip",
-      "start": 859.889,
-      "end": 863,
+      "start": 859.1939152150079,
+      "end": 862.6198428554026,
       "text": "Don’t let them get out of here!",
       "translation": "别让他们走出这儿！"
     },
     {
       "id": "s043c01",
       "speaker": "Don Weinland",
-      "start": 863,
-      "end": 865.694,
+      "start": 862.6198428554026,
+      "end": 865.5865574369593,
       "text": "Okay, I mean, this video is absolutely crazy.",
       "translation": "好吧，我是说，这段视频太疯狂了。"
     },
     {
       "id": "s043c02",
       "speaker": "Don Weinland",
-      "start": 865.694,
-      "end": 871.418,
+      "start": 865.5865574369593,
+      "end": 871.89,
       "text": "Much people standing on a bridge, a bunch of tourists with backpacks, and there’s this young guy.",
       "translation": "很多人站在桥上，一群背着背包的游客，还有这个年轻男子。"
     },
@@ -1452,7 +1452,7 @@
       "id": "s043c05",
       "speaker": "Don Weinland",
       "start": 883.03,
-      "end": 884.214,
+      "end": 884.83,
       "text": "It’s just a chaotic video.",
       "translation": "就是一段很混乱的视频。"
     },
@@ -1467,8 +1467,8 @@
     {
       "id": "s043c07",
       "speaker": "Don Weinland",
-      "start": 887.582,
-      "end": 888.929,
+      "start": 887.49,
+      "end": 890.03,
       "text": "Don’t leave, don’t leave.",
       "translation": "别走，别走。"
     },
@@ -1531,8 +1531,8 @@
     {
       "id": "s045c01",
       "speaker": "Don Weinland",
-      "start": 936,
-      "end": 936.348,
+      "start": 935.47,
+      "end": 937.41,
       "text": "Okay.",
       "translation": "好的。"
     },
@@ -1635,24 +1635,24 @@
     {
       "id": "s046c11",
       "speaker": "Sarah Wu",
-      "start": 998.058,
-      "end": 1001,
+      "start": 997.01,
+      "end": 1000.3957819189121,
       "text": "How and things that people will find workarounds.",
       "translation": "以及人们会找到什么样的规避办法（workarounds）。"
     },
     {
       "id": "s047c01",
       "speaker": "A friend of Sarah's",
-      "start": 1001,
-      "end": 1003.333,
+      "start": 1000.3957819189121,
+      "end": 1003.0807000755477,
       "text": "Maybe he chose to put on pants.",
       "translation": "也许他选择穿裤子。"
     },
     {
       "id": "s047c02",
       "speaker": "A friend of Sarah's",
-      "start": 1003.333,
-      "end": 1006,
+      "start": 1003.0807000755477,
+      "end": 1006.15,
       "text": "Maybe he didn’t sign the contract or something.",
       "translation": "也许他没签合同什么的。"
     },
@@ -1779,23 +1779,23 @@
     {
       "id": "s052c01",
       "speaker": "Liu Jie (delivery driver)",
-      "start": 1081,
-      "end": 1084.08,
+      "start": 1080.59,
+      "end": 1083.6876,
       "text": "I don’t think there are any nursing homes in the countryside.",
       "translation": "我觉得农村没有养老院（nursing homes）。"
     },
     {
       "id": "s052c02",
       "speaker": "Liu Jie (delivery driver)",
-      "start": 1084.08,
-      "end": 1085.76,
+      "start": 1083.6876,
+      "end": 1085.3772000000001,
       "text": "At most, it’s just 400 yuan.",
       "translation": "最多400元。"
     },
     {
       "id": "s052c03",
       "speaker": "Liu Jie (delivery driver)",
-      "start": 1085.76,
+      "start": 1085.3772000000001,
       "end": 1087.63,
       "text": "There aren’t that many nursing homes Yeah. Right?",
       "translation": "养老院没那么多。对吧？"
@@ -1852,14 +1852,14 @@
       "id": "s054c01",
       "speaker": "Sarah Wu",
       "start": 1118.33,
-      "end": 1126,
+      "end": 1126.0785714285714,
       "text": "Yeah, I wanted to know how Liu Jie thinks about that gap between urban and rural pensions.",
       "translation": "是的，我想知道刘杰怎么看城乡养老金差距。"
     },
     {
       "id": "s055c01",
       "speaker": "Liu Jie (delivery driver)",
-      "start": 1126,
+      "start": 1126.0785714285714,
       "end": 1131.89,
       "text": "应而义吧。你生在武汉,别人生在北京, 其实是不一样的。",
       "translation": "嗯，你生在武汉，别人生在北京，其实是不一样的。"
@@ -1900,23 +1900,23 @@
       "id": "s057c03",
       "speaker": "Sarah Wu",
       "start": 1152.09,
-      "end": 1156,
+      "end": 1156.6791875498802,
       "text": "It’s a bit sad, that sense that there’s no longer that much mobility for them.",
       "translation": "有点让人难过，那种他们不再有多少流动（mobility）的感觉。"
     },
     {
       "id": "s058c01",
       "speaker": "Don Weinland",
-      "start": 1156,
-      "end": 1157,
+      "start": 1156.6791875498802,
+      "end": 1157.61613886672,
       "text": "Yeah.",
       "translation": "是的。"
     },
     {
       "id": "s059c01",
       "speaker": "Sarah Wu",
-      "start": 1157,
-      "end": 1163.632,
+      "start": 1157.61613886672,
+      "end": 1163.83,
       "text": "And when I was asking Leo about his parents, he was telling me that when they get older and can’t work,",
       "translation": "我问 Leo 关于他父母的事，他说等他们老了、不能工作时，"
     },
@@ -2051,8 +2051,8 @@
     {
       "id": "s062c06",
       "speaker": "Don Weinland",
-      "start": 1229.73,
-      "end": 1232.96,
+      "start": 1227.95,
+      "end": 1234.25,
       "text": "As you were saying, tuition, future medical payments, any past debts.",
       "translation": "就像你说的，学费、未来的医疗支出、过去的债务。"
     },
@@ -2092,7 +2092,7 @@
       "id": "s063c01",
       "speaker": "Sarah Wu",
       "start": 1245.55,
-      "end": 1245.85,
+      "end": 1247.09,
       "text": "Yeah,",
       "translation": "是的，"
     },
@@ -2187,7 +2187,7 @@
     {
       "id": "s064c07",
       "speaker": "Don Weinland",
-      "start": 1313.086,
+      "start": 1313.0,
       "end": 1319.36,
       "text": "However, if they do pay in the pensions, this could reshape what the economic future of China looks like.",
       "translation": "然而，如果他们交了养老金，这可能重塑中国未来的经济面貌。"
@@ -2220,7 +2220,7 @@
       "id": "s064c11",
       "speaker": "Don Weinland",
       "start": 1337.78,
-      "end": 1342,
+      "end": 1342.54,
       "text": "can you kind of like walk me through the best case scenario and the worst case scenario?",
       "translation": "你能带我走一遍最好和最坏的情形吗？"
     },
@@ -2276,7 +2276,7 @@
       "id": "s065c07",
       "speaker": "Sarah Wu",
       "start": 1373.08,
-      "end": 1381.107,
+      "end": 1382.96,
       "text": "the best-case scenario would involve also boosting wages in the first place so that people are more willing to part with contributions.",
       "translation": "最好的情形还包括从根本上提高工资，让人们更愿意拿出缴费。"
     },
@@ -2300,7 +2300,7 @@
       "id": "s065c10",
       "speaker": "Sarah Wu",
       "start": 1392.84,
-      "end": 1396.294,
+      "end": 1397.8,
       "text": "Even a lot of middle-class entrepreneurs in China don’t pay into Social Security.",
       "translation": "中国很多中产企业家也不交社保。"
     },
@@ -2396,7 +2396,7 @@
       "id": "s067c01",
       "speaker": "Sarah Wu",
       "start": 1439.28,
-      "end": 1445.137,
+      "end": 1445.36,
       "text": "I think the worst-case scenario, you point out demographics, that the trends there are quite alarming.",
       "translation": "我觉得最坏的情形，你提到人口，那里的趋势相当令人担忧。"
     },
@@ -2476,7 +2476,7 @@
       "id": "s067c11",
       "speaker": "Sarah Wu",
       "start": 1499.96,
-      "end": 1503.055,
+      "end": 1505.1,
       "text": "and they are more aggressively trying to get people to pay into this system.",
       "translation": "并且更积极地让人们往这个体系里缴费。"
     },
@@ -2636,7 +2636,7 @@
       "id": "s072c01",
       "speaker": "Don Weinland",
       "start": 1603.22,
-      "end": 1605,
+      "end": 1605.64,
       "text": "No, thanks. Ha ha ha!",
       "translation": "不，谢谢。哈哈！"
     },

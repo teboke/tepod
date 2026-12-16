@@ -1,6 +1,122 @@
 {
   "episodes": [
     {
+      "id": "china-nostalgia-boom",
+      "meta": {
+        "id": "china-nostalgia-boom",
+        "title": "Young Chinese are hankering after the China of their childhood",
+        "show": "Drum Tower · The Economist",
+        "audioSrc": "./audio/china-nostalgia-boom.mp3",
+        "date": "2026-12-16",
+        "summary": "深圳的珍藏博物馆、顺德的怀旧小店：年轻人怀念的是当年'明天会更好'的底气",
+        "duration": 2240.078,
+        "speakers": [
+          {
+            "name": "Sarah Wu",
+            "color": "#fed370"
+          },
+          {
+            "name": "Jeremy Page",
+            "color": "#7fb2d9"
+          },
+          {
+            "name": "Don Weinland",
+            "color": "#b9a7d8"
+          },
+          {
+            "name": "ARCHIVE",
+            "color": "#d99a8f"
+          }
+        ]
+      },
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "开场：怀旧的一期",
+          "start": 0,
+          "end": 86
+        },
+        {
+          "id": "ch02",
+          "title": "各自的最早记忆",
+          "start": 86,
+          "end": 281
+        },
+        {
+          "id": "ch03",
+          "title": "怀旧一词的来历",
+          "start": 281,
+          "end": 404
+        },
+        {
+          "id": "ch04",
+          "title": "一波接一波的怀旧潮",
+          "start": 404,
+          "end": 604
+        },
+        {
+          "id": "ch05",
+          "title": "Dreamcore与未兑现的梦",
+          "start": 604,
+          "end": 719
+        },
+        {
+          "id": "ch06",
+          "title": "官方叙事与民间记忆",
+          "start": 719,
+          "end": 884
+        },
+        {
+          "id": "ch07",
+          "title": "探访深圳珍藏博物馆",
+          "start": 884,
+          "end": 1035
+        },
+        {
+          "id": "ch08",
+          "title": "遍地开花的怀旧空间",
+          "start": 1035,
+          "end": 1215
+        },
+        {
+          "id": "ch09",
+          "title": "顺德的怀旧小店",
+          "start": 1215,
+          "end": 1439
+        },
+        {
+          "id": "ch10",
+          "title": "当年相信明天会更好",
+          "start": 1439,
+          "end": 1595
+        },
+        {
+          "id": "ch11",
+          "title": "审查红线与微短剧",
+          "start": 1595,
+          "end": 1866
+        },
+        {
+          "id": "ch12",
+          "title": "官方想让你怀念什么",
+          "start": 1866,
+          "end": 2008
+        },
+        {
+          "id": "ch13",
+          "title": "年轻人将走向哪里",
+          "start": 2008,
+          "end": 2148
+        },
+        {
+          "id": "ch14",
+          "title": "结尾与新年预告",
+          "start": 2148,
+          "end": 2240.1
+        }
+      ]
+    },
+    {
       "id": "checks-balance-middle-east",
       "meta": {
         "id": "checks-balance-middle-east",

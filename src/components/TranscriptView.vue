@@ -1,8 +1,9 @@
 <script setup lang="ts">
 import {computed, nextTick, onBeforeUnmount, ref, watch} from 'vue';
 import type {Caption, Chapter, Speaker} from '../types';
-import {formatTime, highlightHtml} from '../utils';
+import {formatTime, highlightHtml, matchCaption} from '../utils';
 import {useOutsideClick} from '../composables/useOutsideClick';
+import ChevronIcon from './ChevronIcon.vue';
 
 const props = defineProps<{
   chapters: Chapter[];
@@ -31,7 +32,6 @@ function toneClass(name: string): string {
 }
 
 const filtered = computed(() => {
-  const term = props.query.trim().toLowerCase();
   return props.chapters
     .map((chapter) => ({
       ...chapter,
@@ -39,7 +39,7 @@ const filtered = computed(() => {
         (caption) =>
           caption.start >= chapter.start &&
           caption.start < chapter.end &&
-          (!term || caption.text.toLowerCase().includes(term))
+          matchCaption(caption, props.query)
       ),
     }))
     .filter((chapter) => chapter.items.length > 0);
@@ -120,7 +120,7 @@ onBeforeUnmount(() => {
         <span class="chapter-number">{{ chapter.id.replace('ch', '') }}</span>
         <h2>{{ chapter.title }}</h2>
         <span class="chapter-time">{{ formatTime(chapter.start) }}</span>
-        <svg class="chapter-caret" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5" /></svg>
+        <ChevronIcon class="chapter-caret" direction="down" />
       </button>
       <div
         v-for="caption in chapter.items"
@@ -144,8 +144,7 @@ onBeforeUnmount(() => {
           @click="emit('mark', caption.start)"
         >
           <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1" />
-            <circle cx="12" cy="12" r="3.5" />
+            <path d="M8 4h8v16l-4-3-4 3z" />
           </svg>
         </button>
       </div>

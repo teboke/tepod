@@ -92,7 +92,7 @@
       "id": "s001c12",
       "speaker": "Charlotte Howard",
       "start": 93.86,
-      "end": 94.16,
+      "end": 96.94,
       "text": "We’re talking on a Thursday.",
       "translation": "我们是在周四录这期节目。"
     },
@@ -116,7 +116,7 @@
       "id": "s002c01",
       "speaker": "Shashank Joshi",
       "start": 103.24,
-      "end": 104.298,
+      "end": 105.36,
       "text": "Hey, hey, Charlotte. Hi, James.",
       "translation": "嘿，嘿，Charlotte。你好，James。"
     },
@@ -164,7 +164,7 @@
       "id": "s002c07",
       "speaker": "Shashank Joshi",
       "start": 122.22,
-      "end": 126.099,
+      "end": 129.04,
       "text": "You know, there have been multiple versions of massive defense bills, some of which we may discuss in this conversation.",
       "translation": "你看，好几版庞大的国防法案轮番登场，其中一些我们今天会聊到。"
     },
@@ -188,7 +188,7 @@
       "id": "s002c10",
       "speaker": "Shashank Joshi",
       "start": 135.06,
-      "end": 137,
+      "end": 138.0,
       "text": "it’s looking a little bit more on the edge than it did.",
       "translation": "局面看起来比之前更悬了一点。"
     },
@@ -212,7 +212,7 @@
       "id": "s003c03",
       "speaker": "James Bennet",
       "start": 145.12,
-      "end": 147.043,
+      "end": 147.16,
       "text": "Right, but I think you are right, Shashank.",
       "translation": "没错，不过我觉得你说得对，Shashank。"
     },
@@ -244,7 +244,7 @@
       "id": "s004c03",
       "speaker": "Charlotte Howard",
       "start": 155.6,
-      "end": 160.897,
+      "end": 162.16,
       "text": "It’s like a Groundhog Day thing, where surely there must be a better way to fund America’s government,",
       "translation": "简直像《土拨鼠之日》（日子无限重演的电影），肯定有更好的办法给政府拨款吧，"
     },
@@ -396,7 +396,7 @@
       "id": "s006c09",
       "speaker": "David Petraeus",
       "start": 252.38,
-      "end": 255.586,
+      "end": 257.56,
       "text": "put a wall around the entire city of three hundred, three hundred fifty thousand people, and then divided.",
       "translation": "把整座城——三十来万、三十五万人——围上墙，然后划分开。"
     },
@@ -412,7 +412,7 @@
       "id": "s006c11",
       "speaker": "David Petraeus",
       "start": 264.3,
-      "end": 265.449,
+      "end": 268.16,
       "text": "we have an entry control point, you have bomb-sniffing dogs,",
       "translation": "设有出入检查站，还配了搜爆犬，"
     },
@@ -484,7 +484,7 @@
       "id": "s006c20",
       "speaker": "David Petraeus",
       "start": 313.52,
-      "end": 317.688,
+      "end": 321.98,
       "text": "The idea that I put forward in the op-ed in the Wall Street Journal was to expedite the Emirati request.",
       "translation": "我在《华尔街日报》评论版提出的构想，是加快落实阿联酋的请求。"
     },
@@ -627,7 +627,7 @@
     {
       "id": "s007c03",
       "speaker": "James Bennet",
-      "start": 395.521,
+      "start": 394.9,
       "end": 399.58,
       "text": "The idea of a two-state solution, or some sort of peaceful outcome,",
       "translation": "比如两国方案（巴以分别建国）的设想，或者某种和平结果，"
@@ -659,7 +659,7 @@
     {
       "id": "s008c02",
       "speaker": "David Petraeus",
-      "start": 416.946,
+      "start": 415.86,
       "end": 425.2,
       "text": "because you know well that the sentiment for the two-state solution took a massive blow with the horrific events of seven October.",
       "translation": "因为你很清楚，10 月 7 日那场暴行让支持两国方案的情绪遭受了重创。"
@@ -755,7 +755,7 @@
     {
       "id": "s009c01",
       "speaker": "James Bennet",
-      "start": 482,
+      "start": 481.96,
       "end": 482.66,
       "text": "You know,",
       "translation": "是这样的，"
@@ -771,7 +771,7 @@
     {
       "id": "s009c03",
       "speaker": "James Bennet",
-      "start": 490.0,
+      "start": 486.92,
       "end": 495.34,
       "text": "and there is obviously some enthusiasm for that idea in the Democratic Party now, also in the Republican Party.",
       "translation": "如今民主党里显然有人对这个想法挺热衷，共和党里也有。"
@@ -811,7 +811,7 @@
     {
       "id": "s010c04",
       "speaker": "David Petraeus",
-      "start": 520.112,
+      "start": 518.2,
       "end": 522.62,
       "text": "It’s a very, very mutually beneficial endeavor.",
       "translation": "这是非常非常互利的事业。"
@@ -827,7 +827,7 @@
     {
       "id": "s010c06",
       "speaker": "David Petraeus",
-      "start": 528.466,
+      "start": 526.38,
       "end": 535.02,
       "text": "We have high-end solutions they don’t have, but all of us working together and a modicum of support for them,",
       "translation": "我们也有他们没有的高端能力，但大家合作，再给他们一点支持，"
@@ -963,16 +963,16 @@
     {
       "id": "s011c15",
       "speaker": "Charlotte Howard",
-      "start": 624.753,
-      "end": 625.1,
+      "start": 623.65,
+      "end": 624.0865967664479,
       "text": "right?",
       "translation": "对吧？"
     },
     {
       "id": "s011c16",
       "speaker": "Charlotte Howard",
-      "start": 625.1,
-      "end": 631,
+      "start": 624.0865967664479,
+      "end": 631.51,
       "text": "With Eisenkot coming in, how much of a difference does that make, do you think, to progress?",
       "translation": "Eisenkot（即将组阁的以色列领导人）上台，你觉得对推进局势有多大改变？"
     },
@@ -1027,8 +1027,8 @@
     {
       "id": "s014c02",
       "speaker": "James Bennet",
-      "start": 660.778,
-      "end": 666.291,
+      "start": 659.81,
+      "end": 667.25,
       "text": "But the reality is that the twenty-point plan that everybody agreed then has gone nowhere.",
       "translation": "但现实是，当时各方都同意的二十点计划（特朗普的加沙和平方案）毫无进展。"
     },
@@ -1052,14 +1052,14 @@
       "id": "s014c05",
       "speaker": "James Bennet",
       "start": 679.69,
-      "end": 683.566,
+      "end": 684.4766666666667,
       "text": "it’s a the community he talks about building is a community that the Emiratis are prepared to pay",
       "translation": "他说要建的那个社区，阿联酋愿意出钱，"
     },
     {
       "id": "s014c06",
       "speaker": "James Bennet",
-      "start": 683.566,
+      "start": 684.4766666666667,
       "end": 686.87,
       "text": "for is twenty five thousand homes. That’s the beginning.",
       "translation": "规模是 2.5 万套住房。这只是个开头。"
@@ -1147,8 +1147,8 @@
     {
       "id": "s014c17",
       "speaker": "James Bennet",
-      "start": 730.613,
-      "end": 733.921,
+      "start": 729.21,
+      "end": 734.25,
       "text": "You know, not achievable, and and now they’re stuck.",
       "translation": "实现不了，而如今他们被卡住了。"
     },
@@ -1203,8 +1203,8 @@
     {
       "id": "s015c02",
       "speaker": "Charlotte Howard",
-      "start": 773.852,
-      "end": 777.658,
+      "start": 773.45,
+      "end": 778.25,
       "text": "more pro-Palestinian members of Congress than there have been ever.",
       "translation": "亲巴勒斯坦的国会议员比以往任何时候都多。"
     },
@@ -1252,7 +1252,7 @@
       "id": "s015c08",
       "speaker": "Charlotte Howard",
       "start": 809.87,
-      "end": 816.484,
+      "end": 816.55,
       "text": "The Democrats might be open to that as a first step toward tackling the immensely difficult problem that James just outlined.",
       "translation": "民主党人或许愿意把它当作第一步，去着手解决 James 刚才勾勒的那个极难的问题。"
     },
@@ -1276,7 +1276,7 @@
       "id": "s016c01",
       "speaker": "Shashank Joshi",
       "start": 826.13,
-      "end": 833.941,
+      "end": 836.09,
       "text": "Yeah, I think what’s so interesting is how far Israeli politics—not just Netanyahu, but Israeli politics—has transformed over thirty, forty years.",
       "translation": "对，我觉得最有意思的是，三四十年间以色列政治——不只是内塔尼亚胡，而是整个以色列政治——变得有多大。"
     },
@@ -1307,8 +1307,8 @@
     {
       "id": "s016c05",
       "speaker": "Shashank Joshi",
-      "start": 848.311,
-      "end": 853.983,
+      "start": 846.85,
+      "end": 854.17,
       "text": "they would think he’s some kind of hard right-wing total hawk, right? He absolutely says.",
       "translation": "他们会觉得他是某种极右的彻底鹰派，对吧？他明确说过："
     },
@@ -1412,7 +1412,7 @@
       "id": "s016c18",
       "speaker": "Shashank Joshi",
       "start": 913.71,
-      "end": 919.403,
+      "end": 922.41,
       "text": "Where there has been really intense counter-terrorism action that’s had massive spillover effect onto the civilian population, he will, we anticipate,",
       "translation": "那里的反恐行动烈度极高，大量殃及平民——我们预计他将会"
     },
@@ -1436,7 +1436,7 @@
       "id": "s016c21",
       "speaker": "Shashank Joshi",
       "start": 935.35,
-      "end": 935.664,
+      "end": 938.53,
       "text": "who who are these very extremist members of the Israeli cabinet.",
       "translation": "他们是以色列内阁里非常极端的成员。"
     },
@@ -1460,7 +1460,7 @@
       "id": "s016c24",
       "speaker": "Shashank Joshi",
       "start": 950.55,
-      "end": 955.328,
+      "end": 956.65,
       "text": "So not a two-state solution, not some sort of magical diplomatic deal that is, you know, years away,",
       "translation": "不是两国方案，也不是什么遥遥数年之外的神奇外交协议，"
     },
@@ -1523,16 +1523,16 @@
     {
       "id": "s018c02",
       "speaker": "Shashank Joshi",
-      "start": 988.869,
-      "end": 990.93,
+      "start": 987.81,
+      "end": 990.2387397754054,
       "text": "It’s passed every year since 1961.",
       "translation": "自 1961 年起它年年都要通过。"
     },
     {
       "id": "s018c03",
       "speaker": "Shashank Joshi",
-      "start": 990.93,
-      "end": 996.082,
+      "start": 990.2387397754054,
+      "end": 996.31,
       "text": "Therefore, it’s viewed as a kind of you know must pass bill that almost always.",
       "translation": "所以它被视为那种“必须通过”的法案（must-pass bill），几乎总能。"
     },
@@ -1627,7 +1627,7 @@
     {
       "id": "s018c15",
       "speaker": "Shashank Joshi",
-      "start": 1055.502,
+      "start": 1054.71,
       "end": 1057.07,
       "text": "The the American and Israeli intelligence communities.",
       "translation": "我说的是美以两国的情报系统。"
@@ -1740,7 +1740,7 @@
       "id": "s020c04",
       "speaker": "Charlotte Howard",
       "start": 1119.09,
-      "end": 1122.5,
+      "end": 1124.25,
       "text": "that it is now being sort of disseminated like fairy dust across different parts of the bill in ways",
       "translation": "如今正像仙女散花一样，撒进法案的各个角落，方式"
     },
@@ -1756,7 +1756,7 @@
       "id": "s020c06",
       "speaker": "Charlotte Howard",
       "start": 1125.11,
-      "end": 1125.4099999999999,
+      "end": 1126.99,
       "text": "So there’s so much.",
       "translation": "所以这里面水很深。"
     },
@@ -1868,14 +1868,14 @@
       "id": "s024c01",
       "speaker": "James Bennet",
       "start": 1178.85,
-      "end": 1183,
+      "end": 1183.360503369005,
       "text": "Did did Claude suggest that maybe it should just take over the whole process once it had a look at the bill?",
       "translation": "Claude 是不是看完法案后建议说，干脆由它来接管整个流程？"
     },
     {
       "id": "s025c01",
       "speaker": "Shashank Joshi",
-      "start": 1183,
+      "start": 1183.360503369005,
       "end": 1190.23,
       "text": "I I I think Claude could I presume do a much better job of avoiding a government shutdown if it was permitted",
       "translation": "我我我觉得，要是允许的话，Claude 恐怕能把避免政府停摆这件事做得好得多，"
@@ -2012,7 +2012,7 @@
       "id": "s027c06",
       "speaker": "James Bennet",
       "start": 1245.29,
-      "end": 1248.377,
+      "end": 1249.17,
       "text": "I think his, to the extent he’s thinking about the Middle East now,",
       "translation": "我觉得，如果说他现在还在想中东的话，"
     },
@@ -2044,7 +2044,7 @@
       "id": "s027c10",
       "speaker": "James Bennet",
       "start": 1262.39,
-      "end": 1267.102,
+      "end": 1270.85,
       "text": "We’re continuing to see, as Shashank said, really horrendous settler violence in the West Bank, but it’s relatively quiet.",
       "translation": "就像 Shashank 说的，西岸定居者暴力依然骇人，但总体算平静。"
     },
@@ -2083,15 +2083,15 @@
     {
       "id": "s028c01",
       "speaker": "Charlotte Howard",
-      "start": 1283,
-      "end": 1289.506,
+      "start": 1282.93,
+      "end": 1288.4381693258324,
       "text": "We’re going to turn now to Iran, as James said, because that’s clearly the focus for the president.",
       "translation": "就像 James 说的，我们现在转向伊朗，因为那显然是总统的焦点。"
     },
     {
       "id": "s028c02",
       "speaker": "Charlotte Howard",
-      "start": 1289.506,
+      "start": 1288.4381693258324,
       "end": 1292.11,
       "text": "It’s been a very busy stretch in the Strait of Hormuz recently.",
       "translation": "最近霍尔木兹海峡（伊朗南端的石油咽喉）那边非常热闹。"
@@ -2123,8 +2123,8 @@
     {
       "id": "s029c01",
       "speaker": "Archival audio",
-      "start": 1313,
-      "end": 1321,
+      "start": 1308.13,
+      "end": 1321.0,
       "text": "Literally tons of heavy 130-millimeter shells have been poured around the three Iranian cities that Iraq is trying hardest to secure.",
       "translation": "成吨成吨的 130 毫米重炮弹，倾泻在伊拉克拼命想要拿下的三座伊朗城市周围。"
     },
@@ -2171,8 +2171,8 @@
     {
       "id": "s033c01",
       "speaker": "Ronald Reagan",
-      "start": 1350,
-      "end": 1354.48,
+      "start": 1347.98,
+      "end": 1354.96,
       "text": "I want to speak directly afternoon on the vital interests of the American people,",
       "translation": "今天下午我想直接谈谈美国人民的重大利益，"
     },
@@ -2323,8 +2323,8 @@
     {
       "id": "s040c01",
       "speaker": "Charlotte Howard",
-      "start": 1443,
-      "end": 1449,
+      "start": 1441.9,
+      "end": 1449.36,
       "text": "Back in Washington, members of the Democratic-controlled Congress hadn’t been happy with American involvement from the start.",
       "translation": "回到华盛顿：由民主党控制的国会里，议员们从一开始就不满美国的介入。"
     },
@@ -2339,7 +2339,7 @@
     {
       "id": "s041c02",
       "speaker": "Charlotte Howard",
-      "start": 1454.132,
+      "start": 1453.34,
       "end": 1460.56,
       "text": "They said the War Powers Resolution’s 60-day limit, after which Congress had to authorize action or bring troops home,",
       "translation": "他们说《战争权力决议》（限制总统战争权力的法律）的 60 天期限——到期后国会必须授权行动或撤回部队——"
@@ -2411,8 +2411,8 @@
     {
       "id": "s045c02",
       "speaker": "Charlotte Howard",
-      "start": 1504.107,
-      "end": 1508.429,
+      "start": 1503.87,
+      "end": 1509.69,
       "text": "the Iran-Iraq War ended in a stalemate and a UN-brokered ceasefire.",
       "translation": "两伊战争以僵局和联合国斡旋的停火告终。"
     },
@@ -2459,7 +2459,7 @@
     {
       "id": "s046c02",
       "speaker": "Shashank Joshi",
-      "start": 1533.982,
+      "start": 1533.4,
       "end": 1540.64,
       "text": "One of them is that once you enter these kind of low-grade conflicts, however much you think you have them under control,",
       "translation": "一是这类低烈度冲突，你觉得自己控制得再好，"
@@ -2500,7 +2500,7 @@
       "id": "s046c07",
       "speaker": "Shashank Joshi",
       "start": 1559.16,
-      "end": 1559.46,
+      "end": 1561.82,
       "text": "F-16 aircraft being downed.",
       "translation": "F-16 战机被击落。"
     },
@@ -2611,7 +2611,7 @@
     {
       "id": "s046c21",
       "speaker": "Shashank Joshi",
-      "start": 1616.585,
+      "start": 1615.34,
       "end": 1619.7,
       "text": "There’s a debate underway in the U.S. Military, in Congress.",
       "translation": "美军内部、国会里正有一场争论："
@@ -2707,7 +2707,7 @@
     {
       "id": "s048c02",
       "speaker": "Shashank Joshi",
-      "start": 1664.846,
+      "start": 1664.3,
       "end": 1666.06,
       "text": "There are about forty thousand U.S.",
       "translation": "战前中东约有 4 万美军，"
@@ -2876,7 +2876,7 @@
       "id": "s050c11",
       "speaker": "David Petraeus",
       "start": 1777.76,
-      "end": 1781.586,
+      "end": 1783.58,
       "text": "because we are preventing them from exporting the 1.5 to 2 million barrels a day that they used",
       "translation": "因为我们正阻止他们出口每天 150 万到 200 万桶的原油——那是他们过去"
     },
@@ -2900,15 +2900,15 @@
       "id": "s050c14",
       "speaker": "David Petraeus",
       "start": 1789.32,
-      "end": 1794.096,
+      "end": 1797.9400052924054,
       "text": "It’s also preventing the maritime commerce that normally flows into and out of the ports inside the Gulf of Iran,",
       "translation": "封锁还掐断了通常进出伊朗湾各港口的海上贸易，"
     },
     {
       "id": "s050c15",
       "speaker": "David Petraeus",
-      "start": 1794.096,
-      "end": 1797.615,
+      "start": 1797.9400052924054,
+      "end": 1801.82,
       "text": "and that’s about 80 percent of their export economy.",
       "translation": "那约占他们出口经济的 80%。"
     },
@@ -2979,23 +2979,23 @@
     {
       "id": "s050c24",
       "speaker": "David Petraeus",
-      "start": 1842.181,
-      "end": 1850,
+      "start": 1841.86,
+      "end": 1849.8167570728854,
       "text": "And then you can have serious negotiations with Iranians on these three issues that really do matter a great deal.",
       "translation": "然后你才能和伊朗人就这三个真正至关重大的问题展开认真谈判。"
     },
     {
       "id": "s051c01",
       "speaker": "Shashank Joshi",
-      "start": 1850,
-      "end": 1851.674,
+      "start": 1849.8167570728854,
+      "end": 1851.520250018276,
       "text": "Gosh, forever war. He seems. Yeah.",
       "translation": "天哪，永恒战争。他这是。嗯。"
     },
     {
       "id": "s051c02",
       "speaker": "Shashank Joshi",
-      "start": 1851.674,
+      "start": 1851.520250018276,
       "end": 1855.78,
       "text": "What I mean, what the critics would say is, yes, if you get out now,",
       "translation": "我是说，批评者会讲：对，如果你现在撤出，"
@@ -3043,15 +3043,15 @@
     {
       "id": "s052c01",
       "speaker": "James Bennet",
-      "start": 1874,
-      "end": 1875.178,
+      "start": 1873.88,
+      "end": 1875.030604651163,
       "text": "It’s worth again.",
       "translation": "值得再提醒一下。"
     },
     {
       "id": "s052c02",
       "speaker": "James Bennet",
-      "start": 1875.178,
+      "start": 1875.030604651163,
       "end": 1882.7,
       "text": "I just if we just remind ourselves that of the objectives that General Petraeus rightly laid out, the three objectives.",
       "translation": "我们不妨提醒自己：Petraeus 将军列出的三个目标——"
@@ -3187,15 +3187,15 @@
     {
       "id": "s054c03",
       "speaker": "Shashank Joshi",
-      "start": 1981.176,
-      "end": 1984.992,
+      "start": 1980.82,
+      "end": 1984.094991214279,
       "text": "which is, of course, you know, the point of consensus among Democrats.",
       "translation": "而这当然正是民主党人的共识所在。"
     },
     {
       "id": "s054c04",
       "speaker": "Shashank Joshi",
-      "start": 1984.992,
+      "start": 1984.094991214279,
       "end": 1990.1,
       "text": "But even among Democrats, you know, if you look at progressive Democrats, they are saying the blockade, and they’re saying, you know,",
       "translation": "但即便在民主党内部，你看进步派（民主党左翼），他们说封锁——他们说，从"
@@ -3339,7 +3339,7 @@
     {
       "id": "s056c01",
       "speaker": "Shashank Joshi",
-      "start": 2067,
+      "start": 2066.72,
       "end": 2067.64,
       "text": "Yeah, that’s right.",
       "translation": "对，没错。"
@@ -3388,7 +3388,7 @@
       "id": "s056c07",
       "speaker": "Shashank Joshi",
       "start": 2087.7,
-      "end": 2091.902,
+      "end": 2092.76,
       "text": "It’s for every month you are sticking an aircraft carrier out beyond the scheduled time,",
       "translation": "航母每超期多部署一个月，"
     },
@@ -3420,7 +3420,7 @@
       "id": "s056c11",
       "speaker": "Shashank Joshi",
       "start": 2106.46,
-      "end": 2107.348,
+      "end": 2108.68,
       "text": "But believe me, the U.S. Navy knows it.",
       "translation": "但相信我，美国海军心里门儿清。"
     },
@@ -3451,8 +3451,8 @@
     {
       "id": "s057c01",
       "speaker": "Charlotte Howard",
-      "start": 2125,
-      "end": 2125.625,
+      "start": 2123.42,
+      "end": 2126.18,
       "text": "Okay, Shashank.",
       "translation": "好，Shashank。"
     },
@@ -3588,7 +3588,7 @@
       "id": "s058c07",
       "speaker": "Shashank Joshi",
       "start": 2211.72,
-      "end": 2215.249,
+      "end": 2215.92,
       "text": "lo and behold, there appeared a leak in the there appeared a leak in the press today,",
       "translation": "瞧，今天媒体上爆出了爆料，"
     },
@@ -3620,7 +3620,7 @@
       "id": "s058c11",
       "speaker": "Shashank Joshi",
       "start": 2230.32,
-      "end": 2233.751,
+      "end": 2234.52,
       "text": "I know I did everything I could.” But the point here is simple.",
       "translation": "“我可是竭尽全力了。”但这里的道理很简单。"
     },
@@ -3723,7 +3723,7 @@
     {
       "id": "s059c04",
       "speaker": "Charlotte Howard",
-      "start": 2293.273,
+      "start": 2292.34,
       "end": 2294.96,
       "text": "and I want you to tell me who they are.",
       "translation": "你们来猜是谁。"
@@ -3763,7 +3763,7 @@
     {
       "id": "s062c01",
       "speaker": "Shashank Joshi",
-      "start": 2314,
+      "start": 2312.98,
       "end": 2316.76,
       "text": "Hashed, corned, tin, tin.",
       "translation": "切碎的、腌制的、罐装的、罐装的。"
@@ -3779,8 +3779,8 @@
     {
       "id": "s064c01",
       "speaker": "James Bennet",
-      "start": 2319,
-      "end": 2319.3,
+      "start": 2318.74,
+      "end": 2320.42,
       "text": "Smoke.",
       "translation": "烟熏的。"
     },
@@ -3828,14 +3828,14 @@
       "id": "s066c04",
       "speaker": "James Bennet",
       "start": 2328.44,
-      "end": 2329,
+      "end": 2329.342857142857,
       "text": "Actually, didn’t know that.",
       "translation": "真不知道这事。"
     },
     {
       "id": "s067c01",
       "speaker": "Charlotte Howard",
-      "start": 2329,
+      "start": 2329.342857142857,
       "end": 2334.76,
       "text": "Hosted in Maine a show called MaineWatch, which was a weekly show about statewide issues.",
       "translation": "他在缅因州主持过一档叫 MaineWatch 的节目，每周一期，讲全州议题。"
@@ -3851,8 +3851,8 @@
     {
       "id": "s069c01",
       "speaker": "Charlotte Howard",
-      "start": 2341,
-      "end": 2345,
+      "start": 2340.8,
+      "end": 2345.38,
       "text": "As if, as if you, as if I had said public television host, that would have made a difference.",
       "translation": "说得好像，好像我，好像我说“公共电视主持人”，你就能猜出来似的。"
     },
@@ -3876,7 +3876,7 @@
       "id": "s071c01",
       "speaker": "Charlotte Howard",
       "start": 2350.42,
-      "end": 2353,
+      "end": 2353.18,
       "text": "This is the movie marathon that I’m gonna plan for the holiday.",
       "translation": "这就是我假期要安排的观影马拉松。"
     },
@@ -3931,8 +3931,8 @@
     {
       "id": "s074c01",
       "speaker": "James Bennet",
-      "start": 2371,
-      "end": 2375,
+      "start": 2370.82,
+      "end": 2375.36,
       "text": "You know this, yeah, Rand Paul.",
       "translation": "这个你知道的，对，Rand Paul。"
     },
@@ -3956,15 +3956,15 @@
       "id": "s076c01",
       "speaker": "James Bennet",
       "start": 2379.5,
-      "end": 2383,
+      "end": 2383.2714285714287,
       "text": "Like not to not to make an invidious comparison, but like.",
       "translation": "我不想做不厚道的比较，但是。"
     },
     {
       "id": "s077c01",
       "speaker": "Shashank Joshi",
-      "start": 2383,
-      "end": 2386,
+      "start": 2383.2714285714287,
+      "end": 2386.1,
       "text": "Bashar al-Assad, yeah, that’s that’s that’s who came to mind for me as well.",
       "translation": "阿萨德（Bashar al-Assad），对，我脑子里冒出来的也是他。"
     },
@@ -4011,31 +4011,31 @@
     {
       "id": "s079c04",
       "speaker": "Charlotte Howard",
-      "start": 2399.818,
-      "end": 2403.091,
+      "start": 2399.76,
+      "end": 2403.005950413223,
       "text": "Yeah, the brew pub was called Wynkoop. The Wynkoop. Why is it?",
       "translation": "对，那家酒吧叫 Wynkoop。Wynkoop 酒吧。怎么讲？"
     },
     {
       "id": "s079c05",
       "speaker": "Charlotte Howard",
-      "start": 2403.091,
-      "end": 2405.545,
+      "start": 2403.005950413223,
+      "end": 2405.439669421488,
       "text": "Why do you know the story behind that name?",
       "translation": "你怎么会知道这名字背后的故事？"
     },
     {
       "id": "s079c06",
       "speaker": "Charlotte Howard",
-      "start": 2405.545,
-      "end": 2408,
+      "start": 2405.439669421488,
+      "end": 2407.8743801652895,
       "text": "It’s still open apparently in Denver. Have you been?",
       "translation": "据说那家店在丹佛还开着。你去过吗？"
     },
     {
       "id": "s080c01",
       "speaker": "James Bennet",
-      "start": 2408,
+      "start": 2407.8743801652895,
       "end": 2416.8,
       "text": "I have I actually first met him there when I dropped off the Dole campaign in nineteen ninety six in Denver.",
       "translation": "去过——1996 年我在丹佛退出多尔（1996 年共和党总统候选人）的竞选团队时，就是在那儿第一次见到他的。"
@@ -4083,8 +4083,8 @@
     {
       "id": "s082c05",
       "speaker": "James Bennet",
-      "start": 2431.955,
-      "end": 2438,
+      "start": 2430.52,
+      "end": 2438.38,
       "text": "and he knew Hickenlooper and who was then running a pub very successfully as part of the Renaissance of Denver’s downtown.",
       "translation": "他认识 Hickenlooper，那时正把酒吧经营得风生水起，成了丹佛市中心复兴的一部分。"
     },
@@ -4171,24 +4171,24 @@
     {
       "id": "s088c02",
       "speaker": "Shashank Joshi",
-      "start": 2474.043,
-      "end": 2478,
+      "start": 2473.58,
+      "end": 2477.8486629551885,
       "text": "I I hasten to add, I I know that not from personal experience.",
       "translation": "我我得赶紧补一句，我知道这事，绝非亲身体验。"
     },
     {
       "id": "s089c01",
       "speaker": "James Bennet",
-      "start": 2478,
-      "end": 2479.12,
+      "start": 2477.8486629551885,
+      "end": 2479.056876882358,
       "text": "I’ve got to say,",
       "translation": "我得说，"
     },
     {
       "id": "s089c02",
       "speaker": "James Bennet",
-      "start": 2479.12,
-      "end": 2485,
+      "start": 2479.056876882358,
+      "end": 2485.4,
       "text": "it’s got to be a very particular type of erotic book reading that happens in a used bookstore and run by.",
       "translation": "在旧书店里办的情色朗读会，必定是相当特别的一种。"
     },
@@ -4204,7 +4204,7 @@
       "id": "s090c02",
       "speaker": "Charlotte Howard",
       "start": 2486.52,
-      "end": 2490.924,
+      "end": 2491.28,
       "text": "Like, can you imagine sitting, just sitting there for an erotic? That’s very odd.",
       "translation": "你能想象吗，就坐在那儿听情色朗读？太怪了。"
     },
@@ -4251,8 +4251,8 @@
     {
       "id": "s091c01",
       "speaker": "Shashank Joshi",
-      "start": 2511,
-      "end": 2516,
+      "start": 2510.52,
+      "end": 2516.23,
       "text": "Thanks ever so much. Thanks, Charlie. Thanks, James.",
       "translation": "多谢多谢。谢谢 Charlie。谢谢 James。"
     },

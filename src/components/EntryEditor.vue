@@ -3,6 +3,13 @@ import {computed, nextTick, onMounted, ref, watch} from 'vue';
 import type {Entry, Episode, TodoItem} from '../types';
 import {useOutsideClick} from '../composables/useOutsideClick';
 import DatePicker from './DatePicker.vue';
+import BottomSheet from './BottomSheet.vue';
+import EpisodePickerSheet from './EpisodePickerSheet.vue';
+import TrashIcon from './TrashIcon.vue';
+import CheckIcon from './CheckIcon.vue';
+import LinkIcon from './LinkIcon.vue';
+import CalendarIcon from './CalendarIcon.vue';
+import ChevronIcon from './ChevronIcon.vue';
 
 const props = defineProps<{
   kind: 'todo' | 'note';
@@ -29,71 +36,99 @@ const linked = ref(props.entry?.kind === 'note' ? props.entry.episodeId ?? '' : 
 const titleEl = ref<HTMLInputElement | null>(null);
 const bodyEl = ref<HTMLTextAreaElement | null>(null);
 
-// 属性浮层：expandedId 控制哪行展开；dateFor/pickerFor 控制浮层内日历与关联，二者互斥
-const expandedId = ref<string | null>(null);
-const dateFor = ref<string | null>(null);
-const pickerFor = ref<string | null>(null);
-// 外部点击监听挂在浮层本身：点编辑区里浮层以外的任何地方都能关闭
-const panelEl = ref<HTMLElement | null>(null);
-function setPanelEl(el: unknown): void {
-  panelEl.value = (el as HTMLElement | null) ?? null;
-}
-useOutsideClick(
-  panelEl,
-  () => {
-    expandedId.value = null;
-    dateFor.value = null;
-    pickerFor.value = null;
-  },
-  ['.edit-item-more']
-);
+// 三点小菜单：menuFor 指向展开菜单的子项；确认删除时收起菜单，二者互斥
+const menuFor = ref<string | null>(null);
+const confirmingRemoveId = ref<string | null>(null);
+// 底部弹层目标：deadline/item-link 指向待办子项；note-link 指向笔记整条
+type SheetTarget =
+  | {kind: 'deadline'; itemId: string}
+  | {kind: 'item-link'; itemId: string}
+  | {kind: 'note-link'}
+  | null;
+const sheet = ref<SheetTarget>(null);
+// 弹层关闭后的焦点落点：菜单项会随菜单卸载，记录它所在行稳定的三点按钮
+const sheetTrigger = ref<HTMLElement | null>(null);
 
-// 笔记关联菜单在标题行，不在子项浮层里，单独管理它的外部点击
-const notePickerEl = ref<HTMLElement | null>(null);
-useOutsideClick(notePickerEl, () => {
-  if (pickerFor.value === 'note') pickerFor.value = null;
-});
+// 外部点击监听挂在三点菜单本身：点编辑区里菜单以外的任何地方都能关闭
+const menuEl = ref<HTMLElement | null>(null);
+function setMenuEl(el: unknown): void {
+  menuEl.value = (el as HTMLElement | null) ?? null;
+}
+// 忽略三点按钮本身：从一项菜单直接点另一项的三点时，不能把这次点击当成"外部点击"
+// 否则 toggleMenu 刚切到新项，外点回调立刻把 menuFor 清空，菜单闪一下就关（看起来像"点了没反应"）
+useOutsideClick(menuEl, () => {
+  menuFor.value = null;
+}, ['.edit-item-more']);
 
 const linkedTitle = computed(
   () => props.episodes.find((episode) => episode.meta.id === linked.value)?.meta.title ?? '不关联'
 );
 
-function closeSubPanels(): void {
-  dateFor.value = null;
-  pickerFor.value = null;
+// 删除按钮文案按类型区分：待办删整组，笔记删笔记；确认态只加前缀
+const deleteLabel = computed(() => (props.kind === 'todo' ? '删除整组' : '删除笔记'));
+const confirmDeleteLabel = computed(() => `确认${deleteLabel.value}`);
+
+// 当前底部弹层针对的待办子项；笔记关联的弹层不指向任何子项
+const sheetItem = computed(() => {
+  const target = sheet.value;
+  if (!target || target.kind === 'note-link') return null;
+  return items.value.find((item) => item.id === target.itemId) ?? null;
+});
+// 关联弹层的选中值：待办取子项，笔记取整条
+const linkSheetValue = computed(() =>
+  sheet.value?.kind === 'note-link' ? linked.value : sheetItem.value?.episodeId ?? ''
+);
+
+// 三点按钮：打开时收起删除确认
+function toggleMenu(item: TodoItem): void {
+  confirmingRemoveId.value = null;
+  if (menuFor.value === item.id) menuFor.value = null;
+  else menuFor.value = item.id;
 }
 
-function onDateOpen(item: TodoItem, open: boolean): void {
-  if (open) {
-    dateFor.value = item.id;
-    pickerFor.value = null;
-  } else if (dateFor.value === item.id) {
-    dateFor.value = null;
-  }
+// 删除入口：先收起三点菜单，再进入行内确认
+function requestRemove(item: TodoItem): void {
+  menuFor.value = null;
+  confirmingRemoveId.value = item.id;
 }
 
-function toggleItemEpisode(item: TodoItem): void {
-  if (pickerFor.value === item.id) {
-    pickerFor.value = null;
-  } else {
-    pickerFor.value = item.id;
-    dateFor.value = null;
-  }
+function confirmRemove(id: string): void {
+  removeItem(id);
+  confirmingRemoveId.value = null;
 }
 
-function pickItemEpisode(item: TodoItem, id: string): void {
-  item.episodeId = id || undefined;
-  pickerFor.value = null;
+// 打开底部弹层：先收起三点菜单，避免两者叠加
+function openSheet(target: SheetTarget, event?: MouseEvent): void {
+  const clicked = event?.currentTarget as HTMLElement | null;
+  const rowTrigger = clicked?.closest('.edit-item')?.querySelector<HTMLElement>('.edit-item-more');
+  sheetTrigger.value = rowTrigger ?? clicked ?? null;
+  menuFor.value = null;
+  confirmingRemoveId.value = null;
+  sheet.value = target;
 }
 
-function togglePanel(item: TodoItem): void {
-  if (expandedId.value === item.id) {
-    expandedId.value = null;
-    closeSubPanels();
-  } else {
-    expandedId.value = item.id;
-    closeSubPanels();
-  }
+function closeSheet(): void {
+  sheet.value = null;
+}
+
+function onSheetDate(value: string): void {
+  if (!sheetItem.value) return;
+  sheetItem.value.dueDate = value || undefined;
+  closeSheet();
+}
+
+// 关联写回：待办落到子项，笔记落到整条，二者共用同一弹层
+function onSheetLink(id: string): void {
+  if (sheet.value?.kind === 'note-link') linked.value = id;
+  else if (sheetItem.value) sheetItem.value.episodeId = id || undefined;
+  closeSheet();
+}
+
+// 菜单里展示当前截止日期，避免和 DatePicker 的"今天/明天"文案重复
+function dueLabel(item: TodoItem): string {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(item.dueDate ?? '')) return '未设置';
+  const date = new Date(`${item.dueDate}T00:00:00`);
+  return `${date.getMonth() + 1}月${date.getDate()}日`;
 }
 
 let applying = false;
@@ -117,8 +152,9 @@ watch(
   () => props.entry?.id,
   () => {
     confirmingDelete.value = false;
-    expandedId.value = null;
-    closeSubPanels();
+    menuFor.value = null;
+    confirmingRemoveId.value = null;
+    closeSheet();
     applying = true;
     if (props.entry) title.value = props.entry.title;
     if (props.entry?.kind === 'todo') {
@@ -183,12 +219,13 @@ function removeItem(id: string): void {
   } else {
     items.value = items.value.filter((item) => item.id !== id);
   }
-  if (expandedId.value === id) expandedId.value = null;
+  if (menuFor.value === id) menuFor.value = null;
+  if (confirmingRemoveId.value === id) confirmingRemoveId.value = null;
 }
 
 function itemLinkedTitle(item: TodoItem): string {
   return (
-    props.episodes.find((episode) => episode.meta.id === item.episodeId)?.meta.title ?? '不关联'
+    props.episodes.find((episode) => episode.meta.id === item.episodeId)?.meta.title ?? '未关联'
   );
 }
 
@@ -258,34 +295,17 @@ function onItemInput(event: Event): void {
         aria-label="标题"
         @keydown.enter.prevent="onTitleEnter"
       />
-      <div v-if="kind === 'note'" ref="notePickerEl" class="episode-picker">
+      <div v-if="kind === 'note'" class="episode-picker">
         <button
           type="button"
           class="picker-trigger"
           :class="{'has-link': linked}"
-          :aria-expanded="pickerFor === 'note'"
+          :aria-expanded="sheet?.kind === 'note-link'"
           :aria-label="`关联节目：${linkedTitle}`"
-          @click="pickerFor = pickerFor === 'note' ? null : 'note'"
+          @click="openSheet(sheet?.kind === 'note-link' ? null : {kind: 'note-link'}, $event)"
         >
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1" /></svg>
+          <LinkIcon />
         </button>
-        <Transition name="picker">
-          <div v-if="pickerFor === 'note'" class="picker-menu">
-            <button type="button" class="picker-option" :class="{'is-selected': !linked}" @click="linked = ''; pickerFor = null">
-              不关联
-            </button>
-            <button
-              v-for="episode in episodes"
-              :key="episode.meta.id"
-              type="button"
-              class="picker-option"
-              :class="{'is-selected': linked === episode.meta.id}"
-              @click="linked = episode.meta.id; pickerFor = null"
-            >
-              {{ episode.meta.title }}
-            </button>
-          </div>
-        </Transition>
       </div>
     </div>
 
@@ -300,7 +320,7 @@ function onItemInput(event: Event): void {
             :aria-label="item.done ? '标记为未完成' : '标记为完成'"
             @click="toggleItemDone(item)"
           >
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7" /></svg>
+            <CheckIcon />
           </button>
           <textarea
             v-model="item.text"
@@ -316,72 +336,55 @@ function onItemInput(event: Event): void {
           <div class="edit-item-tools">
             <button
               type="button"
+              class="edit-item-remove"
+              :aria-label="`删除第 ${index + 1} 项`"
+              :aria-expanded="confirmingRemoveId === item.id"
+              @click="requestRemove(item)"
+            >
+              <TrashIcon />
+            </button>
+            <button
+              type="button"
               class="edit-item-more"
-              :class="{'is-active': expandedId === item.id, 'has-attrs': !!item.episodeId || !!item.dueDate}"
+              :class="{'is-active': menuFor === item.id, 'has-attrs': !!item.episodeId || !!item.dueDate}"
               :aria-label="`设置第 ${index + 1} 项`"
-              :aria-expanded="expandedId === item.id"
-              @click="togglePanel(item)"
+              :aria-expanded="menuFor === item.id"
+              @click="toggleMenu(item)"
             >
               <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.5" /><circle cx="12" cy="12" r="1.5" /><circle cx="19" cy="12" r="1.5" /></svg>
             </button>
             <div class="edit-item-move">
               <button v-if="index > 0" type="button" aria-label="上移" @click="moveItem(index, -1)">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6" /></svg>
+                <ChevronIcon direction="up" />
               </button>
               <button v-if="index < items.length - 1" type="button" aria-label="下移" @click="moveItem(index, 1)">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
+                <ChevronIcon direction="down" />
               </button>
             </div>
           </div>
         </div>
 
+        <!-- 三点小菜单：只有「截止」「关联」，点击后关菜单、开对应底部弹层 -->
         <Transition name="panel">
-          <div v-if="expandedId === item.id" :ref="setPanelEl" class="edit-item-panel">
-            <div class="panel-line">
-              <span class="panel-label">截止</span>
-              <DatePicker
-                inline
-                :model-value="item.dueDate ?? ''"
-                :open="dateFor === item.id"
-                @update:model-value="item.dueDate = $event || undefined"
-                @update:open="onDateOpen(item, $event)"
-              />
-            </div>
-            <div class="panel-line">
-              <span class="panel-label">关联</span>
-              <div class="episode-picker is-inline">
-                <button
-                  type="button"
-                  class="panel-pill"
-                  :class="{'has-link': item.episodeId}"
-                  :aria-label="`关联节目：${itemLinkedTitle(item)}`"
-                  :aria-expanded="pickerFor === item.id"
-                  @click="toggleItemEpisode(item)"
-                >
-                  {{ itemLinkedTitle(item) }}
-                </button>
-                <div class="panel-collapse" :class="{'is-open': pickerFor === item.id}">
-                  <div class="panel-collapse-inner">
-                    <div class="picker-menu picker-menu-inline">
-                      <button type="button" class="picker-option" :class="{'is-selected': !item.episodeId}" @click="pickItemEpisode(item, '')">
-                        不关联
-                      </button>
-                      <button
-                        v-for="episode in episodes"
-                        :key="episode.meta.id"
-                        type="button"
-                        class="picker-option"
-                        :class="{'is-selected': item.episodeId === episode.meta.id}"
-                        @click="pickItemEpisode(item, episode.meta.id)"
-                      >
-                        {{ episode.meta.title }}
-                      </button>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <button type="button" class="panel-remove" @click="removeItem(item.id)">删除此项</button>
+          <div v-if="menuFor === item.id" :ref="setMenuEl" class="item-action-menu">
+            <button type="button" class="item-action-option" @click="openSheet({kind: 'deadline', itemId: item.id}, $event)">
+              <CalendarIcon class="action-icon" :class="{'is-set': !!item.dueDate}" />
+              <span class="action-text">截止</span>
+              <span class="action-value" :class="{'is-set': item.dueDate}">{{ dueLabel(item) }}</span>
+            </button>
+            <button type="button" class="item-action-option" @click="openSheet({kind: 'item-link', itemId: item.id}, $event)">
+              <LinkIcon class="action-icon" :class="{'is-set': !!item.episodeId}" />
+              <span class="action-text">关联</span>
+              <span class="action-value" :class="{'is-set': item.episodeId}">{{ itemLinkedTitle(item) }}</span>
+            </button>
+          </div>
+        </Transition>
+
+        <!-- 删除确认：由工具栏删除入口进入，与三点菜单互斥 -->
+        <Transition name="panel">
+          <div v-if="confirmingRemoveId === item.id" class="item-remove-confirm">
+            <button type="button" class="remove-confirm-yes" @click="confirmRemove(item.id)">删除</button>
+            <button type="button" class="remove-confirm-no" @click="confirmingRemoveId = null">取消</button>
           </div>
         </Transition>
       </div>
@@ -397,12 +400,36 @@ function onItemInput(event: Event): void {
 
     <div v-if="entry" class="editor-delete-row">
       <template v-if="confirmingDelete">
-        <button type="button" class="editor-delete is-confirming" @click="onDelete">确认删除整组</button>
+        <button type="button" class="editor-delete is-confirming" @click="onDelete">{{ confirmDeleteLabel }}</button>
         <button type="button" class="editor-delete-cancel" @click="confirmingDelete = false">取消</button>
       </template>
-      <button v-else type="button" class="editor-delete" @click="confirmingDelete = true">
-        删除整组
+      <button v-else type="button" class="editor-delete editor-delete-entry" @click="confirmingDelete = true">
+        <TrashIcon />
+        <span>{{ deleteLabel }}</span>
       </button>
     </div>
+
+    <!-- 底部弹层：截止与关联复用通用外壳，关联又被待办与笔记共用，三者互斥 -->
+    <BottomSheet
+      :open="sheet?.kind === 'deadline' && !!sheetItem"
+      title="设置截止日期"
+      :return-focus-to="sheetTrigger"
+      @close="closeSheet"
+    >
+      <DatePicker
+        v-if="sheetItem"
+        sheet-mode
+        :model-value="sheetItem.dueDate ?? ''"
+        @update:model-value="onSheetDate"
+      />
+    </BottomSheet>
+    <EpisodePickerSheet
+      :open="sheet?.kind === 'item-link' || sheet?.kind === 'note-link'"
+      :episodes="episodes"
+      :model-value="linkSheetValue"
+      :return-focus-to="sheetTrigger"
+      @update:model-value="onSheetLink"
+      @close="closeSheet"
+    />
   </section>
 </template>

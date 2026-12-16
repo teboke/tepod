@@ -1,4 +1,15 @@
-import type {Entry} from './types';
+import type {Caption, Entry} from './types';
+import {ENTRIES_KEY, parseEntriesPayload, serializeEntries} from './entriesStorage';
+
+// 字幕匹配：原文与译文任一命中即算命中，picker 与字幕搜索共用此规则
+export function matchCaption(caption: Caption, term: string): boolean {
+  const needle = term.trim().toLowerCase();
+  if (!needle) return true;
+  return (
+    caption.text.toLowerCase().includes(needle) ||
+    (caption.translation?.toLowerCase().includes(needle) ?? false)
+  );
+}
 
 export function formatTime(seconds: number): string {
   if (!Number.isFinite(seconds) || seconds < 0) return '0:00';
@@ -36,29 +47,52 @@ export function formatMonthDay(value: string | number): string {
 }
 
 const PROGRESS_PREFIX = 'tepod';
-const ENTRIES_KEY = `${PROGRESS_PREFIX}:entries`;
 
 export function progressKey(episodeId: string): string {
   return `${PROGRESS_PREFIX}:${episodeId}:t`;
 }
 
-// 新增条目存本地：读取失败一律降级为空列表，不阻塞主页
-export function readEntries(): Entry[] {
-  try {
-    const raw = localStorage.getItem(ENTRIES_KEY);
-    if (!raw) return [];
-    const parsed: unknown = JSON.parse(raw);
-    return Array.isArray(parsed) ? (parsed as Entry[]) : [];
-  } catch {
-    return [];
-  }
+// localStorage 的最小接口：便于在测试中注入内存实现，验证读写与降级路径
+export interface EntryStorage {
+  getItem(key: string): string | null;
+  setItem(key: string, value: string): void;
+  removeItem(key: string): void;
 }
 
-export function writeEntries(entries: Entry[]): void {
+export interface EntriesReadResult {
+  entries: Entry[];
+  // 根结构非法：不把损坏数据当空列表静默吞掉，交给上层走恢复出口
+  formatInvalid: boolean;
+  raw: string;
+}
+
+function browserStorage(): EntryStorage {
+  return localStorage;
+}
+
+// 读取条目：裸数组与 envelope 都能读入；根结构非法标记 formatInvalid 而非静默变空
+export function readEntriesResult(storage: EntryStorage = browserStorage()): EntriesReadResult {
+  let raw: string | null;
   try {
-    localStorage.setItem(ENTRIES_KEY, JSON.stringify(entries));
+    raw = storage.getItem(ENTRIES_KEY);
   } catch {
-    // 隐私模式或配额超限时静默降级，内存状态仍然可用
+    return {entries: [], formatInvalid: false, raw: ''};
+  }
+  const parsed = parseEntriesPayload(raw);
+  return {entries: parsed.entries, formatInvalid: parsed.formatInvalid, raw: parsed.raw};
+}
+
+// 新增条目存本地：统一写 envelope；写失败返回 false，不再静默吞掉
+export function readEntries(): Entry[] {
+  return readEntriesResult().entries;
+}
+
+export function writeEntries(entries: Entry[], storage: EntryStorage = browserStorage()): boolean {
+  try {
+    storage.setItem(ENTRIES_KEY, serializeEntries(entries));
+    return true;
+  } catch {
+    return false;
   }
 }
 

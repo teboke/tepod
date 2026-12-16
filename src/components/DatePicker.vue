@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import {computed, ref} from 'vue';
 import {useOutsideClick} from '../composables/useOutsideClick';
+import CalendarIcon from './CalendarIcon.vue';
+import ChevronIcon from './ChevronIcon.vue';
 
 const props = defineProps<{
   modelValue: string;
@@ -8,6 +10,8 @@ const props = defineProps<{
   inline?: boolean;
   // 受控开关，用于和关联菜单互斥
   open?: boolean;
+  // 底部弹层模式：只渲染静态日历面板（无触发按钮），由外部负责关闭弹层
+  sheetMode?: boolean;
 }>();
 const emit = defineEmits<{
   'update:modelValue': [value: string];
@@ -16,15 +20,17 @@ const emit = defineEmits<{
 
 const root = ref<HTMLElement | null>(null);
 const localOpen = ref(false);
-const isOpen = computed(() => props.open ?? localOpen.value);
+const isOpen = computed(() => props.sheetMode || (props.open ?? localOpen.value));
 
 function setOpen(value: boolean): void {
   if (props.open !== undefined) emit('update:open', value);
   else localOpen.value = value;
 }
 
-// 内嵌模式下，点击同一浮层内其它区域不算外部，避免误关
-useOutsideClick(root, () => setOpen(false), props.inline ? ['.edit-item-panel'] : []);
+// 底部弹层由遮罩负责关闭；其余模式点击日历外部即收起面板
+useOutsideClick(root, () => {
+  if (!props.sheetMode) setOpen(false);
+});
 
 function parseDate(value: string): Date | null {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(value)) return null;
@@ -99,25 +105,22 @@ function toggle(): void {
 </script>
 
 <template>
-  <div ref="root" class="date-picker" :class="{'is-inline': inline}">
-    <button type="button" class="date-trigger" :class="{'has-value': !!modelValue}" @click="toggle">
-      <svg class="date-icon" viewBox="0 0 24 24" aria-hidden="true">
-        <rect x="3" y="5" width="18" height="16" rx="2" />
-        <path d="M8 3v4M16 3v4M3 10h18" />
-      </svg>
+  <div ref="root" class="date-picker" :class="{'is-inline': inline, 'is-sheet': sheetMode}">
+    <button v-if="!sheetMode" type="button" class="date-trigger" :class="{'has-value': !!modelValue}" @click="toggle">
+      <CalendarIcon class="date-icon" />
       <span v-if="modelValue" class="date-value">{{ label }}</span>
     </button>
 
     <div class="panel-collapse" :class="{'is-open': isOpen}">
       <div class="panel-collapse-inner">
-        <div class="date-panel" :class="{'date-panel-inline': inline}">
+        <div class="date-panel" :class="{'date-panel-inline': inline, 'date-panel-sheet': sheetMode}">
           <div class="date-head">
             <button type="button" aria-label="上个月" @click="shiftMonth(-1)">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6" /></svg>
+              <ChevronIcon direction="left" />
             </button>
             <span class="date-month">{{ monthLabel }}</span>
             <button type="button" aria-label="下个月" @click="shiftMonth(1)">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6-6" /></svg>
+              <ChevronIcon direction="right" />
             </button>
           </div>
           <div class="date-grid">

@@ -129,10 +129,9 @@ function sleepText(minutes: number): string {
             :aria-label="sleepMinutes > 0 ? `Sleep ${sleepMinutes} min` : 'Sleep timer'"
             @click="toggleMenu('sleep')"
           >
-            <svg class="ic" viewBox="0 0 24 24">
-              <path d="M14 15.5A6 6 0 1 1 7 6.2a4.6 4.6 0 0 0 7 9.3z" />
-              <path d="M16 5h3l-3 3h3" />
-              <path d="M19 10h2l-2 2h2" />
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+              <path d="M16 4h4l-4 4h4" />
             </svg>
           </button>
           <div v-if="openMenu === 'sleep'" class="mp-pop">
