@@ -27,11 +27,16 @@
 
 .head-title-row {
   display: flex;
-  align-items: center;
+  align-items: baseline;
   justify-content: space-between;
+  gap: 12px;
 }
 
-.head-title-row h1 {
+.head-title {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  min-width: 0;
   margin: 0;
   color: var(--bright);
   font-size: 44px;
@@ -40,7 +45,74 @@
   line-height: 1.05;
 }
 
+/* 大字 lead：逐字敲出的 Clarity，用 subset 书法体；连笔靠字形出锋 + kern */
+.sig-lead {
+  font-family: var(--script);
+  white-space: pre;
+}
+
+/* 署名 byline：与 lead 同为手写体，字形同源；字号缩小落差、无字距以保连笔 */
+.sig-byline {
+  margin-left: 14px;
+  color: var(--past);
+  font-family: var(--script);
+  font-size: 21px;
+  white-space: pre;
+}
+
+/* 名字是可点按钮：主题色强调归属与可编辑；整句统一手写体 */
+.sig-name {
+  color: var(--ember);
+  font-family: var(--script);
+  font-size: 21px;
+  font-weight: 400;
+  line-height: inherit;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* 编辑态：下划线紧贴名字本身，宽度随内容伸缩但不超过整行 */
+.sig-name-input {
+  field-sizing: content;
+  min-width: 1ch;
+  max-width: 100%;
+  border-bottom: 1px solid var(--ember);
+  outline: none;
+  cursor: text;
+  -webkit-tap-highlight-color: auto;
+}
+
+.sig-name-input::placeholder {
+  color: var(--upcoming);
+}
+
+/* 光标停在句点之后，逐帧硬切而非渐变，像真正的输入符 */
+.sig-cursor {
+  display: inline-block;
+  width: 2px;
+  height: 0.95em;
+  margin-left: 4px;
+  background: var(--ember);
+  animation: sig-blink 1s steps(1, end) infinite;
+}
+
+@keyframes sig-blink {
+  0%, 50% { opacity: 1; }
+  50.01%, 100% { opacity: 0; }
+}
+
+/* 减少动效时保留光标的"可编辑"提示，但不闪烁 */
+@media (prefers-reduced-motion: reduce) {
+  .sig-cursor { animation: none; }
+}
+
+/* 汉堡是纯装饰，不参与署名编辑的点击区域 */
 .head-menu {
+  flex: none;
   width: 20px;
   height: 20px;
   fill: none;
@@ -477,8 +549,13 @@
     --pill-height: 17px;
   }
 
-  .head-title-row h1 {
-    font-size: 36px;
+  .head-title {
+    font-size: 32px;
+  }
+
+  .sig-byline {
+    margin-left: 10px;
+    font-size: 14px;
   }
 
   .timeline {

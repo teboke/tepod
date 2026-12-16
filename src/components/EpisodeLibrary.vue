@@ -3,6 +3,7 @@ import {computed, nextTick, onBeforeUnmount, onMounted, ref, watch} from 'vue';
 import type {Entry, Episode, NoteEntry, TodoEntry, TodoItem} from '../types';
 import {formatDuration, formatMonthDay, formatTime, linkifyHtml, progressPercent, readProgress} from '../utils';
 import CheckIcon from './CheckIcon.vue';
+import SignatureHeader from './SignatureHeader.vue';
 
 const RING_RADIUS = 7;
 const RING_CIRCUMFERENCE = 2 * Math.PI * RING_RADIUS;
@@ -354,12 +355,7 @@ function onLinkClick(event: MouseEvent): void {
   <section class="library">
     <header class="library-head">
       <p class="head-date">{{ today }} •</p>
-      <div class="head-title-row">
-        <h1>Today</h1>
-        <svg class="head-menu" viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M4 7h16M4 12h11M4 17h7" />
-        </svg>
-      </div>
+      <SignatureHeader />
     </header>
 
     <div class="sheet">
