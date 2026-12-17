@@ -1,13 +1,117 @@
 {
   "episodes": [
     {
+      "id": "mirror-image-cells-devastating",
+      "meta": {
+        "id": "mirror-image-cells-devastating",
+        "title": "why creating mirror-image cells from scratch could be devastating",
+        "show": "Babbage · The Economist",
+        "audioSrc": "./audio/mirror-image-cells-devastating.mp3",
+        "date": "2026-12-16",
+        "summary": "身体认不出的镜像细菌：科学家为何赶在它诞生前划红线？",
+        "duration": 2206.511,
+        "speakers": [
+          {
+            "name": "Alok Jha",
+            "color": "#fed370"
+          },
+          {
+            "name": "Geoff Carr",
+            "color": "#7fb2d9"
+          },
+          {
+            "name": "Deepa Agashe",
+            "color": "#b9a7d8"
+          },
+          {
+            "name": "George Church",
+            "color": "#d99a8f"
+          }
+        ]
+      },
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "巴斯德与镜像之问",
+          "start": 0,
+          "end": 99
+        },
+        {
+          "id": "ch02",
+          "title": "什么是镜像分子",
+          "start": 99,
+          "end": 376
+        },
+        {
+          "id": "ch03",
+          "title": "从好奇到危险信号",
+          "start": 376,
+          "end": 600
+        },
+        {
+          "id": "ch04",
+          "title": "分子和细胞不是一回事",
+          "start": 600,
+          "end": 692
+        },
+        {
+          "id": "ch05",
+          "title": "造一个镜像细胞图什么",
+          "start": 692,
+          "end": 765
+        },
+        {
+          "id": "ch06",
+          "title": "为何能躲过免疫系统",
+          "start": 765,
+          "end": 1032
+        },
+        {
+          "id": "ch07",
+          "title": "如何给技术划红线",
+          "start": 1032,
+          "end": 1284
+        },
+        {
+          "id": "ch08",
+          "title": "通往镜像细胞的两条路",
+          "start": 1284,
+          "end": 1372
+        },
+        {
+          "id": "ch09",
+          "title": "从晶体学到合成生命",
+          "start": 1372,
+          "end": 1578
+        },
+        {
+          "id": "ch10",
+          "title": "从设想到安全警告",
+          "start": 1578,
+          "end": 1838
+        },
+        {
+          "id": "ch11",
+          "title": "监管、监控与执行",
+          "start": 1838,
+          "end": 2094
+        },
+        {
+          "id": "ch12",
+          "title": "结尾与制作名单",
+          "start": 2094,
+          "end": 2206.51
+        }
+      ]
+    },
+    {
       "id": "china-nostalgia-boom",
       "meta": {
         "id": "china-nostalgia-boom",
         "title": "Young Chinese are hankering after the China of their childhood",
         "show": "Drum Tower · The Economist",
         "audioSrc": "./audio/china-nostalgia-boom.mp3",
-        "date": "2026-12-16",
+        "date": "2026-12-15",
         "summary": "深圳的珍藏博物馆、顺德的怀旧小店：年轻人怀念的是当年'明天会更好'的底气",
         "duration": 2240.078,
         "speakers": [
