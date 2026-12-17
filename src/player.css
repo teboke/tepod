@@ -318,33 +318,36 @@
   right: auto;
 }
 
-/* 搜索与导航：向上滑出，向下滑隐藏 */
+/* 搜索与导航：向上滑出，向下滑隐藏。
+   吸顶位置与静止位置都取 --app-pad-top（.app 的 padding-top 就是它），
+   两者落在同一处，滚动跨越 sticky 阈值时不再跳动。 */
 .tools {
   position: sticky;
-  top: calc(var(--safe-top) + var(--sticky-gap));
+  top: calc(var(--safe-top) + var(--app-pad-top));
   z-index: 20;
   display: flex;
   align-items: center;
   gap: 18px;
   margin: 0 0 var(--search-gap);
-  padding: 6px 0;
-  background: linear-gradient(to bottom, var(--bg) 72%, transparent);
+  padding: 0;
+  background: transparent;
   transition: transform 0.25s ease, opacity 0.25s ease;
 }
 
 .player-view.search-off .tools {
-  transform: translateY(calc(-100% - var(--sticky-gap)));
+  transform: translateY(calc(-100% - var(--app-pad-top)));
   opacity: 0;
   pointer-events: none;
 }
 
-/* 吸顶标题偏移：搜索框可见时让出搜索框高度+间距，隐藏时只留呼吸间距 */
+/* 吸顶标题偏移：搜索框可见时让出实测高度+间距，隐藏时只留呼吸间距。
+   --tools-h 由 PlayerView 用 ResizeObserver 写入；未就绪时回退到 --search-h。 */
 .player-view {
-  --tools-visible: var(--sticky-gap);
+  --tools-visible: var(--app-pad-top);
 }
 
 .player-view:not(.search-off) {
-  --tools-visible: calc(var(--sticky-gap) + var(--search-h) + var(--search-gap));
+  --tools-visible: calc(var(--app-pad-top) + var(--tools-h, var(--search-h)) + var(--search-gap));
 }
 
 .search-wrap {

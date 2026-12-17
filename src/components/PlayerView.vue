@@ -39,6 +39,15 @@ const searchVisible = ref(true);
 const searchFocused = ref(false);
 let lastScrollY = 0;
 
+// .tools 的真实高度：章节头吸顶偏移与滑出位移都据此推导，避免手写常量与实际布局漂移
+const toolsEl = ref<HTMLElement | null>(null);
+const toolsStyle = ref<Record<string, string>>({});
+let toolsObserver: ResizeObserver | null = null;
+function syncToolsHeight(): void {
+  const el = toolsEl.value;
+  if (el) toolsStyle.value = {'--tools-h': `${el.getBoundingClientRect().height}px`};
+}
+
 const chapters = computed(() => props.episode.chapters);
 const captions = computed(() => props.captions);
 
@@ -109,6 +118,9 @@ onMounted(async () => {
   window.addEventListener('keydown', onKeydown);
   window.addEventListener('scroll', onScroll, {passive: true});
   await nextTick();
+  syncToolsHeight();
+  toolsObserver = new ResizeObserver(syncToolsHeight);
+  if (toolsEl.value) toolsObserver.observe(toolsEl.value);
   media.setup();
 });
 
@@ -118,11 +130,12 @@ onBeforeUnmount(() => {
   document.removeEventListener('visibilitychange', onVisibilityChange);
   window.removeEventListener('keydown', onKeydown);
   window.removeEventListener('scroll', onScroll);
+  toolsObserver?.disconnect();
 });
 </script>
 
 <template>
-  <div class="player-view" :class="{'search-off': !searchVisible}">
+  <div class="player-view" :class="{'search-off': !searchVisible}" :style="toolsStyle">
     <div class="bottom-dock">
       <TranslationPanel :caption="activeCaption" />
       <PlayerBar
@@ -140,7 +153,7 @@ onBeforeUnmount(() => {
       />
     </div>
 
-    <div class="tools">
+    <div class="tools" ref="toolsEl">
       <div class="search-wrap">
         <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
           <circle cx="11" cy="11" r="7" />

@@ -71,7 +71,6 @@
   /* 安全区与吸顶 */
   --safe-top: env(safe-area-inset-top, 0px);
   --safe-bottom: env(safe-area-inset-bottom, 0px);
-  --sticky-gap: 12px;
   --search-h: 55px;
   --search-gap: 10px;
 
