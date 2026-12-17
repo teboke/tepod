@@ -90,6 +90,16 @@
   color: var(--upcoming);
 }
 
+/* 剔除非英文字符时下划线闪一下，告诉用户"这里只收英文"，不占常驻 UI */
+.sig-name-input--reject {
+  animation: sig-reject 420ms ease-out both;
+}
+
+@keyframes sig-reject {
+  0%, 100% { border-bottom-color: var(--ember); }
+  30%, 70% { border-bottom-color: var(--upcoming); }
+}
+
 /* 光标停在句点之后，逐帧硬切而非渐变，像真正的输入符 */
 .sig-cursor {
   display: inline-block;
@@ -108,6 +118,7 @@
 /* 减少动效时保留光标的"可编辑"提示，但不闪烁 */
 @media (prefers-reduced-motion: reduce) {
   .sig-cursor { animation: none; }
+  .sig-name-input--reject { animation: none; border-bottom-color: var(--upcoming); }
 }
 
 /* 汉堡是纯装饰，不参与署名编辑的点击区域 */

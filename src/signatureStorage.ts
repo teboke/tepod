@@ -13,6 +13,47 @@ export function sanitizeSignature(raw: string): string {
   return raw.replace(/[^A-Za-z ]/g, '');
 }
 
+// 草稿过滤结果：value 是最终可存文本，rejected 表示本次输入含被剔除的字符。
+// 组件用它决定是否给一次"这里只收英文"的瞬时反馈。
+export interface DraftFilterResult {
+  value: string;
+  rejected: boolean;
+}
+
+export function filterDraft(raw: string): DraftFilterResult {
+  const value = sanitizeSignature(raw).slice(0, SIGNATURE_MAX_LENGTH);
+  return {value, rejected: value !== raw};
+}
+
+// 输入法组合期判定。标准输入法给 isComposing；iOS Safari 末次 Enter 会漏，
+// 补 keyCode 229；Android 中文输入不发 composition 事件，靠 inputType 兜底。
+export interface CompositionLike {
+  isComposing?: boolean;
+  inputType?: string;
+  keyCode?: number;
+}
+
+export function isComposing(input: CompositionLike): boolean {
+  return (
+    input.isComposing === true ||
+    input.inputType === 'insertCompositionText' ||
+    input.keyCode === 229
+  );
+}
+
+// Enter 是否该提交：组合中的 Enter 是选字，必须让给输入法；
+// compositionend 后短时间内到达的末次 Enter 同样让行。
+export function shouldCommitOnEnter(
+  input: CompositionLike,
+  composing: boolean,
+  now: number,
+  compositionEndedAt: number | null,
+): boolean {
+  if (composing || isComposing(input)) return false;
+  if (compositionEndedAt !== null && now - compositionEndedAt < 80) return false;
+  return true;
+}
+
 function browserStorage(): EntryStorage {
   return localStorage;
 }

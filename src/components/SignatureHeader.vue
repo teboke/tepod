@@ -10,7 +10,12 @@ import {nextTick, onBeforeUnmount, onMounted, ref} from 'vue';
 
 import {useSignature} from '../composables/useSignature';
 import {useSignatureTyping} from '../composables/useSignatureTyping';
-import {SIGNATURE_DEFAULT, SIGNATURE_MAX_LENGTH, sanitizeSignature} from '../signatureStorage';
+import {
+  filterDraft,
+  isComposing,
+  shouldCommitOnEnter,
+  SIGNATURE_DEFAULT,
+} from '../signatureStorage';
 
 const signature = useSignature();
 
@@ -30,13 +35,21 @@ const {editing, segments, showCursor} = typing;
 
 const draft = ref('');
 const inputEl = ref<HTMLInputElement | null>(null);
+const rejecting = ref(false);
 let pressTimer = 0;
+let rejectTimer = 0;
+let rejectRaf = 0;
+let composing = false;
+let compositionEndedAt: number | null = null;
 
 onMounted(() => typing.mount());
 
 function startEdit(): void {
   if (editing.value) return;
   typing.markEdited();
+  composing = false;
+  compositionEndedAt = null;
+  rejecting.value = false;
   draft.value = signature.name.value === SIGNATURE_DEFAULT ? '' : signature.name.value;
   editing.value = true;
   void nextTick(() => {
@@ -45,12 +58,52 @@ function startEdit(): void {
   });
 }
 
-// 输入即时过滤：只保留英文字母与空格，超长截断；保证屏上所见即最终所存
+// 组合期（拼音/候选词）完全不碰输入框，只让浏览器和输入法管理候选串
+function onCompositionStart(): void {
+  composing = true;
+}
+
+function onCompositionEnd(event: Event): void {
+  composing = false;
+  compositionEndedAt = Date.now();
+  // Safari 的 compositionend 可能先于最后一次 input，这里主动收一次最终值
+  applyDraft(event.target as HTMLInputElement);
+}
+
+// 非法字符被剔除时给一次瞬时拒绝反馈；重复触发先清旧定时器再重来
+function flashReject(): void {
+  rejecting.value = false;
+  if (rejectTimer) window.clearTimeout(rejectTimer);
+  if (rejectRaf) cancelAnimationFrame(rejectRaf);
+  rejectRaf = requestAnimationFrame(() => {
+    rejectRaf = 0;
+    rejecting.value = true;
+    rejectTimer = window.setTimeout(() => {
+      rejecting.value = false;
+      rejectTimer = 0;
+    }, 420);
+  });
+}
+
+function applyDraft(input: HTMLInputElement): void {
+  const result = filterDraft(input.value);
+  draft.value = result.value;
+  if (input.value !== result.value) input.value = result.value;
+  if (result.rejected) flashReject();
+}
+
 function onDraftInput(event: Event): void {
-  const input = event.target as HTMLInputElement;
-  const next = sanitizeSignature(input.value).slice(0, SIGNATURE_MAX_LENGTH);
-  draft.value = next;
-  if (input.value !== next) input.value = next;
+  const e = event as InputEvent;
+  // 组合期不改写 DOM、不动 draft；Android 不发 composition 事件时靠 isComposing/inputType 兜底
+  if (composing || isComposing(e)) return;
+  applyDraft(e.target as HTMLInputElement);
+}
+
+// Enter 默认提交；组合中或紧邻 compositionend 的选字 Enter 让给输入法
+function onKeydownEnter(event: KeyboardEvent): void {
+  if (!shouldCommitOnEnter(event, composing, Date.now(), compositionEndedAt)) return;
+  event.preventDefault();
+  commit();
 }
 
 function commit(): void {
@@ -82,6 +135,8 @@ function onPressEnd(): void {
 onBeforeUnmount(() => {
   typing.dispose();
   if (pressTimer) window.clearTimeout(pressTimer);
+  if (rejectTimer) window.clearTimeout(rejectTimer);
+  if (rejectRaf) cancelAnimationFrame(rejectRaf);
 });
 </script>
 
@@ -107,15 +162,18 @@ onBeforeUnmount(() => {
           ref="inputEl"
           :value="draft"
           class="sig-name sig-name-input"
+          :class="{'sig-name-input--reject': rejecting}"
           type="text"
           inputmode="text"
           autocapitalize="off"
           autocomplete="off"
           spellcheck="false"
           @input="onDraftInput"
+          @compositionstart="onCompositionStart"
+          @compositionend="onCompositionEnd"
           placeholder="you"
           aria-label="输入署名名字"
-          @keydown.enter.prevent="commit"
+          @keydown.enter="onKeydownEnter"
           @keydown.esc.prevent="cancel"
           @blur="commit"
         />{{ segments.typedDot }}<span v-if="showCursor" class="sig-cursor" aria-hidden="true"></span></span>
