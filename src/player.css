@@ -560,6 +560,10 @@
   cursor: pointer;
 }
 
+.caption.past {
+  color: var(--past);
+}
+
 .caption:hover,
 .caption:focus-within {
   background: var(--gold-a08);
@@ -761,7 +765,7 @@ mark {
     height: 20px;
   }
 
-  .caption:active,
+  .caption:not(.active):active,
   .chapter-head:active,
   .chapter-picker-row:active {
     background: var(--ember-a14);

@@ -26,18 +26,40 @@ const player = useAudioPlayer(episodeRef);
 // 模板中的 ref 必须是顶层绑定，嵌套路径不会被 Vue 解析
 const audioEl = player.audioEl;
 useWakeLock(player.playing);
+
+// 主动跳转即恢复跟随，不额外增加可见控件。
+const followResumeToken = ref(0);
+function onSeek(time: number): void {
+  player.seek(time);
+  followResumeToken.value++;
+}
+function onSeekAndPlay(time: number): void {
+  player.seekAndPlay(time);
+  followResumeToken.value++;
+}
+function onSkip(delta: number): void {
+  player.skip(delta);
+  followResumeToken.value++;
+}
+
 const media = useMediaSession(
   episodeRef,
   player.audioEl,
   player.currentTime,
   player.playing,
-  player.seek
+  onSeek
 );
 
 const query = ref('');
 const searchVisible = ref(true);
 const searchFocused = ref(false);
 let lastScrollY = 0;
+let scrollSuppressedUntil = 0;
+
+// 程序化跟随滚动不应触发搜索栏显隐，否则 sticky 偏移改变会让下一次定位失准。
+function onAutoScroll(): void {
+  scrollSuppressedUntil = performance.now() + 800;
+}
 
 // .tools 的真实高度：章节头吸顶偏移与滑出位移都据此推导，避免手写常量与实际布局漂移
 const toolsEl = ref<HTMLElement | null>(null);
@@ -77,6 +99,10 @@ const activeCaption = computed<Caption | null>(() =>
 
 function onScroll(): void {
   const y = window.scrollY;
+  if (performance.now() < scrollSuppressedUntil) {
+    lastScrollY = y;
+    return;
+  }
   const delta = y - lastScrollY;
   if (delta > 4 && !searchFocused.value) searchVisible.value = false;
   else if (delta < -4) searchVisible.value = true;
@@ -92,10 +118,10 @@ function onKeydown(event: KeyboardEvent): void {
     player.togglePlay();
   } else if (event.code === 'ArrowLeft') {
     event.preventDefault();
-    player.skip(-5);
+    onSkip(-5);
   } else if (event.code === 'ArrowRight') {
     event.preventDefault();
-    player.skip(5);
+    onSkip(5);
   }
 }
 
@@ -106,6 +132,7 @@ function saveOnLeave(): void {
 // 移动端 PWA 切后台或被系统回收时 pagehide 不一定触发，visibilitychange 更可靠
 function onVisibilityChange(): void {
   if (document.visibilityState === 'hidden') player.saveProgress();
+  player.onVisibilityChange();
 }
 
 onMounted(async () => {
@@ -126,6 +153,7 @@ onMounted(async () => {
 
 onBeforeUnmount(() => {
   saveOnLeave();
+  player.stopTicker();
   window.removeEventListener('pagehide', saveOnLeave);
   document.removeEventListener('visibilitychange', onVisibilityChange);
   window.removeEventListener('keydown', onKeydown);
@@ -148,7 +176,7 @@ onBeforeUnmount(() => {
         :title="episode.meta.title"
         @set:speed="player.applySpeed"
         @toggle="player.togglePlay"
-        @seek="player.seek"
+        @seek="onSeek"
         @set:sleep="player.setSleep"
       />
     </div>
@@ -178,9 +206,11 @@ onBeforeUnmount(() => {
       :active-caption-id="activeCaption?.id ?? null"
       :query="query"
       :follow-enabled="!searchFocused"
+      :follow-resume-token="followResumeToken"
       :marked-times="markedTimes"
-      @seek="player.seekAndPlay"
+      @seek="onSeekAndPlay"
       @mark="onMark"
+      @auto-scroll="onAutoScroll"
     />
 
     <audio

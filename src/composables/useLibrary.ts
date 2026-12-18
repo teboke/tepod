@@ -1,5 +1,6 @@
 import {computed, ref} from 'vue';
 import type {Caption, Episode, EpisodeDetail, Library} from '../types';
+import {sortCaptionsByStart} from '../utils';
 
 // 负责节目库索引、单集字幕的按需加载与选中态，不关心播放与路由细节
 export function useLibrary() {
@@ -29,7 +30,7 @@ export function useLibrary() {
     const response = await fetch(`./data/episodes/${encodeURIComponent(id)}.json`);
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const loaded = (await response.json()) as EpisodeDetail;
-    details.value[id] = loaded.captions;
+    details.value[id] = sortCaptionsByStart(loaded.captions);
   }
 
   function select(id: string | null): void {

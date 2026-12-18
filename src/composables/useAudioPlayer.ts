@@ -14,6 +14,7 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
   const speed = ref(1);
 
   let playToken = 0;
+  let tickerId = 0;
 
   const sleepMinutes = ref(0);
   const sleepRemaining = ref(0);
@@ -64,6 +65,32 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
     loading.value = false;
   }
 
+  function stopTicker(): void {
+    if (tickerId) cancelAnimationFrame(tickerId);
+    tickerId = 0;
+  }
+
+  // timeupdate 只有约 4Hz，播放中用 rAF 跟住音频时钟，切句不再慢半拍。
+  function tick(): void {
+    const audio = audioEl.value;
+    if (!audio || !playing.value || document.hidden) {
+      stopTicker();
+      return;
+    }
+    currentTime.value = audio.currentTime;
+    tickerId = requestAnimationFrame(tick);
+  }
+
+  function startTicker(): void {
+    if (tickerId || document.hidden) return;
+    tickerId = requestAnimationFrame(tick);
+  }
+
+  function onVisibilityChange(): void {
+    if (document.hidden) stopTicker();
+    else if (playing.value) startTicker();
+  }
+
   function seek(time: number, play = false): void {
     const audio = audioEl.value;
     if (!audio || !Number.isFinite(audio.duration)) return;
@@ -106,6 +133,7 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
   function onPlay(): void {
     loading.value = false;
     playing.value = true;
+    startTicker();
     if (sleepMinutes.value > 0 && sleepEndsAt.value === 0) {
       sleepEndsAt.value = Date.now() + sleepRemaining.value * 1000;
     }
@@ -114,6 +142,7 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
   function onPause(): void {
     loading.value = false;
     playing.value = false;
+    stopTicker();
     if (sleepEndsAt.value > 0) {
       sleepRemaining.value = Math.max(0, Math.ceil((sleepEndsAt.value - Date.now()) / 1000));
       sleepEndsAt.value = 0;
@@ -124,6 +153,7 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
   // <audio> 加载/解码失败：静默复原，让转圈停下、播放图标复原
   function onError(): void {
     cancelPlay();
+    stopTicker();
     clearDeepLinkTime();
   }
 
@@ -186,6 +216,8 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
     onPlay,
     onPause,
     onError,
+    onVisibilityChange,
+    stopTicker,
     onTimeUpdate,
     onLoadedMetadata,
     saveProgress,

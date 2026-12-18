@@ -11,6 +11,26 @@ export function matchCaption(caption: Caption, term: string): boolean {
   );
 }
 
+// 按开始时间稳定排序：当前句定位依赖单调时间轴，原始对齐数据偶有重叠错位。
+export function sortCaptionsByStart(captions: Caption[]): Caption[] {
+  return captions
+    .map((caption, index) => ({caption, index}))
+    .sort((a, b) => a.caption.start - b.caption.start || a.index - b.index)
+    .map(({caption}) => caption);
+}
+
+// 字幕越界时只算回到安全区所需的最小位移，避免把当前行重新锚定到固定位置。
+export function scrollDeltaForCaption(
+  rect: {top: number; bottom: number},
+  topInset: number,
+  bottomLimit: number,
+  margin: number
+): number {
+  if (rect.top < topInset) return rect.top - topInset - margin;
+  if (rect.bottom > bottomLimit) return rect.bottom - bottomLimit + margin;
+  return 0;
+}
+
 export function formatTime(seconds: number): string {
   if (!Number.isFinite(seconds) || seconds < 0) return '0:00';
   const total = Math.floor(seconds);

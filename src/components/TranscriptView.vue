@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import {computed, nextTick, onBeforeUnmount, ref, watch} from 'vue';
+import {computed, nextTick, onBeforeUnmount, onMounted, ref, watch} from 'vue';
 import type {Caption, Chapter, Speaker} from '../types';
-import {formatTime, highlightHtml, matchCaption} from '../utils';
+import {formatTime, highlightHtml, matchCaption, scrollDeltaForCaption} from '../utils';
 import {useOutsideClick} from '../composables/useOutsideClick';
 import ChevronIcon from './ChevronIcon.vue';
 
@@ -13,10 +13,20 @@ const props = defineProps<{
   activeCaptionId: string | null;
   query: string;
   followEnabled: boolean;
+  followResumeToken: number;
   markedTimes: number[];
 }>();
-const emit = defineEmits<{seek: [time: number]; mark: [time: number]}>();
+const emit = defineEmits<{seek: [time: number]; mark: [time: number]; autoScroll: []}>();
 const markedSet = computed(() => new Set(props.markedTimes));
+
+const activeIndex = computed(() =>
+  props.activeCaptionId
+    ? props.captions.findIndex((caption) => caption.id === props.activeCaptionId)
+    : -1
+);
+const activeStart = computed(() =>
+  activeIndex.value >= 0 ? props.captions[activeIndex.value].start : null
+);
 
 const container = ref<HTMLElement | null>(null);
 const pickerOpen = ref(false);
@@ -80,6 +90,7 @@ function scrollToChapter(chapter: Chapter) {
   );
   if (element) {
     const top = element.getBoundingClientRect().top + window.scrollY;
+    programmaticScrollUntil = performance.now() + AUTO_SCROLL_LOCK_MS;
     window.scrollTo({top, behavior: 'smooth'});
   }
   emit('seek', chapter.start);
@@ -90,22 +101,106 @@ useOutsideClick(container, closePicker, ['.chapter-picker', '.chapter-head']);
 
 let unmounted = false;
 
+const FOLLOW_PAUSE_MS = 4000;
+const AUTO_SCROLL_LOCK_MS = 800;
+const SCROLL_MARGIN = 24;
+const INSTANT_SCROLL_PX = 80;
+const SCROLL_TWEEN_MS = 180;
+let manualScrollUntil = 0;
+let programmaticScrollUntil = 0;
+
+// 当前行已在舒适可视区内时不滚动；用户手动滑动后短暂让出控制权。
+function stickyTopInset(element: HTMLElement): number {
+  const playerView = document.querySelector<HTMLElement>('.player-view');
+  const tools = document.querySelector<HTMLElement>('.tools');
+  const chapterHead = element.closest('.chapter')?.querySelector<HTMLElement>('.chapter-head');
+  const toolsVisible = playerView ? !playerView.classList.contains('search-off') : false;
+  const toolsHeight = toolsVisible ? tools?.offsetHeight ?? 0 : 0;
+  return toolsHeight + (chapterHead?.offsetHeight ?? 0) + 12;
+}
+
+function bottomInset(): number {
+  const dock = document.querySelector<HTMLElement>('.bottom-dock');
+  return (dock?.offsetHeight ?? 0) + 12;
+}
+
+function onUserTouch(): void {
+  manualScrollUntil = performance.now() + FOLLOW_PAUSE_MS;
+}
+
+function onWindowScroll(): void {
+  if (performance.now() < programmaticScrollUntil) return;
+  manualScrollUntil = performance.now() + FOLLOW_PAUSE_MS;
+}
+
+function scrollByWithTween(delta: number): void {
+  const distance = Math.abs(delta);
+  if (distance < INSTANT_SCROLL_PX || distance > window.innerHeight) {
+    window.scrollBy({top: delta, behavior: 'instant'});
+    return;
+  }
+  const startY = window.scrollY;
+  const startedAt = performance.now();
+  const step = (now: number) => {
+    if (unmounted) return;
+    const progress = Math.min(1, (now - startedAt) / SCROLL_TWEEN_MS);
+    const eased = 1 - Math.pow(1 - progress, 3);
+    window.scrollTo({top: startY + delta * eased, behavior: 'instant'});
+    if (progress < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+
+function followActiveCaption(id = props.activeCaptionId): void {
+  if (!id || !props.followEnabled || unmounted) return;
+  if (performance.now() < manualScrollUntil || performance.now() < programmaticScrollUntil) return;
+  const element = document.querySelector<HTMLElement>(`[data-caption-id="${id}"]`);
+  if (!element) return;
+
+  const rect = element.getBoundingClientRect();
+  const delta = scrollDeltaForCaption(
+    rect,
+    stickyTopInset(element),
+    window.innerHeight - bottomInset(),
+    SCROLL_MARGIN
+  );
+  if (delta === 0) return;
+
+  emit('autoScroll');
+  programmaticScrollUntil = performance.now() + AUTO_SCROLL_LOCK_MS;
+  scrollByWithTween(delta);
+}
+
 watch(
   () => props.activeCaptionId,
   async (id) => {
     if (!id || !props.followEnabled || unmounted) return;
+    if (performance.now() < manualScrollUntil) return;
     await nextTick();
-    if (unmounted) return;
-    const element = document.querySelector<HTMLElement>(`[data-caption-id="${id}"]`);
-    if (!element) return;
-    const offset = element.getBoundingClientRect().top + window.scrollY - window.innerHeight * 0.38;
-    const behavior: ScrollBehavior = window.innerWidth <= 760 ? 'instant' : 'smooth';
-    window.scrollTo({top: Math.max(0, offset), behavior});
+    followActiveCaption(id);
   }
 );
 
+watch(
+  () => props.followResumeToken,
+  async () => {
+    manualScrollUntil = 0;
+    await nextTick();
+    followActiveCaption();
+  }
+);
+
+onMounted(() => {
+  // 内容页挂载时会滚回顶部，不能把这次程序化滚动误判成用户接管。
+  programmaticScrollUntil = performance.now() + AUTO_SCROLL_LOCK_MS;
+  window.addEventListener('touchstart', onUserTouch, {passive: true});
+  window.addEventListener('scroll', onWindowScroll, {passive: true});
+});
+
 onBeforeUnmount(() => {
   unmounted = true;
+  window.removeEventListener('touchstart', onUserTouch);
+  window.removeEventListener('scroll', onWindowScroll);
 });
 </script>
 
@@ -126,7 +221,10 @@ onBeforeUnmount(() => {
         v-for="caption in chapter.items"
         :key="caption.id"
         class="caption"
-        :class="{active: caption.id === activeCaptionId}"
+        :class="{
+          active: caption.id === activeCaptionId,
+          past: activeStart !== null && caption.start < activeStart,
+        }"
         :data-caption-id="caption.id"
       >
         <button type="button" class="caption-main" @click="emit('seek', caption.start)">
