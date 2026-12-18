@@ -1,6 +1,112 @@
 {
   "episodes": [
     {
+      "id": "why-2026-didnt-crush-global-economy",
+      "meta": {
+        "id": "why-2026-didnt-crush-global-economy",
+        "title": "Why 2026 didn't crush the global economy",
+        "show": "Money Talks · The Economist",
+        "audioSrc": "./audio/why-2026-didnt-crush-global-economy.mp3",
+        "date": "2026-12-17",
+        "summary": "油价翻倍、英伟达腰斩、通胀飙升，2026年的世界经济凭什么没崩？",
+        "duration": 1910.987,
+        "speakers": [
+          {
+            "name": "Alice Fulwood",
+            "color": "#fed370"
+          },
+          {
+            "name": "Henry Curr",
+            "color": "#7fb2d9"
+          },
+          {
+            "name": "Ethan Wu",
+            "color": "#b9a7d8"
+          }
+        ]
+      },
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "2026年的经济悖论",
+          "start": 0,
+          "end": 208
+        },
+        {
+          "id": "ch02",
+          "title": "油价冲击与中国的缓冲",
+          "start": 208,
+          "end": 466
+        },
+        {
+          "id": "ch03",
+          "title": "通胀回升与美联储定力",
+          "start": 466,
+          "end": 588
+        },
+        {
+          "id": "ch04",
+          "title": "AI焦虑下的美股韧性",
+          "start": 588,
+          "end": 735
+        },
+        {
+          "id": "ch05",
+          "title": "十年反复的超预期",
+          "start": 735,
+          "end": 836
+        },
+        {
+          "id": "ch06",
+          "title": "韧性的结构性来源",
+          "start": 836,
+          "end": 986
+        },
+        {
+          "id": "ch07",
+          "title": "硅谷银行与政府救场",
+          "start": 986,
+          "end": 1159
+        },
+        {
+          "id": "ch08",
+          "title": "危机应对的学习效应",
+          "start": 1159,
+          "end": 1216
+        },
+        {
+          "id": "ch09",
+          "title": "宏观稳定与微观波动",
+          "start": 1216,
+          "end": 1360
+        },
+        {
+          "id": "ch10",
+          "title": "财政赤字与网络安全",
+          "start": 1360,
+          "end": 1490
+        },
+        {
+          "id": "ch11",
+          "title": "AI能否算得过账",
+          "start": 1490,
+          "end": 1645
+        },
+        {
+          "id": "ch12",
+          "title": "尾部风险与听众投票",
+          "start": 1645,
+          "end": 1826
+        },
+        {
+          "id": "ch13",
+          "title": "结尾：节日里的乐观",
+          "start": 1826,
+          "end": 1910.987
+        }
+      ]
+    },
+    {
       "id": "mirror-image-cells-devastating",
       "meta": {
         "id": "mirror-image-cells-devastating",
