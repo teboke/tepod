@@ -1,6 +1,126 @@
 {
   "episodes": [
     {
+      "id": "the-politics-of-presidential-libraries",
+      "meta": {
+        "id": "the-politics-of-presidential-libraries",
+        "title": "The politics of presidential libraries",
+        "show": "Checks and Balance · The Economist",
+        "audioSrc": "./audio/the-politics-of-presidential-libraries.mp3",
+        "date": "2026-12-18",
+        "summary": "尼克松图书馆曾把水门写成阴谋论，总统的历史该由谁来写？",
+        "duration": 2117.015,
+        "speakers": [
+          {
+            "name": "John Prideaux",
+            "color": "#fed370"
+          },
+          {
+            "name": "Jon Fasman",
+            "color": "#7fb2d9"
+          },
+          {
+            "name": "Tim Naftali",
+            "color": "#b9a7d8"
+          },
+          {
+            "name": "James Bennet",
+            "color": "#d99a8f"
+          },
+          {
+            "name": "Shashank Joshi",
+            "color": "#8fbfa8"
+          }
+        ]
+      },
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "为何聊总统图书馆",
+          "start": 0,
+          "end": 145
+        },
+        {
+          "id": "ch02",
+          "title": "尼克松图书馆的诞生",
+          "start": 145,
+          "end": 340
+        },
+        {
+          "id": "ch03",
+          "title": "从私家祠堂到档案馆",
+          "start": 340,
+          "end": 599
+        },
+        {
+          "id": "ch04",
+          "title": "水门展陈与川普的启示",
+          "start": 599,
+          "end": 820
+        },
+        {
+          "id": "ch05",
+          "title": "FDR与总统图书馆",
+          "start": 820,
+          "end": 982
+        },
+        {
+          "id": "ch06",
+          "title": "万斯重燃水门之争",
+          "start": 982,
+          "end": 1041
+        },
+        {
+          "id": "ch07",
+          "title": "外国政府的建馆捐款",
+          "start": 1041,
+          "end": 1180
+        },
+        {
+          "id": "ch08",
+          "title": "总统档案还完整吗",
+          "start": 1180,
+          "end": 1316
+        },
+        {
+          "id": "ch09",
+          "title": "尼克松、FDR与LBJ",
+          "start": 1316,
+          "end": 1411
+        },
+        {
+          "id": "ch10",
+          "title": "肯尼迪图书馆的惊喜",
+          "start": 1411,
+          "end": 1504
+        },
+        {
+          "id": "ch11",
+          "title": "小布什图书馆的一幅画",
+          "start": 1504,
+          "end": 1657
+        },
+        {
+          "id": "ch12",
+          "title": "越建越气派的图书馆",
+          "start": 1657,
+          "end": 1844
+        },
+        {
+          "id": "ch13",
+          "title": "历史并非一人书写",
+          "start": 1844,
+          "end": 1905
+        },
+        {
+          "id": "ch14",
+          "title": "总统图书馆地理问答",
+          "start": 1905,
+          "end": 2117.015
+        }
+      ]
+    },
+    {
       "id": "why-2026-didnt-crush-global-economy",
       "meta": {
         "id": "why-2026-didnt-crush-global-economy",

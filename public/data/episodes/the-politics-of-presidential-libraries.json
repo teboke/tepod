@@ -1,0 +1,3836 @@
+{
+  "captions": [
+    {
+      "id": "s001c01",
+      "speaker": "John Prideaux",
+      "start": 15,
+      "end": 18.8,
+      "text": "I’m John Prideaux, and this is Checks and Balance from The Economist.",
+      "translation": "我是约翰·普里多，这里是《经济学人》的《制衡》（Checks and Balance）栏目。"
+    },
+    {
+      "id": "s001c02",
+      "speaker": "John Prideaux",
+      "start": 18.8,
+      "end": 23.56,
+      "text": "Each week, we take one big theme in American politics and explore it in depth.",
+      "translation": "每周我们挑一个美国政治的大主题，深入挖一挖。"
+    },
+    {
+      "id": "s001c03",
+      "speaker": "John Prideaux",
+      "start": 23.84,
+      "end": 25.68,
+      "text": "Except this week, we’re doing something a bit different.",
+      "translation": "不过这周有点不一样。"
+    },
+    {
+      "id": "s001c04",
+      "speaker": "John Prideaux",
+      "start": 25.74,
+      "end": 28.14,
+      "text": "We will be doing the exploring in depth part,",
+      "translation": "深挖的部分照旧，"
+    },
+    {
+      "id": "s001c05",
+      "speaker": "John Prideaux",
+      "start": 28.34,
+      "end": 31.72,
+      "text": "but I think to claim that this is a big theme would be stretching it.",
+      "translation": "但要说这是个大主题，那可有点勉强。"
+    },
+    {
+      "id": "s001c06",
+      "speaker": "John Prideaux",
+      "start": 31.84,
+      "end": 34.08,
+      "text": "Today, we’re going to be talking about presidential libraries.",
+      "translation": "今天我们要聊的是总统图书馆。"
+    },
+    {
+      "id": "s001c07",
+      "speaker": "John Prideaux",
+      "start": 34.1,
+      "end": 37.76,
+      "text": "So this is really the podcast equivalent of a mince pie.",
+      "translation": "这期节目就像是播客里的一块圣诞小馅饼（mince pie）。"
+    },
+    {
+      "id": "s001c08",
+      "speaker": "John Prideaux",
+      "start": 38.38,
+      "end": 43.34,
+      "text": "Presidential libraries are where White House history is preserved, and sometimes where it gets revised.",
+      "translation": "总统图书馆保存着白宫的历史，有时也改写它。"
+    },
+    {
+      "id": "s001c09",
+      "speaker": "John Prideaux",
+      "start": 43.34,
+      "end": 49.76,
+      "text": "We’re going to be talking about what the best libraries do well, what they tell us about how American history is written.",
+      "translation": "我们要聊聊最好的图书馆做对了什么，它们又怎样影响了美国历史的书写。"
+    },
+    {
+      "id": "s001c10",
+      "speaker": "John Prideaux",
+      "start": 49.76,
+      "end": 55.16,
+      "text": "And though this is a mince pie of an episode, that mince pie will be served to you by Shashank Joshi,",
+      "translation": "虽然这是一期「小馅饼」节目，但这块馅饼将由沙尚克·乔希端上来，"
+    },
+    {
+      "id": "s001c11",
+      "speaker": "John Prideaux",
+      "start": 55.34,
+      "end": 58.6,
+      "text": "James Bennet, and Jon Fasman, who’s returning to the podcast.",
+      "translation": "还有詹姆斯·班内特，以及重返节目的乔恩·法斯曼。"
+    },
+    {
+      "id": "s001c12",
+      "speaker": "John Prideaux",
+      "start": 58.66,
+      "end": 60.7,
+      "text": "Fasman, how are you? I’m very well.",
+      "translation": "法斯曼，你好吗？我挺好的。"
+    },
+    {
+      "id": "s001c13",
+      "speaker": "John Prideaux",
+      "start": 60.7,
+      "end": 61.733333333333334,
+      "text": "It’s great to be back.",
+      "translation": "回来真好。"
+    },
+    {
+      "id": "s001c14",
+      "speaker": "John Prideaux",
+      "start": 61.733333333333334,
+      "end": 63.18,
+      "text": "It’s very good to have you here.",
+      "translation": "很高兴你来到这里。"
+    },
+    {
+      "id": "s001c15",
+      "speaker": "John Prideaux",
+      "start": 63.18,
+      "end": 65.72,
+      "text": "Now, this podcast episode really was your idea.",
+      "translation": "这期节目本来就是你的主意。"
+    },
+    {
+      "id": "s001c16",
+      "speaker": "John Prideaux",
+      "start": 65.74,
+      "end": 67.42,
+      "text": "You’re the maker of this mince pie.",
+      "translation": "这块馅饼是你做的。"
+    },
+    {
+      "id": "s001c17",
+      "speaker": "John Prideaux",
+      "start": 69.6,
+      "end": 71.82,
+      "text": "You’re something of a fanatic on the subject.",
+      "translation": "你对这个题目算得上是个发烧友。"
+    },
+    {
+      "id": "s001c18",
+      "speaker": "John Prideaux",
+      "start": 71.82,
+      "end": 73.52,
+      "text": "So, can you explain to us why we’re doing this?",
+      "translation": "那你能说说，我们为什么要做这期吗？"
+    },
+    {
+      "id": "s002c01",
+      "speaker": "Jon Fasman",
+      "start": 73.52,
+      "end": 74.51832763949895,
+      "text": "Well, you’re right.",
+      "translation": "你说得对。"
+    },
+    {
+      "id": "s002c02",
+      "speaker": "Jon Fasman",
+      "start": 74.51832763949895,
+      "end": 79.84,
+      "text": "Every middle-aged man needs some antisocial or quasi-social hobbies, and presidential libraries are one of mine.",
+      "translation": "每个中年男人都得有点不太合群、或者半合群的爱好，总统图书馆是我的一个。"
+    },
+    {
+      "id": "s002c03",
+      "speaker": "Jon Fasman",
+      "start": 79.84,
+      "end": 84.92,
+      "text": "I started thinking about this the first time I went to the Nixon Library, which I think was in 2018,",
+      "translation": "我第一次去尼克松图书馆时开始琢磨这事，大概是在2018年，"
+    },
+    {
+      "id": "s002c04",
+      "speaker": "Jon Fasman",
+      "start": 85.48,
+      "end": 87.08,
+      "text": "which we’ll talk about in a minute.",
+      "translation": "待会儿我们会讲到。"
+    },
+    {
+      "id": "s002c05",
+      "speaker": "Jon Fasman",
+      "start": 87.08,
+      "end": 89.8,
+      "text": "It’s striking even among presidential libraries,",
+      "translation": "即便放在总统图书馆里，它也显得很特别，"
+    },
+    {
+      "id": "s002c06",
+      "speaker": "Jon Fasman",
+      "start": 89.8,
+      "end": 95.9,
+      "text": "but I think they’re a fascinating display of the oddity of the institution of the American president,",
+      "translation": "但我觉得它很好地展示了美国总统这个职位的古怪之处："
+    },
+    {
+      "id": "s002c07",
+      "speaker": "Jon Fasman",
+      "start": 96.22,
+      "end": 102.4,
+      "text": "who is at once a humble civil servant and everyman, and also the most powerful person in the world.",
+      "translation": "他既是个谦卑的公务员、普通人，又是世界上最有权势的人。"
+    },
+    {
+      "id": "s002c08",
+      "speaker": "Jon Fasman",
+      "start": 102.6,
+      "end": 103.92,
+      "text": "And so over time.",
+      "translation": "随着时间推移。"
+    },
+    {
+      "id": "s002c09",
+      "speaker": "Jon Fasman",
+      "start": 104.22,
+      "end": 109.72,
+      "text": "Seeing how presidential libraries have shifted from Hoover’s and Roosevelt’s, which are quite modest, to Barack Obama’s,",
+      "translation": "看看总统图书馆从胡佛（Hoover）和罗斯福那种相当朴素的馆舍，变成奥巴马的那一座——"
+    },
+    {
+      "id": "s002c10",
+      "speaker": "Jon Fasman",
+      "start": 110.18,
+      "end": 115.16,
+      "text": "which I visited earlier this year and was just an extraordinary monument to a single person,",
+      "translation": "我今年早些时候去过，简直是一座为一个人立起的巨型纪念碑——"
+    },
+    {
+      "id": "s002c11",
+      "speaker": "Jon Fasman",
+      "start": 115.44,
+      "end": 117.92,
+      "text": "is a fascinating look at how the presidency has expanded too.",
+      "translation": "就能看出总统权力本身是怎么膨胀的。"
+    },
+    {
+      "id": "s003c01",
+      "speaker": "John Prideaux",
+      "start": 117.92,
+      "end": 125.914903453136,
+      "text": "Okay, that’s a magnificent effort to try and put some intellectual respectability around this particular enterprise, and sort of,",
+      "translation": "好，这番话确实费了很大劲，想给这件事套上点知识分子的体面，而且……"
+    },
+    {
+      "id": "s003c02",
+      "speaker": "John Prideaux",
+      "start": 125.914903453136,
+      "end": 128.44,
+      "text": "but but I buy it actually.",
+      "translation": "不过说真的，我买账。"
+    },
+    {
+      "id": "s003c03",
+      "speaker": "John Prideaux",
+      "start": 128.44,
+      "end": 133.66,
+      "text": "I mean, we’re going to be talking a bit about how FDR changed the presidency and changed the presidential library too,",
+      "translation": "我是说，我们会聊一点罗斯福怎样改变了总统职位，也改变了总统图书馆，"
+    },
+    {
+      "id": "s003c04",
+      "speaker": "John Prideaux",
+      "start": 134.08,
+      "end": 136.4,
+      "text": "and of course Donald Trump has taken this to whole new levels.",
+      "translation": "当然，唐纳德·特朗普把它推到了全新的高度。"
+    },
+    {
+      "id": "s003c05",
+      "speaker": "John Prideaux",
+      "start": 136.62,
+      "end": 137.5,
+      "text": "All right, so let’s start.",
+      "translation": "好，我们开始吧。"
+    },
+    {
+      "id": "s003c06",
+      "speaker": "John Prideaux",
+      "start": 137.56,
+      "end": 139.54,
+      "text": "Who are we going to hear from to begin this episode?",
+      "translation": "这期节目先请谁来？"
+    },
+    {
+      "id": "s004c01",
+      "speaker": "Jon Fasman",
+      "start": 140.12,
+      "end": 143.82,
+      "text": "So we’re going to hear from the former director of the Nixon Library, Tim Naftali.",
+      "translation": "我们先请尼克松图书馆的前馆长蒂姆·纳夫塔利（Tim Naftali）。"
+    },
+    {
+      "id": "s004c02",
+      "speaker": "Jon Fasman",
+      "start": 144.38,
+      "end": 150.4,
+      "text": "The thing that makes the Nixon Library interesting is that it went through a substantive overhaul in the early 2000s,",
+      "translation": "尼克松图书馆有意思的地方在于，它在2000年代初经历过一次实质性改造，"
+    },
+    {
+      "id": "s004c03",
+      "speaker": "Jon Fasman",
+      "start": 150.4,
+      "end": 151.5,
+      "text": "which we’ll hear about.",
+      "translation": "我们会听到这段。"
+    },
+    {
+      "id": "s004c04",
+      "speaker": "Jon Fasman",
+      "start": 151.5,
+      "end": 156.82,
+      "text": "And I started by asking Tim about the unusual circumstances surrounding the creation of this library.",
+      "translation": "我一开始问蒂姆的是，这座图书馆创建时那些不同寻常的来龙去脉。"
+    },
+    {
+      "id": "s005c01",
+      "speaker": "Tim Naftali",
+      "start": 158.16,
+      "end": 167.84,
+      "text": "After Richard Nixon resigned in the summer of 1974, Congress was worried, understandably, that Richard Nixon would acquire his presidential materials,",
+      "translation": "1974年夏理查德·尼克松辞职后，国会很担心——这担心不难理解——尼克松会拿到他的总统材料，"
+    },
+    {
+      "id": "s005c02",
+      "speaker": "Tim Naftali",
+      "start": 167.88,
+      "end": 170.54,
+      "text": "which included the infamous tapes, and destroy some of them.",
+      "translation": "包括那些臭名昭著的录音带，然后销毁其中一些。"
+    },
+    {
+      "id": "s005c03",
+      "speaker": "Tim Naftali",
+      "start": 171.08,
+      "end": 175.58,
+      "text": "And by the way, at the time, Richard Nixon had the right to do so.",
+      "translation": "顺便说一句，当时尼克松是有权这么做的。"
+    },
+    {
+      "id": "s005c04",
+      "speaker": "Tim Naftali",
+      "start": 175.9,
+      "end": 184.7,
+      "text": "He had the right to do so because the American system for presidential records was a matter of a norm.",
+      "translation": "他有权这么做，因为美国的总统档案制度只是一项惯例。"
+    },
+    {
+      "id": "s005c05",
+      "speaker": "Tim Naftali",
+      "start": 185.32,
+      "end": 187.24,
+      "text": "Enorm established by George Washington.",
+      "translation": "是乔治·华盛顿立下的规矩。"
+    },
+    {
+      "id": "s005c06",
+      "speaker": "Tim Naftali",
+      "start": 187.26,
+      "end": 188.46,
+      "text": "It wasn’t a matter of a law.",
+      "translation": "而不是法律。"
+    },
+    {
+      "id": "s005c07",
+      "speaker": "Tim Naftali",
+      "start": 188.88,
+      "end": 196.6,
+      "text": "In other words, American presidents owned their own documents, and presidential materials therefore were considered private property.",
+      "translation": "换句话说，美国总统拥有自己的文件，总统材料因此被当作私人财产。"
+    },
+    {
+      "id": "s005c08",
+      "speaker": "Tim Naftali",
+      "start": 196.96,
+      "end": 203.26,
+      "text": "But in 1974, Congress passes the Presidential Materials and Recordings Preservation Act (PRMPA), which targeted only the Nixon collection.",
+      "translation": "但1974年，国会通过了《总统材料与录音保存法》（PRMPA），它只针对尼克松的那一批收藏。"
+    },
+    {
+      "id": "s005c09",
+      "speaker": "Tim Naftali",
+      "start": 208.22,
+      "end": 211.3,
+      "text": "Richard Nixon’s papers were not going to be leaving.",
+      "translation": "尼克松的文件不许带走。"
+    },
+    {
+      "id": "s005c10",
+      "speaker": "Tim Naftali",
+      "start": 211.3,
+      "end": 214.24,
+      "text": "The 30-mile radius of Washington D.C.",
+      "translation": "不能离开华盛顿特区方圆30英里。"
+    },
+    {
+      "id": "s005c11",
+      "speaker": "Tim Naftali",
+      "start": 214.24,
+      "end": 216.6,
+      "text": "Under the stipulations of PRMPA.",
+      "translation": "按照PRMPA的规定。"
+    },
+    {
+      "id": "s005c12",
+      "speaker": "Tim Naftali",
+      "start": 217.46,
+      "end": 222.88,
+      "text": "Now, Richard Nixon had intended to have his library in San Clemente, California.",
+      "translation": "尼克松原本打算把图书馆建在加州的圣克利门蒂（San Clemente）。"
+    },
+    {
+      "id": "s005c13",
+      "speaker": "Tim Naftali",
+      "start": 223.22,
+      "end": 230.22,
+      "text": "He had a foundation set up to raise money by the end of his second term.",
+      "translation": "到第二届任期结束时，他已经成立了一个基金会来筹款。"
+    },
+    {
+      "id": "s005c14",
+      "speaker": "Tim Naftali",
+      "start": 230.22,
+      "end": 233.2,
+      "text": "With his resignation, his foundation collapsed.",
+      "translation": "他一辞职，基金会就散了。"
+    },
+    {
+      "id": "s005c15",
+      "speaker": "Tim Naftali",
+      "start": 233.68,
+      "end": 237.54,
+      "text": "His hopes to have a library in San Clemente collapsed, and of course,",
+      "translation": "在圣克利门蒂建馆的希望也破灭了，而当然，"
+    },
+    {
+      "id": "s005c16",
+      "speaker": "Tim Naftali",
+      "start": 237.64,
+      "end": 239.84,
+      "text": "the papers weren’t going to go out to California anyway.",
+      "translation": "那些文件反正也去不了加州。"
+    },
+    {
+      "id": "s005c17",
+      "speaker": "Tim Naftali",
+      "start": 241.18,
+      "end": 245.92,
+      "text": "Fast forward to the 1980s, Richard Nixon is in retirement.",
+      "translation": "快进到1980年代，尼克松已经退休。"
+    },
+    {
+      "id": "s005c18",
+      "speaker": "Tim Naftali",
+      "start": 246.46,
+      "end": 252.26,
+      "text": "I don’t know the extent to which he personally wanted a library, but his family wanted a library,",
+      "translation": "我不知道他本人有多想要一座图书馆，但他的家人想要，"
+    },
+    {
+      "id": "s005c19",
+      "speaker": "Tim Naftali",
+      "start": 252.64,
+      "end": 260.68,
+      "text": "his backers wanted a library, and the city of Yorba Linda, where he was born, had his birthplace.",
+      "translation": "他的支持者想要，而他出生的城市约巴林达（Yorba Linda）还保留着他的出生地。"
+    },
+    {
+      "id": "s005c20",
+      "speaker": "Tim Naftali",
+      "start": 260.7,
+      "end": 264.1,
+      "text": "It had been used as a cottage, and it had been preserved.",
+      "translation": "那房子一直当小屋用，被保存了下来。"
+    },
+    {
+      "id": "s005c21",
+      "speaker": "Tim Naftali",
+      "start": 264.3,
+      "end": 269.32,
+      "text": "And the city said to the former president, “Hey, you can have your library here.” Well.",
+      "translation": "市里对这位前总统说：「嘿，你可以把图书馆建在这儿。」"
+    },
+    {
+      "id": "s005c22",
+      "speaker": "Tim Naftali",
+      "start": 269.46,
+      "end": 274.1,
+      "text": "Okay, it was going to be a presidential library, but it’s going to be a presidential library without presidential materials.",
+      "translation": "好吧，这会是一座总统图书馆，却是一座没有总统材料的总统图书馆。"
+    },
+    {
+      "id": "s005c23",
+      "speaker": "Tim Naftali",
+      "start": 274.56,
+      "end": 275.96,
+      "text": "The family raised the money.",
+      "translation": "家里人把钱筹齐了。"
+    },
+    {
+      "id": "s005c24",
+      "speaker": "Tim Naftali",
+      "start": 276.42,
+      "end": 283.42,
+      "text": "They opened this library in the early 1990s, and it became known as the Richard Nixon Library and Birthplace.",
+      "translation": "他们在1990年代初开了馆，叫作理查德·尼克松图书馆暨出生地。"
+    },
+    {
+      "id": "s005c25",
+      "speaker": "Tim Naftali",
+      "start": 283.7,
+      "end": 290.16,
+      "text": "But it was not part of the National Archives Presidential Library System because it didn’t include any National Archives records.",
+      "translation": "但它不属于国家档案馆的总统图书馆系统，因为它里面没有任何国家档案馆的档案。"
+    },
+    {
+      "id": "s005c26",
+      "speaker": "Tim Naftali",
+      "start": 291.18,
+      "end": 295.42,
+      "text": "So I assume you went to visit it at some point when it was still in that state.",
+      "translation": "我猜你以前在某个时候去参观过，那时它还是这个状态。"
+    },
+    {
+      "id": "s005c27",
+      "speaker": "Tim Naftali",
+      "start": 295.68,
+      "end": 296.74,
+      "text": "Oh, I sure did.",
+      "translation": "我当然去过。"
+    },
+    {
+      "id": "s005c28",
+      "speaker": "Tim Naftali",
+      "start": 296.74,
+      "end": 298.46,
+      "text": "I went because I was I was writing.",
+      "translation": "我去是因为我当时在写东西。"
+    },
+    {
+      "id": "s005c29",
+      "speaker": "Tim Naftali",
+      "start": 298.96,
+      "end": 301.36,
+      "text": "The first of a couple of books about U.S.-Soviet relations,",
+      "translation": "写关于美苏关系的一本书，那是头几本里的第一本，"
+    },
+    {
+      "id": "s005c30",
+      "speaker": "Tim Naftali",
+      "start": 301.36,
+      "end": 308.98,
+      "text": "and there there was a sense that this was the last redoubt of Nixon defenders,",
+      "translation": "当时有种感觉，这里是尼克松辩护者最后的堡垒，"
+    },
+    {
+      "id": "s005c31",
+      "speaker": "Tim Naftali",
+      "start": 308.98,
+      "end": 312.4,
+      "text": "and there was a sort of esthetic to the place.",
+      "translation": "那地方自有一套审美趣味。"
+    },
+    {
+      "id": "s005c32",
+      "speaker": "Tim Naftali",
+      "start": 312.4,
+      "end": 317.48,
+      "text": "There was also a political theme, which was Nixon was robbed.",
+      "translation": "它还有一个政治主题：尼克松被抢了。"
+    },
+    {
+      "id": "s005c33",
+      "speaker": "Tim Naftali",
+      "start": 317.74,
+      "end": 319.02,
+      "text": "Nixon was a victim,",
+      "translation": "尼克松是个受害者，"
+    },
+    {
+      "id": "s005c34",
+      "speaker": "Tim Naftali",
+      "start": 319.02,
+      "end": 326.08,
+      "text": "and there was an infamous Watergate exhibit that the family and their allies had put together in the museum.",
+      "translation": "家族和他们的盟友还在馆里做了一个出了名的水门事件展览。"
+    },
+    {
+      "id": "s005c35",
+      "speaker": "Tim Naftali",
+      "start": 326.76,
+      "end": 328.26,
+      "text": "I mean, remember, this was all private.",
+      "translation": "记住，这一切都是私人的。"
+    },
+    {
+      "id": "s005c36",
+      "speaker": "Tim Naftali",
+      "start": 328.4,
+      "end": 329.82,
+      "text": "They had every right to do this.",
+      "translation": "他们完全有权这么做。"
+    },
+    {
+      "id": "s005c37",
+      "speaker": "Tim Naftali",
+      "start": 330.2,
+      "end": 332.66,
+      "text": "They were not violating any regulation.",
+      "translation": "他们没有违反任何规定。"
+    },
+    {
+      "id": "s005c38",
+      "speaker": "Tim Naftali",
+      "start": 332.76,
+      "end": 334.96,
+      "text": "They built a private shrine.",
+      "translation": "他们建的是一座私人神龛。"
+    },
+    {
+      "id": "s006c01",
+      "speaker": "Jon Fasman",
+      "start": 335.14,
+      "end": 339.64,
+      "text": "Just to be clear, so this was not at the time under the purview of the National Archives, not at all,",
+      "translation": "说清楚一点：当时它并不归国家档案馆管，完全不归，"
+    },
+    {
+      "id": "s007c01",
+      "speaker": "Tim Naftali",
+      "start": 339.26,
+      "end": 339.64,
+      "text": "Not at all.",
+      "translation": "完全不归。"
+    },
+    {
+      "id": "s006c02",
+      "speaker": "Jon Fasman",
+      "start": 339.64,
+      "end": 339.94,
+      "text": "like other president’s museums, yeah.",
+      "translation": "跟其他总统博物馆一样，是的。"
+    },
+    {
+      "id": "s007c02",
+      "speaker": "Tim Naftali",
+      "start": 339.64,
+      "end": 342.48417133562265,
+      "text": "Like all the presidential museums. Yeah. No. No. No.",
+      "translation": "跟所有总统博物馆一样。对，不，不，不。"
+    },
+    {
+      "id": "s007c03",
+      "speaker": "Tim Naftali",
+      "start": 342.48417133562265,
+      "end": 344.38,
+      "text": "This and and people in L.A.",
+      "translation": "这地方，洛杉矶有些人，"
+    },
+    {
+      "id": "s007c04",
+      "speaker": "Tim Naftali",
+      "start": 344.38,
+      "end": 345.76,
+      "text": "Some would visit it because it was kitsch.",
+      "translation": "会因为它俗气猎奇（kitsch）而去看看。"
+    },
+    {
+      "id": "s007c05",
+      "speaker": "Tim Naftali",
+      "start": 345.76,
+      "end": 349.62,
+      "text": "It was like it was like you know upside down land.",
+      "translation": "就像走进了一个颠倒世界。"
+    },
+    {
+      "id": "s007c06",
+      "speaker": "Tim Naftali",
+      "start": 350.5,
+      "end": 355.68,
+      "text": "But in the early 2000s, the Nixon family decided, for their own reasons,",
+      "translation": "但到了2000年代初，尼克松家族出于自己的原因，"
+    },
+    {
+      "id": "s007c07",
+      "speaker": "Tim Naftali",
+      "start": 355.68,
+      "end": 357.9,
+      "text": "that they didn’t want to run the private library anymore.",
+      "translation": "决定不再经营这座私人图书馆了。"
+    },
+    {
+      "id": "s007c08",
+      "speaker": "Tim Naftali",
+      "start": 357.9,
+      "end": 365.16,
+      "text": "It’s too expensive, and they wanted their father not to have an ersatz presidential library, but a real one,",
+      "translation": "太贵了，而且他们希望父亲留下的不是一座冒牌的（ersatz）总统图书馆，而是真的，"
+    },
+    {
+      "id": "s007c09",
+      "speaker": "Tim Naftali",
+      "start": 365.16,
+      "end": 367.32,
+      "text": "which would mean the papers would have to be there.",
+      "translation": "那就意味着档案必须放到那里。"
+    },
+    {
+      "id": "s007c10",
+      "speaker": "Tim Naftali",
+      "start": 367.32,
+      "end": 373.54,
+      "text": "Well, for the papers to be there by the terms of the law, the National Archives had to control the papers.",
+      "translation": "而按法律，档案要放到那里，国家档案馆就必须掌控这些档案。"
+    },
+    {
+      "id": "s007c11",
+      "speaker": "Tim Naftali",
+      "start": 373.98,
+      "end": 380.1,
+      "text": "Now, after Watergate, the papers stayed in the Washington area, and they were worked on.",
+      "translation": "水门事件之后，档案一直留在华盛顿地区，并且一直在处理。"
+    },
+    {
+      "id": "s007c12",
+      "speaker": "Tim Naftali",
+      "start": 380.14,
+      "end": 388.26,
+      "text": "In other words, released, and the tapes were reviewed by National Archives archivists, and that process was going on very well.",
+      "translation": "也就是说陆续解密，录音带由国家档案馆的档案管理员审阅，这个进程进行得很顺利。"
+    },
+    {
+      "id": "s007c13",
+      "speaker": "Tim Naftali",
+      "start": 388.46,
+      "end": 389.7,
+      "text": "There was no problem with it.",
+      "translation": "这本身没问题。"
+    },
+    {
+      "id": "s007c14",
+      "speaker": "Tim Naftali",
+      "start": 389.98,
+      "end": 395.66,
+      "text": "What the Nixonians wanted was for That operation to be moved to California,",
+      "translation": "尼克松这边想要的是把这套工作搬到加州，"
+    },
+    {
+      "id": "s007c15",
+      "speaker": "Tim Naftali",
+      "start": 395.9,
+      "end": 398.76,
+      "text": "and they were going to let the National Archives run it.",
+      "translation": "而且他们愿意让国家档案馆来主持。"
+    },
+    {
+      "id": "s007c16",
+      "speaker": "Tim Naftali",
+      "start": 399.0,
+      "end": 404.36,
+      "text": "So the question was, how would you make this into a nonpartisan space?",
+      "translation": "于是问题来了：怎么才能把它变成一个非党派的空间？"
+    },
+    {
+      "id": "s007c17",
+      "speaker": "Tim Naftali",
+      "start": 405.02,
+      "end": 411.2,
+      "text": "And so I was hired to make this transfer happen in a credible way,",
+      "translation": "所以我被请来，就是要让这次移交做得可信，"
+    },
+    {
+      "id": "s007c18",
+      "speaker": "Tim Naftali",
+      "start": 411.2,
+      "end": 419.02,
+      "text": "so that there was no doubt in anyone’s mind that the Nixon Library was a professional National Archives-run library committed to openness.",
+      "translation": "让所有人都毫不怀疑：尼克松图书馆是一家由国家档案馆运营、致力于开放的专业图书馆。"
+    },
+    {
+      "id": "s008c01",
+      "speaker": "Jon Fasman",
+      "start": 421.86,
+      "end": 426.28,
+      "text": "And so, in this case, credibility meant changing the substance of at least.",
+      "translation": "所以在这件事上，「可信」意味着至少要改动展览的实质内容。"
+    },
+    {
+      "id": "s009c01",
+      "speaker": "Tim Naftali",
+      "start": 426.28,
+      "end": 427.46,
+      "text": "Some of the exhibits, right?",
+      "translation": "是改了其中一些展览，对吧？"
+    },
+    {
+      "id": "s009c02",
+      "speaker": "Tim Naftali",
+      "start": 427.74,
+      "end": 430.58,
+      "text": "Well, the credibility had many levels to it.",
+      "translation": "可信度有好几层。"
+    },
+    {
+      "id": "s009c03",
+      "speaker": "Tim Naftali",
+      "start": 431.34,
+      "end": 436.54,
+      "text": "The argument I made to them was: Look, the president’s legacy is complicated.",
+      "translation": "我跟他们讲的道理是：听着，总统的遗产很复杂。"
+    },
+    {
+      "id": "s009c04",
+      "speaker": "Tim Naftali",
+      "start": 436.54,
+      "end": 446.94,
+      "text": "It’s not all bad, but if you’re not honest about the dark side, what you say about the achievements is not believable.",
+      "translation": "不全是坏的，但如果你对阴暗面不诚实，你说那些成就也没人信。"
+    },
+    {
+      "id": "s009c05",
+      "speaker": "Tim Naftali",
+      "start": 446.94,
+      "end": 455.3,
+      "text": "What he does in domestic policy, his reorganization and rethinking of the federal government’s relationship with indigenous Americans. Fascinating.",
+      "translation": "他在国内政策上的作为，比如重组并重新思考联邦政府与美国原住民的关系，很了不起。"
+    },
+    {
+      "id": "s009c06",
+      "speaker": "Tim Naftali",
+      "start": 457.14,
+      "end": 461.6,
+      "text": "That’s not going to be believed if you don’t tell the truth about his abuses of power.",
+      "translation": "但如果你不说出他滥用权力的事实，这些就不会有人信。"
+    },
+    {
+      "id": "s009c07",
+      "speaker": "Tim Naftali",
+      "start": 462.32,
+      "end": 466.3,
+      "text": "Richard Nixon had edited the text of the museum,",
+      "translation": "理查德·尼克松亲手改过博物馆的展陈文字，"
+    },
+    {
+      "id": "s009c08",
+      "speaker": "Tim Naftali",
+      "start": 466.3,
+      "end": 470.12,
+      "text": "and let me to give your listeners a sense of what we’re talking about here.",
+      "translation": "我给听众举个例子，你们就知道我说的是什么。"
+    },
+    {
+      "id": "s009c09",
+      "speaker": "Tim Naftali",
+      "start": 470.12,
+      "end": 477.02,
+      "text": "It was this argument that Nixon was the victim of a conspiracy to overturn the 1972 election.",
+      "translation": "它的说法是：尼克松是一场推翻1972年大选的阴谋的受害者。"
+    },
+    {
+      "id": "s009c10",
+      "speaker": "Tim Naftali",
+      "start": 477.66,
+      "end": 479.0,
+      "text": "A conspiracy carried out by whom?",
+      "translation": "阴谋是谁搞的？"
+    },
+    {
+      "id": "s009c11",
+      "speaker": "Tim Naftali",
+      "start": 479.34,
+      "end": 484.52,
+      "text": "Democrats and the press, the elites. So.",
+      "translation": "民主党人和媒体，那些精英。就这样。"
+    },
+    {
+      "id": "s009c12",
+      "speaker": "Tim Naftali",
+      "start": 484.52,
+      "end": 489.42,
+      "text": "The visitor thought that Watergate was simply a story of a little break-in that the president didn’t know about,",
+      "translation": "参观者会以为，水门事件无非是一起小小的闯入，总统根本不知情，"
+    },
+    {
+      "id": "s009c13",
+      "speaker": "Tim Naftali",
+      "start": 493.56,
+      "end": 499.1,
+      "text": "and then the president tried to protect his friends by shifting blame by saying, “Look, everybody does this.” That’s extraordinary.",
+      "translation": "然后总统为了护住朋友，就转移责任说：「你看，大家都这么干。」这太离谱了。"
+    },
+    {
+      "id": "s009c14",
+      "speaker": "Tim Naftali",
+      "start": 501.4,
+      "end": 506.98,
+      "text": "And the people that made it out to be a capital offense were Democrats,",
+      "translation": "而把它说成是死罪（capital offense）的人，是民主党人，"
+    },
+    {
+      "id": "s009c15",
+      "speaker": "Tim Naftali",
+      "start": 506.98,
+      "end": 514.26,
+      "text": "aided by Woodward and Bernstein and others like them, and so Nixon was a victim.",
+      "translation": "再加上伍德沃德和伯恩斯坦（Woodward and Bernstein）那类人，于是尼克松成了受害者。"
+    },
+    {
+      "id": "s009c16",
+      "speaker": "Tim Naftali",
+      "start": 514.26,
+      "end": 518.0,
+      "text": "Of a left-wing media conspiracy.",
+      "translation": "成了左翼媒体阴谋的受害者。"
+    },
+    {
+      "id": "s009c17",
+      "speaker": "Tim Naftali",
+      "start": 518.0,
+      "end": 519.48,
+      "text": "Wow, that’s what it was.",
+      "translation": "哇，原来是这么个东西。"
+    },
+    {
+      "id": "s009c18",
+      "speaker": "Tim Naftali",
+      "start": 519.48,
+      "end": 524.48,
+      "text": "Okay, and so here you have the National Archives with all the records.",
+      "translation": "好，那么这边，国家档案馆手握全部档案。"
+    },
+    {
+      "id": "s009c19",
+      "speaker": "Tim Naftali",
+      "start": 524.48,
+      "end": 528.44,
+      "text": "You can hear Haldeman, his chief of staff, saying, “By the way,",
+      "translation": "你能听到他的幕僚长哈德曼（Haldeman）说：「顺便说一句，"
+    },
+    {
+      "id": "s009c20",
+      "speaker": "Tim Naftali",
+      "start": 528.44,
+      "end": 535.3406069936223,
+      "text": "we paid them to go and break bones.” And Nixon saying, “Good, I hope we hurt them.” It’s on tape.",
+      "translation": "我们付钱让他们去打断人的骨头。」尼克松则说：「好，我希望他们受伤。」这都有录音。"
+    },
+    {
+      "id": "s009c21",
+      "speaker": "Tim Naftali",
+      "start": 535.3406069936223,
+      "end": 540.8599241257973,
+      "text": "Nixon saying that all Jews are disloyal to the United States. It’s on tape. It’s not.",
+      "translation": "尼克松说所有犹太人都对美国不忠。这也有录音。这不是……"
+    },
+    {
+      "id": "s009c22",
+      "speaker": "Tim Naftali",
+      "start": 540.8599241257973,
+      "end": 543.62,
+      "text": "It’s this is not made up anyway. So.",
+      "translation": "总之这不是编出来的。所以。"
+    },
+    {
+      "id": "s009c23",
+      "speaker": "Tim Naftali",
+      "start": 543.62,
+      "end": 553.72,
+      "text": "How could the National Archives administer a museum that contradicted the basic materials the National Archives was making available",
+      "translation": "国家档案馆怎么能运营这样一家博物馆：它讲的跟档案馆依法向美国公众公开的原始材料直接矛盾？"
+    },
+    {
+      "id": "s009c24",
+      "speaker": "Tim Naftali",
+      "start": 553.72,
+      "end": 555.04,
+      "text": "to the American people according to law? It’s mind-blowing.",
+      "translation": "这让人难以置信。"
+    },
+    {
+      "id": "s009c25",
+      "speaker": "Tim Naftali",
+      "start": 555.04,
+      "end": 561.1074262525362,
+      "text": "So, so anyway, the head of the Nixon Foundation he says to me, “Look, Tim,",
+      "translation": "总之，尼克松基金会的负责人对我说：「听着，蒂姆，"
+    },
+    {
+      "id": "s009c26",
+      "speaker": "Tim Naftali",
+      "start": 561.1074262525362,
+      "end": 567.58,
+      "text": "I’m going to tell the National Archives we want you to curate the Watergate exhibit.” So,",
+      "translation": "我会告诉国家档案馆，我们想让你来策展水门事件展区。」所以，"
+    },
+    {
+      "id": "s009c27",
+      "speaker": "Tim Naftali",
+      "start": 567.58,
+      "end": 572.22,
+      "text": "this was an opportunity to test a theory which is.",
+      "translation": "这是个机会，可以检验一个猜想："
+    },
+    {
+      "id": "s009c28",
+      "speaker": "Tim Naftali",
+      "start": 572.56,
+      "end": 580.86,
+      "text": "Could the federal government of the United States have an honest portrayal of presidential abuses in a presidential library?",
+      "translation": "美国联邦政府能不能在总统图书馆里，对总统的滥权做出诚实的呈现？"
+    },
+    {
+      "id": "s009c29",
+      "speaker": "Tim Naftali",
+      "start": 580.86,
+      "end": 589.3,
+      "text": "And so I needed to make clear that my job is to open records and make sure",
+      "translation": "所以我必须说清楚，我的工作是开放档案，并确保"
+    },
+    {
+      "id": "s009c30",
+      "speaker": "Tim Naftali",
+      "start": 589.3,
+      "end": 591.8,
+      "text": "that the records are not contradicted by the museum.",
+      "translation": "博物馆的说法不与档案相矛盾。"
+    },
+    {
+      "id": "s009c31",
+      "speaker": "Tim Naftali",
+      "start": 592.04,
+      "end": 593.04,
+      "text": "This couldn’t be a shrine.",
+      "translation": "这里不能是神龛（shrine）。"
+    },
+    {
+      "id": "s010c01",
+      "speaker": "Jon Fasman",
+      "start": 593.6,
+      "end": 594.7,
+      "text": "So I’ve been to the library.",
+      "translation": "我去过那座图书馆。"
+    },
+    {
+      "id": "s010c02",
+      "speaker": "Jon Fasman",
+      "start": 594.96,
+      "end": 597.42,
+      "text": "The Watergate section is very straightforward.",
+      "translation": "水门展区非常直白。"
+    },
+    {
+      "id": "s010c03",
+      "speaker": "Jon Fasman",
+      "start": 597.56,
+      "end": 598.7,
+      "text": "Tells exactly what happened.",
+      "translation": "把到底发生了什么讲得清清楚楚。"
+    },
+    {
+      "id": "s010c04",
+      "speaker": "Jon Fasman",
+      "start": 599.0,
+      "end": 600.88,
+      "text": "What was the Nixonians’ response when that went up?",
+      "translation": "展览上线时，尼克松那边什么反应？"
+    },
+    {
+      "id": "s011c01",
+      "speaker": "Tim Naftali",
+      "start": 601.48,
+      "end": 603.5,
+      "text": "Well, they hated it, and they wrote a 140-page rebuttal.",
+      "translation": "他们恨死了，还写了一份140页的驳斥材料（rebuttal）。"
+    },
+    {
+      "id": "s011c02",
+      "speaker": "Tim Naftali",
+      "start": 605.68,
+      "end": 614.82,
+      "text": "I remember going through every single word of that exhibit and justifying every word, every verb, every comma.",
+      "translation": "我记得我把那个展览的每一个字都过了一遍，为每一个词、每一个动词、每一个逗号辩护。"
+    },
+    {
+      "id": "s012c01",
+      "speaker": "Jon Fasman",
+      "start": 615.44,
+      "end": 616.98,
+      "text": "And so, let me ask one last forward-looking question.",
+      "translation": "最后再问一个前瞻性的问题。"
+    },
+    {
+      "id": "s012c02",
+      "speaker": "Jon Fasman",
+      "start": 618.84,
+      "end": 623.82,
+      "text": "You can imagine that Donald Trump is as concerned about his image as Nixon is.",
+      "translation": "你可以想象，唐纳德·特朗普对自己形象的在意程度不亚于尼克松。"
+    },
+    {
+      "id": "s012c03",
+      "speaker": "Jon Fasman",
+      "start": 624.08,
+      "end": 628.1,
+      "text": "What advice would you give to someone who is brought in as the archivist for the Trump Library?",
+      "translation": "如果有人被请去当特朗普图书馆的档案管理员（archivist），你会给他什么建议？"
+    },
+    {
+      "id": "s012c04",
+      "speaker": "Jon Fasman",
+      "start": 628.22,
+      "end": 630.22,
+      "text": "What lessons did you learn that you think are applicable?",
+      "translation": "你学到了哪些你觉得用得上的经验？"
+    },
+    {
+      "id": "s013c01",
+      "speaker": "Tim Naftali",
+      "start": 631.18,
+      "end": 635.36,
+      "text": "Sadly, Barack Obama established a precedent.",
+      "translation": "可悲的是，巴拉克·奥巴马开了一个先例。"
+    },
+    {
+      "id": "s013c02",
+      "speaker": "Tim Naftali",
+      "start": 636.34,
+      "end": 637.36,
+      "text": "It makes me very sad.",
+      "translation": "这让我很难过。"
+    },
+    {
+      "id": "s013c03",
+      "speaker": "Tim Naftali",
+      "start": 637.58,
+      "end": 641.8,
+      "text": "I don’t know why he did it, but he did it, and he privatized his museum.",
+      "translation": "我不知道他为什么这么做，但他做了：他把博物馆私有化了。"
+    },
+    {
+      "id": "s013c04",
+      "speaker": "Tim Naftali",
+      "start": 642.54,
+      "end": 648.98,
+      "text": "The National Archives has no responsibility for the Barack Obama Presidential Library’s museum.",
+      "translation": "国家档案馆对奥巴马总统图书馆的博物馆不负任何责任。"
+    },
+    {
+      "id": "s013c05",
+      "speaker": "Tim Naftali",
+      "start": 649.62,
+      "end": 654.72,
+      "text": "In fact, the National Archives has Barack Obama’s materials in Washington.",
+      "translation": "事实上，奥巴马的档案还在华盛顿的国家档案馆手里。"
+    },
+    {
+      "id": "s013c06",
+      "speaker": "Tim Naftali",
+      "start": 654.72,
+      "end": 663.2504569561258,
+      "text": "It’s a little like the Nixon situation when I came to pull it all together at the request of the National Archives.",
+      "translation": "这有点像当年我应国家档案馆之请去把尼克松那一摊整合起来的情形。"
+    },
+    {
+      "id": "s013c07",
+      "speaker": "Tim Naftali",
+      "start": 663.2504569561258,
+      "end": 671.78,
+      "text": "I’m sort of sad that presidential libraries are now moving in a direction where the all-important museum is not under the guidelines",
+      "translation": "我挺难过的是，总统图书馆现在正朝着一个方向走：最重要的博物馆不受"
+    },
+    {
+      "id": "s013c08",
+      "speaker": "Tim Naftali",
+      "start": 671.78,
+      "end": 674.02,
+      "text": "of a nonpartisan federal agency.",
+      "translation": "一个非党派联邦机构的准则约束。"
+    },
+    {
+      "id": "s013c09",
+      "speaker": "Tim Naftali",
+      "start": 675.14,
+      "end": 682.92,
+      "text": "These presidential legacy projects take time to get close to a nonpartisan presentation, but they happen.",
+      "translation": "这些总统遗产项目要花时间才能接近非党派的呈现，但这种变化确实发生过。"
+    },
+    {
+      "id": "s013c10",
+      "speaker": "Tim Naftali",
+      "start": 683.52,
+      "end": 687.26,
+      "text": "If you look at the evolution of the Truman Library, of the LBJ Library, of the",
+      "translation": "你看杜鲁门图书馆、LBJ（林登·约翰逊）图书馆，还有……"
+    },
+    {
+      "id": "s014c01",
+      "speaker": "Jon Fasman",
+      "start": 687.26,
+      "end": 688.5,
+      "text": "Certainly, the FDR Library.",
+      "translation": "当然是罗斯福图书馆。"
+    },
+    {
+      "id": "s015c01",
+      "speaker": "Tim Naftali",
+      "start": 688.54,
+      "end": 693.88,
+      "text": "Of the FDR Library, you see this, and so Trump will have a private museum.",
+      "translation": "罗斯福图书馆就是这样，所以特朗普会有自己的私人博物馆。"
+    },
+    {
+      "id": "s015c02",
+      "speaker": "Tim Naftali",
+      "start": 694.4,
+      "end": 701.38,
+      "text": "The director of the Trump Library will be a Trump appointee, and will not be working for the federal government.",
+      "translation": "特朗普图书馆的馆长会是特朗普任命的人，而不是为联邦政府工作的人。"
+    },
+    {
+      "id": "s015c03",
+      "speaker": "Tim Naftali",
+      "start": 702.2,
+      "end": 706.36,
+      "text": "So I’m not sure any advice I would give this person would be relevant.",
+      "translation": "所以我不确定我给这个人的任何建议是否用得上。"
+    },
+    {
+      "id": "s015c04",
+      "speaker": "Tim Naftali",
+      "start": 707.02,
+      "end": 716.94,
+      "text": "I will say this: in a country where people are debating facts, as opposed to debating the interpretation of facts.",
+      "translation": "我只能说：在一个人们争辩的是事实本身、而不是事实的解读的国家里，"
+    },
+    {
+      "id": "s015c05",
+      "speaker": "Tim Naftali",
+      "start": 717.86,
+      "end": 721.28,
+      "text": "We need more and more centers of nonpartisan excellence.",
+      "translation": "我们需要越来越多非党派的、水准过硬的机构。"
+    },
+    {
+      "id": "s015c06",
+      "speaker": "Tim Naftali",
+      "start": 721.28,
+      "end": 724.8,
+      "text": "Presidential libraries have always had the potential,",
+      "translation": "总统图书馆一直有这个潜力，"
+    },
+    {
+      "id": "s015c07",
+      "speaker": "Tim Naftali",
+      "start": 725.5,
+      "end": 732.24,
+      "text": "and in many ways have realized that potential of being nonpartisan centers of excellence for helping Americans understand history.",
+      "translation": "而且在很多方面已经实现了——成为帮助美国人理解历史的非党派卓越中心。"
+    },
+    {
+      "id": "s015c08",
+      "speaker": "Tim Naftali",
+      "start": 732.64,
+      "end": 737.88,
+      "text": "Before I had the responsibility of running a library, if you had asked me,",
+      "translation": "在我负责运营一座图书馆之前，如果你问我，"
+    },
+    {
+      "id": "s015c09",
+      "speaker": "Tim Naftali",
+      "start": 738.06,
+      "end": 741.02,
+      "text": "do you think presidential libraries should all be centered in Washington?",
+      "translation": "你觉得总统图书馆是不是都该集中在华盛顿？"
+    },
+    {
+      "id": "s015c10",
+      "speaker": "Tim Naftali",
+      "start": 741.18,
+      "end": 742.16,
+      "text": "I would have said yes.",
+      "translation": "我会说应该。"
+    },
+    {
+      "id": "s015c11",
+      "speaker": "Tim Naftali",
+      "start": 743.02,
+      "end": 745.48,
+      "text": "I changed my mind.",
+      "translation": "我改主意了。"
+    },
+    {
+      "id": "s015c12",
+      "speaker": "Tim Naftali",
+      "start": 745.48,
+      "end": 748.46,
+      "text": "In your Belinda, why?",
+      "translation": "为什么？"
+    },
+    {
+      "id": "s015c13",
+      "speaker": "Tim Naftali",
+      "start": 748.46,
+      "end": 757.6,
+      "text": "Because and I almost tear up with seeing the joy that teachers had taking their students through the museum",
+      "translation": "因为我一看到老师们带学生穿过博物馆时的那种喜悦，就差点哭出来，"
+    },
+    {
+      "id": "s015c14",
+      "speaker": "Tim Naftali",
+      "start": 757.6,
+      "end": 768.06,
+      "text": "and giving them a sense of national history in a local space about a local hero or at least someone from their",
+      "translation": "在地方上、通过一个本地英雄——或者至少是本地人——给他们一种国家历史的感觉，"
+    },
+    {
+      "id": "s015c15",
+      "speaker": "Tim Naftali",
+      "start": 768.06,
+      "end": 775.3434821702258,
+      "text": "area that didn’t necessarily look like them and didn’t think like them but was from their area is so powerful",
+      "translation": "这些人长得未必像他们，想法也未必一样，但就是这儿的人，这太有力了，"
+    },
+    {
+      "id": "s015c16",
+      "speaker": "Tim Naftali",
+      "start": 775.3434821702258,
+      "end": 776.8,
+      "text": "and it’s a way.",
+      "translation": "这也是一种方式。"
+    },
+    {
+      "id": "s015c17",
+      "speaker": "Tim Naftali",
+      "start": 776.8,
+      "end": 782.82,
+      "text": "Of encouraging an interest in history, I’m not suggesting that American history should be taught president by president,",
+      "translation": "激发对历史的兴趣。我不是说美国历史应该一位总统一位总统地教，"
+    },
+    {
+      "id": "s015c18",
+      "speaker": "Tim Naftali",
+      "start": 783.12,
+      "end": 786.36,
+      "text": "which is something we tend to do, and it’s not really the best way to do it.",
+      "translation": "我们确实常这么干，但这并不是最好的办法。"
+    },
+    {
+      "id": "s015c19",
+      "speaker": "Tim Naftali",
+      "start": 786.76,
+      "end": 791.12,
+      "text": "But at least there’s a place where people can go, not only to go in the archives,",
+      "translation": "但至少有个地方，人们可以去，不只是去查档案——"
+    },
+    {
+      "id": "s015c20",
+      "speaker": "Tim Naftali",
+      "start": 791.14,
+      "end": 795.72,
+      "text": "and not many people use them, but also go and see the public spaces, see the museums.",
+      "translation": "用档案的人并不多——还可以去看看公共空间、看看博物馆。"
+    },
+    {
+      "id": "s015c21",
+      "speaker": "Tim Naftali",
+      "start": 795.82,
+      "end": 803.88,
+      "text": "So I really believe we need more places where people of different political communities.",
+      "translation": "所以我真的相信，我们需要更多这样的地方，让不同政治社群的人"
+    },
+    {
+      "id": "s015c22",
+      "speaker": "Tim Naftali",
+      "start": 804.48,
+      "end": 808.8,
+      "text": "Can come together and at least agree on the facts, even if they don’t agree on what they mean.",
+      "translation": "能聚到一起，至少在事实上达成一致，哪怕对事实的含义各执一词。"
+    },
+    {
+      "id": "s016c01",
+      "speaker": "John Prideaux",
+      "start": 808.8,
+      "end": 815.29,
+      "text": "Fazman,",
+      "translation": "法斯曼，"
+    },
+    {
+      "id": "s016c02",
+      "speaker": "John Prideaux",
+      "start": 815.29,
+      "end": 820.57,
+      "text": "one of the things I really enjoy about driving around America is you can find yourself in the middle of nowhere",
+      "translation": "在美国开车最让我喜欢的一点是，你会在荒郊野岭里突然看到"
+    },
+    {
+      "id": "s016c03",
+      "speaker": "John Prideaux",
+      "start": 820.59,
+      "end": 825.49,
+      "text": "and you’ll see a sign to the birthplace of Warren Harding or Calvin Coolidge,",
+      "translation": "一块牌子，指向沃伦·哈定（Warren Harding）或卡尔文·柯立芝（Calvin Coolidge）的出生地，"
+    },
+    {
+      "id": "s016c04",
+      "speaker": "John Prideaux",
+      "start": 825.53,
+      "end": 830.01,
+      "text": "and you invariably have to turn off the highway and go and track it down and take a picture and",
+      "translation": "你总会忍不住拐下高速，找过去，拍张照，然后"
+    },
+    {
+      "id": "s016c05",
+      "speaker": "John Prideaux",
+      "start": 830.01,
+      "end": 831.37,
+      "text": "then get back on your way.",
+      "translation": "再回到路上。"
+    },
+    {
+      "id": "s016c06",
+      "speaker": "John Prideaux",
+      "start": 831.37,
+      "end": 836.53,
+      "text": "And those signs exist for presidents, you know, sort of up to and including FDR.",
+      "translation": "这些牌子属于总统，差不多一直到罗斯福为止。"
+    },
+    {
+      "id": "s016c07",
+      "speaker": "John Prideaux",
+      "start": 836.53,
+      "end": 841.31,
+      "text": "But from FDR onwards, you also get signs to presidential libraries.",
+      "translation": "但从罗斯福往后，你还会看到指向总统图书馆的牌子。"
+    },
+    {
+      "id": "s016c08",
+      "speaker": "John Prideaux",
+      "start": 841.67,
+      "end": 842.75,
+      "text": "So why is that?",
+      "translation": "这是为什么呢？"
+    },
+    {
+      "id": "s016c09",
+      "speaker": "John Prideaux",
+      "start": 842.77,
+      "end": 844.59,
+      "text": "Why does this all change with? FDR.",
+      "translation": "为什么一切从罗斯福开始变了？"
+    },
+    {
+      "id": "s017c01",
+      "speaker": "Jon Fasman",
+      "start": 845.69,
+      "end": 852.49,
+      "text": "FDR felt that he wanted a place for his papers to be stored and for the public to see them,",
+      "translation": "罗斯福觉得他需要一个存放文件、也让公众能看到的地方，"
+    },
+    {
+      "id": "s017c02",
+      "speaker": "Jon Fasman",
+      "start": 852.81,
+      "end": 859.75,
+      "text": "and so he also conveniently had a family estate in Hyde Park, New York, that was perfectly suited to this purpose.",
+      "translation": "而巧的是，他在纽约海德公园（Hyde Park）有一座家族庄园，正适合这个用途。"
+    },
+    {
+      "id": "s017c03",
+      "speaker": "Jon Fasman",
+      "start": 859.81,
+      "end": 861.33,
+      "text": "So that’s what it became.",
+      "translation": "于是那里就变成了这样。"
+    },
+    {
+      "id": "s017c04",
+      "speaker": "Jon Fasman",
+      "start": 861.43,
+      "end": 863.47,
+      "text": "It became the FDR Presidential Library.",
+      "translation": "它成了罗斯福总统图书馆。"
+    },
+    {
+      "id": "s017c05",
+      "speaker": "Jon Fasman",
+      "start": 863.47,
+      "end": 865.77,
+      "text": "It’s about two hours outside of New York.",
+      "translation": "离纽约大约两小时车程。"
+    },
+    {
+      "id": "s017c06",
+      "speaker": "Jon Fasman",
+      "start": 865.77,
+      "end": 869.77,
+      "text": "I recommend that anyone who has any interest in American history go see it because there are two things",
+      "translation": "我推荐任何对美国历史有兴趣的人都去看看，因为有两件事"
+    },
+    {
+      "id": "s017c07",
+      "speaker": "Jon Fasman",
+      "start": 869.77,
+      "end": 870.85,
+      "text": "that are extraordinary about it.",
+      "translation": "特别值得一看。"
+    },
+    {
+      "id": "s017c08",
+      "speaker": "Jon Fasman",
+      "start": 871.05,
+      "end": 875.53,
+      "text": "The first is that, by modern standards, it’s very modest, sort of a family home,",
+      "translation": "第一是，按今天的标准看，它非常朴素，像个普通家庭住宅，"
+    },
+    {
+      "id": "s017c09",
+      "speaker": "Jon Fasman",
+      "start": 875.93,
+      "end": 881.15,
+      "text": "and they have preserved his study where he used to meet with dignitaries and others who came to see him",
+      "translation": "他们保留了他的书房，他夏天上来时就在那儿接见要人和其他来访者，"
+    },
+    {
+      "id": "s017c10",
+      "speaker": "Jon Fasman",
+      "start": 881.15,
+      "end": 882.55,
+      "text": "when he was up there for the summer.",
+      "translation": "当年他就是在那儿过夏天的。"
+    },
+    {
+      "id": "s017c11",
+      "speaker": "Jon Fasman",
+      "start": 882.93,
+      "end": 886.15,
+      "text": "The other thing is, as Tim says, it really is fact-based,",
+      "translation": "另一件，正如蒂姆所说，是它真的以事实为依据，"
+    },
+    {
+      "id": "s017c12",
+      "speaker": "Jon Fasman",
+      "start": 887.25,
+      "end": 894.21,
+      "text": "and the extent of time that has passed between FDR’s presidency and the present means that includes some unpleasant facts.",
+      "translation": "而罗斯福任期至今隔了这么多年，意味着其中也包含一些不好看的事实。"
+    },
+    {
+      "id": "s017c13",
+      "speaker": "Jon Fasman",
+      "start": 894.35,
+      "end": 896.63,
+      "text": "So when I was there, there was an exhibit about Roosevelt’s.",
+      "translation": "比如我在那儿看到的一个展览，讲的是罗斯福"
+    },
+    {
+      "id": "s017c14",
+      "speaker": "Jon Fasman",
+      "start": 898.13,
+      "end": 900.91,
+      "text": "Opposition to allowing in ships with Jewish refugees.",
+      "translation": "反对让载有犹太难民的船只入境。"
+    },
+    {
+      "id": "s017c15",
+      "speaker": "Jon Fasman",
+      "start": 900.91,
+      "end": 902.93,
+      "text": "You know, during the Second World War, they were then sent back.",
+      "translation": "你知道，二战期间，那些船后来被遣返，"
+    },
+    {
+      "id": "s017c16",
+      "speaker": "Jon Fasman",
+      "start": 902.93,
+      "end": 903.79,
+      "text": "Many of them were killed.",
+      "translation": "很多人因此丧命。"
+    },
+    {
+      "id": "s017c17",
+      "speaker": "Jon Fasman",
+      "start": 904.13,
+      "end": 909.49,
+      "text": "And so, it is a place to study the legacy of this odd, powerful office,",
+      "translation": "所以这里是研究这个古怪又强大的职位所留下遗产的地方，"
+    },
+    {
+      "id": "s017c18",
+      "speaker": "Jon Fasman",
+      "start": 909.49,
+      "end": 913.15,
+      "text": "and to do so ideally in a place that meant something to the president himself.",
+      "translation": "而且最好是在一个对总统本人有意义上建立起来的地方研究它。"
+    },
+    {
+      "id": "s018c01",
+      "speaker": "John Prideaux",
+      "start": 913.45,
+      "end": 919.29,
+      "text": "And Roosevelt famously expanded the powers of the presidency a lot during the Depression, the New Deal.",
+      "translation": "众所周知，罗斯福在大萧条时期、也就是新政（New Deal）期间，大幅扩张了总统权力。"
+    },
+    {
+      "id": "s018c02",
+      "speaker": "John Prideaux",
+      "start": 919.29,
+      "end": 925.21,
+      "text": "Therefore, generated a lot of papers, and you know, infamously was president for longer than anyone else.",
+      "translation": "因此产生了大量文件，而且众所周知，他的任期比任何人都长。"
+    },
+    {
+      "id": "s018c03",
+      "speaker": "John Prideaux",
+      "start": 925.21,
+      "end": 926.11,
+      "text": "So there was a lot of material.",
+      "translation": "所以材料非常多。"
+    },
+    {
+      "id": "s018c04",
+      "speaker": "John Prideaux",
+      "start": 926.27,
+      "end": 928.27,
+      "text": "I agree with you about what the house is like.",
+      "translation": "我同意你说的那栋房子的感觉。"
+    },
+    {
+      "id": "s018c05",
+      "speaker": "John Prideaux",
+      "start": 928.39,
+      "end": 931.41,
+      "text": "If you’re one of these people who is prone to think that you know life is getting worse in America,",
+      "translation": "如果你是那种总觉得美国生活越来越糟的人，"
+    },
+    {
+      "id": "s018c06",
+      "speaker": "John Prideaux",
+      "start": 931.41,
+      "end": 939.07,
+      "text": "it’s interesting just to go back and visit what the time was an extraordinarily privileged family house,",
+      "translation": "回头去看看当年那栋极其显赫的家族宅邸，"
+    },
+    {
+      "id": "s018c07",
+      "speaker": "John Prideaux",
+      "start": 939.07,
+      "end": 942.39,
+      "text": "and see how nowadays it looks like the place that, you know, many regular Americans live in.",
+      "translation": "再看看它如今的样子，其实就像很多普通美国人住的房子，挺有意思。"
+    },
+    {
+      "id": "s018c08",
+      "speaker": "John Prideaux",
+      "start": 942.39,
+      "end": 950.27,
+      "text": "It’s also very interesting, to your point, the way in which presidents always want to determine how they are seen by history.",
+      "translation": "也很值得玩味的是，正如你说的，总统总想决定历史怎么看自己。"
+    },
+    {
+      "id": "s018c09",
+      "speaker": "John Prideaux",
+      "start": 950.27,
+      "end": 954.29,
+      "text": "I just think that’s perhaps always been the case, and the presidential library is a vehicle for doing that.",
+      "translation": "我想这大概一直都是这样，总统图书馆就是这么个工具。"
+    },
+    {
+      "id": "s018c10",
+      "speaker": "John Prideaux",
+      "start": 954.29,
+      "end": 960.73,
+      "text": "Only interpretation and reinterpretation of presidencies, you know, happens all the time.",
+      "translation": "而对总统的解读和重新解读，一直在发生。"
+    },
+    {
+      "id": "s018c11",
+      "speaker": "John Prideaux",
+      "start": 960.73,
+      "end": 965.93,
+      "text": "So while they might wish these things to exist as a monument to them, people are always going back and reinterpreting,",
+      "translation": "所以即便他们希望这些东西成为自己的纪念碑，人们也总会回头重新解读，"
+    },
+    {
+      "id": "s018c12",
+      "speaker": "John Prideaux",
+      "start": 965.93,
+      "end": 969.15,
+      "text": "and you know, finding things under the carpet.",
+      "translation": "把地毯底下的东西（under the carpet）翻出来。"
+    },
+    {
+      "id": "s018c13",
+      "speaker": "John Prideaux",
+      "start": 969.49,
+      "end": 972.11,
+      "text": "James, that’s true, particularly of the Nixon Library.",
+      "translation": "詹姆斯，确实如此，尼克松图书馆尤其明显。"
+    },
+    {
+      "id": "s018c14",
+      "speaker": "John Prideaux",
+      "start": 972.11,
+      "end": 976.9167145656434,
+      "text": "I mean, America has been fighting about Nixon ever since Watergate, and it’s still going on, right?",
+      "translation": "美国从水门事件起就一直在为尼克松争吵，到现在还没完，对吧？"
+    },
+    {
+      "id": "s019c01",
+      "speaker": "James Bennet",
+      "start": 976.9167145656434,
+      "end": 980.85,
+      "text": "Yeah, I mean, you know, it was so interesting listening, John,",
+      "translation": "是啊，约翰，听你跟蒂姆·纳夫塔利的对话特别有意思，"
+    },
+    {
+      "id": "s019c02",
+      "speaker": "James Bennet",
+      "start": 980.85,
+      "end": 988.51,
+      "text": "to your conversation with Tim Naftali and thinking about his struggles to tell this story, because that you know that struggle continues.",
+      "translation": "想到他为讲好这个故事所做的挣扎，因为这场挣扎到现在还在继续。"
+    },
+    {
+      "id": "s019c03",
+      "speaker": "James Bennet",
+      "start": 989.81,
+      "end": 991.01,
+      "text": "The Vice President of the United States, J.D.",
+      "translation": "美国副总统J.D.万斯，"
+    },
+    {
+      "id": "s019c04",
+      "speaker": "James Bennet",
+      "start": 991.41,
+      "end": 998.31,
+      "text": "Vance, at the Nixon Library this June said that it was the deep state that took down Richard Nixon,",
+      "translation": "今年六月在尼克松图书馆说，是深层政府（deep state）搞垮了理查德·尼克松，"
+    },
+    {
+      "id": "s019c05",
+      "speaker": "James Bennet",
+      "start": 998.31,
+      "end": 1007.1306475321549,
+      "text": "and he said that today Watergate would be like a twelve-hour scandal, and it was just crazy was the word he used.",
+      "translation": "他还说放在今天，水门事件不过是十二小时的小新闻，他用的词就是「荒唐」。"
+    },
+    {
+      "id": "s019c06",
+      "speaker": "James Bennet",
+      "start": 1007.1306475321549,
+      "end": 1015.15,
+      "text": "That this ended a presidency, so yeah, I mean, you know, we continue to fight often constructively, I think, actually,",
+      "translation": "而这样的事竟然终结了一届总统任期。所以是的，我们确实还在争，不过我觉得常常是有建设性地争，"
+    },
+    {
+      "id": "s019c07",
+      "speaker": "James Bennet",
+      "start": 1015.15,
+      "end": 1017.85,
+      "text": "about the legacies of these various presidents.",
+      "translation": "争的是这些总统留下的遗产。"
+    },
+    {
+      "id": "s019c08",
+      "speaker": "James Bennet",
+      "start": 1017.85,
+      "end": 1024.17,
+      "text": "But you know, when it comes to something like the Nixon presidency, as Tim Naftali was saying,",
+      "translation": "但说到尼克松任期这类事，就像蒂姆·纳夫塔利说的，"
+    },
+    {
+      "id": "s019c09",
+      "speaker": "James Bennet",
+      "start": 1024.17,
+      "end": 1030.03,
+      "text": "certain facts should not be in dispute, and it is really alarming to me that J.D. Vance would.",
+      "translation": "有些事实不该有争议，而J.D.万斯竟然要……这真的让我警惕。"
+    },
+    {
+      "id": "s019c10",
+      "speaker": "James Bennet",
+      "start": 1030.03,
+      "end": 1035.97,
+      "text": "There’s no other word, but you know, trying to whitewash the reality here.",
+      "translation": "没有别的词了，就是想抹白现实。"
+    },
+    {
+      "id": "s020c01",
+      "speaker": "John Prideaux",
+      "start": 1035.97,
+      "end": 1042.63,
+      "text": "Shashank, when Tim Naftali was talking about the position, which will soon be vacant as the archivist for Donald Trump’s library,",
+      "translation": "沙尚克，蒂姆·纳夫塔利谈到那个职位时——特朗普总统图书馆的档案管理员，很快就要出缺——"
+    },
+    {
+      "id": "s020c02",
+      "speaker": "John Prideaux",
+      "start": 1042.77,
+      "end": 1044.07,
+      "text": "my head started to spin. There, I mean,",
+      "translation": "我的脑袋开始打转。我是说，"
+    },
+    {
+      "id": "s020c03",
+      "speaker": "John Prideaux",
+      "start": 1044.07,
+      "end": 1050.53,
+      "text": "one of the reasons this topic is interesting is that Donald Trump has redefined many of the things about the presidency,",
+      "translation": "这题目有意思的原因之一，是唐纳德·特朗普重新定义了总统职位的很多方面，"
+    },
+    {
+      "id": "s020c04",
+      "speaker": "John Prideaux",
+      "start": 1051.35,
+      "end": 1053.17,
+      "text": "including even while in office,",
+      "translation": "甚至在任内就重新定义了"
+    },
+    {
+      "id": "s020c05",
+      "speaker": "John Prideaux",
+      "start": 1053.73,
+      "end": 1059.01,
+      "text": "what his library might be like and the sort of gifts that people can give to him that would",
+      "translation": "他的图书馆会是什么样，以及人们能送他什么样的礼物、这些礼物"
+    },
+    {
+      "id": "s020c06",
+      "speaker": "John Prideaux",
+      "start": 1059.01,
+      "end": 1060.57,
+      "text": "then be owned by the library.",
+      "translation": "之后又归图书馆所有。"
+    },
+    {
+      "id": "s020c07",
+      "speaker": "John Prideaux",
+      "start": 1060.57,
+      "end": 1063.62782956239,
+      "text": "I mean, some of these gifts are so large they couldn’t actually appear in the library.",
+      "translation": "有些礼物大到根本不可能摆在图书馆里。"
+    },
+    {
+      "id": "s020c08",
+      "speaker": "John Prideaux",
+      "start": 1063.62782956239,
+      "end": 1065.73,
+      "text": "I’m thinking of the Qatari’s plane that they gave to him.",
+      "translation": "我想的是卡塔尔人送他的那架飞机。"
+    },
+    {
+      "id": "s020c09",
+      "speaker": "John Prideaux",
+      "start": 1065.73,
+      "end": 1069.57,
+      "text": "But that will, in theory, be owned by Donald Trump’s presidential library when he leaves office.",
+      "translation": "但理论上，等他离任，那架飞机会归唐纳德·特朗普的总统图书馆所有。"
+    },
+    {
+      "id": "s020c10",
+      "speaker": "John Prideaux",
+      "start": 1069.67,
+      "end": 1073.21,
+      "text": "So he’s been completely rewriting the rules around this to the extent that there are rules.",
+      "translation": "所以在有规则可循的范围内，他把规则彻底重写了一遍。"
+    },
+    {
+      "id": "s021c01",
+      "speaker": "Shashank Joshi",
+      "start": 1073.21,
+      "end": 1075.25,
+      "text": "He he has to some extent.",
+      "translation": "某种程度上他做到了。"
+    },
+    {
+      "id": "s021c02",
+      "speaker": "Shashank Joshi",
+      "start": 1075.25,
+      "end": 1081.47,
+      "text": "Although looking back at some of these libraries in preparation for this show, you find all sorts of interesting things, right?",
+      "translation": "不过为了这期节目翻看这些图书馆时，你会发现各种有意思的事，对吧？"
+    },
+    {
+      "id": "s021c03",
+      "speaker": "Shashank Joshi",
+      "start": 1081.47,
+      "end": 1083.05,
+      "text": "I was looking up the JFK library,",
+      "translation": "我查了肯尼迪图书馆（JFK library），"
+    },
+    {
+      "id": "s021c04",
+      "speaker": "Shashank Joshi",
+      "start": 1084.13,
+      "end": 1090.09,
+      "text": "and the government of Venezuela was one of the people who presented a check to the foundation.",
+      "translation": "委内瑞拉政府就是给基金会开支票的一方。"
+    },
+    {
+      "id": "s021c05",
+      "speaker": "Shashank Joshi",
+      "start": 1090.09,
+      "end": 1095.053413588806,
+      "text": "The ambassador of India said, “We you know we’re all saddened by the death of Kennedy.",
+      "translation": "印度大使说：「我们……我们都为肯尼迪的去世感到难过，"
+    },
+    {
+      "id": "s021c06",
+      "speaker": "Shashank Joshi",
+      "start": 1095.053413588806,
+      "end": 1099.7073654355224,
+      "text": "Here’s a hundred thousand dollar check.” I was you know very moved by the fact",
+      "translation": "这是一张十万美元的支票。」我记得我当时挺感动的，"
+    },
+    {
+      "id": "s021c07",
+      "speaker": "Shashank Joshi",
+      "start": 1099.7073654355224,
+      "end": 1102.81,
+      "text": "that many federal workers allocated five dollars from their paychecks.",
+      "translation": "很多联邦雇员从工资里拿出五美元，"
+    },
+    {
+      "id": "s021c08",
+      "speaker": "Shashank Joshi",
+      "start": 1102.81,
+      "end": 1107.31,
+      "text": "For three years, I think each paycheck for three years, many of them, to contribute.",
+      "translation": "我记得是连续三年、每个月都捐，很多人都这样。"
+    },
+    {
+      "id": "s021c09",
+      "speaker": "Shashank Joshi",
+      "start": 1107.31,
+      "end": 1113.97,
+      "text": "And then you have cases of millions of dollars from governments like, you know, Kuwait giving a million dollars to George H. W. Bush.",
+      "translation": "还有成百万美元来自各国政府，比如科威特给了乔治·H·W·布什一百万美元。"
+    },
+    {
+      "id": "s021c10",
+      "speaker": "Shashank Joshi",
+      "start": 1113.97,
+      "end": 1115.31,
+      "text": "I think Taiwan gave two million dollars to Reagan.",
+      "translation": "我记得台湾给了里根两百万美元。"
+    },
+    {
+      "id": "s021c11",
+      "speaker": "Shashank Joshi",
+      "start": 1116.51,
+      "end": 1119.99,
+      "text": "Oman, the Emiratis all gave big money to Bush as well.",
+      "translation": "阿曼、阿联酋人（Emiratis）也都给了布什大笔钱。"
+    },
+    {
+      "id": "s021c12",
+      "speaker": "Shashank Joshi",
+      "start": 1120.33,
+      "end": 1125.61,
+      "text": "So foreign governments piling in with huge amounts of cash to fund libraries. That’s nothing new.",
+      "translation": "所以外国政府一窝蜂砸大钱建图书馆，这并不新鲜。"
+    },
+    {
+      "id": "s021c13",
+      "speaker": "Shashank Joshi",
+      "start": 1125.85,
+      "end": 1130.91,
+      "text": "And by the way, John, one other thing: the other library I’ve been to is the Reagan Library in Simi Valley, California,",
+      "translation": "顺便说一句，约翰，还有一件事：我去过的另一座是加州西米谷（Simi Valley）的里根图书馆，"
+    },
+    {
+      "id": "s021c14",
+      "speaker": "Shashank Joshi",
+      "start": 1130.91,
+      "end": 1134.85,
+      "text": "which is a lovely building, wonderful big glass frontage that overlooks, kind of, you know, it’s not far from the Reagan Ranch.",
+      "translation": "那栋楼很漂亮，一整面大玻璃幕墙望出去，离里根牧场不远。"
+    },
+    {
+      "id": "s021c15",
+      "speaker": "Shashank Joshi",
+      "start": 1137.11,
+      "end": 1140.29,
+      "text": "It has his Air Force One in the atrium,",
+      "translation": "中庭里摆着他的空军一号（Air Force One）。"
+    },
+    {
+      "id": "s021c16",
+      "speaker": "Shashank Joshi",
+      "start": 1141.07,
+      "end": 1150.45,
+      "text": "so do not exclude that Trump’s hotel slash library slash sauna could well have a big Qatari 747 sitting in the atrium",
+      "translation": "所以别排除这种可能：特朗普的酒店兼图书馆兼桑拿房，中庭里真停一架卡塔尔747，"
+    },
+    {
+      "id": "s021c17",
+      "speaker": "Shashank Joshi",
+      "start": 1150.45,
+      "end": 1153.87,
+      "text": "if they find a building big enough to house it. In Miami, amazing.",
+      "translation": "只要他们找得到足够大的楼装得下。就在迈阿密，太神奇了。"
+    },
+    {
+      "id": "s021c18",
+      "speaker": "Shashank Joshi",
+      "start": 1154.01,
+      "end": 1154.95,
+      "text": "Yeah, in the middle of Miami.",
+      "translation": "是啊，就在迈阿密市中心。"
+    },
+    {
+      "id": "s022c01",
+      "speaker": "James Bennet",
+      "start": 1155.19,
+      "end": 1159.75,
+      "text": "Yeah, I mean Donald Trump has said right he doesn’t really believe in building libraries or museums,",
+      "translation": "唐纳德·特朗普说过，他其实并不相信建图书馆或博物馆，"
+    },
+    {
+      "id": "s022c02",
+      "speaker": "James Bennet",
+      "start": 1159.75,
+      "end": 1162.61,
+      "text": "but he does believe in building hotels, maybe one with a seven forty seven in the lobby,",
+      "translation": "但他相信建酒店，说不定大堂里就摆一架747，"
+    },
+    {
+      "id": "s022c03",
+      "speaker": "James Bennet",
+      "start": 1164.69,
+      "end": 1175.95,
+      "text": "and that’s basically what that slightly crazy AI generated video that walked us through this gigantic tower they’re planning in Miami looked like.",
+      "translation": "那段有点疯的AI生成视频带我们走了一遍他们计划在迈阿密盖的巨型高楼，基本就是这个样子。"
+    },
+    {
+      "id": "s022c04",
+      "speaker": "James Bennet",
+      "start": 1176.23,
+      "end": 1184.17,
+      "text": "What really concerns me about this administration when it comes to it’s not even necessarily a question of libraries, you know the.",
+      "translation": "真正让我担心的是这届政府——甚至都不是图书馆的问题，而是……"
+    },
+    {
+      "id": "s022c05",
+      "speaker": "James Bennet",
+      "start": 1184.51,
+      "end": 1191.71,
+      "text": "Trump has taken the position that the Presidential Records Act itself is unconstitutional,",
+      "translation": "特朗普的立场是，《总统档案法》（Presidential Records Act）本身就违宪，"
+    },
+    {
+      "id": "s022c06",
+      "speaker": "James Bennet",
+      "start": 1192.27,
+      "end": 1200.69,
+      "text": "so they don’t need to comply in this administration’s view with the records keeping that previous administrations have done.",
+      "translation": "所以按这届政府的看法，他们不必像往届政府那样遵守档案保存规定。"
+    },
+    {
+      "id": "s022c07",
+      "speaker": "James Bennet",
+      "start": 1201.03,
+      "end": 1204.97,
+      "text": "Now they’re under, I think, an injunction now that’s forcing them to comply.",
+      "translation": "不过我记得他们现在受到了一项禁令（injunction）约束，被迫照办。"
+    },
+    {
+      "id": "s022c08",
+      "speaker": "James Bennet",
+      "start": 1204.97,
+      "end": 1210.23,
+      "text": "While this works, this litigation, infinite array of legal cases, lawsuits this president has filed.",
+      "translation": "而这官司要打下去，还有这一总统提起的无穷无尽的诉讼案件。"
+    },
+    {
+      "id": "s022c09",
+      "speaker": "James Bennet",
+      "start": 1212.29,
+      "end": 1214.49,
+      "text": "As it works its way through the courts,",
+      "translation": "在它一路走完法院程序的同时，"
+    },
+    {
+      "id": "s022c10",
+      "speaker": "James Bennet",
+      "start": 1214.49,
+      "end": 1224.33,
+      "text": "but I think we already know that this administration is not very scrupulous about maintaining records using public servers as opposed",
+      "translation": "但我想我们已经知道，这届政府在保存档案上并不那么严谨：很多通信用的是私人服务器，"
+    },
+    {
+      "id": "s022c11",
+      "speaker": "James Bennet",
+      "start": 1224.33,
+      "end": 1225.99,
+      "text": "to private ones for a lot of their communications.",
+      "translation": "而不是公共服务器。"
+    },
+    {
+      "id": "s022c12",
+      "speaker": "James Bennet",
+      "start": 1226.73,
+      "end": 1233.73,
+      "text": "So I think there’s a really open question about how complete the records are going to be from this particular presidency.",
+      "translation": "所以这一届总统任期留下的档案到底有多完整，实在是个大大的问号。"
+    },
+    {
+      "id": "s023c01",
+      "speaker": "Shashank Joshi",
+      "start": 1234.13,
+      "end": 1237.17,
+      "text": "And of course, one thing to add to that, James, is that in this day and age,",
+      "translation": "当然，詹姆斯，还要补一点：就在今天这个时代，"
+    },
+    {
+      "id": "s023c02",
+      "speaker": "Shashank Joshi",
+      "start": 1237.67,
+      "end": 1245.07,
+      "text": "how much business is transacted not through the route of meetings in a room that are taped and transcribed,",
+      "translation": "多少公务不是在屋里开会、录音、誊写笔录中办完的，"
+    },
+    {
+      "id": "s023c03",
+      "speaker": "Shashank Joshi",
+      "start": 1245.07,
+      "end": 1248.43,
+      "text": "or in more orthodox fashion through papers that go back and forth,",
+      "translation": "也不是用更传统的方式、靠文件来来回回办完的，"
+    },
+    {
+      "id": "s023c04",
+      "speaker": "Shashank Joshi",
+      "start": 1248.69,
+      "end": 1253.53,
+      "text": "but through WhatsApp and Signal and iMessage and these ephemeral media?",
+      "translation": "而是通过WhatsApp、Signal、iMessage这些即焚式的即时通讯（ephemeral media）？"
+    },
+    {
+      "id": "s023c05",
+      "speaker": "Shashank Joshi",
+      "start": 1253.53,
+      "end": 1262.1265823888405,
+      "text": "We saw that in you know the scandal over Mike Waltz’s accidental inclusion of a journalist in his sensitive Signal group over",
+      "translation": "我们在迈克·沃尔茨那场风波里看到了这一点：他误把一名记者拉进了自己那个敏感的Signal群，"
+    },
+    {
+      "id": "s023c06",
+      "speaker": "Shashank Joshi",
+      "start": 1262.1265823888405,
+      "end": 1263.69,
+      "text": "the bombing of Yemen.",
+      "translation": "群里讨论的是轰炸也门。"
+    },
+    {
+      "id": "s023c07",
+      "speaker": "Shashank Joshi",
+      "start": 1263.69,
+      "end": 1267.01,
+      "text": "But I suspect that although there are restrictions and rules on this kind of thing,",
+      "translation": "但我怀疑，尽管对这类事有限制和规定，"
+    },
+    {
+      "id": "s023c08",
+      "speaker": "Shashank Joshi",
+      "start": 1267.35,
+      "end": 1275.65,
+      "text": "a huge amount of government business now occurs out of the eyes of any future presidential historian or archivist.",
+      "translation": "现在仍有大量公务是在未来的总统史学家和档案管理员看不见的地方进行的。"
+    },
+    {
+      "id": "s024c01",
+      "speaker": "Jon Fasman",
+      "start": 1275.97,
+      "end": 1276.45,
+      "text": "And I think you’re right, Shashank.",
+      "translation": "我想你是对的，沙尚克。"
+    },
+    {
+      "id": "s024c02",
+      "speaker": "Jon Fasman",
+      "start": 1276.79,
+      "end": 1284.03,
+      "text": "That combination of unorthodox media and the Supreme Court’s vast expansion of presidential power over the past couple of terms means",
+      "translation": "这种非传统通讯方式，加上最高法院过去几届对总统权力的大幅扩张，意味着"
+    },
+    {
+      "id": "s024c03",
+      "speaker": "Jon Fasman",
+      "start": 1284.03,
+      "end": 1288.71,
+      "text": "that the federal government will really need to rethink how it administers and what kind of teeth it has for the PRA.",
+      "translation": "联邦政府真的需要重新思考：该怎么执行《总统档案法》（PRA），以及手里到底有没有牙齿。"
+    },
+    {
+      "id": "s025c01",
+      "speaker": "John Prideaux",
+      "start": 1288.71,
+      "end": 1292.37,
+      "text": "Fasman, you’ve talked a little bit already about the Nixon Library.",
+      "translation": "法斯曼，你已经聊了一点尼克松图书馆。"
+    },
+    {
+      "id": "s025c02",
+      "speaker": "John Prideaux",
+      "start": 1292.37,
+      "end": 1296.79,
+      "text": "I’d love to hear a bit more about what that’s like because it’s one of the ones I haven’t been to yet.",
+      "translation": "我很想多听点它到底是什么样，因为那是我还没去过的其中一个。"
+    },
+    {
+      "id": "s025c03",
+      "speaker": "John Prideaux",
+      "start": 1297.15,
+      "end": 1302.19,
+      "text": "But I’m going to put you on the spot and ask you for your favorite presidential library of all and why.",
+      "translation": "不过我要当场考你一下：你最喜欢的总统图书馆是哪座，为什么？"
+    },
+    {
+      "id": "s025c04",
+      "speaker": "John Prideaux",
+      "start": 1302.19,
+      "end": 1303.500703166935,
+      "text": "You’ve talked about Nixon.",
+      "translation": "你说过尼克松。"
+    },
+    {
+      "id": "s025c05",
+      "speaker": "John Prideaux",
+      "start": 1303.500703166935,
+      "end": 1304.81,
+      "text": "You’ve talked about FDR.",
+      "translation": "你说过罗斯福。"
+    },
+    {
+      "id": "s025c06",
+      "speaker": "John Prideaux",
+      "start": 1304.81,
+      "end": 1307.61,
+      "text": "Give us some other highlights from your tours of these institutions.",
+      "translation": "再给我们讲讲你逛这些地方时的其他亮点吧。"
+    },
+    {
+      "id": "s026c01",
+      "speaker": "Jon Fasman",
+      "start": 1308.03,
+      "end": 1309.17,
+      "text": "Well, let’s do the first part first.",
+      "translation": "好，先说第一部分。"
+    },
+    {
+      "id": "s026c02",
+      "speaker": "Jon Fasman",
+      "start": 1309.35,
+      "end": 1313.13,
+      "text": "One of the things that I love about Nixon’s library is also what I love about FDR’s,",
+      "translation": "我喜欢尼克松图书馆的地方，也是我喜欢罗斯福图书馆的地方，"
+    },
+    {
+      "id": "s026c03",
+      "speaker": "Jon Fasman",
+      "start": 1313.73,
+      "end": 1318.61,
+      "text": "which is that you really get a sense of the person because his home is preserved.",
+      "translation": "就是你能真切感受到那个人，因为他的故居被保留了下来。"
+    },
+    {
+      "id": "s026c04",
+      "speaker": "Jon Fasman",
+      "start": 1318.61,
+      "end": 1327.15,
+      "text": "In Nixon’s case, it’s a very modest, white-framed house that is on the grounds of the presidential library.",
+      "translation": "尼克松的情况是，图书馆院子里有一栋很朴素的白框房子。"
+    },
+    {
+      "id": "s026c05",
+      "speaker": "Jon Fasman",
+      "start": 1327.15,
+      "end": 1332.53,
+      "text": "You can see sort of how small and cramped his childhood must have been.",
+      "translation": "你能看出他小时候的生活得有多狭小局促。"
+    },
+    {
+      "id": "s026c06",
+      "speaker": "Jon Fasman",
+      "start": 1333.43,
+      "end": 1336.53,
+      "text": "FDR’s, you get a sense of the opposite of what was, as you said.",
+      "translation": "罗斯福那边，你感受到的正好相反，就像你说的。"
+    },
+    {
+      "id": "s026c07",
+      "speaker": "Jon Fasman",
+      "start": 1336.95,
+      "end": 1339.97,
+      "text": "An extraordinarily luxurious estate for its time.",
+      "translation": "在当年是极其奢华的庄园。"
+    },
+    {
+      "id": "s026c08",
+      "speaker": "Jon Fasman",
+      "start": 1340.75,
+      "end": 1343.63,
+      "text": "I would also put in a good word for the LBJ Library.",
+      "translation": "我也要为LBJ图书馆说句好话。"
+    },
+    {
+      "id": "s026c09",
+      "speaker": "Jon Fasman",
+      "start": 1343.63,
+      "end": 1349.709828300324,
+      "text": "It’s at the University of Texas at Austin, so it’s nicely built into an academic institution.",
+      "translation": "它在德州大学奥斯汀分校（University of Texas at Austin）校园里，和学术机构结合得很好。"
+    },
+    {
+      "id": "s026c10",
+      "speaker": "Jon Fasman",
+      "start": 1349.709828300324,
+      "end": 1351.9901716996762,
+      "text": "It’s pretty close to completely nonpartisan.",
+      "translation": "它相当接近完全的非党派。"
+    },
+    {
+      "id": "s026c11",
+      "speaker": "Jon Fasman",
+      "start": 1351.9901716996762,
+      "end": 1358.07,
+      "text": "I mean, obviously it was put together and is still run by fans of President Johnson,",
+      "translation": "当然，它的筹建和运营至今都是约翰逊总统的拥趸在做，"
+    },
+    {
+      "id": "s026c12",
+      "speaker": "Jon Fasman",
+      "start": 1358.07,
+      "end": 1360.81,
+      "text": "but I didn’t feel it was slanted in one direction or another.",
+      "translation": "但我并不觉得它偏向哪一边。"
+    },
+    {
+      "id": "s026c13",
+      "speaker": "Jon Fasman",
+      "start": 1361.09,
+      "end": 1365.65,
+      "text": "It also has my favorite piece of presidential library kitch, which is a life-size.",
+      "translation": "它还有我最喜欢的一件总统图书馆土味藏品，是个真人大小的——"
+    },
+    {
+      "id": "s026c14",
+      "speaker": "Jon Fasman",
+      "start": 1366.73,
+      "end": 1372.29,
+      "text": "Sort of marionette slash puppet of Lyndon Johnson that shifts its eyes arounds and tells corny jokes.",
+      "translation": "一个林登·约翰逊的木偶（marionette），眼珠会转来转去，还讲些老掉牙的笑话。"
+    },
+    {
+      "id": "s027c01",
+      "speaker": "John Prideaux",
+      "start": 1372.73,
+      "end": 1376.05,
+      "text": "Didn’t they also have the amphibious car that LBJ had on his ranch?",
+      "translation": "他们不是还有LBJ牧场里那辆水陆两栖车（amphibious car）吗？"
+    },
+    {
+      "id": "s027c02",
+      "speaker": "John Prideaux",
+      "start": 1376.11,
+      "end": 1381.53,
+      "text": "He used to delight in terrifying guests by taking them for a drive and then pretending he’d lost control of the car",
+      "translation": "他以前喜欢吓唬客人，带他们兜风，然后假装车失控了，"
+    },
+    {
+      "id": "s027c03",
+      "speaker": "John Prideaux",
+      "start": 1381.53,
+      "end": 1382.53,
+      "text": "and driving into a lake.",
+      "translation": "直接开进湖里。"
+    },
+    {
+      "id": "s028c01",
+      "speaker": "Shashank Joshi",
+      "start": 1382.65,
+      "end": 1384.29,
+      "text": "Yes, and the car is surprisingly small.",
+      "translation": "有，而且那车小得出人意料。"
+    },
+    {
+      "id": "s029c01",
+      "speaker": "John Prideaux",
+      "start": 1384.29,
+      "end": 1386.49,
+      "text": "Shashank, what about you?",
+      "translation": "沙尚克，你呢？"
+    },
+    {
+      "id": "s030c01",
+      "speaker": "Shashank Joshi",
+      "start": 1386.49,
+      "end": 1391.95,
+      "text": "Many years ago, I was a Kennedy scholar, which is Britain’s living memorial to President Kennedy.",
+      "translation": "很多年前，我是肯尼迪学者（Kennedy scholar）——这是英国为肯尼迪总统设立的活着的纪念。"
+    },
+    {
+      "id": "s030c02",
+      "speaker": "Shashank Joshi",
+      "start": 1392.35,
+      "end": 1395.73,
+      "text": "When President Kennedy died, the UK government decided we’ll have an unusual memorial.",
+      "translation": "肯尼迪总统去世时，英国政府决定搞一个不一样的纪念方式。"
+    },
+    {
+      "id": "s030c03",
+      "speaker": "Shashank Joshi",
+      "start": 1395.87,
+      "end": 1397.51,
+      "text": "We will send scholars to the United States,",
+      "translation": "我们会派学者去美国，"
+    },
+    {
+      "id": "s030c04",
+      "speaker": "Shashank Joshi",
+      "start": 1397.87,
+      "end": 1400.31,
+      "text": "and I was lucky enough to be one of them and was sent to Harvard.",
+      "translation": "我很幸运是其中之一，被派去了哈佛。"
+    },
+    {
+      "id": "s030c05",
+      "speaker": "Shashank Joshi",
+      "start": 1401.07,
+      "end": 1406.17,
+      "text": "And I had the great fortune of being shown around the Kennedy Library, which is in a the Dorchester part of Boston,",
+      "translation": "我特别幸运，由特德·肯尼迪参议员带着参观了肯尼迪图书馆——它在波士顿多切斯特（Dorchester）一带，"
+    },
+    {
+      "id": "s030c06",
+      "speaker": "Shashank Joshi",
+      "start": 1408.09,
+      "end": 1410.75,
+      "text": "by Ted Kennedy, Senator Ted Kennedy, who I think we had sort of lunch with him.",
+      "translation": "我记得我们还跟他一起吃了顿饭什么的。"
+    },
+    {
+      "id": "s030c07",
+      "speaker": "Shashank Joshi",
+      "start": 1411.41,
+      "end": 1413.59,
+      "text": "Was shown around, and it’s this glorious building.",
+      "translation": "他带我转了一圈，那是一栋特别漂亮的建筑。"
+    },
+    {
+      "id": "s030c08",
+      "speaker": "Shashank Joshi",
+      "start": 1413.59,
+      "end": 1415.37,
+      "text": "It was designed by I.M. Pei.",
+      "translation": "由贝聿铭（I.M. Pei）设计。"
+    },
+    {
+      "id": "s030c09",
+      "speaker": "Shashank Joshi",
+      "start": 1415.37,
+      "end": 1419.29,
+      "text": "The great Chinese American architect, who also would later design the Louvre.",
+      "translation": "这位杰出的华裔建筑师，后来还设计了卢浮宫。"
+    },
+    {
+      "id": "s030c10",
+      "speaker": "Shashank Joshi",
+      "start": 1419.29,
+      "end": 1424.67,
+      "text": "In fact, the original intention was orto put the Kennedy Library in Cambridge, in Harvard Square,",
+      "translation": "其实最初的设想是把肯尼迪图书馆建在剑桥的哈佛广场（Harvard Square），"
+    },
+    {
+      "id": "s030c11",
+      "speaker": "Shashank Joshi",
+      "start": 1424.67,
+      "end": 1428.95,
+      "text": "It would have going to put millions of tourists into the middle of Harvard Square.",
+      "translation": "那样会把数以百万计的游客塞进哈佛广场中央。"
+    },
+    {
+      "id": "s030c12",
+      "speaker": "Shashank Joshi",
+      "start": 1428.95,
+      "end": 1431.89,
+      "text": "I think the city said this is a terrible idea, and they moved it.",
+      "translation": "我记得市里说这主意太糟了，于是就挪了地方。"
+    },
+    {
+      "id": "s030c13",
+      "speaker": "Shashank Joshi",
+      "start": 1432.05,
+      "end": 1437.33,
+      "text": "But his original plan was a kind of partial glass pyramid, I think, which of course didn’t happen.",
+      "translation": "他原本的设计好像是一个半截的玻璃金字塔，当然那个没实现。"
+    },
+    {
+      "id": "s030c14",
+      "speaker": "Shashank Joshi",
+      "start": 1437.35,
+      "end": 1441.29,
+      "text": "But it did eventually happen in the Louvre in Paris, in his famous design.",
+      "translation": "但后来在巴黎卢浮宫，他那个著名设计里真的实现了。"
+    },
+    {
+      "id": "s030c15",
+      "speaker": "Shashank Joshi",
+      "start": 1441.57,
+      "end": 1442.83,
+      "text": "And this is just a wonderful library.",
+      "translation": "这真是一座很棒的图书馆。"
+    },
+    {
+      "id": "s030c16",
+      "speaker": "Shashank Joshi",
+      "start": 1444.17,
+      "end": 1447.55,
+      "text": "It has his sailboat outside, which is sort of absolutely beautiful.",
+      "translation": "外面摆着他的帆船，美极了。"
+    },
+    {
+      "id": "s030c17",
+      "speaker": "Shashank Joshi",
+      "start": 1447.55,
+      "end": 1451.43,
+      "text": "I think it goes away in the winter time, and it’s got these great exhibits,",
+      "translation": "我想冬天会收走，里面还有很棒的展览，"
+    },
+    {
+      "id": "s030c18",
+      "speaker": "Shashank Joshi",
+      "start": 1451.43,
+      "end": 1452.71,
+      "text": "which I can go on and on about.",
+      "translation": "我可以没完没了讲下去。"
+    },
+    {
+      "id": "s030c19",
+      "speaker": "Shashank Joshi",
+      "start": 1452.83,
+      "end": 1457.59,
+      "text": "But the interesting thing that it also has, which is kind of in some ways quite quirky, I quite like this.",
+      "translation": "不过它还另有一处挺有意思，某种程度上很古怪，我倒挺喜欢。"
+    },
+    {
+      "id": "s030c20",
+      "speaker": "Shashank Joshi",
+      "start": 1457.59,
+      "end": 1459.225994670493,
+      "text": "It’s completely unrelated to Kennedy.",
+      "translation": "它跟肯尼迪完全无关。"
+    },
+    {
+      "id": "s030c21",
+      "speaker": "Shashank Joshi",
+      "start": 1459.225994670493,
+      "end": 1461.8449144204162,
+      "text": "It’s got the Hemingway papers there as well,",
+      "translation": "那里还收藏着海明威的文献，"
+    },
+    {
+      "id": "s030c22",
+      "speaker": "Shashank Joshi",
+      "start": 1461.8449144204162,
+      "end": 1468.39,
+      "text": "for no no particular reason beyond the fact that I think a friend of Hemingway suggested to Jackie Kennedy, hey.",
+      "translation": "也没什么特别理由，我想就是海明威的一个朋友跟杰奎琳·肯尼迪说：嘿，"
+    },
+    {
+      "id": "s030c23",
+      "speaker": "Shashank Joshi",
+      "start": 1468.39,
+      "end": 1469.45,
+      "text": "Wouldn’t this be a nice idea?",
+      "translation": "这个主意是不是挺好？"
+    },
+    {
+      "id": "s030c24",
+      "speaker": "Shashank Joshi",
+      "start": 1469.53,
+      "end": 1470.61,
+      "text": "And she thought, Yeah, let’s do it.",
+      "translation": "她一想，行，那就这么办。"
+    },
+    {
+      "id": "s031c01",
+      "speaker": "Jon Fasman",
+      "start": 1470.81,
+      "end": 1471.91,
+      "text": "I didn’t know that. That’s fascinating.",
+      "translation": "我都不知道这事。太有意思了。"
+    },
+    {
+      "id": "s031c02",
+      "speaker": "Jon Fasman",
+      "start": 1471.91,
+      "end": 1473.35,
+      "text": "And James, how about you?",
+      "translation": "詹姆斯，你呢？"
+    },
+    {
+      "id": "s031c03",
+      "speaker": "Jon Fasman",
+      "start": 1473.39,
+      "end": 1474.11,
+      "text": "Do you have a favorite?",
+      "translation": "你有最喜欢的吗？"
+    },
+    {
+      "id": "s032c01",
+      "speaker": "James Bennet",
+      "start": 1474.49,
+      "end": 1478.81,
+      "text": "One of the most affecting, I would say, I’ve been to is the George W.",
+      "translation": "要说最让我触动的，我去过的是乔治·W·"
+    },
+    {
+      "id": "s032c02",
+      "speaker": "James Bennet",
+      "start": 1478.81,
+      "end": 1480.5165902578797,
+      "text": "Bush Library in Dallas.",
+      "translation": "布什总统图书馆，在达拉斯。"
+    },
+    {
+      "id": "s032c03",
+      "speaker": "James Bennet",
+      "start": 1480.5165902578797,
+      "end": 1485.6363610315186,
+      "text": "It’s on the campus of Southern Methodist University, and it’s not grandiose;",
+      "translation": "它在南卫理公会大学（Southern Methodist University）校园里，并不气派，"
+    },
+    {
+      "id": "s032c04",
+      "speaker": "James Bennet",
+      "start": 1485.6363610315186,
+      "end": 1491.61,
+      "text": "it’s not gilded the way some other libraries I think are likely to be.",
+      "translation": "也不像我想象中有些图书馆那样金碧辉煌。"
+    },
+    {
+      "id": "s032c05",
+      "speaker": "James Bennet",
+      "start": 1491.61,
+      "end": 1496.67,
+      "text": "And it does, I think, a really nice job of what these libraries do at their best,",
+      "translation": "我觉得它把这类图书馆最擅长的那件事做得很好，"
+    },
+    {
+      "id": "s032c06",
+      "speaker": "James Bennet",
+      "start": 1496.67,
+      "end": 1505.35,
+      "text": "which is not necessarily telling an unstinting version of the history, but Humanizing the president, and you know,",
+      "translation": "未必是不留情面地讲完整历史，而是让总统更像个活人，而且，"
+    },
+    {
+      "id": "s032c07",
+      "speaker": "James Bennet",
+      "start": 1505.35,
+      "end": 1510.27,
+      "text": "compelling you to think a little bit about what it was like to sit in the chair in the Oval Office when",
+      "translation": "会逼你想一想，当那个人在历史的那一个时刻"
+    },
+    {
+      "id": "s032c08",
+      "speaker": "James Bennet",
+      "start": 1510.27,
+      "end": 1513.3040272365884,
+      "text": "that person did at that moment in history.",
+      "translation": "坐进椭圆办公室（Oval Office）那把椅子上时，是什么滋味。"
+    },
+    {
+      "id": "s032c09",
+      "speaker": "James Bennet",
+      "start": 1513.3040272365884,
+      "end": 1517.4760693903256,
+      "text": "And actually, they have listening to Tim Naftali talking about students.",
+      "translation": "其实就像刚才听蒂姆·纳夫塔利谈到学生时说的那样。"
+    },
+    {
+      "id": "s032c10",
+      "speaker": "James Bennet",
+      "start": 1517.4760693903256,
+      "end": 1523.5441238635021,
+      "text": "There were lots of students there the day I was there, and they have exercises actually,",
+      "translation": "我去的那天那儿有很多学生，他们设计了一些练习，"
+    },
+    {
+      "id": "s032c11",
+      "speaker": "James Bennet",
+      "start": 1523.5441238635021,
+      "end": 1530.7501932538278,
+      "text": "sort of computerized exhibits where the kids can play at being president and making decisions that confronted George Bush.",
+      "translation": "类似电脑互动展，让孩子们扮演总统，做布什当年面对的那些决定。"
+    },
+    {
+      "id": "s032c12",
+      "speaker": "James Bennet",
+      "start": 1530.7501932538278,
+      "end": 1533.4052217892709,
+      "text": "What would you do in this situation?",
+      "translation": "换作你，你会怎么办？"
+    },
+    {
+      "id": "s032c13",
+      "speaker": "James Bennet",
+      "start": 1533.4052217892709,
+      "end": 1541.369288581887,
+      "text": "Which was interesting, and his oil paintings are exhibited when you enter, and they’re not the best paintings in the world,",
+      "translation": "挺有意思的。进门处还展着他的油画，水平嘛不是世界最好，"
+    },
+    {
+      "id": "s032c14",
+      "speaker": "James Bennet",
+      "start": 1541.369288581887,
+      "end": 1547.817360569922,
+      "text": "but they kind of give you a sense of the character of the man. Sorry, long windup.",
+      "translation": "但能让你对这个人的性格有点感觉。抱歉，扯远了。"
+    },
+    {
+      "id": "s032c15",
+      "speaker": "James Bennet",
+      "start": 1547.817360569922,
+      "end": 1553.5064163419534,
+      "text": "For me, the most striking thing was you walk into the entryway to this museum,",
+      "translation": "对我来说，最震撼的是你走进博物馆门厅，"
+    },
+    {
+      "id": "s032c16",
+      "speaker": "James Bennet",
+      "start": 1553.5064163419534,
+      "end": 1558.4364558979812,
+      "text": "and one of the first things you see is a print of daffodils.",
+      "translation": "最先看到的东西之一是幅水仙花版画。"
+    },
+    {
+      "id": "s032c17",
+      "speaker": "James Bennet",
+      "start": 1558.4364558979812,
+      "end": 1562.9874967528635,
+      "text": "And speaking of Ted Kennedy, it’s a print that’s signed Ted K.",
+      "translation": "顺便说到特德·肯尼迪，这幅画上有「Ted K.」的签名。"
+    },
+    {
+      "id": "s032c18",
+      "speaker": "James Bennet",
+      "start": 1562.9874967528635,
+      "end": 1567.9185551226044,
+      "text": "A painting by Ted Kennedy of daffodils that he gave to Laura Bush,",
+      "translation": "是特德·肯尼迪画的水仙花，送给了劳拉·布什，"
+    },
+    {
+      "id": "s032c19",
+      "speaker": "James Bennet",
+      "start": 1567.9185551226044,
+      "end": 1572.8485946786323,
+      "text": "and the dedication on this painting is to the First Lady of Education,",
+      "translation": "画上的题词是献给「教育第一夫人」，"
+    },
+    {
+      "id": "s032c20",
+      "speaker": "James Bennet",
+      "start": 1572.8485946786323,
+      "end": 1578.1586517495182,
+      "text": "whose impressive leadership is enabling millions of American children to dance with the daffodils.",
+      "translation": "「她令人钦佩的领导力，正让数百万美国儿童与水仙花共舞」。"
+    },
+    {
+      "id": "s032c21",
+      "speaker": "James Bennet",
+      "start": 1578.1586517495182,
+      "end": 1586.5027360569925,
+      "text": "Your friend Ted Kennedy, and it’s dated, and the date is September eleventh, two thousand and one, because this was a print.",
+      "translation": "你的朋友特德·肯尼迪，落款日期是2001年9月11日，因为这幅版画"
+    },
+    {
+      "id": "s032c22",
+      "speaker": "James Bennet",
+      "start": 1586.5027360569925,
+      "end": 1593.3287879324598,
+      "text": "He presented to her when she arrived on the hill that day, to testify before the education committee.",
+      "translation": "是她那天到国会山来、在教育委员会作证时他送的。"
+    },
+    {
+      "id": "s032c23",
+      "speaker": "James Bennet",
+      "start": 1593.3287879324598,
+      "end": 1599.7768599204946,
+      "text": "I believe he was the chair at the time, about what was George W. Bush’s top priority.",
+      "translation": "我记得他当时是主席，谈的是乔治·W·布什的头号优先事项。"
+    },
+    {
+      "id": "s032c24",
+      "speaker": "James Bennet",
+      "start": 1599.7768599204946,
+      "end": 1606.6039306096748,
+      "text": "You know, reforming American education, giving more opportunity to every child, and I mean, hinges of history, right?",
+      "translation": "你知道，就是改革美国教育、给每个孩子更多机会。而这，是历史的转折点，对吧？"
+    },
+    {
+      "id": "s032c25",
+      "speaker": "James Bennet",
+      "start": 1606.6039306096748,
+      "end": 1613.81,
+      "text": "Like that was the day, and it just—I don’t know—I was just kind of poleaxed when I saw this.",
+      "translation": "就在那一天。我看到这幅画时，说不清为什么，简直被击愣了（poleaxed）。"
+    },
+    {
+      "id": "s032c26",
+      "speaker": "James Bennet",
+      "start": 1613.81,
+      "end": 1619.45,
+      "text": "Painting and it just made me think a lot about all the sorrow that ensued from that day",
+      "translation": "它让我想到那天之后接踵而至的种种悲伤，"
+    },
+    {
+      "id": "s032c27",
+      "speaker": "James Bennet",
+      "start": 1619.45,
+      "end": 1624.5493663565503,
+      "text": "and the direction the country took and the direction his presidency took.",
+      "translation": "以及国家走上的方向，还有他那届总统任期走上的方向。"
+    },
+    {
+      "id": "s032c28",
+      "speaker": "James Bennet",
+      "start": 1624.5493663565503,
+      "end": 1627.0996203168218,
+      "text": "So it’s worth visiting that museum.",
+      "translation": "所以那座博物馆值得一看。"
+    },
+    {
+      "id": "s033c01",
+      "speaker": "John Prideaux",
+      "start": 1627.0996203168218,
+      "end": 1630.8530827256725,
+      "text": "It’s one of the great counterfactuals of modern American history.",
+      "translation": "这是现代美国历史上最著名的反事实假设之一。"
+    },
+    {
+      "id": "s033c02",
+      "speaker": "John Prideaux",
+      "start": 1630.8530827256725,
+      "end": 1632.3542393764144,
+      "text": "What would George W.",
+      "translation": "如果乔治·W·"
+    },
+    {
+      "id": "s033c03",
+      "speaker": "John Prideaux",
+      "start": 1632.3542393764144,
+      "end": 1637.61,
+      "text": "Bush’s presidency, with his promise of compassionate conservatism and education reform and immigration reform,",
+      "translation": "布什带着他「有同情心的保守主义」（compassionate conservatism）、教育改革和移民改革的承诺执政，"
+    },
+    {
+      "id": "s033c04",
+      "speaker": "John Prideaux",
+      "start": 1637.61,
+      "end": 1642.35,
+      "text": "what would it have been had the September 11th attacks not happened?",
+      "translation": "如果9·11袭击没有发生，那会是怎样的一届总统任期？"
+    },
+    {
+      "id": "s033c05",
+      "speaker": "John Prideaux",
+      "start": 1642.35,
+      "end": 1645.11,
+      "text": "And to your point, James, I think it also reflects well on the man—the absence of grandiosity of that presidential library.",
+      "translation": "还有你说的那点，詹姆斯，我觉得这也让他这个人加分——那座图书馆一点儿不浮夸。"
+    },
+    {
+      "id": "s033c06",
+      "speaker": "John Prideaux",
+      "start": 1648.07,
+      "end": 1654.35,
+      "text": "One that I visited quite recently, which is completely different, is Bill Clinton’s in Little Rock, Arkansas.",
+      "translation": "我最近去过的一座完全不同：阿肯色州小石城的比尔·克林顿图书馆。"
+    },
+    {
+      "id": "s033c07",
+      "speaker": "John Prideaux",
+      "start": 1654.71,
+      "end": 1660.55,
+      "text": "Which, in some sense, I think has been the model for what presidential libraries have become.",
+      "translation": "某种程度上，我觉得它成了后来总统图书馆的样板。"
+    },
+    {
+      "id": "s033c08",
+      "speaker": "John Prideaux",
+      "start": 1660.61,
+      "end": 1661.93,
+      "text": "It is pretty grandiose, you know.",
+      "translation": "它相当气派，你知道。"
+    },
+    {
+      "id": "s033c09",
+      "speaker": "John Prideaux",
+      "start": 1661.93,
+      "end": 1668.23,
+      "text": "It’s this purpose-built museum, specially dedicated to President Clinton’s presidency,",
+      "translation": "是一座专门建造、专门献给克林顿总统任期的博物馆，"
+    },
+    {
+      "id": "s033c10",
+      "speaker": "John Prideaux",
+      "start": 1668.23,
+      "end": 1671.35,
+      "text": "and I found it fascinating because there are a couple of items in it that are genuinely moving and resonant.",
+      "translation": "我觉得它有意思的是，里面有几件东西真的让人动容、有余味。"
+    },
+    {
+      "id": "s033c11",
+      "speaker": "John Prideaux",
+      "start": 1673.87,
+      "end": 1679.97,
+      "text": "So, there’s a lump of rock that comes from Robben Island, which was given to President Clinton by Nelson Mandela,",
+      "translation": "比如有一块来自罗本岛（Robben Island）的石头，是纳尔逊·曼德拉送给克林顿总统的，"
+    },
+    {
+      "id": "s033c12",
+      "speaker": "John Prideaux",
+      "start": 1680.27,
+      "end": 1687.09,
+      "text": "and there’s also a tenor saxophone, which was given by Václav Havel when he was president of Czechoslovakia.",
+      "translation": "还有一支次中音萨克斯（tenor saxophone），是瓦茨拉夫·哈维尔（Václav Havel）当捷克斯洛伐克总统时送的。"
+    },
+    {
+      "id": "s033c13",
+      "speaker": "John Prideaux",
+      "start": 1687.11,
+      "end": 1688.73,
+      "text": "One of my political heroes.",
+      "translation": "他是我的政治偶像之一。"
+    },
+    {
+      "id": "s033c14",
+      "speaker": "John Prideaux",
+      "start": 1688.79,
+      "end": 1690.83,
+      "text": "So there are some wonderful things like that.",
+      "translation": "所以有一些很棒的东西。"
+    },
+    {
+      "id": "s033c15",
+      "speaker": "John Prideaux",
+      "start": 1690.85,
+      "end": 1693.25,
+      "text": "But generally, the place is just full of tat.",
+      "translation": "但总体来说，这地方满是廉价破烂（tat）。"
+    },
+    {
+      "id": "s033c16",
+      "speaker": "John Prideaux",
+      "start": 1693.25,
+      "end": 1700.21,
+      "text": "You know, the most awful gifts that you could imagine somebody picking up in a TK Maxx. which this may puzzle Americans,",
+      "translation": "就是你能想象的最糟糕的礼物，像是随随便便在TK Maxx（英国折扣店）买的。这可能会让美国人困惑，"
+    },
+    {
+      "id": "s033c17",
+      "speaker": "John Prideaux",
+      "start": 1700.21,
+      "end": 1701.75,
+      "text": "but that’s what British people call T. J.",
+      "translation": "但英国人管那家店叫T.J. Maxx，"
+    },
+    {
+      "id": "s033c18",
+      "speaker": "John Prideaux",
+      "start": 1701.75,
+      "end": 1708.1101613116489,
+      "text": "Maxx, and they’re all they’re on sort of display in this presidential library, sort of as objects of reverence.",
+      "translation": "这些东西全都陈列在这座总统图书馆里，当宝贝似的供着。"
+    },
+    {
+      "id": "s033c19",
+      "speaker": "John Prideaux",
+      "start": 1708.1101613116489,
+      "end": 1709.45,
+      "text": "And it’s quite funny.",
+      "translation": "挺好笑的。"
+    },
+    {
+      "id": "s033c20",
+      "speaker": "John Prideaux",
+      "start": 1709.45,
+      "end": 1712.21,
+      "text": "I found it funny anyway to go around thinking, you know,",
+      "translation": "我一边逛一边想，就觉得好笑："
+    },
+    {
+      "id": "s033c21",
+      "speaker": "John Prideaux",
+      "start": 1712.21,
+      "end": 1716.09,
+      "text": "you presumably people put a great deal of thought into these gifts that they’d be given",
+      "translation": "人家大概是花了很多心思挑这些礼物，"
+    },
+    {
+      "id": "s033c22",
+      "speaker": "John Prideaux",
+      "start": 1716.09,
+      "end": 1719.75,
+      "text": "to the most powerful man in the world at the Unipolar moment,",
+      "translation": "要送给单极时刻（unipolar moment）世界上最有权势的人，"
+    },
+    {
+      "id": "s033c23",
+      "speaker": "John Prideaux",
+      "start": 1719.79,
+      "end": 1720.83,
+      "text": "you know, and they chose that.",
+      "translation": "结果挑了这种东西。"
+    },
+    {
+      "id": "s033c24",
+      "speaker": "John Prideaux",
+      "start": 1720.83,
+      "end": 1723.658220402085,
+      "text": "So it’s quite funny, but unintentionally so.",
+      "translation": "所以挺好笑，不过是无意中形成的笑点。"
+    },
+    {
+      "id": "s034c01",
+      "speaker": "Jon Fasman",
+      "start": 1723.658220402085,
+      "end": 1727.43,
+      "text": "Yeah, the Obama Library also its defining feature is its grandiosity.",
+      "translation": "是啊，奥巴马图书馆最鲜明的特征也是气派。"
+    },
+    {
+      "id": "s034c02",
+      "speaker": "Jon Fasman",
+      "start": 1727.43,
+      "end": 1732.11,
+      "text": "I have to say, as fond as I am of President Obama as a figure and as a person,",
+      "translation": "我得说，尽管我作为公众人物和作为个人都很喜欢奥巴马总统，"
+    },
+    {
+      "id": "s034c03",
+      "speaker": "Jon Fasman",
+      "start": 1732.49,
+      "end": 1734.33,
+      "text": "the library was a little bit much.",
+      "translation": "这座图书馆还是有点过了。"
+    },
+    {
+      "id": "s034c04",
+      "speaker": "Jon Fasman",
+      "start": 1734.33,
+      "end": 1735.47,
+      "text": "It was really over the top.",
+      "translation": "真的太夸张了。"
+    },
+    {
+      "id": "s035c01",
+      "speaker": "James Bennet",
+      "start": 1735.47,
+      "end": 1741.4075487932844,
+      "text": "So, John, my wife was recently at the Obama Library just a couple weeks ago,",
+      "translation": "约翰，我妻子几周前刚去过奥巴马图书馆，"
+    },
+    {
+      "id": "s035c02",
+      "speaker": "James Bennet",
+      "start": 1741.4075487932844,
+      "end": 1749.7213284365162,
+      "text": "and she says that when you walk through the halls, they have staff that are standing by with Kleenex, with tissues,",
+      "translation": "她说你走过那些大厅时，旁边站着工作人员，手里拿着面巾纸（Kleenex），"
+    },
+    {
+      "id": "s035c03",
+      "speaker": "James Bennet",
+      "start": 1749.7213284365162,
+      "end": 1755.6588772298005,
+      "text": "to bring them up to people because so many people burst into tears. That’s extraordinary.",
+      "translation": "递给那些人，因为太多人当场哭了。真是不得了。"
+    },
+    {
+      "id": "s036c01",
+      "speaker": "Jon Fasman",
+      "start": 1755.6588772298005,
+      "end": 1757.6777649527805,
+      "text": "Through the museum.",
+      "translation": "在博物馆里。"
+    },
+    {
+      "id": "s037c01",
+      "speaker": "James Bennet",
+      "start": 1757.6777649527805,
+      "end": 1757.9805981112274,
+      "text": "Was that your experience?",
+      "translation": "那是你的体验吗？"
+    },
+    {
+      "id": "s038c01",
+      "speaker": "Jon Fasman",
+      "start": 1757.9805981112274,
+      "end": 1762.6916726128013,
+      "text": "No, well, I went before it was open, so I got a tour sort of before other people were there.",
+      "translation": "没有，我是开馆前去的，等于在其他人都来之前先参观了一圈。"
+    },
+    {
+      "id": "s038c02",
+      "speaker": "Jon Fasman",
+      "start": 1762.6916726128013,
+      "end": 1765.0467051416576,
+      "text": "But there are parts of it that are genuinely moving.",
+      "translation": "不过有些部分确实挺打动人的。"
+    },
+    {
+      "id": "s039c01",
+      "speaker": "Shashank Joshi",
+      "start": 1765.0467051416576,
+      "end": 1769.155141657922,
+      "text": "Can we have a moment to pause on the architecture of these places?",
+      "translation": "我们能停一下，聊聊这些建筑本身吗？"
+    },
+    {
+      "id": "s039c02",
+      "speaker": "Shashank Joshi",
+      "start": 1769.155141657922,
+      "end": 1773.5785246589714,
+      "text": "You know, I’m thinking of Clinton’s Library, sort of reaching over towards the river.",
+      "translation": "我在想克林顿的图书馆，好像朝河那边伸出去。"
+    },
+    {
+      "id": "s039c03",
+      "speaker": "Shashank Joshi",
+      "start": 1773.5785246589714,
+      "end": 1776.107181532004,
+      "text": "Is it this sort of interesting elongated structure?",
+      "translation": "是不是那种很有意思的狭长结构？"
+    },
+    {
+      "id": "s039c04",
+      "speaker": "Shashank Joshi",
+      "start": 1776.107181532004,
+      "end": 1778.9507848898213,
+      "text": "You have JFK Library’s glass angular structure. I mean,",
+      "translation": "还有肯尼迪图书馆那种棱角分明的玻璃结构。我是说，"
+    },
+    {
+      "id": "s039c05",
+      "speaker": "Shashank Joshi",
+      "start": 1778.9507848898213,
+      "end": 1784.3230451206714,
+      "text": "from the pictures I’ve not been the Obama Library does seem to warrant some of the criticism",
+      "translation": "光看照片，我没去过，奥巴马图书馆确实配得上那些批评，"
+    },
+    {
+      "id": "s039c06",
+      "speaker": "Shashank Joshi",
+      "start": 1784.3230451206714,
+      "end": 1787.4826044071353,
+      "text": "that it looks like something Darth Vader would have built.",
+      "translation": "看着像达斯·维达（Darth Vader）会盖出来的东西。"
+    },
+    {
+      "id": "s039c07",
+      "speaker": "Shashank Joshi",
+      "start": 1787.4826044071353,
+      "end": 1790.6431731374605,
+      "text": "As a kind of sort of slightly macabre, sinister structure,",
+      "translation": "一种阴森、有点毛骨悚然的建筑，"
+    },
+    {
+      "id": "s039c08",
+      "speaker": "Shashank Joshi",
+      "start": 1790.6431731374605,
+      "end": 1796.0144239244491,
+      "text": "and Lord knows how much gold and marble will be involved in Miami for the Trump Library,",
+      "translation": "天知道迈阿密的特朗普图书馆会用掉多少黄金和大理石，"
+    },
+    {
+      "id": "s039c09",
+      "speaker": "Shashank Joshi",
+      "start": 1796.0144239244491,
+      "end": 1801.386684155299,
+      "text": "but the architecture really says something about these places and the people they embody as well, right?",
+      "translation": "但建筑确实说明了这些地方一些事情，也说明了它们所体现的那些人，对吧？"
+    },
+    {
+      "id": "s040c01",
+      "speaker": "Jon Fasman",
+      "start": 1801.386684155299,
+      "end": 1803.5741490031478,
+      "text": "The Obama Library is strikingly ugly.",
+      "translation": "奥巴马图书馆丑得扎眼。"
+    },
+    {
+      "id": "s040c02",
+      "speaker": "Jon Fasman",
+      "start": 1803.5741490031478,
+      "end": 1807.9480692549841,
+      "text": "It’s a giant gray building over a gray plaza with gray grounds.",
+      "translation": "一栋巨大的灰色建筑，压在灰色广场和灰色场地上。"
+    },
+    {
+      "id": "s040c03",
+      "speaker": "Jon Fasman",
+      "start": 1807.9480692549841,
+      "end": 1814.5094543546693,
+      "text": "It does look sort of Darth Vader like, and it really towers over the rest of Hyde Park.",
+      "translation": "确实有点达斯·维达的意思，而且它真的高高压过海德公园其他建筑。"
+    },
+    {
+      "id": "s041c01",
+      "speaker": "James Bennet",
+      "start": 1814.5094543546693,
+      "end": 1821.6250241343125,
+      "text": "It really does seem like we are on a path to more and more grandiose presidential libraries,",
+      "translation": "看起来我们确实走在一条路上：总统图书馆越来越气派，"
+    },
+    {
+      "id": "s041c02",
+      "speaker": "James Bennet",
+      "start": 1821.6250241343125,
+      "end": 1827.0659265477439,
+      "text": "in keeping with our increasingly grandiose presidency, and possibly increasingly distortive libraries, right?",
+      "translation": "跟我们越来越气派的总统职位相辅相成，而且图书馆可能也越来越扭曲事实，对吧？"
+    },
+    {
+      "id": "s041c03",
+      "speaker": "James Bennet",
+      "start": 1827.0659265477439,
+      "end": 1831.67,
+      "text": "Libraries that simply tell that president’s preferred story of their time.",
+      "translation": "变成只讲那位总统自己偏爱的版本。"
+    },
+    {
+      "id": "s042c01",
+      "speaker": "Shashank Joshi",
+      "start": 1831.67,
+      "end": 1835.65,
+      "text": "Well, what I take, John, from your brilliant interview that opened this show, though,",
+      "translation": "不过约翰，我从你开场那段精彩访谈里读到的是，"
+    },
+    {
+      "id": "s042c02",
+      "speaker": "Shashank Joshi",
+      "start": 1835.93,
+      "end": 1839.87,
+      "text": "is that there’s always that prospect of change and course corrections, right?",
+      "translation": "总还有改变和纠偏的可能，对吧？"
+    },
+    {
+      "id": "s042c03",
+      "speaker": "Shashank Joshi",
+      "start": 1839.87,
+      "end": 1846.9799575742452,
+      "text": "I’m not anticipating that the Trump family in 10 years will suddenly decide they want a highly professional historian to take over.",
+      "translation": "我不指望特朗普家族十年后会突然想要一位非常专业的历史学家来接手。"
+    },
+    {
+      "id": "s042c04",
+      "speaker": "Shashank Joshi",
+      "start": 1846.9799575742452,
+      "end": 1852.15,
+      "text": "But you know, in 20, 30 years, do they think we need respectability? We need honesty?",
+      "translation": "但你知道，二三十年之后，他们会觉得我们需要体面吗？需要诚实吗？"
+    },
+    {
+      "id": "s042c05",
+      "speaker": "Shashank Joshi",
+      "start": 1852.15,
+      "end": 1854.03,
+      "text": "We need some sense of propriety?",
+      "translation": "需要一点分寸感（propriety）吗？"
+    },
+    {
+      "id": "s042c06",
+      "speaker": "Shashank Joshi",
+      "start": 1854.03,
+      "end": 1859.0417135353975,
+      "text": "I’m not holding my breath, but I think the experience of the Nixon Library shows you.",
+      "translation": "我不抱期待，但尼克松图书馆的经历说明了："
+    },
+    {
+      "id": "s042c07",
+      "speaker": "Shashank Joshi",
+      "start": 1859.0417135353975,
+      "end": 1862.800746252325,
+      "text": "These things are not etched in stone forever and stay that way.",
+      "translation": "这些事并不是刻在石头上、永远不变的。"
+    },
+    {
+      "id": "s043c01",
+      "speaker": "Jon Fasman",
+      "start": 1862.800746252325,
+      "end": 1865.7943068169382,
+      "text": "Yes, I think the further you get from a presidency,",
+      "translation": "是的，我觉得离一届总统任期越远，"
+    },
+    {
+      "id": "s043c02",
+      "speaker": "Jon Fasman",
+      "start": 1865.7943068169382,
+      "end": 1872.0814771856876,
+      "text": "the likelier it becomes that at some point a descendant will have a change of heart or will be less interested,",
+      "translation": "就越有可能在某个时候，后代改变主意，或者没那么在意了，"
+    },
+    {
+      "id": "s043c03",
+      "speaker": "Jon Fasman",
+      "start": 1872.0814771856876,
+      "end": 1875.67414596783,
+      "text": "and the nonpartisan aspects of the museum will come to the fore.",
+      "translation": "博物馆中非党派的那一面就会凸显出来。"
+    },
+    {
+      "id": "s044c01",
+      "speaker": "John Prideaux",
+      "start": 1875.67414596783,
+      "end": 1879.2262140277928,
+      "text": "That seems like a very good note to end on.",
+      "translation": "这个结尾不错。"
+    },
+    {
+      "id": "s044c02",
+      "speaker": "John Prideaux",
+      "start": 1879.2262140277928,
+      "end": 1884.199307364044,
+      "text": "It is a republic, and American presidents don’t get to write their own history.",
+      "translation": "这是共和制，美国总统写不了自己的历史。"
+    },
+    {
+      "id": "s044c03",
+      "speaker": "John Prideaux",
+      "start": 1884.199307364044,
+      "end": 1892.0134609913555,
+      "text": "Okay, it’s quiz time, and this one, unsurprisingly, is going to test your knowledge of presidential libraries, but it’s also geography quiz.",
+      "translation": "好，问答时间到了。不用说，这题考的是总统图书馆知识，不过也是地理题。"
+    },
+    {
+      "id": "s044c04",
+      "speaker": "John Prideaux",
+      "start": 1892.0134609913555,
+      "end": 1898.0520757194438,
+      "text": "And for this one, we’re going to count the 13 physical libraries in the National Archives system.",
+      "translation": "这一题我们只算国家档案馆系统里的13座实体图书馆。"
+    },
+    {
+      "id": "s044c05",
+      "speaker": "John Prideaux",
+      "start": 1898.0520757194438,
+      "end": 1901.6041437794065,
+      "text": "So that runs from Herbert Hoover to George W. Bush.",
+      "translation": "也就是从赫伯特·胡佛到乔治·W·布什。"
+    },
+    {
+      "id": "s044c06",
+      "speaker": "John Prideaux",
+      "start": 1901.6041437794065,
+      "end": 1905.1562118393692,
+      "text": "First question: Which two presidential libraries are the farthest apart?",
+      "translation": "第一题：哪两座总统图书馆相距最远？"
+    },
+    {
+      "id": "s044c07",
+      "speaker": "John Prideaux",
+      "start": 1905.1562118393692,
+      "end": 1908.3527760148809,
+      "text": "We’ve talked about both of them. On this episode.",
+      "translation": "这一期我们都聊到过。"
+    },
+    {
+      "id": "s045c01",
+      "speaker": "Jon Fasman",
+      "start": 1908.3527760148809,
+      "end": 1910.3332990480355,
+      "text": "Kennedy and Nixon, I would think.",
+      "translation": "我想是肯尼迪和尼克松。"
+    },
+    {
+      "id": "s046c01",
+      "speaker": "Shashank Joshi",
+      "start": 1910.3332990480355,
+      "end": 1911.3899080862236,
+      "text": "And Johnson.",
+      "translation": "还有约翰逊。"
+    },
+    {
+      "id": "s046c02",
+      "speaker": "Shashank Joshi",
+      "start": 1911.3899080862236,
+      "end": 1916.1431633657946,
+      "text": "No, I think it’s Reagan and Kennedy. Oh, Reagan.",
+      "translation": "不对，我觉得是里根和肯尼迪。哦，里根。"
+    },
+    {
+      "id": "s046c03",
+      "speaker": "Shashank Joshi",
+      "start": 1916.1431633657946,
+      "end": 1918.255391180654,
+      "text": "Simi Valley to Boston.",
+      "translation": "从西米谷到波士顿。"
+    },
+    {
+      "id": "s047c01",
+      "speaker": "John Prideaux",
+      "start": 1918.255391180654,
+      "end": 1919.9358649742856,
+      "text": "Shashank, you’re spot on.",
+      "translation": "沙尚克，你说对了。"
+    },
+    {
+      "id": "s047c02",
+      "speaker": "John Prideaux",
+      "start": 1919.9358649742856,
+      "end": 1921.6163387679173,
+      "text": "Two points for you.",
+      "translation": "给你两分。"
+    },
+    {
+      "id": "s047c03",
+      "speaker": "John Prideaux",
+      "start": 1921.6163387679173,
+      "end": 1927.49750191487,
+      "text": "I think they’re approximately 2,600 miles or 4,200 kilometers apart as the crow flies.",
+      "translation": "它们直线距离（as the crow flies）大约2600英里，也就是4200公里。"
+    },
+    {
+      "id": "s047c04",
+      "speaker": "John Prideaux",
+      "start": 1927.49750191487,
+      "end": 1930.0187077360758,
+      "text": "The Reagan and the JFK libraries.",
+      "translation": "里根图书馆和肯尼迪图书馆。"
+    },
+    {
+      "id": "s047c05",
+      "speaker": "John Prideaux",
+      "start": 1930.0187077360758,
+      "end": 1935.48,
+      "text": "Question two: Which two presidential libraries are closest together? Obama and Hoover. Wow.",
+      "translation": "第二题：哪两座总统图书馆离得最近？奥巴马和胡佛。哇。"
+    },
+    {
+      "id": "s047c06",
+      "speaker": "John Prideaux",
+      "start": 1935.48,
+      "end": 1937.34,
+      "text": "Just quick, straight off the mark.",
+      "translation": "张口就来，反应真快。"
+    },
+    {
+      "id": "s047c07",
+      "speaker": "John Prideaux",
+      "start": 1937.34,
+      "end": 1941.5919755600814,
+      "text": "Any other suggestions, or are we going with Fazman’s?",
+      "translation": "还有其他答案吗，还是就选法斯曼的？"
+    },
+    {
+      "id": "s047c08",
+      "speaker": "John Prideaux",
+      "start": 1941.5919755600814,
+      "end": 1943.9534419551933,
+      "text": "That has to be right.",
+      "translation": "那肯定对。"
+    },
+    {
+      "id": "s047c09",
+      "speaker": "John Prideaux",
+      "start": 1943.9534419551933,
+      "end": 1946.3149083503054,
+      "text": "It’s not, in fact, regular.",
+      "translation": "其实并不对。"
+    },
+    {
+      "id": "s048c01",
+      "speaker": "James Bennet",
+      "start": 1946.3149083503054,
+      "end": 1947.4282824168363,
+      "text": "Nixon, yeah, we get Nixon. Oh God.",
+      "translation": "尼克松，对，选尼克松。天哪。"
+    },
+    {
+      "id": "s049c01",
+      "speaker": "John Prideaux",
+      "start": 1947.4282824168363,
+      "end": 1948.82,
+      "text": "Oh wow!",
+      "translation": "哇哦！"
+    },
+    {
+      "id": "s049c02",
+      "speaker": "John Prideaux",
+      "start": 1948.82,
+      "end": 1950.5,
+      "text": "Yeah, they’re about sixty miles apart.",
+      "translation": "对，它们相距大约60英里。"
+    },
+    {
+      "id": "s050c01",
+      "speaker": "Jon Fasman",
+      "start": 1950.5,
+      "end": 1955.1806611792556,
+      "text": "Hoovers is in Ankeny, Iowa, and I went to see it when I was in Chicago,",
+      "translation": "胡佛图书馆在爱荷华州安克尼（Ankeny），我在芝加哥的时候顺路去看过，"
+    },
+    {
+      "id": "s050c02",
+      "speaker": "Jon Fasman",
+      "start": 1955.1806611792556,
+      "end": 1957.5204432967507,
+      "text": "but that was more than a sixty-mile drive.",
+      "translation": "不过那段路可不止60英里。"
+    },
+    {
+      "id": "s050c03",
+      "speaker": "Jon Fasman",
+      "start": 1957.5204432967507,
+      "end": 1959.5684382397246,
+      "text": "Is Hoovers a good one? Yeah, yeah.",
+      "translation": "胡佛那座好不好？好，好。"
+    },
+    {
+      "id": "s050c04",
+      "speaker": "Jon Fasman",
+      "start": 1959.5684382397246,
+      "end": 1961.6153362384334,
+      "text": "Hoovers is also a very good one.",
+      "translation": "胡佛图书馆也很好。"
+    },
+    {
+      "id": "s050c05",
+      "speaker": "Jon Fasman",
+      "start": 1961.6153362384334,
+      "end": 1963.6633311814073,
+      "text": "It’s it’s FDR like modest, compact, honest.",
+      "translation": "它像罗斯福那样，朴素、紧凑、诚实。"
+    },
+    {
+      "id": "s051c01",
+      "speaker": "John Prideaux",
+      "start": 1963.6633311814073,
+      "end": 1970.89,
+      "text": "Question three: Which presidential library is closest to the geographic center of the contiguous United States?",
+      "translation": "第三题：哪座总统图书馆离美国本土的地理中心最近？"
+    },
+    {
+      "id": "s051c02",
+      "speaker": "John Prideaux",
+      "start": 1970.89,
+      "end": 1972.77,
+      "text": "Is that Hoover in Iowa? Truman.",
+      "translation": "是爱荷华州的胡佛吗？杜鲁门。"
+    },
+    {
+      "id": "s051c03",
+      "speaker": "John Prideaux",
+      "start": 1972.77,
+      "end": 1984.07,
+      "text": "The answer is it’s the Eisenhower Library, which is in Abilene, Kansas, 94 miles southeast of the center point,",
+      "translation": "答案是艾森豪威尔图书馆，在堪萨斯州阿比林（Abilene），离中心点东南94英里，"
+    },
+    {
+      "id": "s051c04",
+      "speaker": "John Prideaux",
+      "start": 1984.07,
+      "end": 1986.89,
+      "text": "which is marked by a monument on the road near Lebanon, Kansas.",
+      "translation": "那个中心点在堪萨斯州黎巴嫩（Lebanon）镇附近，路边立着个纪念碑。"
+    },
+    {
+      "id": "s051c05",
+      "speaker": "John Prideaux",
+      "start": 1986.89,
+      "end": 1992.79,
+      "text": "I remember going past that one on a reporting trip and actually not making the detour, which I’m still feeling bad about.",
+      "translation": "我记得有次出差路过那儿，结果没拐进去，到现在还后悔。"
+    },
+    {
+      "id": "s051c06",
+      "speaker": "John Prideaux",
+      "start": 1992.79,
+      "end": 1998.4908367051148,
+      "text": "Lesson is always stop off, even if it makes you a bit late.",
+      "translation": "教训是：一定要停下来看看，哪怕会迟到一点。"
+    },
+    {
+      "id": "s051c07",
+      "speaker": "John Prideaux",
+      "start": 1998.4908367051148,
+      "end": 2002.4376517301769,
+      "text": "Question four: There are three presidential libraries in Texas.",
+      "translation": "第四题：得州有三座总统图书馆。"
+    },
+    {
+      "id": "s051c08",
+      "speaker": "John Prideaux",
+      "start": 2002.4376517301769,
+      "end": 2004.6304450751857,
+      "text": "Which two are closest together?",
+      "translation": "哪两座离得最近？"
+    },
+    {
+      "id": "s052c01",
+      "speaker": "Shashank Joshi",
+      "start": 2004.6304450751857,
+      "end": 2009.9553439217343,
+      "text": "Wow. Let’s see.",
+      "translation": "哇，让我想想。"
+    },
+    {
+      "id": "s053c01",
+      "speaker": "John Prideaux",
+      "start": 2009.9553439217343,
+      "end": 2012.0853034603538,
+      "text": "Johnson and Bush. Yeah.",
+      "translation": "约翰逊和布什。对。"
+    },
+    {
+      "id": "s054c01",
+      "speaker": "Jon Fasman",
+      "start": 2012.0853034603538,
+      "end": 2014.2152629989732,
+      "text": "Mostly to Dallas would be my guess too.",
+      "translation": "我猜也是达拉斯那边。"
+    },
+    {
+      "id": "s055c01",
+      "speaker": "John Prideaux",
+      "start": 2014.2152629989732,
+      "end": 2016.0129488495681,
+      "text": "You’ve got to be more specific than Bush, Ashok.",
+      "translation": "沙尚克，你得说得比「布什」具体点。"
+    },
+    {
+      "id": "s055c02",
+      "speaker": "John Prideaux",
+      "start": 2016.0129488495681,
+      "end": 2017.4102023069024,
+      "text": "I’m not going to allow you that.",
+      "translation": "这个答案我不算。"
+    },
+    {
+      "id": "s056c01",
+      "speaker": "James Bennet",
+      "start": 2017.4102023069024,
+      "end": 2021.6701213841413,
+      "text": "That’s the thing, Bush Senior.",
+      "translation": "就是那个，老布什。"
+    },
+    {
+      "id": "s057c01",
+      "speaker": "John Prideaux",
+      "start": 2021.6701213841413,
+      "end": 2022.735101153451,
+      "text": "Is the right answer.",
+      "translation": "这才是正确答案。"
+    },
+    {
+      "id": "s058c01",
+      "speaker": "Shashank Joshi",
+      "start": 2022.735101153451,
+      "end": 2028.06,
+      "text": "Amazingly, which I definitely calculated with great precision.",
+      "translation": "厉害吧，我绝对是精密计算出来的。"
+    },
+    {
+      "id": "s059c01",
+      "speaker": "John Prideaux",
+      "start": 2028.06,
+      "end": 2033.12,
+      "text": "The LBJ Library is in Austin, and the George H W Library is in College Station.",
+      "translation": "LBJ图书馆在奥斯汀，乔治·H·W·布什图书馆在大学城（College Station）。"
+    },
+    {
+      "id": "s059c02",
+      "speaker": "John Prideaux",
+      "start": 2033.12,
+      "end": 2038.257571623465,
+      "text": "The George W Bush Library is in Dallas, as James Bennet said earlier.",
+      "translation": "乔治·W·布什图书馆在达拉斯，就像詹姆斯·班内特刚才说的。"
+    },
+    {
+      "id": "s059c03",
+      "speaker": "John Prideaux",
+      "start": 2038.257571623465,
+      "end": 2040.6294952251021,
+      "text": "Shashank, you’ve smashed that quiz. Congratulations!",
+      "translation": "沙尚克，这测验你完胜。恭喜！"
+    },
+    {
+      "id": "s060c01",
+      "speaker": "Shashank Joshi",
+      "start": 2040.6294952251021,
+      "end": 2041.2775443383352,
+      "text": "Thank you.",
+      "translation": "谢谢。"
+    },
+    {
+      "id": "s060c02",
+      "speaker": "Shashank Joshi",
+      "start": 2041.2775443383352,
+      "end": 2048.078335607094,
+      "text": "Despite not having been to some of those states at all in my entire life, that’s one to correct for 2027.",
+      "translation": "我这辈子有些州根本没去过，这个得记到2027年的待办里。"
+    },
+    {
+      "id": "s061c01",
+      "speaker": "John Prideaux",
+      "start": 2048.078335607094,
+      "end": 2050.1427285129603,
+      "text": "Okay, we’ll have to leave the presidential libraries here.",
+      "translation": "好，总统图书馆就聊到这儿。"
+    },
+    {
+      "id": "s061c02",
+      "speaker": "John Prideaux",
+      "start": 2050.1427285129603,
+      "end": 2054.96,
+      "text": "Fazman, thank you for guiding us through that, and thank you, Shashank. Thank you, James. Thank you. Thank you. Thanks, John.",
+      "translation": "法斯曼，谢谢你带我们走完这一期，也谢谢你，沙尚克。谢谢你，詹姆斯。谢谢，谢谢。谢谢你，约翰。"
+    },
+    {
+      "id": "s061c03",
+      "speaker": "John Prideaux",
+      "start": 2054.96,
+      "end": 2057.32,
+      "text": "Great to be with you, and have a wonderful Christmas and wonderful holidays.",
+      "translation": "很高兴和大家在一起，祝大家圣诞快乐、假期愉快。"
+    },
+    {
+      "id": "s061c04",
+      "speaker": "John Prideaux",
+      "start": 2057.84,
+      "end": 2059.02,
+      "text": "Yeah, to all of you too.",
+      "translation": "也祝你们所有人一样。"
+    },
+    {
+      "id": "s061c05",
+      "speaker": "John Prideaux",
+      "start": 2059.08,
+      "end": 2061.18,
+      "text": "Happy Christmas, and Happy Christmas to everyone listening.",
+      "translation": "圣诞快乐，也祝所有听众圣诞快乐。"
+    },
+    {
+      "id": "s061c06",
+      "speaker": "John Prideaux",
+      "start": 2061.54,
+      "end": 2066.22,
+      "text": "A quick programming note: because next Friday is Christmas Day, there won’t be an episode out that day.",
+      "translation": "插播一条通知：下周五是圣诞节，那天不会有节目。"
+    },
+    {
+      "id": "s061c07",
+      "speaker": "John Prideaux",
+      "start": 2066.26,
+      "end": 2069.98,
+      "text": "So the next Checks and Balances will be with you on Friday, January the first.",
+      "translation": "所以下一期《制衡》会在1月1日星期五和大家见面。"
+    },
+    {
+      "id": "s061c08",
+      "speaker": "John Prideaux",
+      "start": 2070.72,
+      "end": 2072.82,
+      "text": "This episode was produced by Mythili Rao.",
+      "translation": "本期节目由米蒂利·拉奥制作。"
+    },
+    {
+      "id": "s061c09",
+      "speaker": "John Prideaux",
+      "start": 2073.06,
+      "end": 2074.58,
+      "text": "Sound design and mixing by Karla Patella.",
+      "translation": "音效设计与混音：卡尔拉·帕特拉。"
+    },
+    {
+      "id": "s061c10",
+      "speaker": "John Prideaux",
+      "start": 2075.56,
+      "end": 2078.12,
+      "text": "Thank you to Milton Vargas and Harriet Noble as well.",
+      "translation": "也感谢米尔顿·巴尔加斯和哈丽雅特·诺布尔。"
+    },
+    {
+      "id": "s061c11",
+      "speaker": "John Prideaux",
+      "start": 2078.58,
+      "end": 2081.9,
+      "text": "If you like the podcast, then please leave us a rating and review,",
+      "translation": "如果你喜欢这档播客，请给我们打分和评论，"
+    },
+    {
+      "id": "s061c12",
+      "speaker": "John Prideaux",
+      "start": 2082.02,
+      "end": 2085.7,
+      "text": "and you can sign up for the Checks and Balance newsletter if you’d like to do that at economist.com/newsletters.",
+      "translation": "也可以订阅《制衡》通讯（economist.com/newsletters）。"
+    },
+    {
+      "id": "s061c13",
+      "speaker": "John Prideaux",
+      "start": 2088.6,
+      "end": 2092.78,
+      "text": "And do get in touch with the three of us via email if you’d like to do that.",
+      "translation": "如果想联系我们三位，也可以发邮件。"
+    },
+    {
+      "id": "s061c14",
+      "speaker": "John Prideaux",
+      "start": 2092.78,
+      "end": 2097.06,
+      "text": "The address is podcasts@economist.com.",
+      "translation": "地址是 podcasts@economist.com。"
+    },
+    {
+      "id": "s061c15",
+      "speaker": "John Prideaux",
+      "start": 2097.06,
+      "end": 2098.1,
+      "text": "Thanks very much for listening.",
+      "translation": "非常感谢收听。"
+    },
+    {
+      "id": "s061c16",
+      "speaker": "John Prideaux",
+      "start": 2115.291,
+      "end": 2117.015,
+      "text": "We’ll have more Checks and Balances next year.",
+      "translation": "明年我们会有更多《制衡》。"
+    }
+  ]
+}
