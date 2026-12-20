@@ -19,6 +19,25 @@ export function sortCaptionsByStart(captions: Caption[]): Caption[] {
     .map(({caption}) => caption);
 }
 
+// 章节头吸顶后的下沿基准：搜索栏可见时，工具条连同间距一起占据顶部空间。
+export function stickyCaptionTopInset(geometry: {
+  topOffset: number;
+  toolsHeight: number;
+  searchGap: number;
+  chapterHeadHeight: number;
+  breathingSpace: number;
+  searchVisible: boolean;
+}): number {
+  const {topOffset, toolsHeight, searchGap, chapterHeadHeight, breathingSpace, searchVisible} =
+    geometry;
+  return (
+    topOffset +
+    chapterHeadHeight +
+    breathingSpace +
+    (searchVisible ? toolsHeight + searchGap : 0)
+  );
+}
+
 // 字幕越界时只算回到安全区所需的最小位移，避免把当前行重新锚定到固定位置。
 export function scrollDeltaForCaption(
   rect: {top: number; bottom: number},

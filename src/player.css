@@ -347,8 +347,9 @@
   pointer-events: none;
 }
 
-/* 吸顶标题偏移：搜索框可见时让出实测高度+间距，隐藏时只留呼吸间距。
-   --tools-h 由 PlayerView 用 ResizeObserver 写入；未就绪时回退到 --search-h。 */
+/* 吸顶标题偏移：搜索栏可见时让出实测高度+间距，隐藏时只留呼吸间距，
+   章节头随之上移补位，不留空白。--tools-h 由 PlayerView 用 ResizeObserver 写入，
+   未就绪时回退到 --search-h。定位基准在 TranscriptView 按滚动后状态同步计算。 */
 .player-view {
   --tools-visible: var(--app-pad-top);
 }

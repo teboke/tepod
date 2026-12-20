@@ -54,11 +54,15 @@ const query = ref('');
 const searchVisible = ref(true);
 const searchFocused = ref(false);
 let lastScrollY = 0;
-let scrollSuppressedUntil = 0;
 
-// 程序化跟随滚动不应触发搜索栏显隐，否则 sticky 偏移改变会让下一次定位失准。
-function onAutoScroll(): void {
-  scrollSuppressedUntil = performance.now() + 800;
+// 搜索栏随滚动方向显隐。定位基准已与搜索栏状态解耦（见 TranscriptView 的
+// stickyTopInset），因此程序化字幕跟随同样能触发收起，且不会让定位失准。
+function onScroll(): void {
+  const y = window.scrollY;
+  const delta = y - lastScrollY;
+  if (delta > 4 && !searchFocused.value) searchVisible.value = false;
+  else if (delta < -4) searchVisible.value = true;
+  lastScrollY = y;
 }
 
 // .tools 的真实高度：章节头吸顶偏移与滑出位移都据此推导，避免手写常量与实际布局漂移
@@ -96,18 +100,6 @@ const activeIndex = computed(() => {
 const activeCaption = computed<Caption | null>(() =>
   activeIndex.value >= 0 ? captions.value[activeIndex.value] : null
 );
-
-function onScroll(): void {
-  const y = window.scrollY;
-  if (performance.now() < scrollSuppressedUntil) {
-    lastScrollY = y;
-    return;
-  }
-  const delta = y - lastScrollY;
-  if (delta > 4 && !searchFocused.value) searchVisible.value = false;
-  else if (delta < -4) searchVisible.value = true;
-  lastScrollY = y;
-}
 
 function onKeydown(event: KeyboardEvent): void {
   const target = event.target as HTMLElement;
@@ -211,7 +203,6 @@ onBeforeUnmount(() => {
       :marked-times="markedTimes"
       @seek="onSeekAndPlay"
       @mark="onMark"
-      @auto-scroll="onAutoScroll"
     />
 
     <audio

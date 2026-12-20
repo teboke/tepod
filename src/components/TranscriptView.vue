@@ -1,7 +1,13 @@
 <script setup lang="ts">
 import {computed, nextTick, onBeforeUnmount, onMounted, ref, watch} from 'vue';
 import type {Caption, Chapter, Speaker} from '../types';
-import {formatTime, highlightHtml, matchCaption, scrollDeltaForCaption} from '../utils';
+import {
+  formatTime,
+  highlightHtml,
+  matchCaption,
+  scrollDeltaForCaption,
+  stickyCaptionTopInset,
+} from '../utils';
 import {useOutsideClick} from '../composables/useOutsideClick';
 import ChevronIcon from './ChevronIcon.vue';
 
@@ -16,7 +22,7 @@ const props = defineProps<{
   followResumeToken: number;
   markedTimes: number[];
 }>();
-const emit = defineEmits<{seek: [time: number]; mark: [time: number]; autoScroll: []}>();
+const emit = defineEmits<{seek: [time: number]; mark: [time: number]}>();
 const markedSet = computed(() => new Set(props.markedTimes));
 
 const activeIndex = computed(() =>
@@ -104,19 +110,31 @@ let unmounted = false;
 const FOLLOW_PAUSE_MS = 4000;
 const AUTO_SCROLL_LOCK_MS = 800;
 const SCROLL_MARGIN = 24;
+const STICKY_HEAD_GAP = 12;
 const INSTANT_SCROLL_PX = 80;
 const SCROLL_TWEEN_MS = 180;
 let manualScrollUntil = 0;
 let programmaticScrollUntil = 0;
 
+function cssPixel(name: string): number {
+  const value = Number.parseFloat(getComputedStyle(document.documentElement).getPropertyValue(name));
+  return Number.isFinite(value) ? value : 0;
+}
+
 // 当前行已在舒适可视区内时不滚动；用户手动滑动后短暂让出控制权。
-function stickyTopInset(element: HTMLElement): number {
-  const playerView = document.querySelector<HTMLElement>('.player-view');
+// 顶部基准 = 章节头吸顶后的下沿。搜索栏收起时章节头上移补位，基准随之去掉
+// 工具条与搜索间距；传入滚动结束后预期的搜索栏状态，避免滚动途中基准漂移。
+function stickyTopInset(element: HTMLElement, searchVisibleAtRest: boolean): number {
   const tools = document.querySelector<HTMLElement>('.tools');
   const chapterHead = element.closest('.chapter')?.querySelector<HTMLElement>('.chapter-head');
-  const toolsVisible = playerView ? !playerView.classList.contains('search-off') : false;
-  const toolsHeight = toolsVisible ? tools?.offsetHeight ?? 0 : 0;
-  return toolsHeight + (chapterHead?.offsetHeight ?? 0) + 12;
+  return stickyCaptionTopInset({
+    topOffset: cssPixel('--safe-top') + cssPixel('--app-pad-top'),
+    toolsHeight: tools?.offsetHeight ?? 0,
+    searchGap: cssPixel('--search-gap'),
+    chapterHeadHeight: chapterHead?.offsetHeight ?? 0,
+    breathingSpace: STICKY_HEAD_GAP,
+    searchVisible: searchVisibleAtRest,
+  });
 }
 
 function bottomInset(): number {
@@ -158,15 +176,29 @@ function followActiveCaption(id = props.activeCaptionId): void {
   if (!element) return;
 
   const rect = element.getBoundingClientRect();
+  const bottomLimit = window.innerHeight - bottomInset();
+
+  // 先按当前搜索栏状态判断是否越界：向上修正会让搜索栏展开，向下则收起。
+  // 再用滚动结束后的基准计算实际位移，避免滚到一半基准变化。
+  const searchVisibleNow = !document
+    .querySelector('.player-view')
+    ?.classList.contains('search-off');
+  const probe = scrollDeltaForCaption(
+    rect,
+    stickyTopInset(element, searchVisibleNow),
+    bottomLimit,
+    SCROLL_MARGIN
+  );
+  if (probe === 0) return;
+  const searchVisibleAtRest = probe < 0;
   const delta = scrollDeltaForCaption(
     rect,
-    stickyTopInset(element),
-    window.innerHeight - bottomInset(),
+    stickyTopInset(element, searchVisibleAtRest),
+    bottomLimit,
     SCROLL_MARGIN
   );
   if (delta === 0) return;
 
-  emit('autoScroll');
   programmaticScrollUntil = performance.now() + AUTO_SCROLL_LOCK_MS;
   scrollByWithTween(delta);
 }
