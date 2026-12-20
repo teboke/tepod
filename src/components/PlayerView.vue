@@ -53,6 +53,8 @@ const media = useMediaSession(
 const query = ref('');
 const searchVisible = ref(true);
 const searchFocused = ref(false);
+// 搜索栏收起意味着用户正在向下阅读字幕，播放器进入低干扰状态。
+const readingFocus = computed(() => !searchVisible.value);
 let lastScrollY = 0;
 
 // 搜索栏随滚动方向显隐。定位基准已与搜索栏状态解耦（见 TranscriptView 的
@@ -155,7 +157,11 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <div class="player-view" :class="{'search-off': !searchVisible}" :style="toolsStyle">
+  <div
+    class="player-view"
+    :class="{'search-off': !searchVisible, 'reading-focus': readingFocus}"
+    :style="toolsStyle"
+  >
     <div class="bottom-dock">
       <TranslationPanel :caption="activeCaption" />
       <PlayerBar
@@ -211,6 +217,8 @@ onBeforeUnmount(() => {
       preload="metadata"
       @timeupdate="player.onTimeUpdate"
       @play="player.onPlay"
+      @playing="player.onPlaying"
+      @waiting="player.onWaiting"
       @pause="player.onPause"
       @loadedmetadata="player.onLoadedMetadata"
       @error="player.onError"

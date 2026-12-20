@@ -2,6 +2,7 @@
 import {computed, onBeforeUnmount, onMounted, ref} from 'vue';
 import type {SleepMode} from '../types';
 import {useOutsideClick} from '../composables/useOutsideClick';
+import {formatTime} from '../utils';
 
 const props = defineProps<{
   playing: boolean;
@@ -41,6 +42,10 @@ const displayTime = computed(() => (dragging.value ? previewTime.value : props.c
 const progressPercent = computed(() =>
   props.duration ? (displayTime.value / props.duration) * 100 : 0
 );
+const previewLabel = computed(
+  () => `${formatTime(previewTime.value)} / ${formatTime(props.duration)}`
+);
+const bubbleLeft = computed(() => `clamp(44px, ${progressPercent.value}%, calc(100% - 44px))`);
 const sleepActive = computed(() => props.sleepMode !== 0);
 const sleepLabel = computed(() => {
   if (props.sleepMode === 'end') return '播完';
@@ -94,7 +99,10 @@ function chooseSleep(value: SleepMode): void {
 
 <template>
   <div class="player-stack" ref="root">
-    <div class="progress-float" :class="{faded: playing && !dragging}">
+    <div class="progress-float" :class="{faded: playing && !dragging, dragging}">
+      <div v-if="dragging" class="progress-bubble" :style="{left: bubbleLeft}">
+        {{ previewLabel }}
+      </div>
       <input
         class="mp-progress"
         type="range"
@@ -108,7 +116,7 @@ function chooseSleep(value: SleepMode): void {
       />
     </div>
 
-    <div class="mini-player">
+    <div class="mini-player" :class="{'menu-open': openMenu !== null}">
       <div class="mp-left">
         <div class="mp-anchor">
           <button
@@ -135,6 +143,8 @@ function chooseSleep(value: SleepMode): void {
         <button
           class="mp-play"
           :aria-label="loading ? 'Loading' : playing ? 'Pause' : 'Play'"
+          :aria-busy="loading"
+          :disabled="loading"
           @click="emit('toggle')"
         >
           <svg v-if="loading" class="ic-spinner" viewBox="0 0 24 24" aria-hidden="true">

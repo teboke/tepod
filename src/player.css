@@ -20,16 +20,20 @@
   border-radius: var(--radius);
   background: var(--panel-solid);
   box-shadow: var(--shadow-player);
+  font-family: var(--sans-mix);
   font-size: var(--panel-text-size);
   line-height: 1.55;
   overflow: hidden;
 }
 
+.translation-panel .panel-text {
+  overflow-wrap: anywhere;
+}
+
 .translation-panel .anno {
   color: var(--gold);
-  font-family: var(--mono);
-  font-size: 14px;
-  white-space: nowrap;
+  font-size: 0.9em;
+  font-weight: 500;
 }
 
 .translation-panel .panel-placeholder {
@@ -57,8 +61,28 @@
   opacity: 0.35;
 }
 
+.progress-float.dragging,
 .progress-float:hover {
   opacity: 1;
+}
+
+.progress-bubble {
+  position: absolute;
+  bottom: 14px;
+  z-index: 1;
+  padding: 3px 7px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-xs);
+  background: var(--panel-solid);
+  box-shadow: var(--shadow-pop);
+  color: var(--bright);
+  font-family: var(--mono);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+  line-height: 16px;
+  white-space: nowrap;
+  transform: translateX(-50%);
+  pointer-events: none;
 }
 
 .mini-player {
@@ -72,6 +96,26 @@
   border-radius: var(--radius);
   background: var(--panel-solid);
   box-shadow: var(--shadow-player);
+}
+
+/* 字幕阅读态：次要控件退到背景，交互时恢复；播放键与译文保持清晰 */
+.player-view.reading-focus .progress-float:not(.dragging):not(:hover),
+.player-view.reading-focus .mp-speed,
+.player-view.reading-focus .mp-sleep,
+.player-view.reading-focus .mp-title {
+  opacity: 0.35;
+}
+
+.player-view.reading-focus .mini-player:hover .mp-speed,
+.player-view.reading-focus .mini-player:hover .mp-sleep,
+.player-view.reading-focus .mini-player:hover .mp-title,
+.player-view.reading-focus .mini-player:focus-within .mp-speed,
+.player-view.reading-focus .mini-player:focus-within .mp-sleep,
+.player-view.reading-focus .mini-player:focus-within .mp-title,
+.player-view.reading-focus .mini-player.menu-open .mp-speed,
+.player-view.reading-focus .mini-player.menu-open .mp-sleep,
+.player-view.reading-focus .mini-player.menu-open .mp-title {
+  opacity: 1;
 }
 
 .mp-left {
@@ -160,6 +204,10 @@
   cursor: pointer;
 }
 
+.mp-play:disabled {
+  cursor: default;
+}
+
 .ic-fill {
   width: 30px;
   height: 30px;
@@ -203,6 +251,7 @@
   overflow: hidden;
   text-overflow: ellipsis;
   max-width: 100%;
+  transition: opacity 0.25s ease;
 }
 
 .mp-icon {
@@ -217,7 +266,7 @@
   background: transparent;
   color: var(--upcoming);
   cursor: pointer;
-  transition: color 0.18s, border-color 0.18s;
+  transition: color 0.18s, border-color 0.18s, opacity 0.25s ease;
 }
 
 .mp-icon:hover {
@@ -271,7 +320,7 @@
   font-size: 11px;
   font-variant-numeric: tabular-nums;
   cursor: pointer;
-  transition: color 0.18s, border-color 0.18s;
+  transition: color 0.18s, border-color 0.18s, opacity 0.25s ease;
 }
 
 .mp-speed:hover {

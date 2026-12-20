@@ -21,6 +21,7 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
   });
 
   let playToken = 0;
+  let playIntent = false;
   let tickerId = 0;
 
   const sleepMinutes = ref(0);
@@ -55,23 +56,33 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
     }
   }
 
-  // 统一的播放入口：置 loading，真正开始或失败时清除。
-  // 已在播放时 play() 不触发 play 事件而是立即 resolve，必须跳过 loading，
-  // 否则转圈无人清除（点字幕/章节跳转时 audio 往往已在播放）。
-  // token 保证过期的回调不会误清新一次的加载状态。
+  // 统一的播放入口：置 loading，真正开始播放或失败时清除。
+  // play() 的 promise 只兜底失败，不负责清除成功态；真正起播由 playing 事件确认。
+  // token 保证过期的失败回调不会误清新一次的加载状态。
   function startPlay(audio: HTMLAudioElement): void {
-    if (!audio.paused) return;
+    if (loading.value || !audio.paused) return;
     const token = ++playToken;
+    playIntent = true;
     loading.value = true;
-    const settle = () => {
-      if (token === playToken) loading.value = false;
-    };
-    void audio.play().then(settle, settle);
+    try {
+      void audio.play().catch(() => {
+        if (token === playToken) {
+          playIntent = false;
+          loading.value = false;
+        }
+      });
+    } catch {
+      if (token === playToken) {
+        playIntent = false;
+        loading.value = false;
+      }
+    }
   }
 
   // 暂停/出错时取消在途播放：递增 token 让旧的失败回调失效
   function cancelPlay(): void {
     playToken++;
+    playIntent = false;
     loading.value = false;
   }
 
@@ -116,7 +127,7 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
 
   function togglePlay(): void {
     const audio = audioEl.value;
-    if (!audio) return;
+    if (!audio || loading.value) return;
     if (audio.paused) startPlay(audio);
     else {
       cancelPlay();
@@ -168,7 +179,7 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
   }
 
   function onPlay(): void {
-    loading.value = false;
+    playIntent = true;
     playing.value = true;
     startTicker();
     if (sleepMinutes.value > 0 && sleepEndsAt.value === 0) {
@@ -176,8 +187,20 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
     }
   }
 
-  function onPause(): void {
+  // playing 才代表音频真正起播或从缓冲中恢复，spinner 到这里才收起。
+  function onPlaying(): void {
     loading.value = false;
+    playing.value = true;
+    startTicker();
+  }
+
+  // waiting 表示播放中因缺数据暂停等待，恢复时仍由 playing 事件收起 spinner。
+  function onWaiting(): void {
+    if (playIntent) loading.value = true;
+  }
+
+  function onPause(): void {
+    cancelPlay();
     playing.value = false;
     stopTicker();
     if (sleepEndsAt.value > 0) {
@@ -273,6 +296,8 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
     applySpeed,
     setSleep,
     onPlay,
+    onPlaying,
+    onWaiting,
     onPause,
     onEnded,
     onError,
