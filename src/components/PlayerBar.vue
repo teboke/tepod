@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import {computed, ref} from 'vue';
+import {computed, onBeforeUnmount, onMounted, ref} from 'vue';
+import type {SleepMode} from '../types';
 import {useOutsideClick} from '../composables/useOutsideClick';
 
 const props = defineProps<{
@@ -8,7 +9,8 @@ const props = defineProps<{
   currentTime: number;
   duration: number;
   speed: number;
-  sleepMinutes: number;
+  sleepMode: SleepMode;
+  sleepRemaining: number;
   title: string;
 }>();
 
@@ -16,13 +18,19 @@ const emit = defineEmits<{
   toggle: [];
   seek: [time: number];
   'set:speed': [value: number];
-  'set:sleep': [minutes: number];
+  'set:sleep': [value: SleepMode];
 }>();
 
 type MenuName = 'speed' | 'sleep';
 
 const speedOptions = [0.75, 1, 1.25, 1.5, 2];
-const sleepOptions = [0, 15, 30, 60];
+const sleepOptions: {label: string; value: SleepMode}[] = [
+  {label: '关闭', value: 0},
+  {label: '15分', value: 15},
+  {label: '30分', value: 30},
+  {label: '60分', value: 60},
+  {label: '播完本集', value: 'end'},
+];
 
 const root = ref<HTMLElement | null>(null);
 const dragging = ref(false);
@@ -33,10 +41,31 @@ const displayTime = computed(() => (dragging.value ? previewTime.value : props.c
 const progressPercent = computed(() =>
   props.duration ? (displayTime.value / props.duration) * 100 : 0
 );
-
-useOutsideClick(root, () => {
-  openMenu.value = null;
+const sleepActive = computed(() => props.sleepMode !== 0);
+const sleepLabel = computed(() => {
+  if (props.sleepMode === 'end') return '播完';
+  if (props.sleepMode === 0) return '';
+  return `${Math.ceil(props.sleepRemaining / 60)}分`;
 });
+
+// 菜单浮层与触发按钮视为内部，其余位置（含播放器内空白）点击即关闭
+useOutsideClick(
+  root,
+  () => {
+    openMenu.value = null;
+  },
+  [],
+  ['.mp-pop', '.mp-anchor > button']
+);
+
+function onKeydown(event: KeyboardEvent): void {
+  if (event.key === 'Escape' && openMenu.value) {
+    event.stopPropagation();
+    openMenu.value = null;
+  }
+}
+onMounted(() => document.addEventListener('keydown', onKeydown));
+onBeforeUnmount(() => document.removeEventListener('keydown', onKeydown));
 
 function onProgressInput(event: Event): void {
   previewTime.value = Number((event.target as HTMLInputElement).value);
@@ -57,13 +86,9 @@ function chooseSpeed(value: number): void {
   openMenu.value = null;
 }
 
-function chooseSleep(minutes: number): void {
-  emit('set:sleep', minutes);
+function chooseSleep(value: SleepMode): void {
+  emit('set:sleep', value);
   openMenu.value = null;
-}
-
-function sleepText(minutes: number): string {
-  return minutes === 0 ? '关闭' : `${minutes}分`;
 }
 </script>
 
@@ -123,24 +148,25 @@ function sleepText(minutes: number): string {
       <div class="mp-right">
         <div class="mp-anchor">
           <button
-            class="mp-icon"
-            :class="{active: sleepMinutes > 0}"
+            class="mp-icon mp-sleep"
+            :class="{active: sleepActive}"
             title="Sleep timer"
-            :aria-label="sleepMinutes > 0 ? `Sleep ${sleepMinutes} min` : 'Sleep timer'"
+            :aria-label="sleepLabel ? `Sleep ${sleepLabel}` : 'Sleep timer'"
             @click="toggleMenu('sleep')"
           >
             <svg class="ic" viewBox="0 0 24 24" aria-hidden="true">
               <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
               <path d="M16 4h4l-4 4h4" />
             </svg>
+            <span v-if="sleepLabel" class="mp-sleep-badge">{{ sleepLabel }}</span>
           </button>
           <div v-if="openMenu === 'sleep'" class="mp-pop">
             <button
               v-for="option in sleepOptions"
-              :key="option"
-              :class="{on: sleepMinutes === option}"
-              @click="chooseSleep(option)"
-            >{{ sleepText(option) }}</button>
+              :key="String(option.value)"
+              :class="{on: sleepMode === option.value}"
+              @click="chooseSleep(option.value)"
+            >{{ option.label }}</button>
           </div>
         </div>
       </div>

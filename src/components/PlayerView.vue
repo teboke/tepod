@@ -172,7 +172,8 @@ onBeforeUnmount(() => {
         :current-time="player.currentTime.value"
         :duration="player.duration.value"
         :speed="player.speed.value"
-        :sleep-minutes="player.sleepMinutes.value"
+        :sleep-mode="player.sleepMode.value"
+        :sleep-remaining="player.sleepRemaining.value"
         :title="episode.meta.title"
         @set:speed="player.applySpeed"
         @toggle="player.togglePlay"
@@ -223,7 +224,7 @@ onBeforeUnmount(() => {
       @loadedmetadata="player.onLoadedMetadata"
       @error="player.onError"
       @seeked="player.saveProgress"
-      @ended="player.onPause"
+      @ended="player.onEnded"
     />
   </div>
 </template>

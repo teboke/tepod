@@ -84,9 +84,7 @@
   --dock-inset: 56px;
 
   /* 面板 */
-  --panel-time-size: 17px;
-  --panel-time-w: 42px;
-  --panel-time-inset: 16px;
+  --panel-text-size: 17px;
 
   /* 字幕 */
   --caption-text-size: 22px;

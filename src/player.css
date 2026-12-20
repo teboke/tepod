@@ -16,24 +16,13 @@
   position: relative;
   min-height: 62px;
   padding: 12px 13px;
-  padding-right: calc(var(--panel-time-w) + var(--panel-time-inset) + 2px);
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--panel-solid);
   box-shadow: var(--shadow-player);
-  font-size: var(--panel-time-size);
+  font-size: var(--panel-text-size);
   line-height: 1.55;
   overflow: hidden;
-}
-
-.translation-panel .panel-time {
-  position: absolute;
-  top: 12px;
-  right: var(--panel-time-inset);
-  color: var(--ember);
-  font-family: inherit;
-  font-size: var(--panel-time-size);
-  font-variant-numeric: tabular-nums;
 }
 
 .translation-panel .anno {
@@ -240,6 +229,24 @@
   color: var(--ember);
   border-color: var(--ember);
   background: var(--ember-a10);
+}
+
+/* 睡眠定时的剩余时长角标：激活时贴图标右下角，避免撑宽按钮 */
+.mp-sleep-badge {
+  position: absolute;
+  right: -5px;
+  bottom: -4px;
+  min-width: 20px;
+  padding: 0 3px;
+  border-radius: 8px;
+  background: var(--ember);
+  color: var(--bg);
+  font-family: var(--mono);
+  font-size: 9px;
+  font-weight: 600;
+  line-height: 14px;
+  text-align: center;
+  white-space: nowrap;
 }
 
 .ic {
@@ -704,11 +711,6 @@ mark {
     align-items: center;
     min-height: 76px;
     font-size: 19px;
-  }
-
-  .translation-panel .panel-time {
-    top: 50%;
-    transform: translateY(-50%);
   }
 
   .mini-player {

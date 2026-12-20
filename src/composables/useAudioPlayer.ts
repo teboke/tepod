@@ -1,8 +1,10 @@
-import {ref, type Ref} from 'vue';
-import type {Episode} from '../types';
-import {progressKey, readProgress} from '../utils';
+import {computed, ref, watch, type Ref} from 'vue';
+import type {Episode, SleepMode} from '../types';
+import {progressKey} from '../utils';
 
 const SAVE_INTERVAL = 8;
+const SPEED_KEY = 'tepod:speed';
+const SLEEP_KEY = 'tepod:sleep';
 
 // 封装音频元素、播放状态、进度持久化与睡眠定时
 export function useAudioPlayer(episode: Ref<Episode | null>) {
@@ -13,12 +15,20 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
   const loading = ref(false);
   const speed = ref(1);
 
+  // audio 元素挂载晚于偏好恢复，挂载后同步已保存的倍速
+  watch(audioEl, (el) => {
+    if (el) el.playbackRate = speed.value;
+  });
+
   let playToken = 0;
   let tickerId = 0;
 
   const sleepMinutes = ref(0);
   const sleepRemaining = ref(0);
   const sleepEndsAt = ref(0);
+  const sleepUntilEnd = ref(false);
+  // UI 只认一个模式值：'end' 或分钟数，避免多处判断布尔与数字的组合
+  const sleepMode = computed<SleepMode>(() => (sleepUntilEnd.value ? 'end' : sleepMinutes.value));
   let saveTick = 0;
 
   function storageKey(): string {
@@ -121,13 +131,40 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
   function applySpeed(value: number): void {
     speed.value = value;
     if (audioEl.value) audioEl.value.playbackRate = value;
+    try {
+      localStorage.setItem(SPEED_KEY, String(value));
+    } catch {
+      // 某些 file:// 环境禁用存储，忽略即可
+    }
   }
 
-  function setSleep(minutes: number): void {
-    sleepMinutes.value = minutes;
-    sleepRemaining.value = minutes * 60;
+  function saveSleepPref(): void {
+    try {
+      localStorage.setItem(SLEEP_KEY, String(sleepMode.value));
+    } catch {
+      // 某些 file:// 环境禁用存储，忽略即可
+    }
+  }
+
+  function setSleep(value: SleepMode): void {
+    sleepUntilEnd.value = value === 'end';
+    sleepMinutes.value = value === 'end' ? 0 : value;
+    sleepRemaining.value = value === 'end' ? 0 : value * 60;
+    // 'end' 模式不设计时器，交给 onEnded 在播完时收尾
     sleepEndsAt.value =
-      playing.value && minutes > 0 ? Date.now() + sleepRemaining.value * 1000 : 0;
+      playing.value && typeof value === 'number' && value > 0
+        ? Date.now() + value * 60 * 1000
+        : 0;
+    saveSleepPref();
+  }
+
+  // 播完本集：先复用 onPause 同步播放状态，再清除一次性定时偏好
+  function onEnded(): void {
+    onPause();
+    if (sleepUntilEnd.value) {
+      sleepUntilEnd.value = false;
+      saveSleepPref();
+    }
   }
 
   function onPlay(): void {
@@ -198,6 +235,27 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
     if (fromMark) clearDeepLinkTime();
   }
 
+  // 恢复上次播放偏好：倍速跨集保留；睡眠只恢复模式，倒计时从下次播放重新开始
+  function restorePrefs(): void {
+    try {
+      const savedSpeed = Number(localStorage.getItem(SPEED_KEY));
+      if (Number.isFinite(savedSpeed) && savedSpeed > 0) applySpeed(savedSpeed);
+      const savedSleep = localStorage.getItem(SLEEP_KEY);
+      if (savedSleep === 'end') {
+        sleepUntilEnd.value = true;
+      } else if (savedSleep !== null) {
+        const minutes = Number(savedSleep);
+        if (Number.isFinite(minutes) && minutes > 0) {
+          sleepMinutes.value = minutes;
+          sleepRemaining.value = minutes * 60;
+        }
+      }
+    } catch {
+      // file:// 下存储可能被拒绝，忽略即可，使用默认值
+    }
+  }
+  restorePrefs();
+
   return {
     audioEl,
     currentTime,
@@ -207,6 +265,7 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
     speed,
     sleepMinutes,
     sleepRemaining,
+    sleepMode,
     seek,
     seekAndPlay,
     togglePlay,
@@ -215,6 +274,7 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
     setSleep,
     onPlay,
     onPause,
+    onEnded,
     onError,
     onVisibilityChange,
     stopTicker,

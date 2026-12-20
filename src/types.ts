@@ -20,6 +20,9 @@ export interface Caption {
   translation?: string;
 }
 
+// 睡眠定时：数字为分钟数，'end' 表示播完本集
+export type SleepMode = number | 'end';
+
 // 索引条目：主页只需这些字段，字幕按需从详情文件加载
 export interface Episode {
   meta: {

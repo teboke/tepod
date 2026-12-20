@@ -1,11 +1,8 @@
 <script setup lang="ts">
 import {computed} from 'vue';
 import type {Caption} from '../types';
-import {formatTime} from '../utils';
 
 const props = defineProps<{caption: Caption | null}>();
-
-const time = computed(() => (props.caption ? formatTime(props.caption.start) : ''));
 
 // 把译文里的括号夹注拆成普通文本与注释片段，用不同样式渲染
 const parts = computed(() => {
@@ -26,7 +23,6 @@ const parts = computed(() => {
 
 <template>
   <div class="translation-panel">
-    <span v-if="caption" class="panel-time">{{ time }}</span>
     <span class="panel-text">
       <template v-if="caption">
         <span v-for="(part, index) in parts" :key="index" :class="{anno: part.anno}">{{
