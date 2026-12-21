@@ -144,7 +144,13 @@
 .view-tabs-inner {
   display: flex;
   align-items: center;
-  gap: 2px;
+  gap: 4px;
+  margin: 0 -6px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--ember) 3%, transparent);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
 }
 
 .view-tab {
@@ -164,7 +170,7 @@
 }
 
 /* 透明命中区：上下各扩 8px（22→38px），背景与布局不变。
-   左右不扩——两个 tab 只隔 2px，横向扩会互相重叠导致误触。 */
+   左右不扩——两个 tab 只隔 4px，横向扩会互相重叠导致误触。 */
 .view-tab::after {
   content: '';
   position: absolute;
@@ -175,17 +181,20 @@
   color: var(--bright);
 }
 
+/* 选中态不填色块，只把文字压成低饱和主题色，让卡片背景透出来。 */
 .view-tab.active {
-  background: var(--ember-a14);
-  color: var(--ember);
+  background: transparent;
+  color: color-mix(in srgb, var(--ember) 60%, var(--upcoming));
 }
 
 .sheet {
   margin-bottom: var(--app-pad-x);
-  border: 1px solid var(--line);
+  border: 1px solid color-mix(in srgb, var(--line) 62%, transparent);
   border-radius: 18px;
-  background: var(--panel);
-  box-shadow: var(--shadow-player);
+  background: color-mix(in srgb, var(--panel) 80%, transparent);
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.34);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
   overflow: hidden;
 }
 
@@ -645,9 +654,9 @@
     font-size: 9px;
   }
 
-  /* 与移动端日期胶囊对齐：中心 22.5px，tab 高 22px */
+  /* 与移动端日期胶囊中心对齐：tab 高 22px */
   .view-tabs {
-    top: 11px;
+    top: 14px;
   }
 
   .view-tab {
