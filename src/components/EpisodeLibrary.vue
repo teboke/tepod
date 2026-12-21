@@ -1,9 +1,14 @@
 <script setup lang="ts">
 import {computed, nextTick, onBeforeUnmount, onMounted, ref, watch} from 'vue';
-import type {Entry, Episode, NoteEntry, TodoEntry, TodoItem} from '../types';
+import type {Entry, Episode} from '../types';
+import {useFavorites} from '../composables/useFavorites';
+import {buildTimeline} from '../timeline';
 import {formatDuration, formatMonthDay, formatTime, linkifyHtml, progressPercent, readProgress} from '../utils';
 import CheckIcon from './CheckIcon.vue';
 import SignatureHeader from './SignatureHeader.vue';
+
+// 收藏过滤与头部 tab、播放器书签共享同一份单例状态
+const favorites = useFavorites();
 
 const RING_RADIUS = 7;
 const RING_CIRCUMFERENCE = 2 * Math.PI * RING_RADIUS;
@@ -146,6 +151,8 @@ watch(
     props.episodes.length,
     props.entries.length,
     props.entries.map((entry) => entry.updatedAt).join(','),
+    favorites.filterFavorites.value,
+    favorites.count.value,
   ],
   async () => {
     await nextTick();
@@ -161,148 +168,12 @@ onBeforeUnmount(() => {
   window.removeEventListener('resize', scheduleUpdate);
 });
 
-// 待办子项是一等公民：节目内同组子项只显示一次组名，组名与笔记标题同级
-interface TodoRow {
-  key: string;
-  entryId: string;
-  item: TodoItem;
-  groupTitle: string;
-  createdAt: number;
-}
-
-interface TodoGroup {
-  entryId: string;
-  title: string;
-  rows: TodoRow[];
-}
-
-// 节目内的待办行按来源组聚合，保留首次出现顺序，组名只渲染一次
-function groupRows(rows: TodoRow[]): TodoGroup[] {
-  const groups: TodoGroup[] = [];
-  const byEntry = new Map<string, TodoGroup>();
-  for (const row of rows) {
-    let group = byEntry.get(row.entryId);
-    if (!group) {
-      group = {entryId: row.entryId, title: row.groupTitle, rows: []};
-      byEntry.set(row.entryId, group);
-      groups.push(group);
-    }
-    group.rows.push(row);
-  }
-  return groups;
-}
-
-type TimelineItem =
-  | {
-      key: string;
-      date: string;
-      timestamp: number;
-      type: 'episode';
-      episode: Episode;
-      todos: TodoRow[];
-      todoGroups: TodoGroup[];
-      notes: NoteEntry[];
-    }
-  | {key: string; date: number; timestamp: number; type: 'todo-group'; entryId: string; title: string; rows: TodoRow[]}
-  | {key: string; date: number; timestamp: number; type: 'todo-empty'; entry: TodoEntry}
-  | {key: string; date: number; timestamp: number; type: 'note'; entry: NoteEntry};
-
-// 每个子项按自己的 episodeId 落位；笔记仍按整条的 episodeId
-const items = computed<TimelineItem[]>(() => {
-  const buckets = new Map<string, TodoRow[]>();
-  // 无关联的子项按组聚合：同一组抱团成一块，关联的子项仍散进节目卡片
-  const looseGroups = new Map<string, TodoRow[]>();
-  const looseOrder: string[] = [];
-  const emptyGroups: TodoEntry[] = [];
-
-  for (const entry of props.entries) {
-    if (entry.kind === 'note') continue;
-    const shown = shownItems(entry);
-    if (!shown.length) {
-      // 子项删光后保留一个空组占位，仍能点进去继续加或删整组
-      if (entry.title.trim()) emptyGroups.push(entry);
-      continue;
-    }
-    for (const item of shown) {
-      const row: TodoRow = {
-        key: item.id,
-        entryId: entry.id,
-        item,
-        groupTitle: entry.title,
-        createdAt: entry.createdAt,
-      };
-      if (item.episodeId) {
-        const list = buckets.get(item.episodeId) ?? [];
-        list.push(row);
-        buckets.set(item.episodeId, list);
-      } else {
-        const list = looseGroups.get(entry.id) ?? [];
-        if (!list.length) looseOrder.push(entry.id);
-        list.push(row);
-        looseGroups.set(entry.id, list);
-      }
-    }
-  }
-
-  const fromEpisodes: TimelineItem[] = props.episodes.map((episode) => {
-    const todos = buckets.get(episode.meta.id) ?? [];
-    return {
-      key: episode.meta.id,
-      date: episode.meta.date ?? '',
-      timestamp: episode.meta.date ? new Date(episode.meta.date).getTime() : 0,
-      type: 'episode' as const,
-      episode,
-      todos,
-      todoGroups: groupRows(todos),
-      notes: props.entries
-        .filter(
-          (entry): entry is NoteEntry =>
-            entry.kind === 'note' && entry.episodeId === episode.meta.id
-        )
-        .sort((a, b) => a.createdAt - b.createdAt),
-    };
-  });
-
-  const looseItems: TimelineItem[] = looseOrder.map((entryId) => {
-    const rows = looseGroups.get(entryId) ?? [];
-    const createdAt = rows[0]?.createdAt ?? 0;
-    return {
-      key: `group-${entryId}`,
-      date: createdAt,
-      timestamp: createdAt,
-      type: 'todo-group' as const,
-      entryId,
-      title: rows[0]?.groupTitle ?? '',
-      rows,
-    };
-  });
-  const emptyItems: TimelineItem[] = emptyGroups.map((entry) => ({
-    key: `empty-${entry.id}`,
-    date: entry.createdAt,
-    timestamp: entry.createdAt,
-    type: 'todo-empty' as const,
-    entry,
-  }));
-  const looseNotes: TimelineItem[] = props.entries
-    .filter((entry): entry is NoteEntry => entry.kind === 'note' && !entry.episodeId)
-    .map((entry) => ({
-      key: entry.id,
-      date: entry.createdAt,
-      timestamp: entry.createdAt,
-      type: 'note' as const,
-      entry,
-    }));
-
-  // 新条目用创建时间，节目用发布日期，统一按时间降序；新子项自然排最前
-  return [...fromEpisodes, ...looseItems, ...emptyItems, ...looseNotes].sort(
-    (a, b) => b.timestamp - a.timestamp
-  );
-});
-
-// 编辑页要留空行供输入，但主页不显示空清单项
-function shownItems(entry: TodoEntry): TodoItem[] {
-  return entry.items.filter((item) => item.text.trim() !== '');
-}
+// 时间线合成抽成纯函数（src/timeline.ts），组件只负责渲染，收藏过滤分支可独立测试
+const items = computed(() =>
+  buildTimeline(props.episodes, props.entries, {
+    favoriteIds: favorites.filterFavorites.value ? favorites.ids.value : undefined,
+  })
+);
 
 // 截止日期标签：今天/日期/已过期
 function dueLabel(due: string): string {
@@ -360,6 +231,29 @@ function onLinkClick(event: MouseEvent): void {
 
     <div class="sheet">
       <div ref="timelineEl" class="timeline" @click.capture="onLinkClick">
+        <div class="view-tabs">
+          <div class="view-tabs-inner" role="tablist" aria-label="节目视图">
+            <button
+              type="button"
+              role="tab"
+              class="view-tab"
+              :class="{active: !favorites.filterFavorites.value}"
+              :aria-selected="!favorites.filterFavorites.value"
+              @click="favorites.filterFavorites.value = false"
+            >全部</button>
+            <button
+              type="button"
+              role="tab"
+              class="view-tab"
+              :class="{active: favorites.filterFavorites.value}"
+              :aria-selected="favorites.filterFavorites.value"
+              @click="favorites.filterFavorites.value = true"
+            >收藏</button>
+          </div>
+        </div>
+        <p v-if="favorites.filterFavorites.value && !items.length" class="timeline-empty">
+          还没有收藏的节目。<br />点节目卡片进入播放，再点标题旁书签收藏。
+        </p>
         <article v-for="item in items" :key="item.key" class="tl-item">
           <span class="tl-date">{{ formatMonthDay(item.date) }}</span>
           <div class="tl-body">

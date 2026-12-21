@@ -102,19 +102,23 @@
 .player-view.reading-focus .progress-float:not(.dragging):not(:hover),
 .player-view.reading-focus .mp-speed,
 .player-view.reading-focus .mp-sleep,
-.player-view.reading-focus .mp-title {
+.player-view.reading-focus .mp-title,
+.player-view.reading-focus .mp-fav {
   opacity: 0.35;
 }
 
 .player-view.reading-focus .mini-player:hover .mp-speed,
 .player-view.reading-focus .mini-player:hover .mp-sleep,
 .player-view.reading-focus .mini-player:hover .mp-title,
+.player-view.reading-focus .mini-player:hover .mp-fav,
 .player-view.reading-focus .mini-player:focus-within .mp-speed,
 .player-view.reading-focus .mini-player:focus-within .mp-sleep,
 .player-view.reading-focus .mini-player:focus-within .mp-title,
+.player-view.reading-focus .mini-player:focus-within .mp-fav,
 .player-view.reading-focus .mini-player.menu-open .mp-speed,
 .player-view.reading-focus .mini-player.menu-open .mp-sleep,
-.player-view.reading-focus .mini-player.menu-open .mp-title {
+.player-view.reading-focus .mini-player.menu-open .mp-title,
+.player-view.reading-focus .mini-player.menu-open .mp-fav {
   opacity: 1;
 }
 
@@ -244,14 +248,59 @@
   min-width: 0;
 }
 
+.mp-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  max-width: 100%;
+}
+
 .mp-title {
   color: var(--bright);
   font-size: 13px;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+  min-width: 0;
   max-width: 100%;
   transition: opacity 0.25s ease;
+}
+
+/* 收藏书签：与标题同行，空心/实心两态；阅读态下随标题一起淡出 */
+.mp-fav {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--upcoming);
+  cursor: pointer;
+  transition: color 0.18s ease, opacity 0.25s ease;
+}
+
+.mp-fav svg {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: var(--icon-stroke);
+  stroke-linejoin: round;
+}
+
+.mp-fav:hover {
+  color: var(--bright);
+}
+
+.mp-fav.active {
+  color: var(--ember);
+}
+
+.mp-fav.active svg {
+  fill: currentColor;
 }
 
 .mp-icon {
@@ -777,6 +826,12 @@ mark {
   .mp-icon {
     width: 44px;
     height: 44px;
+  }
+
+  /* 书签视觉尺寸不变，触控区扩到 28px */
+  .mp-fav {
+    width: 28px;
+    height: 28px;
   }
 
   .caption {

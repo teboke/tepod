@@ -132,6 +132,54 @@
   stroke-linecap: round;
 }
 
+/* 视图切换：绝对定位到时间线第一行，与第一条日期胶囊共享同一行。
+   圆角与 Start adding 一致（999px），字号/字体跟时间胶囊同款，略高一点保证可点。 */
+.view-tabs {
+  position: absolute;
+  top: 14px;
+  right: var(--lib-inset);
+  z-index: 2;
+}
+
+.view-tabs-inner {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.view-tab {
+  position: relative;
+  min-width: 40px;
+  height: 22px;
+  padding: 0 8px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--upcoming);
+  font-family: var(--mono);
+  font-size: 11px;
+  line-height: 22px;
+  cursor: pointer;
+  transition: color 0.18s ease, background 0.18s ease;
+}
+
+/* 透明命中区：上下各扩 8px（22→38px），背景与布局不变。
+   左右不扩——两个 tab 只隔 2px，横向扩会互相重叠导致误触。 */
+.view-tab::after {
+  content: '';
+  position: absolute;
+  inset: -8px 0;
+}
+
+.view-tab:hover {
+  color: var(--bright);
+}
+
+.view-tab.active {
+  background: var(--ember-a14);
+  color: var(--ember);
+}
+
 .sheet {
   margin-bottom: var(--app-pad-x);
   border: 1px solid var(--line);
@@ -146,6 +194,16 @@
   margin: 0;
   padding: 16px var(--lib-inset) 22px;
   list-style: none;
+}
+
+.timeline-empty {
+  margin: 0;
+  /* 给绝对定位的视图 tab 让出第一行：tab 占到 ~36px，这里从内容起点再下移 */
+  padding-top: 28px;
+  color: var(--upcoming);
+  font-family: var(--sans-zh);
+  font-size: 13px;
+  line-height: 1.6;
 }
 
 .tl-item {
@@ -585,6 +643,16 @@
   .tl-date {
     padding: 0 6px;
     font-size: 9px;
+  }
+
+  /* 与移动端日期胶囊对齐：中心 22.5px，tab 高 22px */
+  .view-tabs {
+    top: 11px;
+  }
+
+  .view-tab {
+    min-width: 36px;
+    padding: 0 6px;
   }
 
   .tl-entry h2 {

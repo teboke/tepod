@@ -173,6 +173,7 @@ onBeforeUnmount(() => {
         :sleep-mode="player.sleepMode.value"
         :sleep-remaining="player.sleepRemaining.value"
         :title="episode.meta.title"
+        :episode-id="episode.meta.id"
         @set:speed="player.applySpeed"
         @toggle="player.togglePlay"
         @seek="onSeek"

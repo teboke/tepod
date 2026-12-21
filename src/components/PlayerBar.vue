@@ -2,7 +2,9 @@
 import {computed, onBeforeUnmount, onMounted, ref} from 'vue';
 import type {SleepMode} from '../types';
 import {useOutsideClick} from '../composables/useOutsideClick';
+import {useFavorites} from '../composables/useFavorites';
 import {formatTime} from '../utils';
+import BookmarkIcon from './BookmarkIcon.vue';
 
 const props = defineProps<{
   playing: boolean;
@@ -13,7 +15,11 @@ const props = defineProps<{
   sleepMode: SleepMode;
   sleepRemaining: number;
   title: string;
+  episodeId: string;
 }>();
+
+// 收藏是模块级单例，播放器只读状态并切换；主页头部 tab 与列表即时同步
+const favorites = useFavorites();
 
 const emit = defineEmits<{
   toggle: [];
@@ -138,7 +144,19 @@ function chooseSleep(value: SleepMode): void {
 
       <div class="mp-center">
         <div class="mp-meta">
-          <span class="mp-title">{{ title }}</span>
+          <div class="mp-title-row">
+            <span class="mp-title">{{ title }}</span>
+            <button
+              type="button"
+              class="mp-fav"
+              :class="{active: favorites.isFavorite(props.episodeId)}"
+              :aria-label="favorites.isFavorite(props.episodeId) ? '取消收藏' : '收藏这期'"
+              :aria-pressed="favorites.isFavorite(props.episodeId)"
+              @click="favorites.toggle(props.episodeId)"
+            >
+              <BookmarkIcon />
+            </button>
+          </div>
         </div>
         <button
           class="mp-play"

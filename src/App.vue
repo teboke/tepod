@@ -2,6 +2,8 @@
 import {computed, onBeforeUnmount, onMounted, ref} from 'vue';
 import {useLibrary} from './composables/useLibrary';
 import {useEntries} from './composables/useEntries';
+import {useFavorites} from './composables/useFavorites';
+import {FAVORITES_KEY} from './favoritesStorage';
 import EpisodeLibrary from './components/EpisodeLibrary.vue';
 import PlayerView from './components/PlayerView.vue';
 import EntryEditor from './components/EntryEditor.vue';
@@ -10,6 +12,7 @@ import type {Entry, TodoItem} from './types';
 
 const library = useLibrary();
 const entries = useEntries();
+const favorites = useFavorites();
 const episodes = library.episodes;
 const selectedEpisode = library.selectedEpisode;
 const captions = library.captions;
@@ -131,6 +134,9 @@ function openEpisode(id: string, start?: number): void {
 
 // 新建即落库拿 id，用 pushState 压一条历史，侧滑返回自然回到主页
 function openEditor(kind: 'todo' | 'note'): void {
+  // 新建的散落待办/笔记不属于任何节目，在收藏视图里会被过滤掉。
+  // 切回"全部"，返回主页时用户能看到刚写的内容。
+  favorites.filterFavorites.value = false;
   const created = kind === 'todo' ? entries.addTodo() : entries.addNote();
   editorKind.value = kind;
   window.history.pushState(null, '', `#/edit/${encodeURIComponent(created.id)}`);
@@ -205,19 +211,28 @@ function onHashChange(): void {
   syncView();
 }
 
+// 其他标签页改动收藏时同步内存镜像；storage 事件不会在当前写入页触发，无循环风险
+function onStorage(event: StorageEvent): void {
+  if (event.key === FAVORITES_KEY) favorites.syncFromStorage();
+}
+
 onMounted(async () => {
   window.addEventListener('hashchange', onHashChange);
   window.addEventListener('popstate', onHashChange);
+  window.addEventListener('storage', onStorage);
   // 关页面/切后台兜底：防抖未触发时也要把最后输入写盘
   window.addEventListener('pagehide', onPageHide);
   document.addEventListener('visibilitychange', onVisibilityChange);
   await library.load();
+  // 节目库就绪后清理已不存在的收藏 id，避免 count 虚高
+  favorites.reconcile(new Set(episodes.value.map((item) => item.meta.id)));
   syncView();
 });
 
 onBeforeUnmount(() => {
   window.removeEventListener('hashchange', onHashChange);
   window.removeEventListener('popstate', onHashChange);
+  window.removeEventListener('storage', onStorage);
   window.removeEventListener('pagehide', onPageHide);
   document.removeEventListener('visibilitychange', onVisibilityChange);
 });
@@ -233,6 +248,10 @@ onBeforeUnmount(() => {
     <div v-else-if="entries.writeError.value" class="data-notice" role="status">
       <span>{{ entries.writeError.value }}</span>
       <button type="button" @click="entries.retryWrite()">重试保存</button>
+    </div>
+    <div v-else-if="favorites.writeError.value" class="data-notice" role="status">
+      <span>{{ favorites.writeError.value }}</span>
+      <button type="button" @click="favorites.retryWrite()">重试保存</button>
     </div>
     <template v-if="view === 'library'">
       <EpisodeLibrary
