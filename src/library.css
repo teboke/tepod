@@ -141,6 +141,11 @@
   z-index: 2;
 }
 
+/* 节目库加载完成前不展示过滤器，避免对空数据下结论。 */
+.view-tabs.is-pending {
+  visibility: hidden;
+}
+
 .view-tabs-inner {
   display: flex;
   align-items: center;

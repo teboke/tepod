@@ -13,7 +13,7 @@ const favorites = useFavorites();
 const RING_RADIUS = 7;
 const RING_CIRCUMFERENCE = 2 * Math.PI * RING_RADIUS;
 
-const props = defineProps<{episodes: Episode[]; entries: Entry[]}>();
+const props = defineProps<{episodes: Episode[]; entries: Entry[]; libraryReady: boolean}>();
 const emit = defineEmits<{
   select: [id: string, start?: number];
   toggle: [id: string, itemId: string];
@@ -153,6 +153,7 @@ watch(
     props.entries.map((entry) => entry.updatedAt).join(','),
     favorites.filterFavorites.value,
     favorites.count.value,
+    props.libraryReady,
   ],
   async () => {
     await nextTick();
@@ -231,7 +232,7 @@ function onLinkClick(event: MouseEvent): void {
 
     <div class="sheet">
       <div ref="timelineEl" class="timeline" @click.capture="onLinkClick">
-        <div class="view-tabs">
+        <div class="view-tabs" :class="{'is-pending': !libraryReady}">
           <div class="view-tabs-inner" role="tablist" aria-label="节目视图">
             <button
               type="button"
@@ -251,7 +252,7 @@ function onLinkClick(event: MouseEvent): void {
             >收藏</button>
           </div>
         </div>
-        <p v-if="favorites.filterFavorites.value && !items.length" class="timeline-empty">
+        <p v-if="libraryReady && favorites.filterFavorites.value && !items.length" class="timeline-empty">
           还没有收藏的节目。<br />点节目卡片进入播放，再点标题旁书签收藏。
         </p>
         <article v-for="item in items" :key="item.key" class="tl-item">

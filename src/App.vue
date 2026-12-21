@@ -17,6 +17,7 @@ const episodes = library.episodes;
 const selectedEpisode = library.selectedEpisode;
 const captions = library.captions;
 const view = ref<'library' | 'player' | 'editor'>('library');
+const libraryReady = ref(false);
 const captionsLoading = ref(false);
 const editorKind = ref<'todo' | 'note'>('todo');
 const editorId = ref<string | null>(null);
@@ -226,6 +227,7 @@ onMounted(async () => {
   await library.load();
   // 节目库就绪后清理已不存在的收藏 id，避免 count 虚高
   favorites.reconcile(new Set(episodes.value.map((item) => item.meta.id)));
+  libraryReady.value = true;
   syncView();
 });
 
@@ -257,6 +259,7 @@ onBeforeUnmount(() => {
       <EpisodeLibrary
         :episodes="episodes"
         :entries="allEntries"
+        :library-ready="libraryReady"
         @select="openEpisode"
         @toggle="entries.toggleItem"
         @edit="editEntry"
