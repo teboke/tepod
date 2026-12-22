@@ -121,15 +121,50 @@
   .sig-name-input--reject { animation: none; border-bottom-color: var(--upcoming); }
 }
 
-/* 汉堡是纯装饰，不参与署名编辑的点击区域 */
-.head-menu {
+/* 头部右侧操作区：父级是基线对齐，这里跟随基线，不能用 center 否则与 44px 标题错位 */
+.head-actions {
   flex: none;
+  align-self: baseline;
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+}
+
+/* 搜索入口：视觉 20px 与汉堡一致，热区撑到 28px 防误触 */
+.head-search {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  margin: -4px -4px -4px 0;
+  padding: 4px;
+  border: 0;
+  border-radius: var(--radius-xs);
+  background: none;
+  color: var(--upcoming);
+  cursor: pointer;
+  transition: color 140ms ease, background-color 140ms ease;
+}
+.head-search svg,
+.head-menu {
   width: 20px;
   height: 20px;
   fill: none;
-  stroke: var(--upcoming);
+  stroke: currentColor;
   stroke-width: var(--icon-stroke);
   stroke-linecap: round;
+}
+.head-search:hover,
+.head-search:focus-visible {
+  color: var(--hover-fg);
+  background: var(--hover-bg);
+  outline: none;
+}
+
+/* 汉堡是纯装饰，不参与署名编辑的点击区域 */
+.head-menu {
+  color: var(--upcoming);
 }
 
 /* 视图切换：绝对定位到时间线第一行，与第一条日期胶囊共享同一行。
@@ -677,5 +712,223 @@
   .tl-linked {
     margin-left: 8px;
     padding-left: 8px;
+  }
+}
+
+/* ── 搜索面板：顶部 modal，与底部弹层分工 ── */
+.search-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  /* 顶部留白由 JS 按 visualViewport 算，键盘弹起时与面板高度同口径 */
+  padding: var(--search-top-gap, 72px) var(--app-pad-x) 20px;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+/* blur 只在入场结束后加回：动画期间改带 blur 元素的 opacity 会逐帧重合成，真机掉帧 */
+.search-backdrop.is-settled {
+  backdrop-filter: blur(2px);
+}
+
+.search-panel {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 520px;
+  overflow: hidden;
+  border: 0;
+  border-radius: var(--radius);
+  background: var(--panel-solid);
+  box-shadow: var(--shadow-pop);
+}
+
+/* 第一行三元素：统一 ember 色系，尺寸 16→15→13 递减形成节奏，间距一致 */
+.search-field {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: none;
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--line);
+}
+.search-field-icon {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: var(--ember);
+  stroke-width: var(--icon-stroke-compact);
+  stroke-linecap: round;
+}
+.search-field input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: none;
+  background: none;
+  color: var(--bright);
+  font-family: var(--sans-mix);
+  /* iOS Safari/PWA 聚焦 <16px 的输入框会强制放大整页，故此处不可低于 16px */
+  font-size: 16px;
+}
+.search-field input::placeholder {
+  color: var(--upcoming);
+}
+.search-field input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+}
+/* 清除用弱化的主题色，与图标同色系但不抢主体；无词时隐藏，关闭靠遮罩 / 返回 */
+.search-clear {
+  flex: none;
+  padding: 4px 0;
+  border: 0;
+  background: none;
+  color: var(--ember-a70);
+  font-family: var(--sans-mix);
+  font-size: 13px;
+  cursor: pointer;
+}
+.search-clear:hover,
+.search-clear:focus-visible {
+  color: var(--ember);
+  outline: none;
+}
+
+.search-results {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 6px 0 10px;
+  -webkit-overflow-scrolling: touch;
+}
+.search-hint,
+.search-warning {
+  margin: 0;
+  padding: 18px 14px;
+  color: var(--upcoming);
+  font-family: var(--sans-zh);
+  font-size: 13px;
+  line-height: 1.5;
+  text-align: center;
+}
+.search-warning {
+  color: var(--ember);
+}
+/* 空状态两行：主行说范围，副行说用法，字号与颜色拉开层级适应窄屏 */
+.search-hint--empty {
+  padding: 24px 14px;
+}
+.search-hint-main {
+  display: block;
+  color: var(--past);
+  font-size: 13px;
+}
+.search-hint-sub {
+  display: block;
+  margin-top: 7px;
+  color: var(--upcoming);
+  opacity: 0.72;
+  font-size: 11px;
+  letter-spacing: 0.02em;
+}
+.search-group-head {
+  margin: 0;
+  padding: 10px 14px 4px;
+  color: var(--upcoming);
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+}
+.search-result {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: 100%;
+  padding: 8px 14px;
+  border: 0;
+  background: none;
+  color: var(--past);
+  font-family: var(--sans-zh);
+  font-size: 13px;
+  line-height: 1.45;
+  text-align: left;
+  cursor: pointer;
+}
+.search-result.active,
+.search-result:hover {
+  background: var(--hover-bg);
+}
+.search-result-field {
+  color: var(--upcoming);
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.04em;
+}
+.search-result-snippet {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.search-result-snippet mark {
+  background: var(--active-bg);
+  color: var(--ember);
+}
+.search-more {
+  margin: 2px 14px 6px;
+  padding: 4px 0;
+  border: 0;
+  background: none;
+  color: var(--ember);
+  font-family: var(--sans-mix);
+  font-size: 12px;
+  cursor: pointer;
+}
+
+/* 搜索面板打开时隐藏底部新增栏，给结果区让出空间 */
+body.search-open .action-dock {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* 搜索面板动画：手机端优先——位移可感知但不过冲，退场比进场略快 */
+.search-pop-enter-active {
+  transition: opacity 220ms ease;
+}
+.search-pop-enter-active .search-panel {
+  /* 1.06 的微过冲在手机屏上刚好可感知，不飘 */
+  transition: transform 300ms cubic-bezier(0.2, 0.9, 0.3, 1.06), opacity 220ms ease;
+}
+.search-pop-enter-from {
+  opacity: 0;
+}
+.search-pop-enter-from .search-panel {
+  opacity: 0;
+  transform: translateY(-24px);
+}
+
+/* 退场：180ms 无回弹，避免关闭时拖泥带水 */
+.search-pop-leave-active {
+  transition: opacity 180ms ease;
+}
+.search-pop-leave-active .search-panel {
+  transition: transform 180ms ease-in, opacity 160ms ease;
+}
+.search-pop-leave-to {
+  opacity: 0;
+}
+.search-pop-leave-to .search-panel {
+  opacity: 0;
+  transform: translateY(-10px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .search-pop-enter-active,
+  .search-pop-enter-active .search-panel,
+  .search-pop-leave-active,
+  .search-pop-leave-active .search-panel {
+    transition: none;
   }
 }

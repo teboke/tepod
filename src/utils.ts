@@ -1,4 +1,4 @@
-import type {Caption, Entry} from './types';
+import type {Caption, Entry, Episode} from './types';
 import {ENTRIES_KEY, parseEntriesPayload, serializeEntries} from './entriesStorage';
 
 // 字幕匹配：原文与译文任一命中即算命中，picker 与字幕搜索共用此规则
@@ -73,6 +73,11 @@ export function formatTime(seconds: number): string {
   const secs = total % 60;
   const mm = hours ? String(minutes).padStart(2, '0') : String(minutes);
   return `${hours ? `${hours}:` : ''}${mm}:${String(secs).padStart(2, '0')}`;
+}
+
+// 节目标签只取栏目前缀，去掉 "· The Economist"。主页与搜索共用，避免两处口径漂移
+export function showName(episode: Episode): string {
+  return episode.meta.show.split('·')[0].trim();
 }
 
 // 节目库标签的紧凑时长

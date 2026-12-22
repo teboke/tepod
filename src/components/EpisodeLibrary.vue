@@ -3,8 +3,9 @@ import {computed, nextTick, onBeforeUnmount, onMounted, ref, watch} from 'vue';
 import type {Entry, Episode} from '../types';
 import {useFavorites} from '../composables/useFavorites';
 import {buildTimeline} from '../timeline';
-import {formatDuration, formatMonthDay, formatTime, linkifyHtml, progressPercent, readProgress} from '../utils';
+import {formatDuration, formatMonthDay, formatTime, linkifyHtml, progressPercent, readProgress, showName} from '../utils';
 import CheckIcon from './CheckIcon.vue';
+import SearchSheet from './SearchSheet.vue';
 import SignatureHeader from './SignatureHeader.vue';
 
 // 收藏过滤与头部 tab、播放器书签共享同一份单例状态
@@ -28,6 +29,18 @@ const today = computed(() => {
 });
 
 const timelineEl = ref<HTMLElement | null>(null);
+const searchOpen = ref(false);
+
+// 搜索基于全部数据：结果跳转前先关掉收藏过滤，否则返回后目标条目不可见
+function onSearchSelect(id: string, start?: number): void {
+  favorites.filterFavorites.value = false;
+  emit('select', id, start);
+}
+function onSearchEdit(id: string, itemId?: string): void {
+  favorites.filterFavorites.value = false;
+  emit('edit', id, itemId);
+}
+
 let loopId = 0;
 let settled = true;
 let unmounted = false;
@@ -202,11 +215,6 @@ function progress(episode: Episode): number {
   return progressPercent(readProgress(episode.meta.id), episode.meta.duration);
 }
 
-// 节目标签只取栏目前缀，去掉 "· The Economist"
-function showName(episode: Episode): string {
-  return episode.meta.show.split('·')[0].trim();
-}
-
 function ringDash(episode: Episode): string {
   const filled = RING_CIRCUMFERENCE * (progress(episode) / 100);
   return `${filled} ${RING_CIRCUMFERENCE - filled}`;
@@ -227,7 +235,7 @@ function onLinkClick(event: MouseEvent): void {
   <section class="library">
     <header class="library-head">
       <p class="head-date">{{ today }} •</p>
-      <SignatureHeader />
+      <SignatureHeader @search="searchOpen = true" />
     </header>
 
     <div class="sheet">
@@ -415,5 +423,14 @@ function onLinkClick(event: MouseEvent): void {
         </article>
       </div>
     </div>
+
+    <SearchSheet
+      v-if="searchOpen"
+      :episodes="episodes"
+      :entries="entries"
+      @close="searchOpen = false"
+      @select="onSearchSelect"
+      @edit="onSearchEdit"
+    />
   </section>
 </template>

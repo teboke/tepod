@@ -18,6 +18,7 @@ import {
 } from '../signatureStorage';
 
 const signature = useSignature();
+const emit = defineEmits<{search: []}>();
 
 // 逐字动画：冷启动播一次；路由切回或 reduced-motion 直接跳过
 const prefersReduced =
@@ -178,8 +179,23 @@ onBeforeUnmount(() => {
           @blur="commit"
         />{{ segments.typedDot }}<span v-if="showCursor" class="sig-cursor" aria-hidden="true"></span></span>
     </h1>
-    <svg class="head-menu" viewBox="0 0 24 24" aria-hidden="true">
-      <path d="M4 7h16M4 12h11M4 17h7" />
-    </svg>
+    <div class="head-actions">
+      <button
+        type="button"
+        class="head-search"
+        aria-label="搜索主页内容"
+        @click="emit('search')"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M16.5 7A7 7 0 1 0 16.2 15.8" />
+          <path d="M16.4 15.6l4.1 4.4" />
+        </svg>
+      </button>
+      <svg class="head-menu" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M4.2 7.1q6.5-0.7 15.4 0.2" />
+        <path d="M4.4 12.2q5.2 0.5 10.4-0.3" />
+        <path d="M4.1 17.3q4.2-0.6 7.2 0.1" />
+      </svg>
+    </div>
   </div>
 </template>
