@@ -723,14 +723,16 @@
   display: flex;
   justify-content: center;
   align-items: flex-start;
-  /* 顶部留白由 JS 按 visualViewport 算，键盘弹起时与面板高度同口径 */
-  padding: var(--search-top-gap, 72px) var(--app-pad-x) 20px;
-  background: rgba(0, 0, 0, 0.5);
+  /* 顶部留白由 JS 按 header 实际底部算，键盘弹起时与面板高度同口径 */
+  padding: var(--search-top-gap, 72px) var(--app-pad-x) 16px;
+  overscroll-behavior: contain;
+  background: rgba(0, 0, 0, 0.62);
 }
 
 /* blur 只在入场结束后加回：动画期间改带 blur 元素的 opacity 会逐帧重合成，真机掉帧 */
 .search-backdrop.is-settled {
-  backdrop-filter: blur(2px);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
 }
 
 .search-panel {
@@ -739,7 +741,7 @@
   width: 100%;
   max-width: 520px;
   overflow: hidden;
-  border: 0;
+  border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--panel-solid);
   box-shadow: var(--shadow-pop);
@@ -885,6 +887,11 @@
   font-family: var(--sans-mix);
   font-size: 12px;
   cursor: pointer;
+}
+
+/* 搜索面板打开时锁背景滚动：桌面靠 overflow，iOS 触摸滚动由 SearchSheet 的 touchmove 拦截兜底 */
+body.search-open {
+  overflow: hidden;
 }
 
 /* 搜索面板打开时隐藏底部新增栏，给结果区让出空间 */

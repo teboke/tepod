@@ -143,12 +143,29 @@ watch(searchQuery, () => {
   expanded.value = new Set();
 });
 
-// 顶部留白与面板高度都按 visualViewport 算，键盘弹起时 CSS 与 JS 口径一致
+// 顶部留白锚定到 header 实际底部：按视口比例猜会压住标题，且安全区/机型一变就失准。
+// 键盘弹起后 visualViewport 变矮，留白自动压缩，宁可让 header 露不全也要保住面板高度。
 function syncViewport(): void {
   const vv = window.visualViewport;
   const viewportH = vv?.height ?? window.innerHeight;
-  topGap.value = Math.max(72, Math.min(viewportH * 0.11, 100));
-  sheetHeight.value = Math.max(200, Math.min(viewportH - topGap.value - 20, 560));
+  const appEl = document.querySelector<HTMLElement>('.app');
+  const headEl = document.querySelector<HTMLElement>('.library-head');
+  const appPadTop = appEl ? parseFloat(getComputedStyle(appEl).paddingTop) || 0 : 0;
+  const headH = headEl?.getBoundingClientRect().height ?? 0;
+  const desiredGap = appPadTop + headH + 12;
+  // 面板保底 200px + 底部 16px：视口被键盘压矮时从这里反推留白上限
+  const gap = Math.min(desiredGap, Math.max(12, viewportH - 216));
+  topGap.value = Math.max(12, gap);
+  sheetHeight.value = Math.max(160, Math.min(viewportH - topGap.value - 16, 560));
+}
+
+// iOS Safari 上 body{overflow:hidden} 挡不住触摸滚动，必须在 touchmove 阶段拦截。
+// 搜索结果列表自身的滚动要放行，输入区内的触摸（移动光标）也不拦。
+function blockBackgroundScroll(event: TouchEvent): void {
+  const target = event.target as HTMLElement | null;
+  const results = panelEl.value?.querySelector('.search-results');
+  if (results?.contains(target) || target?.closest('.search-field')) return;
+  event.preventDefault();
 }
 
 watch(
@@ -160,6 +177,7 @@ onMounted(() => {
   syncViewport();
   window.visualViewport?.addEventListener('resize', syncViewport);
   window.visualViewport?.addEventListener('scroll', syncViewport);
+  document.addEventListener('touchmove', blockBackgroundScroll, {passive: false});
   document.body.classList.add('search-open');
   // 兜底：入场动画未触发 transitionend 时也要聚焦
   focusTimer = window.setTimeout(focusInput, 360);
@@ -169,6 +187,7 @@ onBeforeUnmount(() => {
   if (focusTimer) window.clearTimeout(focusTimer);
   window.visualViewport?.removeEventListener('resize', syncViewport);
   window.visualViewport?.removeEventListener('scroll', syncViewport);
+  document.removeEventListener('touchmove', blockBackgroundScroll);
   document.body.classList.remove('search-open');
 });
 </script>
