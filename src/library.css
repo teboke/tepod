@@ -426,7 +426,9 @@
 }
 
 /* 勾选框 */
-.tl-check {
+/* 勾选方框的视觉基础：主页可点按钮与搜索结果只读标记共用，避免两处样式走偏 */
+.tl-check,
+.search-result-check {
   position: relative;
   display: inline-flex;
   align-items: center;
@@ -439,6 +441,8 @@
   border-radius: 5px;
   background: transparent;
   color: var(--bg);
+}
+.tl-check {
   cursor: pointer;
   transition: background 0.2s, border-color 0.2s;
 }
@@ -460,7 +464,8 @@
   border-color: var(--ember);
 }
 
-.tl-check svg {
+.tl-check svg,
+.search-result-check svg {
   width: 12px;
   height: 12px;
   fill: none;
@@ -471,12 +476,14 @@
   opacity: 0;
 }
 
-.tl-check.is-done {
+.tl-check.is-done,
+.search-result-check.is-done {
   border-color: var(--ember);
   background: var(--ember);
 }
 
-.tl-check.is-done svg {
+.tl-check.is-done svg,
+.search-result-check.is-done svg {
   opacity: 1;
 }
 
@@ -859,6 +866,13 @@
   text-align: left;
   cursor: pointer;
 }
+/* 方框与文本同行，长文本省略号落在行内而非整条结果 */
+.search-result-line {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
 .search-result.active,
 .search-result:hover {
   background: var(--hover-bg);
@@ -870,9 +884,16 @@
   letter-spacing: 0.04em;
 }
 .search-result-snippet {
+  flex: 1;
+  min-width: 0;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+}
+/* 已完成待办：方框填充 + 文字删除线，均与主页同款只读提示 */
+.search-result.is-done .search-result-snippet {
+  color: var(--upcoming);
+  text-decoration: line-through;
 }
 .search-result-snippet mark {
   background: var(--active-bg);

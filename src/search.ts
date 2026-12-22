@@ -27,6 +27,7 @@ export type SearchResult =
       entryId: string;
       itemId: string;
       groupTitle: string;
+      done: boolean; // 与主页待办共用完成态视觉：结果里只读展示，不做原地勾选
     });
 
 // 字段层级：0 最优，数值越小越靠前
@@ -217,6 +218,7 @@ export function buildSearchResults(
           entryId: entry.id,
           itemId: item.id,
           groupTitle: entry.title,
+          done: item.done,
           field: found.field,
           snippet: found.snippet,
           ranges: found.ranges,

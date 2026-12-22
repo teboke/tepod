@@ -4,6 +4,7 @@ import {buildSearchResults, type SearchResult} from '../search';
 import {searchQuery} from '../searchState';
 import {isComposing, shouldCommitOnEnter, type CompositionLike} from '../signatureStorage';
 import type {Entry, Episode} from '../types';
+import CheckIcon from './CheckIcon.vue';
 
 const props = defineProps<{episodes: Episode[]; entries: Entry[]}>();
 const emit = defineEmits<{
@@ -253,15 +254,31 @@ onBeforeUnmount(() => {
                 :key="result.key"
                 type="button"
                 class="search-result"
-                :class="{active: visibleResults[index] && visibleResults.indexOf(result) === activeIndex}"
+                :class="{
+                  active: visibleResults[index] && visibleResults.indexOf(result) === activeIndex,
+                  'is-done': result.kind === 'todo-item' && result.done,
+                }"
                 @click="openResult(result)"
               >
-                <span class="search-result-field">{{ result.field }}</span>
-                <span class="search-result-snippet">
-                  <template v-for="(seg, i) in segments(result)" :key="i">
-                    <mark v-if="seg.hit">{{ seg.text }}</mark>
-                    <template v-else>{{ seg.text }}</template>
-                  </template>
+                <!-- 待办子项的小字显示所属清单名；todo-group 的 snippet 本身就是清单名，不重复标注 -->
+                <span
+                  v-if="result.kind !== 'todo-group'"
+                  class="search-result-field"
+                >{{ result.kind === 'todo-item' ? result.groupTitle : result.field }}</span>
+                <span class="search-result-line">
+                  <!-- 待办沿用主页的勾选方框：只读展示完成态，勾选仍到编辑页操作 -->
+                  <span
+                    v-if="result.kind === 'todo-item'"
+                    class="search-result-check"
+                    :class="{'is-done': result.done}"
+                    aria-hidden="true"
+                  ><CheckIcon /></span>
+                  <span class="search-result-snippet">
+                    <template v-for="(seg, i) in segments(result)" :key="i">
+                      <mark v-if="seg.hit">{{ seg.text }}</mark>
+                      <template v-else>{{ seg.text }}</template>
+                    </template>
+                  </span>
                 </span>
               </button>
               <button
