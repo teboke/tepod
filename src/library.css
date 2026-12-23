@@ -866,22 +866,22 @@
   text-align: left;
   cursor: pointer;
 }
-/* 方框与文本同行，长文本省略号落在行内而非整条结果 */
+/* 方框与文本同行，间距与结果行的 8px 节奏一致；长文本省略号落在行内 */
 .search-result-line {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   min-width: 0;
 }
 .search-result.active,
 .search-result:hover {
   background: var(--hover-bg);
 }
+/* 行内小字承载中文清单名与字段标签，用无衬线而非等宽，避免中文挤在 10px 里 */
 .search-result-field {
   color: var(--upcoming);
-  font-family: var(--mono);
-  font-size: 10px;
-  letter-spacing: 0.04em;
+  font-family: var(--sans-zh);
+  font-size: 12px;
 }
 .search-result-snippet {
   flex: 1;
