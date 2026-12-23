@@ -1,6 +1,86 @@
 {
   "episodes": [
     {
+      "id": "in-search-of-the-real-turandot",
+      "meta": {
+        "id": "in-search-of-the-real-turandot",
+        "title": "In search of the real Turandot",
+        "show": "Drum Tower · The Economist",
+        "audioSrc": "./audio/in-search-of-the-real-turandot.mp3",
+        "date": "2026-12-22",
+        "summary": "一首《茉莉花》进了普契尼的歌剧，真正的图兰朵到底在哪？",
+        "duration": 1722.174,
+        "speakers": [
+          {
+            "name": "Jiehao Chen",
+            "color": "#fed370"
+          },
+          {
+            "name": "Prof Josh Stemberg",
+            "color": "#7fb2d9"
+          },
+          {
+            "name": "Prof David Sneath",
+            "color": "#b9a7d8"
+          },
+          {
+            "name": "Ted Plafker",
+            "color": "#d99a8f"
+          }
+        ]
+      },
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "茉莉花引出图兰朵",
+          "start": 0,
+          "end": 227
+        },
+        {
+          "id": "ch02",
+          "title": "卢卡寻访普契尼故居",
+          "start": 227,
+          "end": 509
+        },
+        {
+          "id": "ch03",
+          "title": "东方主义与刻板印象",
+          "start": 509,
+          "end": 638
+        },
+        {
+          "id": "ch04",
+          "title": "纪念演出与中国观众",
+          "start": 638,
+          "end": 906
+        },
+        {
+          "id": "ch05",
+          "title": "女高音谈混搭舞台",
+          "start": 906,
+          "end": 969
+        },
+        {
+          "id": "ch06",
+          "title": "图兰朵的身世溯源",
+          "start": 969,
+          "end": 1233
+        },
+        {
+          "id": "ch07",
+          "title": "当代改编与茉莉花之辩",
+          "start": 1233,
+          "end": 1406
+        },
+        {
+          "id": "ch08",
+          "title": "悼念特德与节目尾声",
+          "start": 1406,
+          "end": 1722.174
+        }
+      ]
+    },
+    {
       "id": "the-politics-of-presidential-libraries",
       "meta": {
         "id": "the-politics-of-presidential-libraries",
