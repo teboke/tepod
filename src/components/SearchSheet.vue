@@ -40,7 +40,7 @@ const allResults = computed(() => buildSearchResults(searchQuery.value, props.ep
 const trimmedQuery = computed(() => searchQuery.value.trim());
 const overThreshold = computed(() => allResults.value.length > 50);
 
-const SCOPE_FIELDS = '节目标题、栏目、摘要、笔记和待办';
+const SCOPE_FIELDS = '节目标题、摘要、笔记和待办';
 
 interface Group {
   key: GroupKey;

@@ -1,7 +1,6 @@
 import type {Entry, Episode, NoteEntry} from './types';
-import {showName} from './utils';
 
-// 主页搜索：只索引主页上看得见的文字。
+// 主页搜索：只索引 UI 提示承诺的范围——节目标题/摘要、笔记、待办，不含栏目名。
 // 纯函数，不碰 favorites、不发事件、不读 DOM；组件只负责渲染与跳转。
 
 export interface HighlightRange {
@@ -38,6 +37,8 @@ interface Field {
 }
 
 const BOUNDARY = /[\s\p{P}]/u;
+const ASCII_WORD = /[a-z0-9]/i;
+const ASCII_LETTER = /[a-z]/i;
 
 // 空查询返回空 token 列表；AND 语义要求每个 token 都有命中
 export function tokenize(query: string): string[] {
@@ -47,6 +48,34 @@ export function tokenize(query: string): string[] {
 function isWordStart(text: string, index: number): boolean {
   if (index === 0) return true;
   return BOUNDARY.test(text[index - 1] ?? '');
+}
+
+// 含英文字母的 token 按完整单词匹配，挡掉 heck / bal 这类半截词；
+// 纯中文、纯数字 token 保持子串包含，避免中文不分词带来的误伤。
+function isWordToken(token: string): boolean {
+  return ASCII_LETTER.test(token);
+}
+
+function hasWordBoundary(text: string, start: number, length: number): boolean {
+  const before = text[start - 1];
+  const after = text[start + length];
+  return (
+    (before === undefined || !ASCII_WORD.test(before)) &&
+    (after === undefined || !ASCII_WORD.test(after))
+  );
+}
+
+function findOccurrences(lower: string, token: string): number[] {
+  const word = isWordToken(token);
+  const out: number[] = [];
+  let from = 0;
+  while (true) {
+    const at = lower.indexOf(token, from);
+    if (at === -1) break;
+    if (!word || hasWordBoundary(lower, at, token.length)) out.push(at);
+    from = at + (word ? 1 : token.length);
+  }
+  return out;
 }
 
 interface Hit {
@@ -60,11 +89,12 @@ function bestHit(token: string, fields: Field[]): Hit | null {
   let best: Hit | null = null;
   for (const field of fields) {
     const lower = field.text.toLowerCase();
-    if (!lower.includes(token)) continue;
-    const index = lower.indexOf(token);
+    const occurrences = findOccurrences(lower, token);
+    if (!occurrences.length) continue;
+    const index = occurrences[0];
     let quality = 0;
     if (lower === token) quality = 20;
-    else if (isWordStart(lower, index)) quality = 10;
+    else if (isWordToken(token) || isWordStart(lower, index)) quality = 10;
     if (
       !best ||
       field.rank < best.field.rank ||
@@ -92,12 +122,8 @@ function makeSnippet(text: string, primaryIndex: number, tokens: string[]): {
   const ranges: HighlightRange[] = [];
 
   for (const token of tokens) {
-    let from = 0;
-    let at = lowerCore.indexOf(token, from);
-    while (at !== -1) {
+    for (const at of findOccurrences(lowerCore, token)) {
       ranges.push({start: at + prefix.length, end: at + token.length + prefix.length});
-      from = at + token.length;
-      at = lowerCore.indexOf(token, from);
     }
   }
   ranges.sort((a, b) => a.start - b.start || a.end - b.end);
@@ -150,8 +176,7 @@ export function buildSearchResults(
   for (const episode of episodes) {
     const fields: Field[] = [
       {label: '标题', rank: 0, text: episode.meta.title},
-      {label: '栏目', rank: 1, text: showName(episode)},
-      {label: '摘要', rank: 2, text: episode.meta.summary ?? ''},
+      {label: '摘要', rank: 1, text: episode.meta.summary ?? ''},
     ];
     const found = evaluate(fields, tokens);
     if (found) {
