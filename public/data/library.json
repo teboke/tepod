@@ -1,6 +1,88 @@
 {
   "episodes": [
     {
+      "id": "think-like-a-chess-pro",
+      "meta": {
+        "id": "think-like-a-chess-pro",
+        "title": "Think like a chess pro: a highlight from 2026",
+        "show": "Babbage · The Economist",
+        "audioSrc": "./audio/think-like-a-chess-pro.mp3",
+        "date": "2026-12-23",
+        "summary": "几步就被女子特级大师将死，象棋凭什么越活越火？",
+        "duration": 2135.092,
+        "speakers": [
+          {
+            "name": "Alok Jha",
+            "color": "#fed370"
+          },
+          {
+            "name": "Jennifer Shahade",
+            "color": "#7fb2d9"
+          },
+          {
+            "name": "Chess archive",
+            "color": "#b9a7d8"
+          }
+        ]
+      },
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "与大师对弈惨败",
+          "start": 0,
+          "end": 283
+        },
+        {
+          "id": "ch02",
+          "title": "象棋简史与本期主题",
+          "start": 283,
+          "end": 393
+        },
+        {
+          "id": "ch03",
+          "title": "模式识别与两种思维",
+          "start": 393,
+          "end": 611
+        },
+        {
+          "id": "ch04",
+          "title": "开局心理战与记忆术",
+          "start": 611,
+          "end": 853
+        },
+        {
+          "id": "ch05",
+          "title": "中局决策与时间压力",
+          "start": 853,
+          "end": 1154
+        },
+        {
+          "id": "ch06",
+          "title": "锚定效应与连胜心理",
+          "start": 1154,
+          "end": 1445
+        },
+        {
+          "id": "ch07",
+          "title": "压力与完整信息的局限",
+          "start": 1445,
+          "end": 1597
+        },
+        {
+          "id": "ch08",
+          "title": "电脑棋手如何改变棋风",
+          "start": 1597,
+          "end": 1928
+        },
+        {
+          "id": "ch09",
+          "title": "AI 时代象棋为何更火",
+          "start": 1928,
+          "end": 2135.092
+        }
+      ]
+    },
+    {
       "id": "in-search-of-the-real-turandot",
       "meta": {
         "id": "in-search-of-the-real-turandot",

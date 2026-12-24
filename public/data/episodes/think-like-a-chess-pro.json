@@ -1,0 +1,4356 @@
+{
+  "captions": [
+    {
+      "id": "s001c01",
+      "speaker": "Alok Jha",
+      "start": 5.31,
+      "end": 14.37,
+      "text": "On Babbage this year, we’ve covered all sorts of topics, from high energy physics to advanced mathematics, complex biology, and of course,",
+      "translation": "今年在 Babbage（《巴巴奇》）节目里，我们聊过各种话题，从高能物理到高等数学、复杂生物学，"
+    },
+    {
+      "id": "s001c02",
+      "speaker": "Alok Jha",
+      "start": 14.37,
+      "end": 16.49,
+      "text": "lots of artificial intelligence.",
+      "translation": "当然还有一大堆人工智能。"
+    },
+    {
+      "id": "s001c03",
+      "speaker": "Alok Jha",
+      "start": 17.31,
+      "end": 23.31,
+      "text": "But by far the most challenging interview I probably did was when my producers thought it would be a good idea",
+      "translation": "但要说我做过最费劲的一次采访，大概是制片人觉得"
+    },
+    {
+      "id": "s001c04",
+      "speaker": "Alok Jha",
+      "start": 23.31,
+      "end": 24.89,
+      "text": "to sit me down in front of a chessboard and a chess grandmaster.",
+      "translation": "该把我按在棋盘前，跟一位国际象棋特级大师（grandmaster）对上一局。"
+    },
+    {
+      "id": "s001c05",
+      "speaker": "Alok Jha",
+      "start": 28.35,
+      "end": 34.93,
+      "text": "Now, as you all prepare to spend time over the holidays with your families, playing board games and definitely not fighting.",
+      "translation": "现在你们正准备放假陪家人，玩玩桌游，肯定不会吵起来吧。"
+    },
+    {
+      "id": "s001c06",
+      "speaker": "Alok Jha",
+      "start": 35.71,
+      "end": 42.17,
+      "text": "We thought it would be useful to replay my epic chess match with Jennifer Shahade on the show today.",
+      "translation": "我们想着，今天不如重播我和 Jennifer Shahade 下过的那场史诗级对局。"
+    },
+    {
+      "id": "s001c07",
+      "speaker": "Alok Jha",
+      "start": 42.75,
+      "end": 45.99,
+      "text": "Now, apparently, this is not about revelling in my humiliation.",
+      "translation": "不过看样子，这可不是为了拿我的狼狈取乐。"
+    },
+    {
+      "id": "s001c08",
+      "speaker": "Alok Jha",
+      "start": 46.65,
+      "end": 53.17,
+      "text": "Rather, the Babbage producers reckoned that there are some really valuable lessons to be learned from this episode in particular.",
+      "translation": "而是 Babbage 的制片人觉得，这一期里特别值得挖出几条有用的道理。"
+    },
+    {
+      "id": "s001c09",
+      "speaker": "Alok Jha",
+      "start": 53.17,
+      "end": 65.74,
+      "text": "So, here’s our Christmas treat for you—one of our podcasting highlights from 2026.",
+      "translation": "所以，这就当是我们送给各位的圣诞礼物——2026 年播客里的高光时刻之一。"
+    },
+    {
+      "id": "s001c10",
+      "speaker": "Alok Jha",
+      "start": 65.74,
+      "end": 68.44,
+      "text": "Right, please just tell us your name and what you do.",
+      "translation": "好，先介绍一下你自己，叫什么、做什么？"
+    },
+    {
+      "id": "s002c01",
+      "speaker": "Jennifer Shahade",
+      "start": 68.74,
+      "end": 72.58,
+      "text": "I’m Jennifer Shahade, and I am a chess player, poker pro, and author.",
+      "translation": "我是 Jennifer Shahade，棋手、职业扑克玩家，也是作家。"
+    },
+    {
+      "id": "s003c01",
+      "speaker": "Alok Jha",
+      "start": 72.58,
+      "end": 74.76,
+      "text": "I’m gonna be your man.",
+      "translation": "我来当你的对手吧。"
+    },
+    {
+      "id": "s003c02",
+      "speaker": "Alok Jha",
+      "start": 74.76,
+      "end": 83.2,
+      "text": "When I sat down to record this week’s podcast, I found myself in an unusual and I have to say, quite uncomfortable position.",
+      "translation": "坐下来录这期播客的时候，我发现自己处在一个挺不寻常、说实话也有点难受的位置。"
+    },
+    {
+      "id": "s003c03",
+      "speaker": "Alok Jha",
+      "start": 83.2,
+      "end": 87.66,
+      "text": "Now we’re sitting in front of a chessboard, and we’re going to play a chess game.",
+      "translation": "现在我们面前摆着棋盘，要真下一盘棋。"
+    },
+    {
+      "id": "s003c04",
+      "speaker": "Alok Jha",
+      "start": 87.66,
+      "end": 88.68,
+      "text": "I know the rules, Jennifer.",
+      "translation": "规则我懂，Jennifer。"
+    },
+    {
+      "id": "s003c05",
+      "speaker": "Alok Jha",
+      "start": 88.68,
+      "end": 89.5,
+      "text": "I’m telling you this.",
+      "translation": "我先说好。"
+    },
+    {
+      "id": "s003c06",
+      "speaker": "Alok Jha",
+      "start": 89.5,
+      "end": 94.4,
+      "text": "You better be careful because you know I’ve not played regularly until the age of about seven,",
+      "translation": "你最好悠着点，我大概七岁以后就没怎么正经下过，"
+    },
+    {
+      "id": "s003c07",
+      "speaker": "Alok Jha",
+      "start": 94.66,
+      "end": 96.7,
+      "text": "but I don’t really know loads about chess.",
+      "translation": "棋里的门道真不熟。"
+    },
+    {
+      "id": "s003c08",
+      "speaker": "Alok Jha",
+      "start": 96.8,
+      "end": 97.8,
+      "text": "I have to say, I know the rules.",
+      "translation": "说实话，规则我是会的。"
+    },
+    {
+      "id": "s003c09",
+      "speaker": "Alok Jha",
+      "start": 97.8,
+      "end": 102.08,
+      "text": "I can play a game, but I’m not sure I know anything about the strategy stuff. So, could you?",
+      "translation": "也能下一盘，但战术策略我就不敢打包票了。那个……能不能？"
+    },
+    {
+      "id": "s003c10",
+      "speaker": "Alok Jha",
+      "start": 102.08,
+      "end": 103.64,
+      "text": "You might need to be a bit gentle with me.",
+      "translation": "你可能得对我手下留情一点。"
+    },
+    {
+      "id": "s004c01",
+      "speaker": "Jennifer Shahade",
+      "start": 103.64,
+      "end": 107.3648,
+      "text": "Okay, well, I played another game today and it lasted four moves.",
+      "translation": "行吧，我今天刚下过一盘，四步就结束了。"
+    },
+    {
+      "id": "s004c02",
+      "speaker": "Jennifer Shahade",
+      "start": 107.3648,
+      "end": 111.4,
+      "text": "So I have a feeling you’re gonna beat that record. Four moves. Yes.",
+      "translation": "所以我猜你能破这个纪录。四步。没错。"
+    },
+    {
+      "id": "s005c01",
+      "speaker": "Alok Jha",
+      "start": 111.4,
+      "end": 117.74,
+      "text": "Jennifer Shahade is a women’s chess grandmaster, and she’s twice won America’s national championship.",
+      "translation": "Jennifer Shahade 是女子国际象棋特级大师，拿过两次美国全国冠军（U.S. Championship）。"
+    },
+    {
+      "id": "s005c02",
+      "speaker": "Alok Jha",
+      "start": 118.28,
+      "end": 122.4,
+      "text": "So you can probably imagine how this game is going to go.",
+      "translation": "你大概能想象这盘棋会怎么走。"
+    },
+    {
+      "id": "s005c03",
+      "speaker": "Alok Jha",
+      "start": 124.06,
+      "end": 125.3,
+      "text": "I’m going to make this move.",
+      "translation": "我走这一步。"
+    },
+    {
+      "id": "s006c01",
+      "speaker": "Jennifer Shahade",
+      "start": 125.3,
+      "end": 128.3595856465809,
+      "text": "Okay, this is quite a bad move, in fact.",
+      "translation": "好，这步棋其实相当糟。"
+    },
+    {
+      "id": "s006c02",
+      "speaker": "Jennifer Shahade",
+      "start": 128.3595856465809,
+      "end": 133.46,
+      "text": "And the reason it’s it’s one of the worst moves, actually, that you could pick,",
+      "translation": "而且说实话，这大概是你所有能选的走法里最差的一招，"
+    },
+    {
+      "id": "s006c03",
+      "speaker": "Jennifer Shahade",
+      "start": 133.46,
+      "end": 136.5,
+      "text": "which is amazing because you know there’s not that many possibilities.",
+      "translation": "挺神奇的，因为可选的办法本来就不多。"
+    },
+    {
+      "id": "s006c04",
+      "speaker": "Jennifer Shahade",
+      "start": 137.06,
+      "end": 142.06,
+      "text": "You could play all these pawns forward, one or two, and then the knights can go either.",
+      "translation": "兵（pawn）都能往前推一格或两格，马（knight）也能往两边跳。"
+    },
+    {
+      "id": "s007c01",
+      "speaker": "Alok Jha",
+      "start": 142.06,
+      "end": 142.60011022657685,
+      "text": "You can jump over.",
+      "translation": "马能跳过去。"
+    },
+    {
+      "id": "s008c01",
+      "speaker": "Jennifer Shahade",
+      "start": 142.60011022657685,
+      "end": 145.0,
+      "text": "So there’s 20 possibilities.",
+      "translation": "所以一共 20 种走法。"
+    },
+    {
+      "id": "s008c02",
+      "speaker": "Jennifer Shahade",
+      "start": 145.0,
+      "end": 148.22,
+      "text": "You might have played the worst of all 20, which is kind of amazing.",
+      "translation": "你偏偏挑了这 20 种里最差的一个，还挺厉害的。"
+    },
+    {
+      "id": "s009c01",
+      "speaker": "Alok Jha",
+      "start": 148.74,
+      "end": 152.06,
+      "text": "I’d placed one of the central pawns two squares forward.",
+      "translation": "我把中间的一个兵往前推了两格。"
+    },
+    {
+      "id": "s009c02",
+      "speaker": "Alok Jha",
+      "start": 152.52,
+      "end": 156.92,
+      "text": "By the way, if you find the Economist on YouTube, you’ll be able to watch some of this game.",
+      "translation": "顺便说一句，去 YouTube 上找《经济学人》，能看到这盘棋的一部分。"
+    },
+    {
+      "id": "s009c03",
+      "speaker": "Alok Jha",
+      "start": 157.16,
+      "end": 158.52,
+      "text": "There’s a link in the show notes.",
+      "translation": "节目说明里放了链接。"
+    },
+    {
+      "id": "s009c04",
+      "speaker": "Alok Jha",
+      "start": 159.06,
+      "end": 159.84,
+      "text": "Show me why this is the worst move.",
+      "translation": "给我讲讲，这步怎么就最差了？"
+    },
+    {
+      "id": "s010c01",
+      "speaker": "Jennifer Shahade",
+      "start": 159.84,
+      "end": 161.7080267712901,
+      "text": "But let me show you why it’s the worst.",
+      "translation": "那我给你演示一下为什么最差。"
+    },
+    {
+      "id": "s010c02",
+      "speaker": "Jennifer Shahade",
+      "start": 161.7080267712901,
+      "end": 163.16,
+      "text": "Okay, because in the game of chess,",
+      "translation": "你看，下国际象棋，开局的一个目标是"
+    },
+    {
+      "id": "s010c03",
+      "speaker": "Jennifer Shahade",
+      "start": 163.16,
+      "end": 166.7,
+      "text": "one of your goals in the beginning of the game is to get your king safe, right?",
+      "translation": "先把自己的王（king）保护起来，对吧？"
+    },
+    {
+      "id": "s010c04",
+      "speaker": "Jennifer Shahade",
+      "start": 166.98,
+      "end": 174.24,
+      "text": "And it’s very difficult to do that when your pawn goes forward here because you’re like opening up an error on your king. I see.",
+      "translation": "可你把兵往这儿一推，就很难护住王了，等于给王开了个口子。我懂了。"
+    },
+    {
+      "id": "s010c05",
+      "speaker": "Jennifer Shahade",
+      "start": 174.24,
+      "end": 176.1,
+      "text": "So that is why it’s bad. Oh, I see. I see.",
+      "translation": "所以这步不好。哦，我明白了，我明白了。"
+    },
+    {
+      "id": "s010c06",
+      "speaker": "Jennifer Shahade",
+      "start": 176.1,
+      "end": 181.16,
+      "text": "Whereas if you’ve done this or this, it’s not nearly as bad because your queen is actually quite powerful.",
+      "translation": "换作走这边或者那边，就没那么糟，因为你的后（queen）其实很厉害。"
+    },
+    {
+      "id": "s010c07",
+      "speaker": "Jennifer Shahade",
+      "start": 181.4,
+      "end": 182.52,
+      "text": "You might be able to use that later.",
+      "translation": "后面可能还用得上。"
+    },
+    {
+      "id": "s011c01",
+      "speaker": "Alok Jha",
+      "start": 182.52,
+      "end": 185.23454545454547,
+      "text": "Okay, what am I doing next?",
+      "translation": "好，那我下一步走什么？"
+    },
+    {
+      "id": "s011c02",
+      "speaker": "Alok Jha",
+      "start": 185.23454545454547,
+      "end": 188.85393939393938,
+      "text": "What are you gonna do? You’re gonna move.",
+      "translation": "你要走什么？轮到你了。"
+    },
+    {
+      "id": "s011c03",
+      "speaker": "Alok Jha",
+      "start": 188.85393939393938,
+      "end": 197.45,
+      "text": "I think you’re gonna move your bishop next, or your queen, and therefore I can’t go in any direction.",
+      "translation": "我猜你会走象（bishop），或者走后，那我就哪都动不了了。要不我把这个挪到这儿？"
+    },
+    {
+      "id": "s011c04",
+      "speaker": "Alok Jha",
+      "start": 197.45,
+      "end": 200.55,
+      "text": "What if I moved this one here?",
+      "translation": "要是走这一步呢？"
+    },
+    {
+      "id": "s012c01",
+      "speaker": "Jennifer Shahade",
+      "start": 201.29,
+      "end": 202.69,
+      "text": "Yeah, that’s that’s a good move. Okay,",
+      "translation": "对，这步不错。好，"
+    },
+    {
+      "id": "s012c02",
+      "speaker": "Jennifer Shahade",
+      "start": 203.19,
+      "end": 206.29,
+      "text": "so you recovered from making the worst move possible to making quite a good move",
+      "translation": "你从可能的最差一步，一下扳成了相当漂亮的一步，"
+    },
+    {
+      "id": "s012c03",
+      "speaker": "Jennifer Shahade",
+      "start": 206.29,
+      "end": 207.83,
+      "text": "because now your king’s a little bit more covered up.",
+      "translation": "因为现在你的王多了一层遮挡。"
+    },
+    {
+      "id": "s013c01",
+      "speaker": "Alok Jha",
+      "start": 209.73,
+      "end": 210.59,
+      "text": "What if I do this?",
+      "translation": "那我这样走呢？"
+    },
+    {
+      "id": "s014c01",
+      "speaker": "Jennifer Shahade",
+      "start": 210.59,
+      "end": 216.43,
+      "text": "Okay, so now you’re attacking my knight, and that is going to make things very interesting.",
+      "translation": "好，现在你在攻击我的马，这下就有意思了。"
+    },
+    {
+      "id": "s014c02",
+      "speaker": "Jennifer Shahade",
+      "start": 216.43,
+      "end": 217.45,
+      "text": "So now I’m going to give you a check.",
+      "translation": "所以我现在要给你来一下将军（check）。"
+    },
+    {
+      "id": "s014c03",
+      "speaker": "Jennifer Shahade",
+      "start": 217.47,
+      "end": 219.09,
+      "text": "Interesting in a good way or a bad way?",
+      "translation": "有意思，是好事还是坏事？"
+    },
+    {
+      "id": "s014c04",
+      "speaker": "Jennifer Shahade",
+      "start": 219.59,
+      "end": 220.87,
+      "text": "Depends on whether you’re me or you.",
+      "translation": "看你是站在我这边，还是你那边。"
+    },
+    {
+      "id": "s015c01",
+      "speaker": "Alok Jha",
+      "start": 222.03,
+      "end": 224.49,
+      "text": "Well, I have to move my king, so I can’t move it there.",
+      "translation": "我得动王，所以不能挪到那儿。"
+    },
+    {
+      "id": "s015c02",
+      "speaker": "Alok Jha",
+      "start": 224.87,
+      "end": 226.01,
+      "text": "I have to move it to here.",
+      "translation": "只能挪到这儿。"
+    },
+    {
+      "id": "s015c03",
+      "speaker": "Alok Jha",
+      "start": 226.01,
+      "end": 226.89,
+      "text": "I’m gonna put it here.",
+      "translation": "我就放这儿。"
+    },
+    {
+      "id": "s016c01",
+      "speaker": "Jennifer Shahade",
+      "start": 226.89,
+      "end": 228.81,
+      "text": "That’s the only legal move right now.",
+      "translation": "这是眼下唯一合法的走法。"
+    },
+    {
+      "id": "s016c02",
+      "speaker": "Jennifer Shahade",
+      "start": 228.81,
+      "end": 230.51,
+      "text": "And now, let’s see.",
+      "translation": "现在呢，我看看。"
+    },
+    {
+      "id": "s016c03",
+      "speaker": "Jennifer Shahade",
+      "start": 230.51,
+      "end": 231.19,
+      "text": "I have a couple good moves here.",
+      "translation": "我这儿有好几步不错的走法。"
+    },
+    {
+      "id": "s016c04",
+      "speaker": "Jennifer Shahade",
+      "start": 232.21,
+      "end": 233.41,
+      "text": "Which one should I make?",
+      "translation": "该选哪一步呢？"
+    },
+    {
+      "id": "s017c01",
+      "speaker": "Alok Jha",
+      "start": 234.21,
+      "end": 235.17,
+      "text": "You’ve got a couple of good moves.",
+      "translation": "你有好几步不错的走法。"
+    },
+    {
+      "id": "s018c01",
+      "speaker": "Jennifer Shahade",
+      "start": 235.17,
+      "end": 236.49,
+      "text": "Yeah, well, I can actually.",
+      "translation": "对，其实我可以……"
+    },
+    {
+      "id": "s018c02",
+      "speaker": "Jennifer Shahade",
+      "start": 236.69,
+      "end": 237.77,
+      "text": "Yeah, I’ll take your knight off.",
+      "translation": "对，我把你的马吃掉。"
+    },
+    {
+      "id": "s019c01",
+      "speaker": "Alok Jha",
+      "start": 239.27,
+      "end": 239.95,
+      "text": "That was a good move.",
+      "translation": "这步走得漂亮。"
+    },
+    {
+      "id": "s020c01",
+      "speaker": "Jennifer Shahade",
+      "start": 239.95,
+      "end": 246.53,
+      "text": "And now I’m gonna do what I do when I play against a child or a new player.",
+      "translation": "现在我要使出我教小孩或者新手的那一招了。"
+    },
+    {
+      "id": "s020c02",
+      "speaker": "Jennifer Shahade",
+      "start": 246.53,
+      "end": 247.69,
+      "text": "Not just children; it could be a grown-up like yourself.",
+      "translation": "不光是小孩，像你这样的成年人也一样。"
+    },
+    {
+      "id": "s020c03",
+      "speaker": "Jennifer Shahade",
+      "start": 247.69,
+      "end": 251.37,
+      "text": "And I’m gonna say, okay, now pretend that you’re me.",
+      "translation": "我会说：好，现在假装你是我。"
+    },
+    {
+      "id": "s020c04",
+      "speaker": "Jennifer Shahade",
+      "start": 251.37,
+      "end": 252.29,
+      "text": "What would you do as white?",
+      "translation": "换你执白（white），会怎么走？"
+    },
+    {
+      "id": "s020c05",
+      "speaker": "Jennifer Shahade",
+      "start": 252.29,
+      "end": 254.97,
+      "text": "We could actually turn it around.",
+      "translation": "咱们干脆把位置倒过来。"
+    },
+    {
+      "id": "s020c06",
+      "speaker": "Jennifer Shahade",
+      "start": 254.97,
+      "end": 256.17,
+      "text": "Can you find the checkmate?",
+      "translation": "你能不能找出将死（checkmate）那一步？"
+    },
+    {
+      "id": "s020c07",
+      "speaker": "Jennifer Shahade",
+      "start": 256.41,
+      "end": 257.45,
+      "text": "Can you checkmate yourself?",
+      "translation": "你能把自己将死吗？"
+    },
+    {
+      "id": "s021c01",
+      "speaker": "Alok Jha",
+      "start": 257.65,
+      "end": 259.67,
+      "text": "I love the fact you’re treating me like a child playing this.",
+      "translation": "你把我当小孩哄，我还挺喜欢的。"
+    },
+    {
+      "id": "s021c02",
+      "speaker": "Alok Jha",
+      "start": 259.67,
+      "end": 261.39,
+      "text": "It’s exactly the right thing to do.",
+      "translation": "这么带最合适了。"
+    },
+    {
+      "id": "s021c03",
+      "speaker": "Alok Jha",
+      "start": 261.39,
+      "end": 262.51,
+      "text": "There’s only one move, right?",
+      "translation": "只有一步能走，对吧？"
+    },
+    {
+      "id": "s021c04",
+      "speaker": "Alok Jha",
+      "start": 262.71,
+      "end": 263.17,
+      "text": "This to go here.",
+      "translation": "把这个挪到这儿。"
+    },
+    {
+      "id": "s022c01",
+      "speaker": "Jennifer Shahade",
+      "start": 263.17,
+      "end": 264.77,
+      "text": "That’s checkmate, right?",
+      "translation": "这就将死了，对吧？"
+    },
+    {
+      "id": "s022c02",
+      "speaker": "Jennifer Shahade",
+      "start": 264.77,
+      "end": 270.15,
+      "text": "That is mate because the queen is protected by the knight, and you can’t go away because of this pawn.",
+      "translation": "是将死，因为后有马护着，而这个兵又堵住了退路。"
+    },
+    {
+      "id": "s022c03",
+      "speaker": "Jennifer Shahade",
+      "start": 270.15,
+      "end": 271.53,
+      "text": "Down pawn, I should have moved it.",
+      "translation": "那个兵，我该走掉的。"
+    },
+    {
+      "id": "s023c01",
+      "speaker": "Alok Jha",
+      "start": 271.53,
+      "end": 271.83,
+      "text": "I should have moved it.",
+      "translation": "我该走掉的。"
+    },
+    {
+      "id": "s023c02",
+      "speaker": "Alok Jha",
+      "start": 271.53,
+      "end": 272.25,
+      "text": "I should have moved it.",
+      "translation": "我该走掉的。"
+    },
+    {
+      "id": "s024c01",
+      "speaker": "Jennifer Shahade",
+      "start": 273.39,
+      "end": 277.23,
+      "text": "Yeah, or maybe if you’d moved it two instead of one, then you could like escape like that. All right, look.",
+      "translation": "对，或者你当时推两格而不是一格，就能从那儿溜走了。好，你看。"
+    },
+    {
+      "id": "s025c01",
+      "speaker": "Alok Jha",
+      "start": 277.23,
+      "end": 278.33938666666666,
+      "text": "Right, look. We can’t escape.",
+      "translation": "对，你看，我们没处可逃了。"
+    },
+    {
+      "id": "s025c02",
+      "speaker": "Alok Jha",
+      "start": 278.33938666666666,
+      "end": 279.67,
+      "text": "It’s better than four moves, Jennifer.",
+      "translation": "总比四步强吧，Jennifer。"
+    },
+    {
+      "id": "s026c01",
+      "speaker": "Jennifer Shahade",
+      "start": 279.67,
+      "end": 280.17,
+      "text": "Yes, you did.",
+      "translation": "是啊，你做到了。"
+    },
+    {
+      "id": "s027c01",
+      "speaker": "Alok Jha",
+      "start": 283.48,
+      "end": 285.74,
+      "text": "Chess is one of the world’s oldest games.",
+      "translation": "国际象棋是世界上最古老的游戏之一。"
+    },
+    {
+      "id": "s027c02",
+      "speaker": "Alok Jha",
+      "start": 286.56,
+      "end": 289.56,
+      "text": "It first emerged in India more than a thousand years ago.",
+      "translation": "一千多年前最早出现在印度。"
+    },
+    {
+      "id": "s027c03",
+      "speaker": "Alok Jha",
+      "start": 289.82,
+      "end": 295.92,
+      "text": "It travelled to Persia and was then adapted into different versions as it spread around the rest of the world.",
+      "translation": "传到波斯，之后又随着向世界各地传播，演化出不同版本。"
+    },
+    {
+      "id": "s027c04",
+      "speaker": "Alok Jha",
+      "start": 295.92,
+      "end": 301.48,
+      "text": "The modern game emerged around 600 years ago in Europe.",
+      "translation": "现代国际象棋大约在六百年前成形于欧洲。"
+    },
+    {
+      "id": "s027c05",
+      "speaker": "Alok Jha",
+      "start": 301.48,
+      "end": 305.38,
+      "text": "Today, hundreds of millions of people play in person and online.",
+      "translation": "如今，数以亿计的人在线下和网上下棋。"
+    },
+    {
+      "id": "s027c06",
+      "speaker": "Alok Jha",
+      "start": 306.2,
+      "end": 309.96,
+      "text": "Videos of people playing chess rack up billions of views.",
+      "translation": "下棋视频的播放量加起来有几十亿次。"
+    },
+    {
+      "id": "s028c01",
+      "speaker": "Chess archive",
+      "start": 310.28,
+      "end": 311.02,
+      "text": "The game is on.",
+      "translation": "对局开始。"
+    },
+    {
+      "id": "s028c02",
+      "speaker": "Chess archive",
+      "start": 311.02,
+      "end": 316.2193333333333,
+      "text": "Oh, even Magnus looked like he was shaking a bit there.",
+      "translation": "哦，连 Magnus（Magnus Carlsen，世界棋王）看上去都有点发抖了。"
+    },
+    {
+      "id": "s028c03",
+      "speaker": "Chess archive",
+      "start": 316.2193333333333,
+      "end": 318.11,
+      "text": "Oh yeah, nerves jangling.",
+      "translation": "是啊，紧张得不行。"
+    },
+    {
+      "id": "s028c04",
+      "speaker": "Chess archive",
+      "start": 318.11,
+      "end": 318.91,
+      "text": "Oh, there it is!",
+      "translation": "哦，来了！"
+    },
+    {
+      "id": "s028c05",
+      "speaker": "Chess archive",
+      "start": 319.33,
+      "end": 319.89,
+      "text": "What a position for face.",
+      "translation": "这局面真是绝了。"
+    },
+    {
+      "id": "s028c06",
+      "speaker": "Chess archive",
+      "start": 320.41,
+      "end": 321.91,
+      "text": "He can barely believe it himself.",
+      "translation": "他自己都简直不敢相信。"
+    },
+    {
+      "id": "s028c07",
+      "speaker": "Chess archive",
+      "start": 322.29,
+      "end": 323.75,
+      "text": "What did we just witness?",
+      "translation": "我们刚刚到底看到了什么？"
+    },
+    {
+      "id": "s029c01",
+      "speaker": "Alok Jha",
+      "start": 324.55,
+      "end": 327.41,
+      "text": "And computers are also good at it. In fact,",
+      "translation": "计算机也很擅长这个。其实，"
+    },
+    {
+      "id": "s029c02",
+      "speaker": "Alok Jha",
+      "start": 327.83,
+      "end": 334.63,
+      "text": "perhaps what’s most remarkable about this game is that in an age where machines can give some of the world’s best a",
+      "translation": "或许这游戏最了不起的地方，是在机器都能给世界顶尖高手带来挑战的年代，"
+    },
+    {
+      "id": "s029c03",
+      "speaker": "Alok Jha",
+      "start": 334.63,
+      "end": 335.53,
+      "text": "run for their money,",
+      "translation": "跟他们打得有来有回，"
+    },
+    {
+      "id": "s029c04",
+      "speaker": "Alok Jha",
+      "start": 336.21,
+      "end": 339.39,
+      "text": "the popularity of chess continues to rise.",
+      "translation": "国际象棋的热度却还在往上走。"
+    },
+    {
+      "id": "s029c05",
+      "speaker": "Alok Jha",
+      "start": 340.89,
+      "end": 350.09,
+      "text": "Superhuman AI chess players didn’t kill the game; instead, it’s evolved, and as Jennifer will explain, it’s made people even better.",
+      "translation": "比人还强的 AI 棋手并没有把这游戏搞死；相反，它演化了，而且照 Jennifer 的说法，还把人带得更强了。"
+    },
+    {
+      "id": "s029c06",
+      "speaker": "Alok Jha",
+      "start": 353.84,
+      "end": 359.74,
+      "text": "In her new book, Thinking Sideways, Jennifer explains how the world’s best players play the game,",
+      "translation": "她在新书《横向思考》（Thinking Sideways）里，讲了世界顶尖棋手是怎么下棋的，"
+    },
+    {
+      "id": "s029c07",
+      "speaker": "Alok Jha",
+      "start": 359.76,
+      "end": 366.68,
+      "text": "and she considers how chess can be a useful lens through which to understand how people think.",
+      "translation": "也探讨了怎么把国际象棋当成一扇窗，看清人是怎么思考的。"
+    },
+    {
+      "id": "s029c08",
+      "speaker": "Alok Jha",
+      "start": 368.53,
+      "end": 376.49,
+      "text": "And thinking like a chess pro, she argues, can reap rewards for all of us, both on and off the chessboard.",
+      "translation": "她认为，像职业棋手那样思考，不管在棋盘内还是棋盘外，都能让我们受益。"
+    },
+    {
+      "id": "s029c09",
+      "speaker": "Alok Jha",
+      "start": 380.6,
+      "end": 384.0,
+      "text": "I’m Alok Jha, and this is Babbage from The Economist.",
+      "translation": "我是 Alok Jha，这里是《经济学人》的 Babbage 节目。"
+    },
+    {
+      "id": "s029c10",
+      "speaker": "Alok Jha",
+      "start": 384.46,
+      "end": 387.86,
+      "text": "Today: life lessons from chess with Jennifer Shahade.",
+      "translation": "今天的话题：跟 Jennifer Shahade 学象棋里的人生课。"
+    },
+    {
+      "id": "s030c01",
+      "speaker": "Alok Jha",
+      "start": 394.11,
+      "end": 395.57,
+      "text": "Jennifer Shahade, thank you for joining me.",
+      "translation": "Jennifer Shahade，谢谢你来。"
+    },
+    {
+      "id": "s030c02",
+      "speaker": "Alok Jha",
+      "start": 395.79,
+      "end": 396.91,
+      "text": "Thank you for having me.",
+      "translation": "谢谢邀请我。"
+    },
+    {
+      "id": "s030c03",
+      "speaker": "Alok Jha",
+      "start": 396.91,
+      "end": 401.27,
+      "text": "Jennifer, lots and lots of people in the world pick up chess and play it all their lives. They enjoy it.",
+      "translation": "Jennifer，世界上很多人一辈子都爱下棋，下得开心。"
+    },
+    {
+      "id": "s030c04",
+      "speaker": "Alok Jha",
+      "start": 401.43,
+      "end": 403.75,
+      "text": "We just played a game, which was kind of fun for me.",
+      "translation": "我们刚才那盘，我倒玩得挺高兴。"
+    },
+    {
+      "id": "s030c05",
+      "speaker": "Alok Jha",
+      "start": 404.29,
+      "end": 409.05,
+      "text": "But there’s a difference, isn’t there, between being a good chess player and being someone like you, a grandmaster.",
+      "translation": "但会下棋，和像你这样的特级大师，肯定有区别吧。"
+    },
+    {
+      "id": "s030c06",
+      "speaker": "Alok Jha",
+      "start": 409.13,
+      "end": 412.49,
+      "text": "What is it that distinguishes a casual player from someone like you?",
+      "translation": "业余爱好者跟你这种高手，到底差在哪儿？"
+    },
+    {
+      "id": "s031c01",
+      "speaker": "Jennifer Shahade",
+      "start": 412.99,
+      "end": 420.93,
+      "text": "One of the big things that differentiates chess champions and chess grandmasters from casual players is two things.",
+      "translation": "棋手冠军、特级大师跟业余玩家最大的区别，其实有两点。"
+    },
+    {
+      "id": "s031c02",
+      "speaker": "Jennifer Shahade",
+      "start": 421.07,
+      "end": 422.41,
+      "text": "Pattern recognition is a big one.",
+      "translation": "其中一大块是模式识别（pattern recognition）。"
+    },
+    {
+      "id": "s031c03",
+      "speaker": "Jennifer Shahade",
+      "start": 422.41,
+      "end": 425.35,
+      "text": "So great players like myself,",
+      "translation": "像我这样的高水平棋手，"
+    },
+    {
+      "id": "s031c04",
+      "speaker": "Jennifer Shahade",
+      "start": 425.35,
+      "end": 432.93,
+      "text": "we have so many patterns that we’ve internalised from practise and from play that we can spot a checkmate coming.",
+      "translation": "练了、下了这么多年，脑子里存了大量棋型，一眼就能看出将死要来了。"
+    },
+    {
+      "id": "s032c01",
+      "speaker": "Alok Jha",
+      "start": 433.87,
+      "end": 434.91,
+      "text": "Patterns of pieces on.",
+      "translation": "就是棋子摆出来的那些样子吧。"
+    },
+    {
+      "id": "s033c01",
+      "speaker": "Jennifer Shahade",
+      "start": 435.43,
+      "end": 437.85,
+      "text": "Configurations like this type of checkmating pattern, right?",
+      "translation": "对，像这种将死棋型，对吧？"
+    },
+    {
+      "id": "s033c02",
+      "speaker": "Jennifer Shahade",
+      "start": 438.13,
+      "end": 439.75,
+      "text": "This one’s actually somewhat unusual,",
+      "translation": "这一型其实算少见的，"
+    },
+    {
+      "id": "s033c03",
+      "speaker": "Jennifer Shahade",
+      "start": 440.03,
+      "end": 446.65,
+      "text": "but there are many checkmates that we’ve seen so many times that we can try to construct something similar in our games.",
+      "translation": "但有很多将死的样子我们见过太多遍，就能在对局里试着搭出类似的局面。"
+    },
+    {
+      "id": "s033c04",
+      "speaker": "Jennifer Shahade",
+      "start": 446.65,
+      "end": 448.63,
+      "text": "And so that’s really the number one reason.",
+      "translation": "所以这是头号原因。"
+    },
+    {
+      "id": "s033c05",
+      "speaker": "Jennifer Shahade",
+      "start": 448.63,
+      "end": 455.01,
+      "text": "And that, by the way, is the reason that chess masters can defeat 12, 20, 30 people at once.",
+      "translation": "顺便说一句，这也是象棋大师能同时跟 12、20、30 个人对弈还赢下来的原因。"
+    },
+    {
+      "id": "s034c01",
+      "speaker": "Alok Jha",
+      "start": 455.41,
+      "end": 456.17,
+      "text": "You write about this in the book.",
+      "translation": "你在书里也写到这个了。"
+    },
+    {
+      "id": "s034c02",
+      "speaker": "Alok Jha",
+      "start": 456.37,
+      "end": 458.37,
+      "text": "When you’re playing a game, you get into a flow state,",
+      "translation": "下棋的时候会进入一种心流（flow state），"
+    },
+    {
+      "id": "s034c03",
+      "speaker": "Alok Jha",
+      "start": 458.63,
+      "end": 463.51,
+      "text": "and this is when you don’t necessarily need to think about every single thing in your prefrontal cortex.",
+      "translation": "这时候你不一定要把每件事都在前额叶皮层（prefrontal cortex）里过一遍。"
+    },
+    {
+      "id": "s034c04",
+      "speaker": "Alok Jha",
+      "start": 463.55,
+      "end": 466.19,
+      "text": "You’re not calculating stuff; you’re just kind of playing by feel.",
+      "translation": "不用一步步算，凭手感就走了。"
+    },
+    {
+      "id": "s034c05",
+      "speaker": "Alok Jha",
+      "start": 466.19,
+      "end": 467.27,
+      "text": "And and and this, of course,",
+      "translation": "而这种状态，当然"
+    },
+    {
+      "id": "s034c06",
+      "speaker": "Alok Jha",
+      "start": 467.27,
+      "end": 472.87,
+      "text": "is a state of mind that is applicable to lots of people who are just able to do work without necessarily having",
+      "translation": "不只棋手用得上，很多人干活时也是这样，不用把每个动作都想一遍，"
+    },
+    {
+      "id": "s034c07",
+      "speaker": "Alok Jha",
+      "start": 472.87,
+      "end": 475.85,
+      "text": "to think about all the actions and a kind of a muscle memory, I guess.",
+      "translation": "有点像肌肉记忆（muscle memory），我猜。"
+    },
+    {
+      "id": "s034c08",
+      "speaker": "Alok Jha",
+      "start": 475.85,
+      "end": 478.95,
+      "text": "And that comes from, as you say, recognising patterns.",
+      "translation": "而这靠的，正如你说的，就是认出模式。"
+    },
+    {
+      "id": "s034c09",
+      "speaker": "Alok Jha",
+      "start": 479.23,
+      "end": 481.67,
+      "text": "My brain’s seen this before, and it can make my hand do the right thing.",
+      "translation": "脑子见过这个场面，手就知道该怎么动。"
+    },
+    {
+      "id": "s035c01",
+      "speaker": "Jennifer Shahade",
+      "start": 481.67,
+      "end": 482.81,
+      "text": "Exactly.",
+      "translation": "没错。"
+    },
+    {
+      "id": "s035c02",
+      "speaker": "Jennifer Shahade",
+      "start": 482.81,
+      "end": 488.83,
+      "text": "Although pattern recognition alone is good enough to beat people who are much weaker than you, but you will hit a wall.",
+      "translation": "不过光靠模式识别，欺负比自己弱很多的人够用，但迟早会撞墙。"
+    },
+    {
+      "id": "s035c03",
+      "speaker": "Jennifer Shahade",
+      "start": 489.17,
+      "end": 493.99,
+      "text": "So what you really want to do is combine your gut feeling and your brain,",
+      "translation": "真正要做的是把直觉和理性算计结合起来，"
+    },
+    {
+      "id": "s035c04",
+      "speaker": "Jennifer Shahade",
+      "start": 493.99,
+      "end": 496.73,
+      "text": "and then you can reach the highest level possible.",
+      "translation": "这样才能摸到最高水平。"
+    },
+    {
+      "id": "s035c05",
+      "speaker": "Jennifer Shahade",
+      "start": 497.07,
+      "end": 501.65,
+      "text": "So you’re combining the pattern recognition with the ability to dig deep when you need to,",
+      "translation": "也就是把认棋型的能力，和需要时沉下去深挖的本事放到一起，"
+    },
+    {
+      "id": "s035c06",
+      "speaker": "Jennifer Shahade",
+      "start": 501.81,
+      "end": 505.23,
+      "text": "kind of along the lines of Kahneman’s System One and System Two,",
+      "translation": "有点像 Kahneman 说的系统一和系统二（System One and System Two）。"
+    },
+    {
+      "id": "s035c07",
+      "speaker": "Jennifer Shahade",
+      "start": 505.25,
+      "end": 509.65,
+      "text": "where you’re digging into your intuition when it’s a position that requires that.",
+      "translation": "该靠直觉的局面，就调动直觉；"
+    },
+    {
+      "id": "s035c08",
+      "speaker": "Jennifer Shahade",
+      "start": 509.91,
+      "end": 512.69,
+      "text": "And then in the moments where you have to break the pattern,",
+      "translation": "而到了必须打破惯例的时刻，"
+    },
+    {
+      "id": "s035c09",
+      "speaker": "Jennifer Shahade",
+      "start": 512.69,
+      "end": 516.35,
+      "text": "you really think hard and you use that kind of decision tree framework,",
+      "translation": "就得真动脑子，用决策树（decision tree）那套办法，"
+    },
+    {
+      "id": "s035c10",
+      "speaker": "Jennifer Shahade",
+      "start": 516.35,
+      "end": 523.41,
+      "text": "where you lay out all your options and you analyse each branch of the tree and then evaluate",
+      "translation": "把所有选项列出来，一条枝一条枝地分析，再逐一评估……"
+    },
+    {
+      "id": "s036c01",
+      "speaker": "Alok Jha",
+      "start": 523.99,
+      "end": 526.11,
+      "text": "You mentioned Daniel Kahneman there, the great psychologist.",
+      "translation": "你刚提到 Daniel Kahneman（丹尼尔·卡尼曼），那位了不起的心理学家。"
+    },
+    {
+      "id": "s036c02",
+      "speaker": "Alok Jha",
+      "start": 526.63,
+      "end": 527.63,
+      "text": "System one, system two thinking.",
+      "translation": "系统一、系统二思维。"
+    },
+    {
+      "id": "s036c03",
+      "speaker": "Alok Jha",
+      "start": 527.69,
+      "end": 528.99,
+      "text": "Just help me define what those are.",
+      "translation": "给我们讲讲这俩到底指什么吧。"
+    },
+    {
+      "id": "s037c01",
+      "speaker": "Jennifer Shahade",
+      "start": 528.99,
+      "end": 536.05,
+      "text": "Well, in system one, it’s more unconscious and it’s pattern recognition, it’s intuition, and then system two,",
+      "translation": "系统一更偏无意识，是认模式、靠直觉；系统二呢，"
+    },
+    {
+      "id": "s037c02",
+      "speaker": "Jennifer Shahade",
+      "start": 536.05,
+      "end": 542.31,
+      "text": "we’re deliberating and we’re really trying to do that brute force thinking that makes us sweat.",
+      "translation": "就是反复琢磨，硬算到冒汗的那种费劲思考。"
+    },
+    {
+      "id": "s037c03",
+      "speaker": "Jennifer Shahade",
+      "start": 542.31,
+      "end": 547.37,
+      "text": "In a simultaneous exhibition, for instance, when a chess player plays 20 people at once, we’re doing almost no system two thinking;",
+      "translation": "比如车轮战（simultaneous exhibition），一个棋手同时跟 20 个人下，几乎用不到系统二；"
+    },
+    {
+      "id": "s037c04",
+      "speaker": "Jennifer Shahade",
+      "start": 547.37,
+      "end": 548.87,
+      "text": "it’s all system one.",
+      "translation": "全靠系统一。"
+    },
+    {
+      "id": "s037c05",
+      "speaker": "Jennifer Shahade",
+      "start": 548.87,
+      "end": 551.17,
+      "text": "And when we’re playing against another master, a grandmaster, we’re using both.",
+      "translation": "可要是碰上另一位大师、特级大师，两套系统都得用。"
+    },
+    {
+      "id": "s037c06",
+      "speaker": "Jennifer Shahade",
+      "start": 551.17,
+      "end": 555.11,
+      "text": "We’re using both, actually, but.",
+      "translation": "其实两套都会用，不过……"
+    },
+    {
+      "id": "s038c01",
+      "speaker": "Alok Jha",
+      "start": 555.11,
+      "end": 555.83,
+      "text": "A lot of system too.",
+      "translation": "系统二用得多得多。"
+    },
+    {
+      "id": "s038c02",
+      "speaker": "Alok Jha",
+      "start": 556.09,
+      "end": 558.97,
+      "text": "So that’s the difference between a casual player and a grandmaster.",
+      "translation": "这就是业余玩家和特级大师的差别。"
+    },
+    {
+      "id": "s038c03",
+      "speaker": "Alok Jha",
+      "start": 559.61,
+      "end": 568.49,
+      "text": "But what is it about the game of chess that you think provides a good lens onto understanding human behaviour better?",
+      "translation": "那你觉得，国际象棋到底有什么特别，能当成理解人行为的镜子？"
+    },
+    {
+      "id": "s038c04",
+      "speaker": "Alok Jha",
+      "start": 569.19,
+      "end": 570.19,
+      "text": "Well, because it’s so hard.",
+      "translation": "因为它太难了。"
+    },
+    {
+      "id": "s039c01",
+      "speaker": "Jennifer Shahade",
+      "start": 570.27,
+      "end": 576.55,
+      "text": "It really teaches us a lot about thinking and how we are challenged when we play a game of chess",
+      "translation": "下棋逼着你把脑子的各个部分都用上，也让我们看清自己是怎么思考的："
+    },
+    {
+      "id": "s039c02",
+      "speaker": "Jennifer Shahade",
+      "start": 576.55,
+      "end": 578.27,
+      "text": "to use all the parts of our mind,",
+      "translation": "要调动心智的每一部分，"
+    },
+    {
+      "id": "s039c03",
+      "speaker": "Jennifer Shahade",
+      "start": 578.63,
+      "end": 587.57,
+      "text": "our creativity, our brute force system two, cognitive deliberation, our memories, and even physically,",
+      "translation": "创造力、硬算的系统二、审慎推敲、记忆力，甚至连身体上，"
+    },
+    {
+      "id": "s039c04",
+      "speaker": "Jennifer Shahade",
+      "start": 588.17,
+      "end": 592.33,
+      "text": "the game of chess can be quite intensive because we’re playing for so many hours.",
+      "translation": "一坐好几个小时，下棋其实相当耗体力。"
+    },
+    {
+      "id": "s039c05",
+      "speaker": "Jennifer Shahade",
+      "start": 592.77,
+      "end": 598.79,
+      "text": "So I think that really helps us understand how we think in everyday life and. Finally,",
+      "translation": "所以我觉得，这能帮我们看懂日常里的思考方式。最后还有一点，"
+    },
+    {
+      "id": "s039c06",
+      "speaker": "Jennifer Shahade",
+      "start": 598.81,
+      "end": 605.21,
+      "text": "I also think the way that chess is played these days gives us such an interesting insight into AI",
+      "translation": "如今国际象棋的玩法，也让我们对 AI 有了一个特别有意思的观察窗口，"
+    },
+    {
+      "id": "s039c07",
+      "speaker": "Jennifer Shahade",
+      "start": 605.21,
+      "end": 606.59,
+      "text": "and where we’re going with it.",
+      "translation": "也看清我们正往哪个方向走。"
+    },
+    {
+      "id": "s039c08",
+      "speaker": "Jennifer Shahade",
+      "start": 606.81,
+      "end": 611.85,
+      "text": "That is one of the reasons why chess has really tantalised researchers for so long.",
+      "translation": "这也是这么多年里，研究者一直对国际象棋着迷的原因之一。"
+    },
+    {
+      "id": "s040c01",
+      "speaker": "Alok Jha",
+      "start": 612.27,
+      "end": 613.49,
+      "text": "Yeah, and indeed you’re right.",
+      "translation": "对，你说得没错。"
+    },
+    {
+      "id": "s040c02",
+      "speaker": "Alok Jha",
+      "start": 613.49,
+      "end": 614.47,
+      "text": "I mean, in some ways,",
+      "translation": "我是说，某种程度上，"
+    },
+    {
+      "id": "s040c03",
+      "speaker": "Alok Jha",
+      "start": 614.85,
+      "end": 620.61,
+      "text": "trying to understand or get machines to play chess has led to the point we are at now with",
+      "translation": "想弄懂机器怎么下棋、或者干脆让机器去下棋，一路推到了我们今天这个"
+    },
+    {
+      "id": "s040c04",
+      "speaker": "Alok Jha",
+      "start": 620.61,
+      "end": 622.47,
+      "text": "with the technology of AI and everything.",
+      "translation": "AI 技术之类的局面。"
+    },
+    {
+      "id": "s040c05",
+      "speaker": "Alok Jha",
+      "start": 622.67,
+      "end": 624.07,
+      "text": "But we’ll come back to that.",
+      "translation": "这个待会儿再聊。"
+    },
+    {
+      "id": "s040c06",
+      "speaker": "Alok Jha",
+      "start": 624.07,
+      "end": 629.11,
+      "text": "But talking about the game itself, game of chess is typically divided into three sections.",
+      "translation": "先说游戏本身，一盘棋通常分成三个阶段。"
+    },
+    {
+      "id": "s040c07",
+      "speaker": "Alok Jha",
+      "start": 629.11,
+      "end": 631.55,
+      "text": "There’s the opening, the middle game, and the end game.",
+      "translation": "开局、中局和残局（end game）。"
+    },
+    {
+      "id": "s040c08",
+      "speaker": "Alok Jha",
+      "start": 631.89,
+      "end": 635.75,
+      "text": "And there are different types of decision making going on in these different places in chess.",
+      "translation": "不同阶段，做的决策类型也不一样。"
+    },
+    {
+      "id": "s040c09",
+      "speaker": "Alok Jha",
+      "start": 636.01,
+      "end": 637.13,
+      "text": "Just talk me through them.",
+      "translation": "你给我捋一捋吧。"
+    },
+    {
+      "id": "s041c01",
+      "speaker": "Jennifer Shahade",
+      "start": 637.47,
+      "end": 642.21,
+      "text": "Well, the opening is the stage of the game that is most psychological because you’re trying to pick an opening,",
+      "translation": "开局是最讲究心理战的一个阶段，因为你得先挑一个开局，"
+    },
+    {
+      "id": "s041c02",
+      "speaker": "Jennifer Shahade",
+      "start": 642.21,
+      "end": 643.47,
+      "text": "and there’s lots of good ones.",
+      "translation": "而好开局有好多种。"
+    },
+    {
+      "id": "s041c03",
+      "speaker": "Jennifer Shahade",
+      "start": 643.97,
+      "end": 648.29,
+      "text": "And that’s one of the reasons chess is a great game because there is this diversity of strategies that work.",
+      "translation": "这也是国际象棋好玩的地方：行得通的策略五花八门。"
+    },
+    {
+      "id": "s041c04",
+      "speaker": "Jennifer Shahade",
+      "start": 648.37,
+      "end": 651.13,
+      "text": "And then you have to guess what strategy your opponent is going to play,",
+      "translation": "然后你得猜对手会走哪套路子，"
+    },
+    {
+      "id": "s041c05",
+      "speaker": "Jennifer Shahade",
+      "start": 651.41,
+      "end": 653.75,
+      "text": "and you have to guess what they are guessing about what you’re going to play,",
+      "translation": "还得猜他猜你会走什么，"
+    },
+    {
+      "id": "s041c06",
+      "speaker": "Jennifer Shahade",
+      "start": 653.75,
+      "end": 656.21,
+      "text": "and try to trick them into something they don’t know as well.",
+      "translation": "再想办法把他引进他不熟的套路里。"
+    },
+    {
+      "id": "s041c07",
+      "speaker": "Jennifer Shahade",
+      "start": 656.53,
+      "end": 664.15,
+      "text": "And so it’s gotten to the point that some chess players even use randomizers, like a dice app, to determine what opening.",
+      "translation": "甚至有棋手干脆用随机工具（randomizer），比如掷骰子的 App，来决定开局走哪一步。"
+    },
+    {
+      "id": "s042c01",
+      "speaker": "Alok Jha",
+      "start": 664.15,
+      "end": 665.33,
+      "text": "I see.",
+      "translation": "明白。"
+    },
+    {
+      "id": "s042c02",
+      "speaker": "Alok Jha",
+      "start": 665.33,
+      "end": 667.27,
+      "text": "Do chess players size each other up as well? So this,",
+      "translation": "棋手也会互相打量、摸底吗？比如我想："
+    },
+    {
+      "id": "s042c03",
+      "speaker": "Alok Jha",
+      "start": 667.27,
+      "end": 671.99,
+      "text": "I’m going to play this kind of opening because I know that in the past they’ve played this a certain number of times,",
+      "translation": "我走这个开局，是因为我知道他过去下过几次这个，"
+    },
+    {
+      "id": "s042c04",
+      "speaker": "Alok Jha",
+      "start": 671.99,
+      "end": 673.87,
+      "text": "and they might not be expecting it.",
+      "translation": "这回大概率没料到。"
+    },
+    {
+      "id": "s043c01",
+      "speaker": "Jennifer Shahade",
+      "start": 674.55,
+      "end": 678.15,
+      "text": "Exactly, it’s that psychological game where you might say, “I’m going to play a slightly worse opening,",
+      "translation": "没错，就是这种心理博弈。你可能会想：我故意走一个稍差点的开局，"
+    },
+    {
+      "id": "s043c02",
+      "speaker": "Jennifer Shahade",
+      "start": 678.37,
+      "end": 682.69,
+      "text": "but I’m going to play one that I think is going to upset you or give you a bad memory of a",
+      "translation": "但我挑的这一个，能打乱你，或者让你想起输过的一盘棋，心里发毛，"
+    },
+    {
+      "id": "s043c03",
+      "speaker": "Jennifer Shahade",
+      "start": 682.69,
+      "end": 684.27,
+      "text": "game that you lost.” And so,",
+      "translation": "对吧？"
+    },
+    {
+      "id": "s043c04",
+      "speaker": "Jennifer Shahade",
+      "start": 684.27,
+      "end": 690.01,
+      "text": "there’s a lot of that psychology going on with the opening, and there’s also a lot of memory because in the opening,",
+      "translation": "所以开局里心理戏很多，记忆量也很大，因为到了高水平，"
+    },
+    {
+      "id": "s043c05",
+      "speaker": "Jennifer Shahade",
+      "start": 690.01,
+      "end": 698.43,
+      "text": "especially in the modern game, there’s so much that you have to internalise to play at the highest level.",
+      "translation": "尤其是现代棋赛，要背下来并融会贯通的东西太多了。"
+    },
+    {
+      "id": "s043c06",
+      "speaker": "Jennifer Shahade",
+      "start": 698.43,
+      "end": 702.75,
+      "text": "So, chess players have really worked on their memorization strategies.",
+      "translation": "所以棋手在记忆方法上没少下功夫。"
+    },
+    {
+      "id": "s043c07",
+      "speaker": "Jennifer Shahade",
+      "start": 703.65,
+      "end": 706.65,
+      "text": "Big one that chess players use is spaced repetition.",
+      "translation": "最常用的一个叫间隔重复（spaced repetition）。"
+    },
+    {
+      "id": "s043c08",
+      "speaker": "Jennifer Shahade",
+      "start": 707.35,
+      "end": 712.39,
+      "text": "So there’s a number of programmes where they will have you enter your opening moves,",
+      "translation": "有不少软件会让你把自己要背的开局走法输进去，"
+    },
+    {
+      "id": "s043c09",
+      "speaker": "Jennifer Shahade",
+      "start": 712.39,
+      "end": 719.07,
+      "text": "and then they’ll test you in intervals based on how often you get the openings right.",
+      "translation": "再按你答对的比例，隔一段时间来考你一次。"
+    },
+    {
+      "id": "s043c10",
+      "speaker": "Jennifer Shahade",
+      "start": 719.35,
+      "end": 722.35,
+      "text": "So if you get one opening variation wrong,",
+      "translation": "要是某个开局变例（variation）答错了，"
+    },
+    {
+      "id": "s043c11",
+      "speaker": "Jennifer Shahade",
+      "start": 722.75,
+      "end": 727.49,
+      "text": "they’ll test you more frequently on that one until they get the sense that okay, you’ve got this mastered. Okay.",
+      "translation": "它就考得更勤，直到觉得你是真记住了。好。"
+    },
+    {
+      "id": "s043c12",
+      "speaker": "Jennifer Shahade",
+      "start": 727.93,
+      "end": 733.07,
+      "text": "Another technique that chess players use is break out the pen and paper.",
+      "translation": "棋手还会用另一招：掏出纸笔来。"
+    },
+    {
+      "id": "s043c13",
+      "speaker": "Jennifer Shahade",
+      "start": 733.07,
+      "end": 741.27,
+      "text": "Because of the studies that show that using pen and paper gives you better memory formation than typing it out.",
+      "translation": "因为有研究显示，手写比打字更利于形成记忆。"
+    },
+    {
+      "id": "s044c01",
+      "speaker": "Alok Jha",
+      "start": 741.27,
+      "end": 747.8249999999999,
+      "text": "And so these are just ways to memorise openings, and so you need that strong memory to sort of start strong.",
+      "translation": "所以这些都是在背开局，开局记得牢，才能有个好开头。"
+    },
+    {
+      "id": "s044c02",
+      "speaker": "Alok Jha",
+      "start": 747.8249999999999,
+      "end": 750.01,
+      "text": "Are these strengthened memories useful elsewhere too?",
+      "translation": "那这种练出来的记性，在别的地方也有用吗？"
+    },
+    {
+      "id": "s044c03",
+      "speaker": "Alok Jha",
+      "start": 750.01,
+      "end": 751.45,
+      "text": "Do you just have a better memory as a result?",
+      "translation": "会因此整体记性变好吗？"
+    },
+    {
+      "id": "s045c01",
+      "speaker": "Jennifer Shahade",
+      "start": 751.99,
+      "end": 756.49,
+      "text": "Well, I think we have a better understanding of how to memorise something, and I think that’s really crucial.",
+      "translation": "我觉得更重要的是，我们更懂该怎么去记东西了，这点特别关键。"
+    },
+    {
+      "id": "s045c02",
+      "speaker": "Jennifer Shahade",
+      "start": 756.49,
+      "end": 758.27,
+      "text": "A lot of people say they have bad memories.",
+      "translation": "很多人说自己记性差。"
+    },
+    {
+      "id": "s045c03",
+      "speaker": "Jennifer Shahade",
+      "start": 758.71,
+      "end": 760.19,
+      "text": "A lot of times, they’re just not really trying.",
+      "translation": "很多时候，其实只是没真用心去记。"
+    },
+    {
+      "id": "s045c04",
+      "speaker": "Jennifer Shahade",
+      "start": 760.89,
+      "end": 763.95,
+      "text": "And in the book, I talk about my friend, world memory champion Yenjo Wintersolt.",
+      "translation": "书里我提到一个朋友，世界记忆冠军 Yenjo Wintersolt。"
+    },
+    {
+      "id": "s045c05",
+      "speaker": "Jennifer Shahade",
+      "start": 765.59,
+      "end": 772.03,
+      "text": "One thing I noticed about her, because the records that she set in memory are in names and faces,",
+      "translation": "我注意到她一点：她创的纪录是记人名和长相，"
+    },
+    {
+      "id": "s045c06",
+      "speaker": "Jennifer Shahade",
+      "start": 772.25,
+      "end": 775.25,
+      "text": "so she memorises like hundreds of names and faces very quickly.",
+      "translation": "所以能飞快记住好几百个人的名字和脸。"
+    },
+    {
+      "id": "s045c07",
+      "speaker": "Jennifer Shahade",
+      "start": 775.75,
+      "end": 778.67,
+      "text": "And I’ve gone to numerous parties and events with her.",
+      "translation": "我跟她一起参加过不少聚会和活动。"
+    },
+    {
+      "id": "s045c08",
+      "speaker": "Jennifer Shahade",
+      "start": 778.87,
+      "end": 781.87,
+      "text": "And one thing I noticed is that she’s actually just like interested in everyone.",
+      "translation": "我发现，她是真的对每个人都感兴趣。"
+    },
+    {
+      "id": "s045c09",
+      "speaker": "Jennifer Shahade",
+      "start": 782.59,
+      "end": 784.87,
+      "text": "So she looks at a person and she’s like, “Oh, who are they?”",
+      "translation": "她看着一个人就会想：哦，这人是谁呀？"
+    },
+    {
+      "id": "s046c01",
+      "speaker": "Alok Jha",
+      "start": 785.35,
+      "end": 787.43,
+      "text": "So she has a little story about everyone in the house.",
+      "translation": "所以她给屋子里每个人都编了个小故事。"
+    },
+    {
+      "id": "s047c01",
+      "speaker": "Jennifer Shahade",
+      "start": 787.93,
+      "end": 791.11,
+      "text": "So she’s kind of like more interested, and then she remembers more.",
+      "translation": "说白了，就是更上心，自然就记得更牢。"
+    },
+    {
+      "id": "s048c01",
+      "speaker": "Alok Jha",
+      "start": 791.27,
+      "end": 793.71,
+      "text": "This is the memory palace kind of.",
+      "translation": "这就有点像记忆宫殿（memory palace）了，"
+    },
+    {
+      "id": "s048c02",
+      "speaker": "Alok Jha",
+      "start": 793.99,
+      "end": 795.05,
+      "text": "It touches on that, doesn’t it?",
+      "translation": "是同一个路子吧？"
+    },
+    {
+      "id": "s048c03",
+      "speaker": "Alok Jha",
+      "start": 795.05,
+      "end": 800.57,
+      "text": "Where people who’ve got great memories will have a essentially a palace in their heads with different rooms they can walk around,",
+      "translation": "记性好的人，脑子里像有一座宫殿，里面一间间屋子可以来回走，"
+    },
+    {
+      "id": "s048c04",
+      "speaker": "Alok Jha",
+      "start": 800.57,
+      "end": 804.99,
+      "text": "and then every object in that palace has a story attached to it that connects all these memories together.",
+      "translation": "宫殿里每件东西都挂着一个故事，把这些记忆全串起来。"
+    },
+    {
+      "id": "s048c05",
+      "speaker": "Alok Jha",
+      "start": 804.99,
+      "end": 809.79,
+      "text": "Essentially, is that what we’re talking about here with the openings or the names and faces, as you’re talking about?",
+      "translation": "你说的开局、人名和脸，本质上也是这么回事吧？"
+    },
+    {
+      "id": "s048c06",
+      "speaker": "Alok Jha",
+      "start": 809.79,
+      "end": 811.15,
+      "text": "I think it’s definitely.",
+      "translation": "我觉得确实是。"
+    },
+    {
+      "id": "s049c01",
+      "speaker": "Jennifer Shahade",
+      "start": 811.15,
+      "end": 816.61,
+      "text": "One of the techniques, and I actually realised that the chessboard is like a memory palace to me,",
+      "translation": "其中一种技巧，我后来才意识到：棋盘对我来说就是一座记忆宫殿，"
+    },
+    {
+      "id": "s049c02",
+      "speaker": "Jennifer Shahade",
+      "start": 816.61,
+      "end": 821.61,
+      "text": "and that every square is like a different room because I have memories of each square.",
+      "translation": "每一格都像一间屋子，因为每一格我都有回忆。"
+    },
+    {
+      "id": "s049c03",
+      "speaker": "Jennifer Shahade",
+      "start": 821.81,
+      "end": 825.37,
+      "text": "I remember a beautiful game I played once where I played the move Rook B eight,",
+      "translation": "我记得自己下过一盘特别漂亮的棋，走了一步车到 B8（Rook B eight），"
+    },
+    {
+      "id": "s049c04",
+      "speaker": "Jennifer Shahade",
+      "start": 826.27,
+      "end": 827.21,
+      "text": "and so I know which colour each.",
+      "translation": "所以我连每一格是什么颜色都记得……"
+    },
+    {
+      "id": "s050c01",
+      "speaker": "Alok Jha",
+      "start": 828.49,
+      "end": 829.45,
+      "text": "That sounds incredible.",
+      "translation": "这也太厉害了。"
+    },
+    {
+      "id": "s051c01",
+      "speaker": "Jennifer Shahade",
+      "start": 829.85,
+      "end": 831.05,
+      "text": "Well, the most memorable ones.",
+      "translation": "嗯，最让人难忘的那几格。"
+    },
+    {
+      "id": "s052c01",
+      "speaker": "Alok Jha",
+      "start": 831.65,
+      "end": 834.45,
+      "text": "I suppose there’s some emotion attached to them as well. Exactly. So.",
+      "translation": "我猜上面还带着点情绪吧。对。是。"
+    },
+    {
+      "id": "s053c02",
+      "speaker": "Jennifer Shahade",
+      "start": 834.31,
+      "end": 839.41,
+      "text": "So there’s emotion attached to these squares, and that is a form of a memory palace.",
+      "translation": "这些格子上都挂着情绪，这就是一种记忆宫殿。"
+    },
+    {
+      "id": "s053c01",
+      "speaker": "Jennifer Shahade",
+      "start": 834.45,
+      "end": 834.75,
+      "text": "Exactly.",
+      "translation": "没错。"
+    },
+    {
+      "id": "s054c01",
+      "speaker": "Alok Jha",
+      "start": 853.67,
+      "end": 854.81,
+      "text": "So the middle game.",
+      "translation": "那中局呢？"
+    },
+    {
+      "id": "s054c02",
+      "speaker": "Alok Jha",
+      "start": 854.91,
+      "end": 856.29,
+      "text": "How do you sort of approach this?",
+      "translation": "你会怎么打？"
+    },
+    {
+      "id": "s055c01",
+      "speaker": "Jennifer Shahade",
+      "start": 856.57,
+      "end": 859.23,
+      "text": "The middle game is where the memory ends, really,",
+      "translation": "中局才是记忆真正到头的地方，"
+    },
+    {
+      "id": "s055c02",
+      "speaker": "Jennifer Shahade",
+      "start": 859.83,
+      "end": 865.61,
+      "text": "and I think that that is the most fascinating part of the game because you’re on your own and you have",
+      "translation": "我觉得这也是最迷人的部分，因为到这儿只能靠自己，你得"
+    },
+    {
+      "id": "s055c03",
+      "speaker": "Jennifer Shahade",
+      "start": 865.61,
+      "end": 867.13,
+      "text": "to make a lot of meta decisions.",
+      "translation": "做很多更高一层的判断（meta decisions）。"
+    },
+    {
+      "id": "s055c04",
+      "speaker": "Jennifer Shahade",
+      "start": 867.49,
+      "end": 873.45,
+      "text": "For example, when to use your intuition and when to use your brute force system two thinking.",
+      "translation": "比如什么时候该凭直觉，什么时候该硬算，动用系统二。"
+    },
+    {
+      "id": "s055c05",
+      "speaker": "Jennifer Shahade",
+      "start": 874.67,
+      "end": 879.69,
+      "text": "And related to that, you have to think about how much time you want to spend on each move.",
+      "translation": "跟这相关的，还得盘算每一步棋该花多少时间。"
+    },
+    {
+      "id": "s055c06",
+      "speaker": "Jennifer Shahade",
+      "start": 879.69,
+      "end": 884.07,
+      "text": "So chess is ultimately a game of decision making under time constraints.",
+      "translation": "说到底，国际象棋是在时间限制下做决策的游戏。"
+    },
+    {
+      "id": "s055c07",
+      "speaker": "Jennifer Shahade",
+      "start": 884.47,
+      "end": 888.29,
+      "text": "And I think that’s why it’s a really great training ground for life as well.",
+      "translation": "我觉得这也是它特别适合练生活能力的原因。"
+    },
+    {
+      "id": "s056c01",
+      "speaker": "Alok Jha",
+      "start": 888.95,
+      "end": 892.43,
+      "text": "So the middle game, this is where most of the time of the game will be, right?",
+      "translation": "中局应该占了整盘棋的大部分时间吧？"
+    },
+    {
+      "id": "s056c02",
+      "speaker": "Alok Jha",
+      "start": 892.43,
+      "end": 895.03,
+      "text": "And part of it is because the number of decisions that can be made, right?",
+      "translation": "一部分原因是可选的决定太多了，对吧？"
+    },
+    {
+      "id": "s056c03",
+      "speaker": "Alok Jha",
+      "start": 895.03,
+      "end": 897.31,
+      "text": "The options are near infinite.",
+      "translation": "选项几乎是无穷的。"
+    },
+    {
+      "id": "s056c04",
+      "speaker": "Alok Jha",
+      "start": 897.87,
+      "end": 901.73,
+      "text": "There’s more different types of chess game that can be played than there are atoms in the universe.",
+      "translation": "能下出来的不同棋局，比宇宙里的原子还多。"
+    },
+    {
+      "id": "s056c05",
+      "speaker": "Alok Jha",
+      "start": 901.85,
+      "end": 904.01,
+      "text": "I mean, that kind of is bonkers if you think about it.",
+      "translation": "想想还真是挺离谱的。"
+    },
+    {
+      "id": "s056c06",
+      "speaker": "Alok Jha",
+      "start": 904.07,
+      "end": 906.87,
+      "text": "But in the middle game, what are you thinking about?",
+      "translation": "那在中局，你脑子里到底在想什么？"
+    },
+    {
+      "id": "s057c01",
+      "speaker": "Jennifer Shahade",
+      "start": 906.87,
+      "end": 908.71,
+      "text": "You’re trying to visualise.",
+      "translation": "你得在脑子里把棋局可视化（visualise）。"
+    },
+    {
+      "id": "s057c02",
+      "speaker": "Jennifer Shahade",
+      "start": 908.71,
+      "end": 911.51,
+      "text": "You’re trying to create a picture in your mind of the chessboard,",
+      "translation": "要在脑海里画出棋盘的样子，"
+    },
+    {
+      "id": "s057c03",
+      "speaker": "Jennifer Shahade",
+      "start": 911.91,
+      "end": 918.13,
+      "text": "and that’s why it can be difficult for grownups to excel in chess because it’s so much like a language.",
+      "translation": "这也是成年人下棋不容易拔尖的原因：它太像一门语言了。"
+    },
+    {
+      "id": "s057c04",
+      "speaker": "Jennifer Shahade",
+      "start": 918.47,
+      "end": 919.79,
+      "text": "So you have to let go of words.",
+      "translation": "你得先把文字放掉。"
+    },
+    {
+      "id": "s057c05",
+      "speaker": "Jennifer Shahade",
+      "start": 920.29,
+      "end": 923.53,
+      "text": "That’s key, and then grownups can excel just as much as children.",
+      "translation": "这是关键，做到了，成年人一样能下得跟小孩一样好。"
+    },
+    {
+      "id": "s057c06",
+      "speaker": "Jennifer Shahade",
+      "start": 924.13,
+      "end": 930.23,
+      "text": "But you really have to picture the pieces moving in your head on each fork of that decision tree.",
+      "translation": "决策树上每分一次叉，你都得在脑子里看见棋子怎么动。"
+    },
+    {
+      "id": "s057c07",
+      "speaker": "Jennifer Shahade",
+      "start": 930.23,
+      "end": 936.15,
+      "text": "Do you have like a multi-dimensional chess game going on in your head that’s just flows of moves? Exactly.",
+      "translation": "脑子里是不是像同时跑着好几盘多维棋、走法一条条流过去？对。"
+    },
+    {
+      "id": "s057c08",
+      "speaker": "Jennifer Shahade",
+      "start": 936.15,
+      "end": 942.69,
+      "text": "So you’re looking at all those and you’re picking the one where the outcome seems to be most probably strongest.",
+      "translation": "你把这些全都扫一遍，挑出结果看起来最有利的那条。"
+    },
+    {
+      "id": "s057c09",
+      "speaker": "Jennifer Shahade",
+      "start": 943.19,
+      "end": 945.07,
+      "text": "And you don’t do that every move, though.",
+      "translation": "不过不是每步都这么干。"
+    },
+    {
+      "id": "s057c10",
+      "speaker": "Jennifer Shahade",
+      "start": 945.11,
+      "end": 947.45,
+      "text": "If you were to do that every single move, you would run out of time.",
+      "translation": "要是每步都全算一遍，时间根本不够用。"
+    },
+    {
+      "id": "s057c11",
+      "speaker": "Jennifer Shahade",
+      "start": 947.77,
+      "end": 952.31,
+      "text": "So you do have to be a little bit conscious of when is it a critical moment,",
+      "translation": "所以得有点意识地判断：什么时候是关键节点，"
+    },
+    {
+      "id": "s057c12",
+      "speaker": "Jennifer Shahade",
+      "start": 952.69,
+      "end": 953.91,
+      "text": "when is it time to think hard.",
+      "translation": "什么时候值得沉下心来猛算。"
+    },
+    {
+      "id": "s057c13",
+      "speaker": "Jennifer Shahade",
+      "start": 953.93,
+      "end": 956.21,
+      "text": "And I think this is a great corollary for life too,",
+      "translation": "我觉得这跟生活也很像，"
+    },
+    {
+      "id": "s057c14",
+      "speaker": "Jennifer Shahade",
+      "start": 956.53,
+      "end": 960.01,
+      "text": "because you know some people will be thinking about a decision that’s quite trivial,",
+      "translation": "比如有人会为一件很小的事纠结半天，"
+    },
+    {
+      "id": "s057c15",
+      "speaker": "Jennifer Shahade",
+      "start": 960.01,
+      "end": 961.99,
+      "text": "like you know they sign off on an email.",
+      "translation": "像签一封邮件要不要这么写。"
+    },
+    {
+      "id": "s057c16",
+      "speaker": "Jennifer Shahade",
+      "start": 962.01,
+      "end": 966.85,
+      "text": "But then they’ll run out of time for much more important tasks for the rest of the day.",
+      "translation": "结果一天里更重要的活儿反倒没时间做了。"
+    },
+    {
+      "id": "s058c01",
+      "speaker": "Alok Jha",
+      "start": 967.27,
+      "end": 968.75,
+      "text": "That’s me, by the way. I do that.",
+      "translation": "说的就是我。我就是这样。"
+    },
+    {
+      "id": "s058c02",
+      "speaker": "Alok Jha",
+      "start": 968.87,
+      "end": 970.97,
+      "text": "I spend a lot of time on the on the less important things,",
+      "translation": "我在不重要的事上耗掉大量时间，"
+    },
+    {
+      "id": "s058c03",
+      "speaker": "Alok Jha",
+      "start": 970.97,
+      "end": 972.85,
+      "text": "and then I run out of time for everything else.",
+      "translation": "剩下什么都来不及了。"
+    },
+    {
+      "id": "s059c01",
+      "speaker": "Jennifer Shahade",
+      "start": 972.85,
+      "end": 973.55,
+      "text": "Yeah, exactly.",
+      "translation": "对，太对了。"
+    },
+    {
+      "id": "s059c02",
+      "speaker": "Jennifer Shahade",
+      "start": 973.55,
+      "end": 974.95,
+      "text": "And it happens to chess players too.",
+      "translation": "棋手也会这样。"
+    },
+    {
+      "id": "s059c03",
+      "speaker": "Jennifer Shahade",
+      "start": 974.95,
+      "end": 976.89,
+      "text": "And we have to learn to like discipline ourselves.",
+      "translation": "所以得学会给自己立规矩。"
+    },
+    {
+      "id": "s059c04",
+      "speaker": "Jennifer Shahade",
+      "start": 977.13,
+      "end": 979.57,
+      "text": "In fact, we have a saying called the wrong rook problem.",
+      "translation": "我们甚至有句话，叫「选错车（wrong rook）问题」。"
+    },
+    {
+      "id": "s059c05",
+      "speaker": "Jennifer Shahade",
+      "start": 979.93,
+      "end": 981.87,
+      "text": "Which rook should you move to the centre of the board?",
+      "translation": "该把哪个车（rook）移到棋盘中央？"
+    },
+    {
+      "id": "s059c06",
+      "speaker": "Jennifer Shahade",
+      "start": 981.87,
+      "end": 987.05,
+      "text": "It’s actually oftentimes not that important because both of them are good moves.",
+      "translation": "其实往往没那么要紧，因为两个车走过去都不错。"
+    },
+    {
+      "id": "s059c07",
+      "speaker": "Jennifer Shahade",
+      "start": 987.05,
+      "end": 993.17,
+      "text": "And it’s this idea that if you have done a lot of information gathering and you’ve determined",
+      "translation": "意思是，你已经收集了足够信息、也判断出"
+    },
+    {
+      "id": "s059c08",
+      "speaker": "Jennifer Shahade",
+      "start": 993.17,
+      "end": 995.03,
+      "text": "that at the end of your decision tree,",
+      "translation": "在这棵决策树走到头的时候，"
+    },
+    {
+      "id": "s059c09",
+      "speaker": "Jennifer Shahade",
+      "start": 995.45,
+      "end": 1002.47,
+      "text": "two moves are relatively equal, then you have to trust yourself and say that because they’re both good.",
+      "translation": "两步棋差不多好，那就得相信自己：既然都好，"
+    },
+    {
+      "id": "s059c10",
+      "speaker": "Jennifer Shahade",
+      "start": 1003.13,
+      "end": 1004.87,
+      "text": "Then I can’t really make a huge mistake.",
+      "translation": "我也不会犯什么大错。"
+    },
+    {
+      "id": "s059c11",
+      "speaker": "Jennifer Shahade",
+      "start": 1005.35,
+      "end": 1011.95,
+      "text": "So instead of spending more time on this decision, make a move, choose a rook, and go on to the next decision.",
+      "translation": "所以别再耗了，落子，随便选一个车，去想下一步。"
+    },
+    {
+      "id": "s060c01",
+      "speaker": "Alok Jha",
+      "start": 1012.21,
+      "end": 1014.53,
+      "text": "I’m learning that moving the rook to the centre is a good idea.",
+      "translation": "我算是学到了：把车移到中间是个好主意。"
+    },
+    {
+      "id": "s060c02",
+      "speaker": "Alok Jha",
+      "start": 1014.57,
+      "end": 1016.95,
+      "text": "Is that a good idea generally? Exactly. It really is.",
+      "translation": "这招一般也算好棋吧？对，确实是。"
+    },
+    {
+      "id": "s060c03",
+      "speaker": "Alok Jha",
+      "start": 1016.95,
+      "end": 1019.99,
+      "text": "Okay, I’m going to put that into my long-term memory. That’s that’s important.",
+      "translation": "好，我记进长期记忆里了。这条重要。"
+    },
+    {
+      "id": "s060c04",
+      "speaker": "Alok Jha",
+      "start": 1019.99,
+      "end": 1026.77,
+      "text": "Is it also true that someone playing at your level, you’re kind of thinking three or four moves ahead.",
+      "translation": "还有，像你这种水平，是不是大概会往前想三四步？"
+    },
+    {
+      "id": "s060c05",
+      "speaker": "Alok Jha",
+      "start": 1026.77,
+      "end": 1027.83,
+      "text": "I mean, you’re doing that.",
+      "translation": "我是说，你确实会这么干吧。"
+    },
+    {
+      "id": "s060c06",
+      "speaker": "Alok Jha",
+      "start": 1027.83,
+      "end": 1030.33,
+      "text": "Then the number of options is quite a lot.",
+      "translation": "那选项数就相当多了。"
+    },
+    {
+      "id": "s061c01",
+      "speaker": "Jennifer Shahade",
+      "start": 1030.33,
+      "end": 1032.5013027352804,
+      "text": "It does really balloon and snow off already.",
+      "translation": "决策树确实会一下子膨胀、滚雪球一样越滚越大。"
+    },
+    {
+      "id": "s061c02",
+      "speaker": "Jennifer Shahade",
+      "start": 1032.5013027352804,
+      "end": 1034.13,
+      "text": "It’s in the decision tree, yeah.",
+      "translation": "对，就在决策树里。"
+    },
+    {
+      "id": "s061c03",
+      "speaker": "Jennifer Shahade",
+      "start": 1034.13,
+      "end": 1037.79,
+      "text": "Exactly, and sometimes we think three, four, five, six moves ahead, certain decisions.",
+      "translation": "没错，有些关键决定，我们会往前想三、四、五、六步。"
+    },
+    {
+      "id": "s061c04",
+      "speaker": "Jennifer Shahade",
+      "start": 1038.81,
+      "end": 1047.63,
+      "text": "But actually, what’s more important is staying present and making sure that you’re falsifying your moves using the scientific method to say,",
+      "translation": "但更重要的其实是活在当下，用科学方法去证伪（falsify）自己的走法："
+    },
+    {
+      "id": "s061c05",
+      "speaker": "Jennifer Shahade",
+      "start": 1047.85,
+      "end": 1050.71,
+      "text": "if I make this move, what will he do?",
+      "translation": "我要是走这步，他会怎么应？"
+    },
+    {
+      "id": "s061c06",
+      "speaker": "Jennifer Shahade",
+      "start": 1051.09,
+      "end": 1052.57,
+      "text": "You know, and what are his options?",
+      "translation": "他有哪些选择？"
+    },
+    {
+      "id": "s061c07",
+      "speaker": "Jennifer Shahade",
+      "start": 1052.57,
+      "end": 1059.09,
+      "text": "Like suppose I’m looking at four options for myself, and then I’m looking at four counters by you for each option.",
+      "translation": "比如我先列出自己的四种走法，再对每一种去想你的四种反击。"
+    },
+    {
+      "id": "s061c08",
+      "speaker": "Jennifer Shahade",
+      "start": 1059.09,
+      "end": 1061.57,
+      "text": "Suddenly, that’s like way more than looking at ten moves ahead.",
+      "translation": "这一下子，比傻傻往前看十步还多得多。"
+    },
+    {
+      "id": "s061c09",
+      "speaker": "Jennifer Shahade",
+      "start": 1061.57,
+      "end": 1066.73,
+      "text": "In fact, we often say long variation, wrong variation, because if you think that far ahead,",
+      "translation": "所以我们常说「算得远，算得歪」（long variation, wrong variation）：往太远想，"
+    },
+    {
+      "id": "s061c10",
+      "speaker": "Jennifer Shahade",
+      "start": 1066.79,
+      "end": 1069.71,
+      "text": "a lot of times you’re missing something that’s right in front of you,",
+      "translation": "很多时候反而漏掉了眼皮底下最明显的那步，"
+    },
+    {
+      "id": "s061c11",
+      "speaker": "Jennifer Shahade",
+      "start": 1069.73,
+      "end": 1071.87,
+      "text": "and sometimes you’re not giving enough respect to your opponent.",
+      "translation": "也等于没把对手当回事。"
+    },
+    {
+      "id": "s061c12",
+      "speaker": "Jennifer Shahade",
+      "start": 1072.31,
+      "end": 1078.75,
+      "text": "You’re making so many assumptions about what the other guy will do that a lot of times everything past move three is waste.",
+      "translation": "你对对手会怎么走做了太多假设，结果第三步之后基本都是白费。"
+    },
+    {
+      "id": "s062c01",
+      "speaker": "Alok Jha",
+      "start": 1079.61,
+      "end": 1082.71,
+      "text": "So the opening and the middle game, and the way you play it in chess,",
+      "translation": "所以开局和中局，下棋是这么个路子："
+    },
+    {
+      "id": "s062c02",
+      "speaker": "Alok Jha",
+      "start": 1082.79,
+      "end": 1086.47,
+      "text": "the opening you’ve got lots and lots of choices ahead of you, so you play a set path,",
+      "translation": "开局面前选择一大堆，你就按一套现成的路子走；"
+    },
+    {
+      "id": "s062c03",
+      "speaker": "Alok Jha",
+      "start": 1086.47,
+      "end": 1088.35,
+      "text": "and the middle game there’s lots of infinite choices.",
+      "translation": "到了中局，选择几乎无穷无尽。"
+    },
+    {
+      "id": "s062c04",
+      "speaker": "Alok Jha",
+      "start": 1088.39,
+      "end": 1091.39,
+      "text": "Again, it’s similar to how we live life, isn’t it?",
+      "translation": "这跟过日子还真像，对吧？"
+    },
+    {
+      "id": "s062c05",
+      "speaker": "Alok Jha",
+      "start": 1091.39,
+      "end": 1096.03,
+      "text": "At the beginning, everything is possible, so you kind of have to go down some quite well-trodden paths.",
+      "translation": "一开始什么都有可能，所以你只能先挑几条大家常走的路（well-trodden paths）。"
+    },
+    {
+      "id": "s062c06",
+      "speaker": "Alok Jha",
+      "start": 1098.17,
+      "end": 1102.39,
+      "text": "Let’s say education, other things like that, and then after once you’ve got your education, your middle game, your middle life,",
+      "translation": "比如读书、诸如此类。等书读完了，就进了人生的「中局」，"
+    },
+    {
+      "id": "s062c07",
+      "speaker": "Alok Jha",
+      "start": 1102.39,
+      "end": 1105.33,
+      "text": "if you like, then you’ve got all these different opportunities.",
+      "translation": "各种机会一下子摊开在面前。"
+    },
+    {
+      "id": "s062c08",
+      "speaker": "Alok Jha",
+      "start": 1105.77,
+      "end": 1111.23,
+      "text": "Do you think that chess players are Thinking about life in this way, do they make these parallels?",
+      "translation": "你觉得棋手会这样联想人生、做这种类比吗？"
+    },
+    {
+      "id": "s063c01",
+      "speaker": "Jennifer Shahade",
+      "start": 1111.87,
+      "end": 1117.67,
+      "text": "Chess players often take weird paths in their lives because it’s a very intense lifestyle where there’s a lot of travelling,",
+      "translation": "棋手的人生路往往走得挺另类，因为这行强度大，老得四处跑，"
+    },
+    {
+      "id": "s063c02",
+      "speaker": "Jennifer Shahade",
+      "start": 1118.11,
+      "end": 1123.47,
+      "text": "there’s a lot of uncertainty, and that uncertainty is mirrored in the game itself.",
+      "translation": "不确定性也高，而这点正好映在棋里。"
+    },
+    {
+      "id": "s063c03",
+      "speaker": "Jennifer Shahade",
+      "start": 1123.97,
+      "end": 1129.29,
+      "text": "That’s what I want people to take away from the middle game of chess: that because you can’t memorise it,",
+      "translation": "我想让大家从中局带走的是：背不了、也算不清，"
+    },
+    {
+      "id": "s063c04",
+      "speaker": "Jennifer Shahade",
+      "start": 1129.29,
+      "end": 1134.13,
+      "text": "and because it’s too difficult to calculate in the end, because there’s still all those billions of possibilities,",
+      "translation": "毕竟还有几十亿种可能，"
+    },
+    {
+      "id": "s063c05",
+      "speaker": "Jennifer Shahade",
+      "start": 1134.59,
+      "end": 1138.59,
+      "text": "you have to at some point make decisions under uncertainty.",
+      "translation": "所以总得在某个时刻，带着不确定去拍板。"
+    },
+    {
+      "id": "s063c06",
+      "speaker": "Jennifer Shahade",
+      "start": 1139.17,
+      "end": 1141.15,
+      "text": "You cannot know that you’re making the best move.",
+      "translation": "你不可能知道自己走的就是最好的一步。"
+    },
+    {
+      "id": "s063c07",
+      "speaker": "Jennifer Shahade",
+      "start": 1141.53,
+      "end": 1148.75,
+      "text": "All you can do is know that you made the process to select a move that seemed best at the time,",
+      "translation": "你能确定的，只是自己走了一套流程，选出了当时看着最好的一步；"
+    },
+    {
+      "id": "s063c08",
+      "speaker": "Jennifer Shahade",
+      "start": 1148.75,
+      "end": 1154.29,
+      "text": "and you have to start getting comfortable with that about being decisive, even at the risk of looking foolish.",
+      "translation": "你得慢慢接受这种状态，敢下决断，哪怕看起来会显得傻。"
+    },
+    {
+      "id": "s064c01",
+      "speaker": "Alok Jha",
+      "start": 1155.05,
+      "end": 1157.55,
+      "text": "What biases or mistakes do people make in these situations?",
+      "translation": "人在这种时候容易犯哪些偏差或错误？"
+    },
+    {
+      "id": "s064c02",
+      "speaker": "Alok Jha",
+      "start": 1158.01,
+      "end": 1159.05,
+      "text": "So you list a few in the book.",
+      "translation": "书里你列了好几个。"
+    },
+    {
+      "id": "s064c03",
+      "speaker": "Alok Jha",
+      "start": 1159.29,
+      "end": 1161.51,
+      "text": "The anchoring effect, for example, I found quite interesting.",
+      "translation": "比如锚定效应（anchoring effect），我觉得挺有意思。"
+    },
+    {
+      "id": "s064c04",
+      "speaker": "Alok Jha",
+      "start": 1161.51,
+      "end": 1164.93,
+      "text": "You know, the idea to move towards things that you’re familiar with.",
+      "translation": "就是人会不自觉往自己熟悉的东西上靠。"
+    },
+    {
+      "id": "s064c05",
+      "speaker": "Alok Jha",
+      "start": 1164.93,
+      "end": 1166.23,
+      "text": "Yeah, that’s one in which.",
+      "translation": "对，这个就是……"
+    },
+    {
+      "id": "s065c01",
+      "speaker": "Jennifer Shahade",
+      "start": 1166.23,
+      "end": 1168.63,
+      "text": "Pattern recognition basically goes too far.",
+      "translation": "说白了，就是模式识别过了头。"
+    },
+    {
+      "id": "s065c02",
+      "speaker": "Jennifer Shahade",
+      "start": 1169.19,
+      "end": 1174.29,
+      "text": "So there was a study in which they showed chess players, strong chess players, by the way,",
+      "translation": "有个研究给棋手看局面，注意，都是水平很高的棋手，"
+    },
+    {
+      "id": "s065c03",
+      "speaker": "Jennifer Shahade",
+      "start": 1174.59,
+      "end": 1176.75,
+      "text": "a position in which there were two winning variations.",
+      "translation": "这个局面里有两条能赢的走法。"
+    },
+    {
+      "id": "s065c04",
+      "speaker": "Jennifer Shahade",
+      "start": 1176.75,
+      "end": 1179.41,
+      "text": "One was a very typical, familiar pattern.",
+      "translation": "一条是很典型、很眼熟的棋型。"
+    },
+    {
+      "id": "s065c05",
+      "speaker": "Jennifer Shahade",
+      "start": 1179.81,
+      "end": 1183.21,
+      "text": "One was even stronger and faster, but much less typical.",
+      "translation": "另一条更快、更强，但没那么常见。"
+    },
+    {
+      "id": "s065c06",
+      "speaker": "Jennifer Shahade",
+      "start": 1184.01,
+      "end": 1186.59,
+      "text": "And most of them picked the familiar pattern in that case.",
+      "translation": "结果大多数人挑了眼熟的那条。"
+    },
+    {
+      "id": "s065c07",
+      "speaker": "Jennifer Shahade",
+      "start": 1187.15,
+      "end": 1195.25,
+      "text": "But when there was only the more uncommon or difficult pattern to see, and the other familiar pattern didn’t exist.",
+      "translation": "可要是把那条熟悉的走法拿掉，只留下不常见、不好看出来的那条，"
+    },
+    {
+      "id": "s065c08",
+      "speaker": "Jennifer Shahade",
+      "start": 1195.81,
+      "end": 1198.85,
+      "text": "All the experts and masters were able to find this new way of winning,",
+      "translation": "所有专家和大师都找到了这个新的赢法。"
+    },
+    {
+      "id": "s065c09",
+      "speaker": "Jennifer Shahade",
+      "start": 1199.11,
+      "end": 1204.31,
+      "text": "and I thought that was really interesting because it shows like when you’re forced to, you can find that brilliant creative solution.",
+      "translation": "我觉得这点特别有意思：被逼到份上，人其实能想出很漂亮的创意解法。"
+    },
+    {
+      "id": "s065c10",
+      "speaker": "Jennifer Shahade",
+      "start": 1204.31,
+      "end": 1208.11,
+      "text": "But what might be blocking you is the fact that you have a good move. Yeah.",
+      "translation": "挡住你的，往往恰恰是「手里已经有个好走法」这件事。对。"
+    },
+    {
+      "id": "s065c11",
+      "speaker": "Jennifer Shahade",
+      "start": 1208.11,
+      "end": 1213.23,
+      "text": "And I think this is a really fantastic life lesson because when you have a good move,",
+      "translation": "我觉得这是极好的人生一课：当你有一个好走法时，"
+    },
+    {
+      "id": "s065c12",
+      "speaker": "Jennifer Shahade",
+      "start": 1213.29,
+      "end": 1218.41,
+      "text": "it often means that what’s going on in your life and your career is strong.",
+      "translation": "往往说明你生活和事业底子不错。"
+    },
+    {
+      "id": "s065c13",
+      "speaker": "Jennifer Shahade",
+      "start": 1218.47,
+      "end": 1225.15,
+      "text": "You’ve got something good going on, and it means that you might have something great going on, and you also have leverage.",
+      "translation": "眼下有点好东西，说不定还能更好，而且你还有退路。"
+    },
+    {
+      "id": "s065c14",
+      "speaker": "Jennifer Shahade",
+      "start": 1225.15,
+      "end": 1229.13,
+      "text": "Because you can always fall back on the good move, so it’s actually great life advice.",
+      "translation": "因为随时可以退回到那个好走法，所以这句话特别实用。"
+    },
+    {
+      "id": "s065c15",
+      "speaker": "Jennifer Shahade",
+      "start": 1229.25,
+      "end": 1234.39,
+      "text": "When you see a good move, look for a better move, and it’s something I talk about later in the book too,",
+      "translation": "看到好走法，就再找找有没有更好的。书后面我还聊到连胜，"
+    },
+    {
+      "id": "s065c16",
+      "speaker": "Jennifer Shahade",
+      "start": 1234.69,
+      "end": 1238.83,
+      "text": "where I talk about streaks and the idea of the hot hand in chess.",
+      "translation": "也就是棋里的「热手效应」（hot hand）。"
+    },
+    {
+      "id": "s065c17",
+      "speaker": "Jennifer Shahade",
+      "start": 1239.61,
+      "end": 1244.93,
+      "text": "One famous saying in chess is that if you’re winning a bunch of games, you keep playing.",
+      "translation": "棋坛有句老话：连赢几盘的时候，就别停，继续下。"
+    },
+    {
+      "id": "s065c18",
+      "speaker": "Jennifer Shahade",
+      "start": 1245.17,
+      "end": 1251.13,
+      "text": "Same in poker, you don’t usually get up if you have that hot hand because you want to.",
+      "translation": "打扑克也一样，手气正顺的时候谁舍得起身走人，当然想"
+    },
+    {
+      "id": "s066c01",
+      "speaker": "Alok Jha",
+      "start": 1251.13,
+      "end": 1252.17,
+      "text": "Make the most of your streak.",
+      "translation": "把这波连胜吃干抹净。"
+    },
+    {
+      "id": "s066c02",
+      "speaker": "Alok Jha",
+      "start": 1252.55,
+      "end": 1257.47,
+      "text": "So the hot hand thing that you’re talking about is that just something that chess players will think they’ve won one game,",
+      "translation": "你说的「热手」，是不是指棋手赢了之后就觉得"
+    },
+    {
+      "id": "s066c03",
+      "speaker": "Alok Jha",
+      "start": 1257.57,
+      "end": 1259.61,
+      "text": "so something’s going on in their brains to help them win more.",
+      "translation": "自己脑子里有什么东西在帮着继续赢？"
+    },
+    {
+      "id": "s066c04",
+      "speaker": "Alok Jha",
+      "start": 1260.05,
+      "end": 1261.99,
+      "text": "That can’t be a real effect. So the",
+      "translation": "这总不可能是真有效吧。所以，那个……"
+    },
+    {
+      "id": "s067c01",
+      "speaker": "Jennifer Shahade",
+      "start": 1262.19,
+      "end": 1266.99,
+      "text": "Hand is an effect or a fallacy, depending on what camp you’re in.",
+      "translation": "「热手」到底算真效应还是错觉，看你站哪一阵营。"
+    },
+    {
+      "id": "s067c02",
+      "speaker": "Jennifer Shahade",
+      "start": 1267.55,
+      "end": 1272.01,
+      "text": "That analyses when a basketball player keeps making one shot after another.",
+      "translation": "这原本是在研究篮球运动员为什么能一个接一个投进。"
+    },
+    {
+      "id": "s067c03",
+      "speaker": "Jennifer Shahade",
+      "start": 1272.33,
+      "end": 1279.47,
+      "text": "So, is this a hot hand, or is it just us fooled by randomness because we underrate streaks?",
+      "translation": "到底是手真热了，还是我们低估了连胜、被随机性骗了？"
+    },
+    {
+      "id": "s067c04",
+      "speaker": "Jennifer Shahade",
+      "start": 1280.01,
+      "end": 1283.71,
+      "text": "And I think it has a real effect based on confidence and flow. Confidence.",
+      "translation": "我觉得它靠自信和心流，确实有真实作用。自信。"
+    },
+    {
+      "id": "s067c05",
+      "speaker": "Jennifer Shahade",
+      "start": 1283.71,
+      "end": 1288.59,
+      "text": "So, a lot of times when you’re playing well, your body just kind of gets into this like flow state,",
+      "translation": "很多时候状态一好，身体就自然进了那种心流状态，"
+    },
+    {
+      "id": "s067c06",
+      "speaker": "Jennifer Shahade",
+      "start": 1288.59,
+      "end": 1294.65,
+      "text": "and the Physical ability to believe in yourself and knowing what you feel like when you’re a winner,",
+      "translation": "加上相信自己、记得自己赢起来是什么感觉，这股劲儿是实打实的。"
+    },
+    {
+      "id": "s067c07",
+      "speaker": "Jennifer Shahade",
+      "start": 1295.53,
+      "end": 1301.07,
+      "text": "and I think that there has been a lot written about how to come back from failure, how to bounce back,",
+      "translation": "关于怎么从失败里爬起来、怎么反弹，已经写了很多；"
+    },
+    {
+      "id": "s067c08",
+      "speaker": "Jennifer Shahade",
+      "start": 1301.25,
+      "end": 1307.05,
+      "text": "and in my opinion, there needs to be even more attention paid to the spirit of relentlessness.",
+      "translation": "但我觉得，「不达不休」这股韧劲（relentlessness），值得更多关注。"
+    },
+    {
+      "id": "s067c09",
+      "speaker": "Jennifer Shahade",
+      "start": 1307.27,
+      "end": 1310.85,
+      "text": "That when you have a good move, when you’re in a good spot, when you’re on the roll,",
+      "translation": "手里有好棋、位置有利、正连着赢的时候，"
+    },
+    {
+      "id": "s067c10",
+      "speaker": "Jennifer Shahade",
+      "start": 1311.25,
+      "end": 1313.13,
+      "text": "keep going and get as much as you can.",
+      "translation": "就别收手，能拿多少拿多少。"
+    },
+    {
+      "id": "s068c01",
+      "speaker": "Alok Jha",
+      "start": 1313.13,
+      "end": 1316.15,
+      "text": "Yeah, I mean that that sounds very growth mindset like.",
+      "translation": "嗯，听着很像「成长型思维」（growth mindset）。"
+    },
+    {
+      "id": "s068c02",
+      "speaker": "Alok Jha",
+      "start": 1316.15,
+      "end": 1318.29,
+      "text": "To be honest with you, and it’s the kind of the vibe that are people who relentlessly innovate, want to do.",
+      "translation": "说实话，这也是那些不停创新的人最想要的状态。"
+    },
+    {
+      "id": "s068c03",
+      "speaker": "Alok Jha",
+      "start": 1321.49,
+      "end": 1323.99,
+      "text": "You’ve got this great company, you’ve got this great idea.",
+      "translation": "你已有了一家不错的公司、一个很棒的点子，"
+    },
+    {
+      "id": "s068c04",
+      "speaker": "Alok Jha",
+      "start": 1324.27,
+      "end": 1325.79,
+      "text": "What about finding a better one? Even more.",
+      "translation": "能不能再找出一个更好的？再往前冲一把？"
+    },
+    {
+      "id": "s068c05",
+      "speaker": "Alok Jha",
+      "start": 1325.97,
+      "end": 1328.11,
+      "text": "There’s a very scientific mindset to that, actually. Yeah.",
+      "translation": "这其实挺讲科学精神的。对。"
+    },
+    {
+      "id": "s068c06",
+      "speaker": "Alok Jha",
+      "start": 1328.57,
+      "end": 1330.93,
+      "text": "Don’t be don’t be happy with just what you’ve got.",
+      "translation": "别满足于眼下这点成绩。"
+    },
+    {
+      "id": "s069c01",
+      "speaker": "Jennifer Shahade",
+      "start": 1331.29,
+      "end": 1334.55,
+      "text": "Yeah, I’ve been actually a little bit bad at that at certain points in my career. So I’ve.",
+      "translation": "这一点我职业生涯里有过好几回没做好。"
+    },
+    {
+      "id": "s069c02",
+      "speaker": "Jennifer Shahade",
+      "start": 1334.55,
+      "end": 1335.87,
+      "text": "I mean, who isn’t, right?",
+      "translation": "不过谁没有呢，对吧？"
+    },
+    {
+      "id": "s069c03",
+      "speaker": "Jennifer Shahade",
+      "start": 1336.05,
+      "end": 1340.07,
+      "text": "Well, yeah, because my instinct is like, I win a big poker tournament, I win a big chess tournament,",
+      "translation": "我的本能是：赢了大型扑克赛、赢了大型棋赛，"
+    },
+    {
+      "id": "s069c04",
+      "speaker": "Jennifer Shahade",
+      "start": 1340.13,
+      "end": 1340.97,
+      "text": "I want to celebrate.",
+      "translation": "就想先庆祝一下。"
+    },
+    {
+      "id": "s069c05",
+      "speaker": "Jennifer Shahade",
+      "start": 1340.97,
+      "end": 1348.79,
+      "text": "But the truth is that it’s almost better to like treat yourself when things are going poorly, and to actually go, go,",
+      "translation": "可实话实说，更聪明的做法反而是不顺的时候哄哄自己，"
+    },
+    {
+      "id": "s069c06",
+      "speaker": "Jennifer Shahade",
+      "start": 1348.85,
+      "end": 1350.07,
+      "text": "go when things are going well.",
+      "translation": "顺的时候一路冲、冲、冲。"
+    },
+    {
+      "id": "s069c07",
+      "speaker": "Jennifer Shahade",
+      "start": 1350.07,
+      "end": 1353.77,
+      "text": "And it’s funny, I I remember when I won my first U.S.",
+      "translation": "说来好笑，我记得我拿第一个美国全国冠军的时候，"
+    },
+    {
+      "id": "s069c08",
+      "speaker": "Jennifer Shahade",
+      "start": 1353.77,
+      "end": 1357.17,
+      "text": "Championship title, I fell into this trap because.",
+      "translation": "就掉进了这个坑，原因是……"
+    },
+    {
+      "id": "s069c09",
+      "speaker": "Jennifer Shahade",
+      "start": 1357.17,
+      "end": 1359.37,
+      "text": "I had already clinched the title,",
+      "translation": "冠军已经到手了，"
+    },
+    {
+      "id": "s069c10",
+      "speaker": "Jennifer Shahade",
+      "start": 1359.37,
+      "end": 1362.61,
+      "text": "but I had a norm that I was going for in the final round—a grandmaster norm—and I fluffed the game.",
+      "translation": "可最后一轮我还想凑够特级大师等级分标准（grandmaster norm），结果把棋下砸了。"
+    },
+    {
+      "id": "s069c11",
+      "speaker": "Jennifer Shahade",
+      "start": 1365.63,
+      "end": 1366.75,
+      "text": "I just played horribly,",
+      "translation": "下得一塌糊涂，"
+    },
+    {
+      "id": "s069c12",
+      "speaker": "Jennifer Shahade",
+      "start": 1366.75,
+      "end": 1371.61,
+      "text": "and part of the reason was I was so excited that I already won that I wasn’t thinking about winning more.",
+      "translation": "一部分原因就是太兴奋了，光顾着「我已经赢了」，没想着再赢下去。"
+    },
+    {
+      "id": "s069c13",
+      "speaker": "Jennifer Shahade",
+      "start": 1371.61,
+      "end": 1379.05,
+      "text": "And many years later, another Jennifer—in fact, her name is Jennifer Yu—she was winning her first U.S.",
+      "translation": "很多年后，另一位 Jennifer——她叫 Jennifer Yu——也在争第一个美国冠军，"
+    },
+    {
+      "id": "s069c14",
+      "speaker": "Jennifer Shahade",
+      "start": 1379.05,
+      "end": 1386.03,
+      "text": "Championship title, and after she clinched, she still had a game to go, and so I was watching her final game.",
+      "translation": "锁定冠军之后还剩一轮，我就盯着她那盘决胜局看。"
+    },
+    {
+      "id": "s069c15",
+      "speaker": "Jennifer Shahade",
+      "start": 1386.03,
+      "end": 1389.13,
+      "text": "And she just played fantastic and won again.",
+      "translation": "她下得特别漂亮，又赢了一盘。"
+    },
+    {
+      "id": "s069c16",
+      "speaker": "Jennifer Shahade",
+      "start": 1389.13,
+      "end": 1392.33,
+      "text": "And after hers, I was like, like, how did you do that?",
+      "translation": "看完我就问：你怎么做到的？"
+    },
+    {
+      "id": "s069c17",
+      "speaker": "Jennifer Shahade",
+      "start": 1392.33,
+      "end": 1395.25,
+      "text": "She said, No, I thought it was more important to win because I already clinched it because I was a champion.",
+      "translation": "她说：不，我觉得这时候更该赢，因为冠军已经是我的了，我是冠军了。"
+    },
+    {
+      "id": "s069c18",
+      "speaker": "Jennifer Shahade",
+      "start": 1397.85,
+      "end": 1398.69,
+      "text": "I needed to show everyone.",
+      "translation": "我得让大家看看。"
+    },
+    {
+      "id": "s069c19",
+      "speaker": "Jennifer Shahade",
+      "start": 1398.69,
+      "end": 1400.73,
+      "text": "To show you, you’re continuing champion. Yeah.",
+      "translation": "让你看看，冠军是连续赢下去的。对。"
+    },
+    {
+      "id": "s069c20",
+      "speaker": "Jennifer Shahade",
+      "start": 1400.73,
+      "end": 1402.67,
+      "text": "I needed to show everyone that a champion wins.",
+      "translation": "我得让大家看到，冠军就是会赢。"
+    },
+    {
+      "id": "s070c01",
+      "speaker": "Alok Jha",
+      "start": 1402.91,
+      "end": 1405.13,
+      "text": "Does that not mean though, if you win a game and you win another game,",
+      "translation": "可这么说来，赢一盘再赢一盘，"
+    },
+    {
+      "id": "s070c02",
+      "speaker": "Alok Jha",
+      "start": 1405.15,
+      "end": 1406.75,
+      "text": "you just have to keep playing until you keep winning, and then you’ll never stop?",
+      "translation": "是不是就得一直下到永远赢下去，永远停不了？"
+    },
+    {
+      "id": "s070c03",
+      "speaker": "Alok Jha",
+      "start": 1409.33,
+      "end": 1410.43,
+      "text": "What if you’re just that good?",
+      "translation": "万一真那么强呢？"
+    },
+    {
+      "id": "s070c04",
+      "speaker": "Alok Jha",
+      "start": 1410.67,
+      "end": 1413.49,
+      "text": "Well, the tournament ends, and that’s you have to get asleep at some point.",
+      "translation": "比赛总会结束，人总得睡觉吧。"
+    },
+    {
+      "id": "s071c01",
+      "speaker": "Jennifer Shahade",
+      "start": 1413.49,
+      "end": 1417.93,
+      "text": "And that’s actually one of the reasons that the hot hand theory was first thought to be a cognitive bias,",
+      "translation": "这也正是「热手理论」起初被当成认知偏差、"
+    },
+    {
+      "id": "s071c02",
+      "speaker": "Jennifer Shahade",
+      "start": 1417.93,
+      "end": 1428.37,
+      "text": "and then that was overturned later by a subsequent paper, was that this effect of the basketball quarter ending was understated, right?",
+      "translation": "后来又被另一篇论文推翻的原因之一：大家低估了「篮球一节打完」这个截断效应（end-of-quarter effect），对吧？"
+    },
+    {
+      "id": "s071c03",
+      "speaker": "Jennifer Shahade",
+      "start": 1428.45,
+      "end": 1432.57,
+      "text": "So the data didn’t show what would have happened if the quarter kind of continued.",
+      "translation": "数据没法显示，如果那一节继续打下去会怎样。"
+    },
+    {
+      "id": "s071c04",
+      "speaker": "Jennifer Shahade",
+      "start": 1432.83,
+      "end": 1435.21,
+      "text": "So the hot hand was underestimated because of that.",
+      "translation": "所以「热手」就被低估了。"
+    },
+    {
+      "id": "s071c05",
+      "speaker": "Jennifer Shahade",
+      "start": 1435.43,
+      "end": 1438.35,
+      "text": "So it’s the same thing in chess, like if the tournament ends,",
+      "translation": "下棋也一样，比赛一结束，"
+    },
+    {
+      "id": "s071c06",
+      "speaker": "Jennifer Shahade",
+      "start": 1438.49,
+      "end": 1441.57,
+      "text": "then the hot hand is not going to continue to stay with you like a week later.",
+      "translation": "那股热乎劲儿过个礼拜也不会还跟着你。"
+    },
+    {
+      "id": "s071c07",
+      "speaker": "Jennifer Shahade",
+      "start": 1443.37,
+      "end": 1444.75,
+      "text": "You’re gonna lose that confidence a little bit.",
+      "translation": "那份自信会慢慢淡掉一点。"
+    },
+    {
+      "id": "s072c01",
+      "speaker": "Alok Jha",
+      "start": 1444.75,
+      "end": 1445.49,
+      "text": "Yeah.",
+      "translation": "嗯。"
+    },
+    {
+      "id": "s072c02",
+      "speaker": "Alok Jha",
+      "start": 1445.49,
+      "end": 1450.73,
+      "text": "I mean, another factor in all of this, especially competitive chess playing, is that it can be quite stressful, right?",
+      "translation": "再说另一个因素，尤其是竞技国际象棋，压力其实挺大的，对吧？"
+    },
+    {
+      "id": "s072c03",
+      "speaker": "Alok Jha",
+      "start": 1450.93,
+      "end": 1457.45,
+      "text": "How do you deal with that when you’re having to make decisions that could have all sorts of implications in a sort of stressful situation?",
+      "translation": "在那种紧绷的场面里，每步棋都可能带来各种后果，你怎么顶住？"
+    },
+    {
+      "id": "s072c04",
+      "speaker": "Alok Jha",
+      "start": 1458.35,
+      "end": 1462.29,
+      "text": "I mean, maybe for a grandmaster, it’s you’re able to control the stress a bit,",
+      "translation": "特级大师也许能稍微把压力控住一点，"
+    },
+    {
+      "id": "s072c05",
+      "speaker": "Alok Jha",
+      "start": 1462.29,
+      "end": 1463.91,
+      "text": "but there must be some level of it still.",
+      "translation": "但多少总还是会有的吧。"
+    },
+    {
+      "id": "s073c01",
+      "speaker": "Jennifer Shahade",
+      "start": 1463.91,
+      "end": 1464.73,
+      "text": "Oh yeah, no.",
+      "translation": "哎，对，不会不紧张的。"
+    },
+    {
+      "id": "s073c02",
+      "speaker": "Jennifer Shahade",
+      "start": 1464.73,
+      "end": 1466.57,
+      "text": "I mean, I still get super nervous.",
+      "translation": "我到现在还会特别紧张。"
+    },
+    {
+      "id": "s073c03",
+      "speaker": "Jennifer Shahade",
+      "start": 1467.05,
+      "end": 1470.65,
+      "text": "I remember my very first international chess game playing for USA.",
+      "translation": "记得我第一次代表美国参加国际比赛，"
+    },
+    {
+      "id": "s073c04",
+      "speaker": "Jennifer Shahade",
+      "start": 1470.65,
+      "end": 1476.63,
+      "text": "I was in Brazil and I was fourteen, just about to turn fifteen, and it was the very first round.",
+      "translation": "那是在巴西，我十四岁、快满十五，第一轮上场。"
+    },
+    {
+      "id": "s073c05",
+      "speaker": "Jennifer Shahade",
+      "start": 1476.63,
+      "end": 1482.29,
+      "text": "And I was playing against a local hero, and she had fans and media surrounding her.",
+      "translation": "对手是当地的明星棋手，身边围着粉丝和媒体。"
+    },
+    {
+      "id": "s073c06",
+      "speaker": "Jennifer Shahade",
+      "start": 1482.33,
+      "end": 1484.71,
+      "text": "I was so nervous, I literally felt I was going to throw up.",
+      "translation": "我紧张得简直要吐了。"
+    },
+    {
+      "id": "s073c07",
+      "speaker": "Jennifer Shahade",
+      "start": 1484.77,
+      "end": 1487.21,
+      "text": "It was those proverbial butterflies in your stomach.",
+      "translation": "就是那种常说的「心里七上八下」（butterflies in your stomach）。"
+    },
+    {
+      "id": "s073c08",
+      "speaker": "Jennifer Shahade",
+      "start": 1487.77,
+      "end": 1489.69,
+      "text": "I’d never really felt them to that extent before.",
+      "translation": "以前从没这么厉害过。"
+    },
+    {
+      "id": "s073c09",
+      "speaker": "Jennifer Shahade",
+      "start": 1490.05,
+      "end": 1493.73,
+      "text": "And then I played my best game I’ve ever played. Right. And so.",
+      "translation": "结果那盘是我下得最好的一盘。对。所以……"
+    },
+    {
+      "id": "s073c10",
+      "speaker": "Jennifer Shahade",
+      "start": 1493.73,
+      "end": 1496.65,
+      "text": "So does the stress help? Yeah, yeah.",
+      "translation": "那压力是不是反而帮了忙？是，确实是。"
+    },
+    {
+      "id": "s073c11",
+      "speaker": "Jennifer Shahade",
+      "start": 1496.65,
+      "end": 1500.79,
+      "text": "And after that, I always recognise those butterflies as potentially a good thing.",
+      "translation": "从那以后，我一有这种「胃里扑腾」，就把它当成可能是好事。"
+    },
+    {
+      "id": "s073c12",
+      "speaker": "Jennifer Shahade",
+      "start": 1501.21,
+      "end": 1506.23,
+      "text": "And in fact, if I’m in a big game or a big speech or something important, and I feel none of that,",
+      "translation": "甚至遇到大赛、重要演讲，如果一点紧张感都没有，"
+    },
+    {
+      "id": "s073c13",
+      "speaker": "Jennifer Shahade",
+      "start": 1506.57,
+      "end": 1507.43,
+      "text": "that actually is a little worrisome.",
+      "translation": "我反倒会有点犯嘀咕。"
+    },
+    {
+      "id": "s073c14",
+      "speaker": "Jennifer Shahade",
+      "start": 1507.43,
+      "end": 1509.25,
+      "text": "I’m like, wait, what’s going on?",
+      "translation": "我会想：等等，怎么回事？"
+    },
+    {
+      "id": "s073c15",
+      "speaker": "Jennifer Shahade",
+      "start": 1509.25,
+      "end": 1510.93,
+      "text": "Why am I not feeling a little bit nervous?",
+      "translation": "怎么一点都不紧张？"
+    },
+    {
+      "id": "s073c16",
+      "speaker": "Jennifer Shahade",
+      "start": 1511.19,
+      "end": 1514.07,
+      "text": "Because the stakes are high, so I should feel nervous.",
+      "translation": "这事儿分量这么重，我该紧张的。"
+    },
+    {
+      "id": "s073c17",
+      "speaker": "Jennifer Shahade",
+      "start": 1514.23,
+      "end": 1516.91,
+      "text": "And this is actually something that a lot of athletes echo,",
+      "translation": "不少运动员也有同感，"
+    },
+    {
+      "id": "s073c18",
+      "speaker": "Jennifer Shahade",
+      "start": 1517.53,
+      "end": 1524.13,
+      "text": "that they feel nervous and they just embrace it as A sign that they’ve been given a great opportunity",
+      "translation": "他们紧张时不去压它，反而把这当成自己拿到了一个好机会，"
+    },
+    {
+      "id": "s073c19",
+      "speaker": "Jennifer Shahade",
+      "start": 1524.13,
+      "end": 1525.49,
+      "text": "to excel under pressure,",
+      "translation": "能在压力下发挥出色的机会，"
+    },
+    {
+      "id": "s073c20",
+      "speaker": "Jennifer Shahade",
+      "start": 1525.49,
+      "end": 1526.63,
+      "text": "rather than as a curse.",
+      "translation": "而不是当成诅咒。"
+    },
+    {
+      "id": "s074c01",
+      "speaker": "Alok Jha",
+      "start": 1527.51,
+      "end": 1529.81,
+      "text": "What are the limits, do you think,",
+      "translation": "那你觉得，把下棋练出来的这些招数用到生活里、帮自己做决定，"
+    },
+    {
+      "id": "s074c02",
+      "speaker": "Alok Jha",
+      "start": 1530.43,
+      "end": 1536.91,
+      "text": "to using all of these practises from playing chess as a way to sort of keep your life decisions moving?",
+      "translation": "界限在哪儿？"
+    },
+    {
+      "id": "s074c03",
+      "speaker": "Alok Jha",
+      "start": 1537.01,
+      "end": 1539.81,
+      "text": "I mean, life’s a lot messier than chess or even poker.",
+      "translation": "毕竟生活比国际象棋、甚至比扑克都乱得多。"
+    },
+    {
+      "id": "s074c04",
+      "speaker": "Alok Jha",
+      "start": 1540.57,
+      "end": 1541.99,
+      "text": "Yeah, life is messier than.",
+      "translation": "对，生活是更乱，"
+    },
+    {
+      "id": "s075c01",
+      "speaker": "Jennifer Shahade",
+      "start": 1541.99,
+      "end": 1543.73,
+      "text": "Chess in particular isn’t that the case.",
+      "translation": "国际象棋尤其不是这样。"
+    },
+    {
+      "id": "s075c02",
+      "speaker": "Jennifer Shahade",
+      "start": 1544.47,
+      "end": 1549.35,
+      "text": "Well, I guess one of the limitations in chess in particular is that chess is a game of complete information,",
+      "translation": "我想国际象棋的一个局限是：它是完全信息（complete information）游戏，"
+    },
+    {
+      "id": "s075c03",
+      "speaker": "Jennifer Shahade",
+      "start": 1549.95,
+      "end": 1554.95,
+      "text": "so you have a degree of control in chess that you don’t necessarily have in life,",
+      "translation": "你能掌控的程度，生活里未必有。"
+    },
+    {
+      "id": "s075c04",
+      "speaker": "Jennifer Shahade",
+      "start": 1555.79,
+      "end": 1559.57,
+      "text": "and that I think is something that’s very attractive to chess to some people—that they control it and they don’t have",
+      "translation": "有些人就喜欢棋这一点——一切都握在自己手里，"
+    },
+    {
+      "id": "s075c05",
+      "speaker": "Jennifer Shahade",
+      "start": 1563.13,
+      "end": 1564.33,
+      "text": "to worry about getting unlucky.",
+      "translation": "不用担心倒霉走运。"
+    },
+    {
+      "id": "s075c06",
+      "speaker": "Jennifer Shahade",
+      "start": 1565.51,
+      "end": 1568.55,
+      "text": "But it’s also deceptive because.",
+      "translation": "可这也有迷惑性，因为……"
+    },
+    {
+      "id": "s075c07",
+      "speaker": "Jennifer Shahade",
+      "start": 1568.55,
+      "end": 1572.61,
+      "text": "In life, there are so many cases where you played a perfect game of chess and you still lose,",
+      "translation": "生活里很多时候，你棋下得完美无缺，照样会输，"
+    },
+    {
+      "id": "s075c08",
+      "speaker": "Jennifer Shahade",
+      "start": 1573.13,
+      "end": 1576.49,
+      "text": "and so that’s definitely a reason why I really love poker as well.",
+      "translation": "所以我也特别爱打扑克。"
+    },
+    {
+      "id": "s075c09",
+      "speaker": "Jennifer Shahade",
+      "start": 1576.53,
+      "end": 1581.67,
+      "text": "Because poker teaches you that you can play perfectly and still lose, and that you can play horribly and win,",
+      "translation": "扑克教人：打得再好也可能输，打得再烂也可能赢；"
+    },
+    {
+      "id": "s075c10",
+      "speaker": "Jennifer Shahade",
+      "start": 1581.67,
+      "end": 1597.26,
+      "text": "and so that you have to kind of just judge the quality of a decision, not the outcome.",
+      "translation": "所以该评价的是决策本身的质量，而不是结果。"
+    },
+    {
+      "id": "s076c01",
+      "speaker": "Alok Jha",
+      "start": 1597.26,
+      "end": 1601.28,
+      "text": "Can I talk about computers now and how they’ve really changed the game of chess?",
+      "translation": "能聊聊计算机吗？它们可把国际象棋彻底改了。"
+    },
+    {
+      "id": "s076c02",
+      "speaker": "Alok Jha",
+      "start": 1601.72,
+      "end": 1606.96,
+      "text": "In your lifetime, we’ve seen computer programmes getting very good at chess,",
+      "translation": "你这辈子见着电脑程序越下越强，"
+    },
+    {
+      "id": "s076c03",
+      "speaker": "Alok Jha",
+      "start": 1606.96,
+      "end": 1611.752205365561,
+      "text": "but but also chess being used as an inspiration to develop even better computers.",
+      "translation": "同时也见着国际象棋反过来启发人们造出更强的电脑。"
+    },
+    {
+      "id": "s076c04",
+      "speaker": "Alok Jha",
+      "start": 1611.752205365561,
+      "end": 1618.94,
+      "text": "So, you know, in the 1990s, Garry Kasparov, the great chess player, was beaten by IBM’s Deep Blue. Big moment, right?",
+      "translation": "比如九十年代，棋王 Garry Kasparov 输给了 IBM 的「深蓝」（Deep Blue）。大事啊，对吧？"
+    },
+    {
+      "id": "s076c05",
+      "speaker": "Alok Jha",
+      "start": 1618.94,
+      "end": 1619.9,
+      "text": "A big moment in chess.",
+      "translation": "象棋史上的大事。"
+    },
+    {
+      "id": "s076c06",
+      "speaker": "Alok Jha",
+      "start": 1619.9,
+      "end": 1626.26,
+      "text": "What is it like to have lived through this sort of revolution of computers becoming so good at this game?",
+      "translation": "亲眼经历电脑把这项游戏下到这个地步，是什么感觉？"
+    },
+    {
+      "id": "s077c01",
+      "speaker": "Jennifer Shahade",
+      "start": 1627.0,
+      "end": 1630.56,
+      "text": "Oddly enough, I feel like it’s weirdly comforting because you know, of course,",
+      "translation": "说也奇怪，我反而觉得挺让人安心的。你知道，当然，"
+    },
+    {
+      "id": "s077c02",
+      "speaker": "Jennifer Shahade",
+      "start": 1630.56,
+      "end": 1635.54,
+      "text": "there’s this widespread panic about AI and what’s going to happen to the economy.",
+      "translation": "现在大家都在慌 AI 会把经济搅成什么样。"
+    },
+    {
+      "id": "s077c03",
+      "speaker": "Jennifer Shahade",
+      "start": 1635.72,
+      "end": 1640.04,
+      "text": "But I feel like chess is giving me a lesson that you can’t predict what’s going to happen,",
+      "translation": "但象棋给我的教训是：未来本来就没法预测，"
+    },
+    {
+      "id": "s077c04",
+      "speaker": "Jennifer Shahade",
+      "start": 1640.28,
+      "end": 1646.9,
+      "text": "so you might as well just kind of keep doing what you can to protect yourself and to improve and",
+      "translation": "所以不如一边尽量保护好自己、提升自己，一边"
+    },
+    {
+      "id": "s077c05",
+      "speaker": "Jennifer Shahade",
+      "start": 1646.9,
+      "end": 1647.88,
+      "text": "to enjoy your life.",
+      "translation": "把日子过好。"
+    },
+    {
+      "id": "s077c06",
+      "speaker": "Jennifer Shahade",
+      "start": 1647.88,
+      "end": 1654.26,
+      "text": "Because, for instance, I mean, when computers beat us in chess, we thought that the game might die. That’s it. It’s gone. Yeah.",
+      "translation": "比如说吧，当年电脑赢了人，我们都以为象棋要死了。完了，没戏了。对。"
+    },
+    {
+      "id": "s077c07",
+      "speaker": "Jennifer Shahade",
+      "start": 1654.38,
+      "end": 1656.46,
+      "text": "We also thought that the game would become more robotic.",
+      "translation": "还以为棋会变得越来越像机器。"
+    },
+    {
+      "id": "s077c08",
+      "speaker": "Jennifer Shahade",
+      "start": 1656.46,
+      "end": 1661.14,
+      "text": "And that people wouldn’t play with psychology as much because they had to copy the computers. Exact opposite.",
+      "translation": "大家会照抄电脑，不再怎么玩心理战了。结果完全相反。"
+    },
+    {
+      "id": "s077c09",
+      "speaker": "Jennifer Shahade",
+      "start": 1662.1,
+      "end": 1668.2,
+      "text": "Like AlphaZero came along, you know, people were playing much more psychologically and really thinking about the human element of the game.",
+      "translation": "等 AlphaZero（DeepMind 开发的 AI 棋手）一出来，人们反而更爱打心理战，更琢磨棋里「人」的那一面。"
+    },
+    {
+      "id": "s078c01",
+      "speaker": "Alok Jha",
+      "start": 1668.2,
+      "end": 1675.28,
+      "text": "Well, so let’s go through the taxonomy of this because the IBM Deep Blue victory in in the nineteen ninety seven,",
+      "translation": "那我们捋一捋这里面的门道：1997 年 IBM 的「深蓝」赢下那局，"
+    },
+    {
+      "id": "s078c02",
+      "speaker": "Alok Jha",
+      "start": 1675.28,
+      "end": 1679.78,
+      "text": "the computer basically calculated lots of different options.",
+      "translation": "电脑说到底就是把各种走法都算了一遍。"
+    },
+    {
+      "id": "s078c03",
+      "speaker": "Alok Jha",
+      "start": 1679.96,
+      "end": 1683.88,
+      "text": "It did the decision trees essentially, as we were talking about in its digital brain,",
+      "translation": "就像刚才说的，它在电子脑袋里搭决策树，"
+    },
+    {
+      "id": "s078c04",
+      "speaker": "Alok Jha",
+      "start": 1683.88,
+      "end": 1688.96,
+      "text": "and was able to predict from that which path through the maze it would need to take to beat Garry Kasparov.",
+      "translation": "再从中挑出穿过这座迷宫、击败 Garry Kasparov 的那条路。"
+    },
+    {
+      "id": "s078c05",
+      "speaker": "Alok Jha",
+      "start": 1689.58,
+      "end": 1694.28,
+      "text": "And then later versions, like AlphaZero, as you’ve mentioned from DeepMind,",
+      "translation": "后来像你提到的 DeepMind 的 AlphaZero，"
+    },
+    {
+      "id": "s078c06",
+      "speaker": "Alok Jha",
+      "start": 1694.56,
+      "end": 1698.68,
+      "text": "used machine learning and artificial intelligence to attack the game in a very different way.",
+      "translation": "则用机器学习（machine learning）和人工智能，换了套完全不同的路子来攻这项游戏。"
+    },
+    {
+      "id": "s078c07",
+      "speaker": "Alok Jha",
+      "start": 1699.04,
+      "end": 1703.88,
+      "text": "AlphaZero, of course, was not only good at chess but also Go and other games as well.",
+      "translation": "AlphaZero 不光棋下得好，围棋（Go）之类的也一样厉害。"
+    },
+    {
+      "id": "s078c08",
+      "speaker": "Alok Jha",
+      "start": 1704.26,
+      "end": 1711.36,
+      "text": "Is there a difference in the way that, let’s say, Deep Blue or AlphaZero approach chess compared to how humans approach chess?",
+      "translation": "那「深蓝」或者 AlphaZero 的下法，跟人比起来有区别吗？"
+    },
+    {
+      "id": "s079c01",
+      "speaker": "Jennifer Shahade",
+      "start": 1711.36,
+      "end": 1717.76,
+      "text": "When AlphaZero and Leela, which is also an open source engine based on those same concepts,",
+      "translation": "AlphaZero 和 Leela（同思路的开源引擎）在 2010 年代末登场时，"
+    },
+    {
+      "id": "s079c02",
+      "speaker": "Jennifer Shahade",
+      "start": 1718.32,
+      "end": 1725.62,
+      "text": "entered the scene in the late 2010s, what people were surprised by was that it made people play more human,",
+      "translation": "大家意外的是：它反倒把人带得「更像人」了，"
+    },
+    {
+      "id": "s079c03",
+      "speaker": "Jennifer Shahade",
+      "start": 1726.14,
+      "end": 1732.48,
+      "text": "because these machines were playing a different style that was a bit more aggressive, a bit more sacrificial,",
+      "translation": "因为这几台机器下得更凶、更敢弃子（sacrificial），"
+    },
+    {
+      "id": "s079c04",
+      "speaker": "Jennifer Shahade",
+      "start": 1732.6,
+      "end": 1735.26,
+      "text": "and they were also thinking more probabilistically.",
+      "translation": "而且更习惯用概率去想问题（probabilistically）。"
+    },
+    {
+      "id": "s079c05",
+      "speaker": "Jennifer Shahade",
+      "start": 1735.26,
+      "end": 1738.14,
+      "text": "So the old school engines, like the one that beat Garry Kasparov,",
+      "translation": "老一代引擎，比如打败 Garry Kasparov 的那个，"
+    },
+    {
+      "id": "s079c06",
+      "speaker": "Jennifer Shahade",
+      "start": 1739.82,
+      "end": 1745.62,
+      "text": "They would evaluate positions based on the unit of a pawn, so they would say how much pawns am I up,",
+      "translation": "是按「兵的单位」（pawn unit）来评估局面的，说白了就是数自己多出几个兵，"
+    },
+    {
+      "id": "s079c07",
+      "speaker": "Jennifer Shahade",
+      "start": 1745.64,
+      "end": 1750.0,
+      "text": "and sometimes that didn’t really make any sense because, you know, you can’t win a game by being up pawns;",
+      "translation": "可这有时根本说不通，光多几个兵赢不了棋，"
+    },
+    {
+      "id": "s079c08",
+      "speaker": "Jennifer Shahade",
+      "start": 1750.0,
+      "end": 1750.74,
+      "text": "you have to checkmate.",
+      "translation": "你得把对方将死才算赢。"
+    },
+    {
+      "id": "s079c09",
+      "speaker": "Jennifer Shahade",
+      "start": 1751.26,
+      "end": 1755.64,
+      "text": "Now the AlphaZeros and the Leelas evaluate positions in a different way.",
+      "translation": "现在的 AlphaZero、Leela 换了个评估办法。"
+    },
+    {
+      "id": "s079c10",
+      "speaker": "Jennifer Shahade",
+      "start": 1755.96,
+      "end": 1760.08,
+      "text": "They say what is the percentage chance that I’m going to win or draw the game, which is actually more human,",
+      "translation": "它们算的是「这局我赢或和的概率有多少」，这反而更贴近人的思路，"
+    },
+    {
+      "id": "s079c11",
+      "speaker": "Jennifer Shahade",
+      "start": 1760.08,
+      "end": 1768.2,
+      "text": "and so that really changed the game quite dramatically as chess players started to analyse their openings with both types of",
+      "translation": "棋手开始用这两类引擎一起拆开局，棋风因此变化很大……"
+    },
+    {
+      "id": "s080c01",
+      "speaker": "Alok Jha",
+      "start": 1768.98,
+      "end": 1772.12,
+      "text": "I’m curious to know what it feels like to play the sort of most cutting-edge models.",
+      "translation": "我挺好奇，跟最顶尖的这些模型下棋是什么感觉？"
+    },
+    {
+      "id": "s080c02",
+      "speaker": "Alok Jha",
+      "start": 1772.12,
+      "end": 1775.88,
+      "text": "You know, does it feel different to playing a person?",
+      "translation": "跟真人下，感觉不一样吗？"
+    },
+    {
+      "id": "s081c01",
+      "speaker": "Jennifer Shahade",
+      "start": 1775.88,
+      "end": 1776.88,
+      "text": "Yeah, nobody likes it.",
+      "translation": "对，没人爱跟电脑下。"
+    },
+    {
+      "id": "s081c02",
+      "speaker": "Jennifer Shahade",
+      "start": 1776.88,
+      "end": 1780.1510258780038,
+      "text": "I mean, very few people like playing computers, and that’s the other thing.",
+      "translation": "几乎没有谁喜欢跟计算机对弈，这也是个事儿。"
+    },
+    {
+      "id": "s081c03",
+      "speaker": "Jennifer Shahade",
+      "start": 1780.1510258780038,
+      "end": 1781.9117929759705,
+      "text": "It’s like, do you do it often?",
+      "translation": "你会经常下吗？"
+    },
+    {
+      "id": "s081c04",
+      "speaker": "Jennifer Shahade",
+      "start": 1781.9117929759705,
+      "end": 1782.918331792976,
+      "text": "No, very, very infrequently.",
+      "translation": "不，很少很少。"
+    },
+    {
+      "id": "s081c05",
+      "speaker": "Jennifer Shahade",
+      "start": 1782.918331792976,
+      "end": 1784.68,
+      "text": "Just, just to see what it’s like.",
+      "translation": "就是偶尔试试是什么感觉。"
+    },
+    {
+      "id": "s081c06",
+      "speaker": "Jennifer Shahade",
+      "start": 1784.68,
+      "end": 1786.14,
+      "text": "I mean, I sometimes play Claude and ChatGPT.",
+      "translation": "我有时候会跟 Claude 和 ChatGPT 下。"
+    },
+    {
+      "id": "s081c07",
+      "speaker": "Jennifer Shahade",
+      "start": 1786.14,
+      "end": 1789.752601643143,
+      "text": "I mean, because what are they like? Oh, they’re terrible.",
+      "translation": "它们下得怎么样？哦，烂得很。"
+    },
+    {
+      "id": "s081c08",
+      "speaker": "Jennifer Shahade",
+      "start": 1789.752601643143,
+      "end": 1792.28,
+      "text": "That’s fun because they’re they’re not good,",
+      "translation": "有意思是因为它们确实不行，"
+    },
+    {
+      "id": "s081c09",
+      "speaker": "Jennifer Shahade",
+      "start": 1792.28,
+      "end": 1796.42,
+      "text": "but it’s also kind of interesting because it can give you some insights into how they are lacking in other areas.",
+      "translation": "但顺便也能看出它们在别的方面是怎么掉链子的。"
+    },
+    {
+      "id": "s081c10",
+      "speaker": "Jennifer Shahade",
+      "start": 1796.84,
+      "end": 1801.52,
+      "text": "Like they will often play very good at the beginning, and then depending on what model you’re using,",
+      "translation": "它们常常开局下得挺好，然后看用的是哪个模型，"
+    },
+    {
+      "id": "s081c11",
+      "speaker": "Jennifer Shahade",
+      "start": 1801.88,
+      "end": 1804.84,
+      "text": "at some point it loses the thread, and even.",
+      "translation": "到某个点就断了线，甚至……"
+    },
+    {
+      "id": "s081c12",
+      "speaker": "Jennifer Shahade",
+      "start": 1804.84,
+      "end": 1811.46,
+      "text": "Struggles sometimes, especially earlier models, would struggle with long moves, like literally moving the bishop from here to here,",
+      "translation": "有些早期的模型连长距离走子都费劲，比如把象（bishop）从这儿挪到那儿，"
+    },
+    {
+      "id": "s081c13",
+      "speaker": "Jennifer Shahade",
+      "start": 1811.74,
+      "end": 1813.94,
+      "text": "or like two squares, would be much easier for it than here,",
+      "translation": "走两格反倒比走远容易得多，"
+    },
+    {
+      "id": "s081c14",
+      "speaker": "Jennifer Shahade",
+      "start": 1814.32,
+      "end": 1818.74,
+      "text": "because there’s too many squares that it might get confused that something else is on.",
+      "translation": "因为中间格子太多，它容易糊涂，以为上面还搁着别的子。"
+    },
+    {
+      "id": "s082c01",
+      "speaker": "Alok Jha",
+      "start": 1818.74,
+      "end": 1822.08,
+      "text": "So you move it across the board, and it won’t know what to do. It gets confused.",
+      "translation": "所以你把子从棋盘这头挪到那头，它就懵了，不知道该怎么走。"
+    },
+    {
+      "id": "s083c01",
+      "speaker": "Jennifer Shahade",
+      "start": 1822.08,
+      "end": 1822.68,
+      "text": "Exactly.",
+      "translation": "没错。"
+    },
+    {
+      "id": "s083c02",
+      "speaker": "Jennifer Shahade",
+      "start": 1822.68,
+      "end": 1823.66,
+      "text": "So whenever I played against them,",
+      "translation": "所以每次跟它们下，"
+    },
+    {
+      "id": "s083c03",
+      "speaker": "Jennifer Shahade",
+      "start": 1823.66,
+      "end": 1829.24,
+      "text": "I will always open up the board like wild position because I know that the longer the lines are, interesting,",
+      "translation": "我都会把局面搅得乱七八糟、大开大合，因为我知道，线路（lines）越长，"
+    },
+    {
+      "id": "s083c04",
+      "speaker": "Jennifer Shahade",
+      "start": 1829.62,
+      "end": 1831.24,
+      "text": "the more it might make a mistake.",
+      "translation": "它出错的可能就越大。"
+    },
+    {
+      "id": "s083c05",
+      "speaker": "Jennifer Shahade",
+      "start": 1831.24,
+      "end": 1833.76,
+      "text": "And then it also makes some interesting hallucinations.",
+      "translation": "而且它还会冒出些挺有意思的「幻觉」（hallucination）。"
+    },
+    {
+      "id": "s083c06",
+      "speaker": "Jennifer Shahade",
+      "start": 1833.76,
+      "end": 1840.22,
+      "text": "And that’s based on the fact that it’s looking for the move that’s most likely to be correct against similar moves. Yeah.",
+      "translation": "因为它找的是在相似局面里最可能正确的那步棋。对。"
+    },
+    {
+      "id": "s083c07",
+      "speaker": "Jennifer Shahade",
+      "start": 1840.28,
+      "end": 1845.5,
+      "text": "Not the game that we’re playing, but all of the games possible that have a similar script.",
+      "translation": "它看的不是我们正在下的这盘，而是所有走势类似的棋局。"
+    },
+    {
+      "id": "s083c08",
+      "speaker": "Jennifer Shahade",
+      "start": 1846.38,
+      "end": 1851.72,
+      "text": "And so if I play a move, like suppose I play something like knight takes knight, it’ll say like knight takes knight.",
+      "translation": "比如我走一步「马吃马」（knight takes knight），它也会回一步「马吃马」。"
+    },
+    {
+      "id": "s083c09",
+      "speaker": "Jennifer Shahade",
+      "start": 1852.8,
+      "end": 1856.52,
+      "text": "Because usually when a piece is captured, it’s recaptured, right?",
+      "translation": "因为通常一个子被吃掉，对方都会吃回来，对吧？"
+    },
+    {
+      "id": "s083c10",
+      "speaker": "Jennifer Shahade",
+      "start": 1856.7,
+      "end": 1860.4,
+      "text": "And so that’s like the pattern matching that it’s trying to do, and so it it kind of hallucinates a knight,",
+      "translation": "它就是在做这种模式匹配，结果凭空「幻觉」出一匹马，"
+    },
+    {
+      "id": "s083c11",
+      "speaker": "Jennifer Shahade",
+      "start": 1861.94,
+      "end": 1863.74,
+      "text": "and it’ll move the knight from the wrong position, basically.",
+      "translation": "再去挪一匹根本不在那个位置上的马。"
+    },
+    {
+      "id": "s083c12",
+      "speaker": "Jennifer Shahade",
+      "start": 1863.84,
+      "end": 1865.84,
+      "text": "Yeah, or it’ll even pretend that even if you don’t have any knights.",
+      "translation": "甚至你一匹马都没有，它也能假装你有。"
+    },
+    {
+      "id": "s084c01",
+      "speaker": "Alok Jha",
+      "start": 1865.84,
+      "end": 1866.82,
+      "text": "It’ll just appear.",
+      "translation": "那匹马就这么凭空冒出来了。"
+    },
+    {
+      "id": "s085c01",
+      "speaker": "Jennifer Shahade",
+      "start": 1866.82,
+      "end": 1872.68,
+      "text": "Yeah, they’ll appear, and that’s weird because usually they’re like kind of very sycophantic and want to please you.",
+      "translation": "对，会冒出来，这点挺怪的，毕竟它们平时特别爱顺着你说、讨你欢心（sycophantic）。"
+    },
+    {
+      "id": "s085c02",
+      "speaker": "Jennifer Shahade",
+      "start": 1872.68,
+      "end": 1876.24,
+      "text": "But in this case, they’re quote unquote cheating, but they’re not really cheating.",
+      "translation": "可这回算是「作弊」了，倒也不是真作弊。"
+    },
+    {
+      "id": "s085c03",
+      "speaker": "Jennifer Shahade",
+      "start": 1876.24,
+      "end": 1877.78,
+      "text": "They’re just trying to kind of match the position.",
+      "translation": "它只是想尽量把局面给对上。"
+    },
+    {
+      "id": "s086c01",
+      "speaker": "Alok Jha",
+      "start": 1878.1,
+      "end": 1880.82,
+      "text": "So that’s the sort of large language model type things.",
+      "translation": "这属于大语言模型（large language model）那一类毛病。"
+    },
+    {
+      "id": "s086c02",
+      "speaker": "Alok Jha",
+      "start": 1881.12,
+      "end": 1882.5,
+      "text": "But there are chess engines.",
+      "translation": "但还有专门的国际象棋引擎（chess engine）啊。"
+    },
+    {
+      "id": "s086c03",
+      "speaker": "Alok Jha",
+      "start": 1883.18,
+      "end": 1887.88,
+      "text": "Can they help chess players to get better at the game or to understand which moves are better?",
+      "translation": "它们能帮棋手变强，或者帮人看懂哪步更好吗？"
+    },
+    {
+      "id": "s087c01",
+      "speaker": "Jennifer Shahade",
+      "start": 1888.46,
+      "end": 1895.18,
+      "text": "Absolutely, chess engines have completely revolutionised the improvement process in chess, and they have made it much,",
+      "translation": "当然能，象棋引擎彻底革新了棋手进步的方式，让全世界任何一个有天赋的人，"
+    },
+    {
+      "id": "s087c02",
+      "speaker": "Jennifer Shahade",
+      "start": 1895.22,
+      "end": 1900.24,
+      "text": "much easier for anybody with talent anywhere in the world to get better at chess.",
+      "translation": "想提高棋力都比过去容易太多了。"
+    },
+    {
+      "id": "s087c03",
+      "speaker": "Jennifer Shahade",
+      "start": 1900.24,
+      "end": 1910.8,
+      "text": "But the negative side is, just like with LLMs, sometimes people use chess AI in a way that makes them worse, not better. Really?",
+      "translation": "但坏处是，跟大模型（LLM）一样，有人用象棋 AI 反而越用越差，不是越用越好。真的？"
+    },
+    {
+      "id": "s087c04",
+      "speaker": "Jennifer Shahade",
+      "start": 1911.54,
+      "end": 1912.18,
+      "text": "So tell me why.",
+      "translation": "说说怎么回事。"
+    },
+    {
+      "id": "s087c05",
+      "speaker": "Jennifer Shahade",
+      "start": 1912.18,
+      "end": 1916.6,
+      "text": "Suppose you are trying to study with it, and you just turn it on and see what it thinks.",
+      "translation": "假设你拿它一起学棋，一打开就让它告诉你它怎么想。"
+    },
+    {
+      "id": "s087c06",
+      "speaker": "Jennifer Shahade",
+      "start": 1916.6,
+      "end": 1920.32,
+      "text": "And you’re studying for two hours, and you have this computer telling you what the best moves are.",
+      "translation": "你学了两个钟头，旁边一直有个电脑报「这步最好、那步最好」。"
+    },
+    {
+      "id": "s087c07",
+      "speaker": "Jennifer Shahade",
+      "start": 1921.0,
+      "end": 1922.92,
+      "text": "Now, how much thinking are you doing?",
+      "translation": "这时候，你自己到底动了多少脑子？"
+    },
+    {
+      "id": "s087c08",
+      "speaker": "Jennifer Shahade",
+      "start": 1922.92,
+      "end": 1926.9,
+      "text": "That are you just reading what the computer says, or are you actually thinking yourself?",
+      "translation": "是在照读电脑给的答案，还是真自己在想？"
+    },
+    {
+      "id": "s088c01",
+      "speaker": "Alok Jha",
+      "start": 1926.9,
+      "end": 1932.36,
+      "text": "We’re moving on to the end game now, to use chess terminology, and to finish up the conversation.",
+      "translation": "借用象棋术语，咱们现在进入「残局」，收个尾。"
+    },
+    {
+      "id": "s088c02",
+      "speaker": "Alok Jha",
+      "start": 1932.36,
+      "end": 1936.52,
+      "text": "I’d like to know a bit more about how the game of chess is doing in the age of AI.",
+      "translation": "我想多了解一点：AI 时代，国际象棋这项运动过得怎么样？"
+    },
+    {
+      "id": "s088c03",
+      "speaker": "Alok Jha",
+      "start": 1936.6,
+      "end": 1939.72,
+      "text": "So there are all these great computers out there playing very, very good chess.",
+      "translation": "外面有这么多厉害的电脑，棋下得极好。"
+    },
+    {
+      "id": "s088c04",
+      "speaker": "Alok Jha",
+      "start": 1940.14,
+      "end": 1942.58,
+      "text": "People use them actually to improve their own games.",
+      "translation": "大家也真拿它们来提升自己的棋。"
+    },
+    {
+      "id": "s088c05",
+      "speaker": "Alok Jha",
+      "start": 1943.08,
+      "end": 1945.02,
+      "text": "How is the physical game doing?",
+      "translation": "那真人下棋本身还活得好不好？"
+    },
+    {
+      "id": "s088c06",
+      "speaker": "Alok Jha",
+      "start": 1945.02,
+      "end": 1949.44,
+      "text": "Given that computers are, you know, able to beat nearly everyone.",
+      "translation": "毕竟电脑几乎能赢下所有人了。"
+    },
+    {
+      "id": "s089c01",
+      "speaker": "Jennifer Shahade",
+      "start": 1949.44,
+      "end": 1950.78,
+      "text": "Chess has never been more popular,",
+      "translation": "国际象棋从没像现在这么火过。"
+    },
+    {
+      "id": "s089c02",
+      "speaker": "Jennifer Shahade",
+      "start": 1950.98,
+      "end": 1954.68,
+      "text": "and that’s why all of these fears that AI is going to take over these industries",
+      "translation": "所以那些担心 AI 会接管各个行业、"
+    },
+    {
+      "id": "s089c03",
+      "speaker": "Jennifer Shahade",
+      "start": 1954.68,
+      "end": 1957.88,
+      "text": "and wipe them out—I’m not sure we can always predict clearly,",
+      "translation": "把它们一扫而空的焦虑，我觉得未必都能料得准，"
+    },
+    {
+      "id": "s089c04",
+      "speaker": "Jennifer Shahade",
+      "start": 1957.88,
+      "end": 1963.92,
+      "text": "because many people predicted the opposite, including the famous economist and grandmaster Ken Rogoff.",
+      "translation": "因为当初很多人押的是反方向，包括著名经济学家兼特级大师 Ken Rogoff（肯·罗格夫）。"
+    },
+    {
+      "id": "s089c05",
+      "speaker": "Jennifer Shahade",
+      "start": 1963.92,
+      "end": 1970.64,
+      "text": "When he saw the Deep Blue games, he, like many other brilliant people, thought that chess was going to decline in popularity.",
+      "translation": "他看完「深蓝」那几局，跟不少聪明人一样，认定象棋要凉。"
+    },
+    {
+      "id": "s089c06",
+      "speaker": "Jennifer Shahade",
+      "start": 1971.02,
+      "end": 1972.86,
+      "text": "And in fact, it’s been the complete opposite.",
+      "translation": "结果完全相反。"
+    },
+    {
+      "id": "s089c07",
+      "speaker": "Jennifer Shahade",
+      "start": 1973.32,
+      "end": 1979.06,
+      "text": "I think the reason that chess is so popular is that finally there’s a lot of money in it.",
+      "translation": "我觉得象棋这么火，是因为它终于有钱可赚了。"
+    },
+    {
+      "id": "s089c08",
+      "speaker": "Jennifer Shahade",
+      "start": 1979.28,
+      "end": 1982.68,
+      "text": "But the reason that there’s a lot of money in it is because you can’t make money at it.",
+      "translation": "而它之所以有钱可赚，偏偏是因为下棋赚不到钱。"
+    },
+    {
+      "id": "s089c09",
+      "speaker": "Jennifer Shahade",
+      "start": 1982.86,
+      "end": 1983.86,
+      "text": "Now let me break that down.",
+      "translation": "我拆开讲讲。"
+    },
+    {
+      "id": "s089c10",
+      "speaker": "Jennifer Shahade",
+      "start": 1984.46,
+      "end": 1988.22,
+      "text": "Now the reason you can’t make money in chess is supposedly because you can’t bet on it",
+      "translation": "说下棋赚不到钱，一般是因为没法赌，"
+    },
+    {
+      "id": "s089c11",
+      "speaker": "Jennifer Shahade",
+      "start": 1988.22,
+      "end": 1989.84,
+      "text": "because everybody knows who’s a better player.",
+      "translation": "谁棋下得好大家都清楚。"
+    },
+    {
+      "id": "s089c12",
+      "speaker": "Jennifer Shahade",
+      "start": 1990.68,
+      "end": 1994.08,
+      "text": "Also, chess there’s lots of children, so of course there’s no betting, right?",
+      "translation": "再加上下棋的小孩多，当然更不能下注，对吧？"
+    },
+    {
+      "id": "s089c13",
+      "speaker": "Jennifer Shahade",
+      "start": 1994.68,
+      "end": 2001.02,
+      "text": "But because of those factors, there’s very little regulation around chess, and there’s also no one who owns it.",
+      "translation": "正因为这样，象棋几乎没什么监管，也没人拥有它。"
+    },
+    {
+      "id": "s089c14",
+      "speaker": "Jennifer Shahade",
+      "start": 2001.02,
+      "end": 2003.5,
+      "text": "It’s so old, nobody owns chess.",
+      "translation": "它太古老了，谁都不拥有国际象棋。"
+    },
+    {
+      "id": "s089c15",
+      "speaker": "Jennifer Shahade",
+      "start": 2003.5,
+      "end": 2008.82,
+      "text": "Anybody can start up a chess shop, or you know, we have to send a check to Mister Chess, right?",
+      "translation": "谁都能开一家棋具店，也不用给「象棋先生」（Mister Chess）寄张支票，对吧？"
+    },
+    {
+      "id": "s089c16",
+      "speaker": "Jennifer Shahade",
+      "start": 2009.08,
+      "end": 2010.44,
+      "text": "We can just start playing chess.",
+      "translation": "我们直接就能坐下开局。"
+    },
+    {
+      "id": "s089c17",
+      "speaker": "Jennifer Shahade",
+      "start": 2010.5,
+      "end": 2018.32,
+      "text": "We can make a YouTube show about chess, and because we’ve entered this attention economy where eyeballs are worth more than anything,",
+      "translation": "也能做个讲棋的 YouTube 频道；如今我们进了注意力经济（attention economy），眼球比什么都值钱，"
+    },
+    {
+      "id": "s089c18",
+      "speaker": "Jennifer Shahade",
+      "start": 2018.8,
+      "end": 2024.78,
+      "text": "chess is like the perfect vehicle to, you know, make a new video to make viral content.",
+      "translation": "象棋简直就是做新视频、造爆款内容（viral content）的绝佳载体。"
+    },
+    {
+      "id": "s089c19",
+      "speaker": "Jennifer Shahade",
+      "start": 2025.62,
+      "end": 2028.24,
+      "text": "And there are dramas about chess. It’s become absurdly.",
+      "translation": "甚至还有关于棋的剧集。这事儿已经火得有点离谱了……"
+    },
+    {
+      "id": "s090c01",
+      "speaker": "Alok Jha",
+      "start": 2029.3,
+      "end": 2030.4,
+      "text": "So what I’m hearing from you, Jennifer,",
+      "translation": "所以我听下来，Jennifer，你的意思是"
+    },
+    {
+      "id": "s090c02",
+      "speaker": "Alok Jha",
+      "start": 2030.4,
+      "end": 2036.28,
+      "text": "is that so basically chess we can use as a parable because we’re worried about all all the different industries of the",
+      "translation": "我们可以把象棋当个寓言（parable）：大家担心各行各业"
+    },
+    {
+      "id": "s090c03",
+      "speaker": "Alok Jha",
+      "start": 2036.28,
+      "end": 2039.12,
+      "text": "world being completely destroyed by AI in different ways.",
+      "translation": "都会被 AI 用不同方式彻底掀翻，"
+    },
+    {
+      "id": "s090c04",
+      "speaker": "Alok Jha",
+      "start": 2039.14,
+      "end": 2042.84,
+      "text": "And actually, chess has had some taste of this already, and in fact, it’s done even better.",
+      "translation": "而象棋其实已经先尝过这个滋味了，结果过得反而更好。"
+    },
+    {
+      "id": "s090c05",
+      "speaker": "Alok Jha",
+      "start": 2043.02,
+      "end": 2045.0,
+      "text": "So there’s hope for everything else too.",
+      "translation": "所以别的行业也许也有希望。"
+    },
+    {
+      "id": "s090c06",
+      "speaker": "Alok Jha",
+      "start": 2045.48,
+      "end": 2047.08,
+      "text": "Yeah, we need to have hope after all.",
+      "translation": "对，总得有点希望嘛。"
+    },
+    {
+      "id": "s090c07",
+      "speaker": "Alok Jha",
+      "start": 2047.5,
+      "end": 2048.78,
+      "text": "Jennifer, that’s a really good place to end.",
+      "translation": "Jennifer，聊到这儿收尾再合适不过。"
+    },
+    {
+      "id": "s090c08",
+      "speaker": "Alok Jha",
+      "start": 2048.84,
+      "end": 2050.34,
+      "text": "Thank you so much for giving us your time.",
+      "translation": "太感谢你抽时间了。"
+    },
+    {
+      "id": "s091c01",
+      "speaker": "Jennifer Shahade",
+      "start": 2050.68,
+      "end": 2051.7,
+      "text": "Thank you for having me.",
+      "translation": "谢谢邀请我。"
+    },
+    {
+      "id": "s092c01",
+      "speaker": "Alok Jha",
+      "start": 2055.51,
+      "end": 2056.75,
+      "text": "And thank you for listening.",
+      "translation": "也谢谢各位收听。"
+    },
+    {
+      "id": "s092c02",
+      "speaker": "Alok Jha",
+      "start": 2057.47,
+      "end": 2062.35,
+      "text": "If you’re a board game fanatic, or even if you’re not, I’d really recommend a recent episode of Drum Tower,",
+      "translation": "不管你是不是桌游迷，我都推荐《鼓楼》（Drum Tower）最近的一期，"
+    },
+    {
+      "id": "s092c03",
+      "speaker": "Alok Jha",
+      "start": 2062.47,
+      "end": 2064.31,
+      "text": "our weekly podcast on China.",
+      "translation": "这是我们每周聊中国的播客。"
+    },
+    {
+      "id": "s092c04",
+      "speaker": "Alok Jha",
+      "start": 2064.93,
+      "end": 2071.23,
+      "text": "At the end of January, my colleagues looked at a dramatic row over the rules of the ancient game of Go, which,",
+      "translation": "一月底，同事们聊了古老棋类围棋（Go）规则引发的一场大争论，顺带一提，"
+    },
+    {
+      "id": "s092c05",
+      "speaker": "Alok Jha",
+      "start": 2071.23,
+      "end": 2076.19,
+      "text": "by the way, has also successfully fought back against the threat of superhuman AI players.",
+      "translation": "围棋也成功顶住了超强 AI 棋手的冲击。"
+    },
+    {
+      "id": "s092c06",
+      "speaker": "Alok Jha",
+      "start": 2076.75,
+      "end": 2079.11,
+      "text": "That game too is going stronger than ever.",
+      "translation": "那项运动如今同样越来越火。"
+    },
+    {
+      "id": "s092c07",
+      "speaker": "Alok Jha",
+      "start": 2079.71,
+      "end": 2083.05,
+      "text": "As a subscriber, you’ll find Drum Tower in the Economist app.",
+      "translation": "订阅用户可以在《经济学人》App 里找到《鼓楼》。"
+    },
+    {
+      "id": "s092c08",
+      "speaker": "Alok Jha",
+      "start": 2083.37,
+      "end": 2088.43,
+      "text": "And you can also gift that episode, or even this one, to your friends and family for free.",
+      "translation": "你还可以把那期、甚至这一期免费送给亲友。"
+    },
+    {
+      "id": "s092c09",
+      "speaker": "Alok Jha",
+      "start": 2089.13,
+      "end": 2097.11,
+      "text": "If you’re on our app, tap the share button and select “Give as a gift.” That’s all from us.",
+      "translation": "在 App 里点分享，选「作为礼物送出」就好。今天就到这儿。"
+    },
+    {
+      "id": "s092c10",
+      "speaker": "Alok Jha",
+      "start": 2097.35,
+      "end": 2103.19,
+      "text": "Babbage this week was produced by Laurence Knight and Jason Hosken, with mixing and sound design by Timo Saila.",
+      "translation": "本期 Babbage 由 Laurence Knight 和 Jason Hosken 制作，Timo Saila 负责混音和音效设计。"
+    },
+    {
+      "id": "s092c11",
+      "speaker": "Alok Jha",
+      "start": 2104.25,
+      "end": 2106.05,
+      "text": "The executive producer is Hannah Marinho.",
+      "translation": "执行制片人是 Hannah Marinho。"
+    },
+    {
+      "id": "s092c12",
+      "speaker": "Alok Jha",
+      "start": 2107.67,
+      "end": 2111.23,
+      "text": "I’m Alok Jha, and in London, this is The Economist.",
+      "translation": "我是 Alok Jha，在伦敦，这里是《经济学人》。"
+    }
+  ]
+}
