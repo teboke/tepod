@@ -1,0 +1,3548 @@
+{
+  "captions": [
+    {
+      "id": "s001c01",
+      "speaker": "Ethan Wu",
+      "start": 23.86,
+      "end": 25.92,
+      "text": "Alice, what are you drinking this morning?",
+      "translation": "Alice，今天早上喝的是什么？"
+    },
+    {
+      "id": "s002c01",
+      "speaker": "Alice Fulwood",
+      "start": 26.2,
+      "end": 33.7,
+      "text": "I have a very fetching glass of water with me, which which isn’t very festive, but you know,",
+      "translation": "我手边是一杯挺好看的水，就是不太有过节的气氛，不过你也知道……"
+    },
+    {
+      "id": "s002c02",
+      "speaker": "Alice Fulwood",
+      "start": 33.76,
+      "end": 37.54,
+      "text": "I’ve been up since since 6 a.m., so that’s all I could manage.",
+      "translation": "我早上6点就起床了，能顾上喝口水已经不错了。"
+    },
+    {
+      "id": "s002c03",
+      "speaker": "Alice Fulwood",
+      "start": 37.96,
+      "end": 40.76,
+      "text": "Shira, it looks like you have something slightly more exciting.",
+      "translation": "Shira，看你那杯好像带劲多了。"
+    },
+    {
+      "id": "s002c04",
+      "speaker": "Alice Fulwood",
+      "start": 40.76,
+      "end": 42.67834213734254,
+      "text": "That’s a proper bottle.",
+      "translation": "那可是正经一整瓶啊。"
+    },
+    {
+      "id": "s003c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 42.67834213734254,
+      "end": 47.4,
+      "text": "Yes, I have M&S’s finest fino sherry.",
+      "translation": "对，我带的是玛莎百货（M&S）最好的菲诺雪莉酒（fino sherry）。"
+    },
+    {
+      "id": "s003c02",
+      "speaker": "Shira Avi-Yonah",
+      "start": 47.4,
+      "end": 52.64,
+      "text": "I really feel that sherry is an underpriced and underappreciated alcoholic beverage,",
+      "translation": "我是真觉得雪莉酒卖得太便宜、又太没人当回事了，实在是被埋没的好酒。"
+    },
+    {
+      "id": "s003c03",
+      "speaker": "Shira Avi-Yonah",
+      "start": 52.64,
+      "end": 57.5,
+      "text": "and that’s my recommendation to all of our listeners this Christmas.",
+      "translation": "所以今年圣诞节，我推荐所有听众都来一杯。"
+    },
+    {
+      "id": "s004c01",
+      "speaker": "Alice Fulwood",
+      "start": 57.5,
+      "end": 58.46,
+      "text": "Sure.",
+      "translation": "行啊。"
+    },
+    {
+      "id": "s004c02",
+      "speaker": "Alice Fulwood",
+      "start": 58.46,
+      "end": 61.42,
+      "text": "Could you clarify for the listeners that you are not a 75-year-old elderly man?",
+      "translation": "能跟听众澄清一下吗，你并不是个75岁的老爷子？"
+    },
+    {
+      "id": "s004c03",
+      "speaker": "Alice Fulwood",
+      "start": 65.02,
+      "end": 69.54,
+      "text": "I understand you’re possibly even the youngest member of this panel. Am I?",
+      "translation": "我听说你没准还是咱们这几个里最年轻的，我说得对吗？"
+    },
+    {
+      "id": "s004c04",
+      "speaker": "Alice Fulwood",
+      "start": 69.94,
+      "end": 73.32,
+      "text": "Gosh, just surrounded by children. Children drinking sherry.",
+      "translation": "天哪，周围全是小孩，一群小孩还喝着雪莉酒。"
+    },
+    {
+      "id": "s004c05",
+      "speaker": "Alice Fulwood",
+      "start": 73.32,
+      "end": 75.1,
+      "text": "Get out of here.",
+      "translation": "别闹了。"
+    },
+    {
+      "id": "s004c06",
+      "speaker": "Alice Fulwood",
+      "start": 75.1,
+      "end": 77.54,
+      "text": "Should we get on with the quiz? Let’s do it.",
+      "translation": "咱们赶紧开始答题吧？来吧。"
+    },
+    {
+      "id": "s005c01",
+      "speaker": "Ethan Wu",
+      "start": 79.3,
+      "end": 86.98,
+      "text": "You’re listening to Money Talks from The Economist, our weekly podcast on the markets, the economy, and the world of business.",
+      "translation": "你现在收听的是《经济学人》的 Money Talks，我们每周聊聊市场、经济和商业圈。"
+    },
+    {
+      "id": "s005c02",
+      "speaker": "Ethan Wu",
+      "start": 86.98,
+      "end": 88.92,
+      "text": "In New York, I’m Ethan Wu.",
+      "translation": "我在纽约，是 Ethan Wu。"
+    },
+    {
+      "id": "s005c03",
+      "speaker": "Ethan Wu",
+      "start": 89.42,
+      "end": 90.84,
+      "text": "In Washington DC, I’m Alice Fulwood.",
+      "translation": "我在华盛顿，是 Alice Fulwood。"
+    },
+    {
+      "id": "s005c04",
+      "speaker": "Ethan Wu",
+      "start": 91.68,
+      "end": 96.2,
+      "text": "And in today’s show, the annual Money Talks Christmas quiz. Hello!",
+      "translation": "今天这期，是一年一度的 Money Talks 圣诞问答。大家好！"
+    },
+    {
+      "id": "s005c05",
+      "speaker": "Ethan Wu",
+      "start": 96.2,
+      "end": 107.4,
+      "text": "It’s nice to be in the same time zone for once in our lives.",
+      "translation": "这辈子头一回跟你在同一个时区，真挺难得。"
+    },
+    {
+      "id": "s006c01",
+      "speaker": "Alice Fulwood",
+      "start": 107.4,
+      "end": 108.88,
+      "text": "Yeah, what a remarkable change!",
+      "translation": "是啊，这变化可真够大的！"
+    },
+    {
+      "id": "s006c02",
+      "speaker": "Alice Fulwood",
+      "start": 108.88,
+      "end": 115.76,
+      "text": "We’re taping at a sort of reasonable hour in the U.S., and you’re not commiseratingly because it’s past your bedtime.",
+      "translation": "我们在美国这边录的时间总算像个正常时间，谁也不用因为过了睡觉时间互相心疼了。"
+    },
+    {
+      "id": "s006c03",
+      "speaker": "Alice Fulwood",
+      "start": 115.76,
+      "end": 118.0,
+      "text": "So yeah, cause for much celebration!",
+      "translation": "所以啊，值得好好庆祝一下！"
+    },
+    {
+      "id": "s006c04",
+      "speaker": "Alice Fulwood",
+      "start": 118.0,
+      "end": 118.82,
+      "text": "Are you feeling festive?",
+      "translation": "有过节的感觉了吗？"
+    },
+    {
+      "id": "s006c05",
+      "speaker": "Alice Fulwood",
+      "start": 118.98,
+      "end": 119.8,
+      "text": "Are you happy to be in the U.S.",
+      "translation": "待在美国这边高兴吗？"
+    },
+    {
+      "id": "s007c01",
+      "speaker": "Ethan Wu",
+      "start": 119.8,
+      "end": 120.22588175201123,
+      "text": "Honestly, Alice,",
+      "translation": "说实话，Alice，"
+    },
+    {
+      "id": "s007c02",
+      "speaker": "Ethan Wu",
+      "start": 120.22588175201123,
+      "end": 125.34,
+      "text": "it’s been really nice to you know come to New York and everyone’s in good festive cheer and there’s wreaths and lights and everything.",
+      "translation": "来纽约这一趟真的挺舒服，满街都是过节的气氛，又有花环又有彩灯什么的。"
+    },
+    {
+      "id": "s007c03",
+      "speaker": "Ethan Wu",
+      "start": 125.34,
+      "end": 128.38,
+      "text": "It feels like a really nice homecoming to New York City.",
+      "translation": "回到纽约，感觉特别亲切。"
+    },
+    {
+      "id": "s007c04",
+      "speaker": "Ethan Wu",
+      "start": 128.38,
+      "end": 133.32,
+      "text": "But since both of us neglected to bring a proper holiday beverage,",
+      "translation": "不过咱俩都忘了带像样的节日饮料，"
+    },
+    {
+      "id": "s007c05",
+      "speaker": "Ethan Wu",
+      "start": 133.32,
+      "end": 138.88,
+      "text": "we should welcome the one member of the show who has, and that’s Shira Avi-Yonah, the Economist’s U.S.",
+      "translation": "所以得欢迎一下唯一带了的这位，Shira Avi-Yonah，《经济学人》美国商业记者，"
+    },
+    {
+      "id": "s007c06",
+      "speaker": "Ethan Wu",
+      "start": 138.88,
+      "end": 143.04,
+      "text": "Business correspondent and our resident Somali, apparently. Shira, welcome.",
+      "translation": "顺便还是我们节目里出了名的索马里人（resident Somali），大概吧。Shira，欢迎。"
+    },
+    {
+      "id": "s007c07",
+      "speaker": "Ethan Wu",
+      "start": 143.04,
+      "end": 144.44,
+      "text": "It’s your first time on the quiz.",
+      "translation": "这是你第一次来参加问答。"
+    },
+    {
+      "id": "s008c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 144.44,
+      "end": 145.82,
+      "text": "Thanks very much for having me.",
+      "translation": "特别感谢邀请我。"
+    },
+    {
+      "id": "s008c02",
+      "speaker": "Shira Avi-Yonah",
+      "start": 145.88,
+      "end": 155.14,
+      "text": "I’m happy to somewhat represent the post-lunch drinking crowd slash Christmas festive cheer drinking crowd.",
+      "translation": "我很高兴能代表一下午饭后再来一杯那拨人，或者说过节喝酒热闹一下那拨人。"
+    },
+    {
+      "id": "s009c01",
+      "speaker": "Ethan Wu",
+      "start": 155.72,
+      "end": 160.4,
+      "text": "We should say for listeners that Shira is not drinking her sherry at 9 a.m.",
+      "translation": "得跟听众说一声，Shira 并不是早上9点就在喝雪莉酒。"
+    },
+    {
+      "id": "s009c02",
+      "speaker": "Ethan Wu",
+      "start": 160.5,
+      "end": 162.66,
+      "text": "In the morning, like Alice or I would be.",
+      "translation": "不像我或者 Alice，早上真会喝。"
+    },
+    {
+      "id": "s009c03",
+      "speaker": "Ethan Wu",
+      "start": 162.66,
+      "end": 166.76,
+      "text": "You’re in London, so it’s a much more reasonable hour for drinking, I suppose. Yeah.",
+      "translation": "你在伦敦嘛，那个点喝酒算比较合理了，我想是吧。对。"
+    },
+    {
+      "id": "s010c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 166.76,
+      "end": 169.2421917808219,
+      "text": "2:45 p.m.",
+      "translation": "下午2点45。"
+    },
+    {
+      "id": "s011c01",
+      "speaker": "Alice Fulwood",
+      "start": 169.2421917808219,
+      "end": 171.72438356164383,
+      "text": "It’s practically happy hour.",
+      "translation": "简直都到欢乐时光（happy hour）了。"
+    },
+    {
+      "id": "s011c02",
+      "speaker": "Alice Fulwood",
+      "start": 171.72438356164383,
+      "end": 175.4476712328767,
+      "text": "It’s Christmas, you know. It’s fine.",
+      "translation": "反正过圣诞嘛，没关系。"
+    },
+    {
+      "id": "s012c01",
+      "speaker": "Ethan Wu",
+      "start": 175.4476712328767,
+      "end": 175.82,
+      "text": "Indeed.",
+      "translation": "没错。"
+    },
+    {
+      "id": "s012c02",
+      "speaker": "Ethan Wu",
+      "start": 175.82,
+      "end": 180.44,
+      "text": "Well, I should maybe just explain a little bit for listeners and for Shira,",
+      "translation": "那我给听众和 Shira 简单说一下，"
+    },
+    {
+      "id": "s012c03",
+      "speaker": "Ethan Wu",
+      "start": 180.44,
+      "end": 184.68,
+      "text": "since you’re joining us for the quiz for the first time, how this generally tends to work.",
+      "translation": "毕竟你第一次来参加问答，咱们一般是怎么玩的。"
+    },
+    {
+      "id": "s012c04",
+      "speaker": "Ethan Wu",
+      "start": 184.68,
+      "end": 188.26,
+      "text": "There are going to be three rounds, each one led by one of us.",
+      "translation": "一共三轮，每轮由我们三个人里的一个来出题。"
+    },
+    {
+      "id": "s012c05",
+      "speaker": "Ethan Wu",
+      "start": 188.26,
+      "end": 189.7,
+      "text": "Three questions per round.",
+      "translation": "每轮三道题。"
+    },
+    {
+      "id": "s012c06",
+      "speaker": "Ethan Wu",
+      "start": 189.7,
+      "end": 191.32,
+      "text": "The winner takes home all the glory.",
+      "translation": "赢的人把全部荣耀抱回家。"
+    },
+    {
+      "id": "s012c07",
+      "speaker": "Ethan Wu",
+      "start": 191.32,
+      "end": 194.72,
+      "text": "The two losers sit and stew in their humiliation.",
+      "translation": "输的两个就坐那儿生闷气，越想越觉得丢人。"
+    },
+    {
+      "id": "s012c08",
+      "speaker": "Ethan Wu",
+      "start": 194.72,
+      "end": 197.56,
+      "text": "No tacky prizes, just glory and shame.",
+      "translation": "没有俗气的小奖品，只有荣耀和丢脸。"
+    },
+    {
+      "id": "s012c09",
+      "speaker": "Ethan Wu",
+      "start": 197.56,
+      "end": 202.56,
+      "text": "And so Shira, I was thinking, as our esteemed guest this year, why don’t you kick us off?",
+      "translation": "所以 Shira，作为今年咱们请来的贵宾，要不你先开个场？"
+    },
+    {
+      "id": "s013c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 203.12,
+      "end": 209.81,
+      "text": "Okay, so my subject is drum roll please, earnings calls.",
+      "translation": "好，我的题目是，鼓点敲起来……财报电话会（earnings calls）。"
+    },
+    {
+      "id": "s013c02",
+      "speaker": "Shira Avi-Yonah",
+      "start": 210.19,
+      "end": 214.93,
+      "text": "So I’m going to give you a quote that a boss said this year on an earning call,",
+      "translation": "我会念一句今年某位老板在财报电话会上说的话，"
+    },
+    {
+      "id": "s013c03",
+      "speaker": "Shira Avi-Yonah",
+      "start": 214.93,
+      "end": 219.13,
+      "text": "and I’d like you to tell me the company whose boss it is.",
+      "translation": "你们猜猜这是哪家公司的老板说的。"
+    },
+    {
+      "id": "s013c04",
+      "speaker": "Shira Avi-Yonah",
+      "start": 219.27,
+      "end": 219.87,
+      "text": "I like the device.",
+      "translation": "这出题形式我喜欢。"
+    },
+    {
+      "id": "s013c05",
+      "speaker": "Shira Avi-Yonah",
+      "start": 219.87,
+      "end": 221.39,
+      "text": "Let’s have your questions.",
+      "translation": "来吧，出你的题。"
+    },
+    {
+      "id": "s013c06",
+      "speaker": "Shira Avi-Yonah",
+      "start": 221.39,
+      "end": 228.71,
+      "text": "Okay, so the first question is, which CEO said 60% of our core users are over $100,000 a year in income?",
+      "translation": "第一题：哪位 CEO 说过『我们核心用户里有60%年收入超过10万美元』？"
+    },
+    {
+      "id": "s014c01",
+      "speaker": "Ethan Wu",
+      "start": 231.93,
+      "end": 233.71,
+      "text": "The New York Times. Is it listed?",
+      "translation": "《纽约时报》。它上市了吗？"
+    },
+    {
+      "id": "s015c01",
+      "speaker": "Alice Fulwood",
+      "start": 233.71,
+      "end": 234.41727241556663,
+      "text": "Yeah, yeah.",
+      "translation": "对，对。"
+    },
+    {
+      "id": "s015c02",
+      "speaker": "Alice Fulwood",
+      "start": 234.41727241556663,
+      "end": 235.83054517400996,
+      "text": "Shows what I know.",
+      "translation": "得，我这是露怯了。"
+    },
+    {
+      "id": "s015c03",
+      "speaker": "Alice Fulwood",
+      "start": 235.83054517400996,
+      "end": 241.13,
+      "text": "Sixty percent of our users are earn more than one hundred thousand dollars a year.",
+      "translation": "『我们用户里有六成一年挣超过十万美元。』"
+    },
+    {
+      "id": "s015c04",
+      "speaker": "Alice Fulwood",
+      "start": 241.13,
+      "end": 244.21,
+      "text": "I feel like I wanted to be an AI company, but none of them were listed until very recently.",
+      "translation": "我本来想往 AI 公司上猜，可这类公司到最近才开始上市。"
+    },
+    {
+      "id": "s015c05",
+      "speaker": "Alice Fulwood",
+      "start": 244.79,
+      "end": 250.07,
+      "text": "Sorry, I now I can’t think of the name of a single company. Microsoft.",
+      "translation": "不好意思，我一下子一家公司名都想不起来了。微软吧。"
+    },
+    {
+      "id": "s016c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 250.07,
+      "end": 251.43,
+      "text": "Unfortunately, you guys are both wrong.",
+      "translation": "可惜，你们俩都猜错了。"
+    },
+    {
+      "id": "s016c02",
+      "speaker": "Shira Avi-Yonah",
+      "start": 251.45,
+      "end": 253.85,
+      "text": "It was Scott Boatwright of Chipotle,",
+      "translation": "是 Chipotle（美国墨西哥风味快餐连锁）的 Scott Boatwright。"
+    },
+    {
+      "id": "s016c03",
+      "speaker": "Shira Avi-Yonah",
+      "start": 253.85,
+      "end": 262.91,
+      "text": "and the reason why this was notable is because he called people who go to Chipotle its users, and was clowned,",
+      "translation": "这话之所以惹眼，是因为他把去 Chipotle 吃饭的人叫『用户』，事后还被大家当笑话嘲了好几天，"
+    },
+    {
+      "id": "s016c04",
+      "speaker": "Shira Avi-Yonah",
+      "start": 262.91,
+      "end": 265.91,
+      "text": "probably rightly so, for a few days after this.",
+      "translation": "大概也确实该嘲。"
+    },
+    {
+      "id": "s016c05",
+      "speaker": "Shira Avi-Yonah",
+      "start": 265.91,
+      "end": 269.13,
+      "text": "But Chipotle’s users, surprisingly affluent.",
+      "translation": "不过 Chipotle 的『用户』，竟意外地挺有钱。"
+    },
+    {
+      "id": "s017c01",
+      "speaker": "Alice Fulwood",
+      "start": 269.13,
+      "end": 271.67,
+      "text": "Yeah, upwardly mobile, you know that is.",
+      "translation": "对，就是那种往上走、越来越有钱的人。"
+    },
+    {
+      "id": "s018c01",
+      "speaker": "Ethan Wu",
+      "start": 271.67,
+      "end": 272.65,
+      "text": "Really surprising.",
+      "translation": "真挺意外的。"
+    },
+    {
+      "id": "s019c01",
+      "speaker": "Alice Fulwood",
+      "start": 272.65,
+      "end": 274.57,
+      "text": "I feel like Chipotle bridges the divide.",
+      "translation": "我觉得 Chipotle 把不同阶层的人都拉到一块儿了。"
+    },
+    {
+      "id": "s019c02",
+      "speaker": "Alice Fulwood",
+      "start": 274.57,
+      "end": 280.39,
+      "text": "Yeah, like all Americans eat at Chipotle more so than any other fast casual restaurant.",
+      "translation": "是啊，美国人都爱去 Chipotle，比去别的休闲快餐店（fast casual）都多。"
+    },
+    {
+      "id": "s020c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 280.39,
+      "end": 286.19,
+      "text": "I think Chipotle doesn’t give upwardly mobile as much as like Cava or Sweetgreen.",
+      "translation": "我倒觉得 Chipotle 没像 Cava 或 Sweetgreen（都是美国休闲快餐连锁）那样，招来那么多往上爬的人。"
+    },
+    {
+      "id": "s020c02",
+      "speaker": "Shira Avi-Yonah",
+      "start": 286.19,
+      "end": 288.73,
+      "text": "It feels more populist than either of those.",
+      "translation": "它给人的感觉比那两家更平民一些。"
+    },
+    {
+      "id": "s020c03",
+      "speaker": "Shira Avi-Yonah",
+      "start": 288.73,
+      "end": 291.71,
+      "text": "But to wit, sixty percent of their core users.",
+      "translation": "但说白了，他们的核心用户有六成……"
+    },
+    {
+      "id": "s020c04",
+      "speaker": "Shira Avi-Yonah",
+      "start": 291.71,
+      "end": 293.79,
+      "text": "I don’t know how you define a core user though.",
+      "translation": "不过我也不清楚『核心用户』到底怎么算。"
+    },
+    {
+      "id": "s020c05",
+      "speaker": "Shira Avi-Yonah",
+      "start": 294.25,
+      "end": 297.47,
+      "text": "Like presumably, this is frequent guests.",
+      "translation": "估计指的就是常来的熟客吧。"
+    },
+    {
+      "id": "s020c06",
+      "speaker": "Shira Avi-Yonah",
+      "start": 297.47,
+      "end": 299.19,
+      "text": "Use the the language of the restaurant business.",
+      "translation": "用的是餐饮业自己的行话。"
+    },
+    {
+      "id": "s021c01",
+      "speaker": "Ethan Wu",
+      "start": 299.95,
+      "end": 305.33,
+      "text": "I like the idea of Chipotle trying to maximise like daily active users, like like a software or gaming company.",
+      "translation": "我觉得挺有意思的是，Chipotle 居然想拼命做日活用户（daily active users），跟软件公司、游戏公司似的。"
+    },
+    {
+      "id": "s022c01",
+      "speaker": "Alice Fulwood",
+      "start": 306.47,
+      "end": 309.31,
+      "text": "There are only so many meals you can eat in a day, you know.",
+      "translation": "可一天总共就吃得了那么几顿饭啊，是吧。"
+    },
+    {
+      "id": "s023c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 309.31,
+      "end": 310.47,
+      "text": "Exactly.",
+      "translation": "正是。"
+    },
+    {
+      "id": "s023c02",
+      "speaker": "Shira Avi-Yonah",
+      "start": 310.47,
+      "end": 317.47,
+      "text": "I mean, beverage companies are constantly talking about like share of throat, which I think is a Coke originated term. Share of throat.",
+      "translation": "我是说，饮料公司总爱挂嘴边的『喉咙份额（share of throat）』，我猜这词最早是可口可乐用的。喉咙份额。"
+    },
+    {
+      "id": "s023c03",
+      "speaker": "Shira Avi-Yonah",
+      "start": 317.47,
+      "end": 319.71285714285716,
+      "text": "But then there is also share of stomach.",
+      "translation": "不过还有个『胃份额（share of stomach）』。"
+    },
+    {
+      "id": "s024c01",
+      "speaker": "Alice Fulwood",
+      "start": 319.71285714285716,
+      "end": 320.61,
+      "text": "Terrifying.",
+      "translation": "听着怪吓人的。"
+    },
+    {
+      "id": "s025c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 320.61,
+      "end": 327.47,
+      "text": "Something amazing about the corporate world is just learning like what metrics they use, but yeah, share of throat is amazing.",
+      "translation": "企业界有个挺有意思的地方，就是能看清他们到底在用哪些指标。『喉咙份额』这说法真是绝了。"
+    },
+    {
+      "id": "s026c01",
+      "speaker": "Ethan Wu",
+      "start": 327.53,
+      "end": 330.01,
+      "text": "Do we think like toilet paper companies have like an equivalent measure?",
+      "translation": "那你们觉得，卖卫生纸的公司有没有类似的指标？"
+    },
+    {
+      "id": "s027c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 330.01,
+      "end": 331.7468202080238,
+      "text": "Swipe rates.",
+      "translation": "擦拭率（swipe rates）。"
+    },
+    {
+      "id": "s027c02",
+      "speaker": "Shira Avi-Yonah",
+      "start": 331.7468202080238,
+      "end": 336.09,
+      "text": "Sherry, give us your next.",
+      "translation": "Shira，下一题。"
+    },
+    {
+      "id": "s027c03",
+      "speaker": "Shira Avi-Yonah",
+      "start": 336.09,
+      "end": 338.23,
+      "text": "Okay, question number two.",
+      "translation": "好，第二题。"
+    },
+    {
+      "id": "s027c04",
+      "speaker": "Shira Avi-Yonah",
+      "start": 338.23,
+      "end": 344.25,
+      "text": "Which company’s boss said one of the funnest things to do is just to go figure out where I go for dinner",
+      "translation": "哪家公司的老板说过，『最有意思的事之一就是去查清我晚饭去哪儿吃、"
+    },
+    {
+      "id": "s027c05",
+      "speaker": "Shira Avi-Yonah",
+      "start": 344.25,
+      "end": 345.29,
+      "text": "and who I have dinner with.",
+      "translation": "以及跟谁一起吃』？"
+    },
+    {
+      "id": "s028c01",
+      "speaker": "Ethan Wu",
+      "start": 345.29,
+      "end": 353.35,
+      "text": "Ooh, something to do with navigation or like recommendations or something.",
+      "translation": "哦，这跟导航或者推荐之类的有关吧？"
+    },
+    {
+      "id": "s029c01",
+      "speaker": "Alice Fulwood",
+      "start": 353.35,
+      "end": 356.59,
+      "text": "Again, I feel like this has got to be like an AI company because, like,",
+      "translation": "我又觉得这肯定是家 AI 公司，因为……"
+    },
+    {
+      "id": "s029c02",
+      "speaker": "Alice Fulwood",
+      "start": 356.59,
+      "end": 358.61,
+      "text": "only some sort of like Silicon Valley brain-addled nerd would be like,",
+      "translation": "也就硅谷那种脑子烧糊涂的极客才会觉得，"
+    },
+    {
+      "id": "s029c03",
+      "speaker": "Alice Fulwood",
+      "start": 358.61,
+      "end": 369.99,
+      "text": "“That’s so interesting to figure out who to go for dinner with.” Elon Musk, Tesla, SpaceX—I don’t know.",
+      "translation": "『查清跟谁吃晚饭，太有意思了。』马斯克、Tesla、SpaceX——我瞎猜的。"
+    },
+    {
+      "id": "s030c01",
+      "speaker": "Ethan Wu",
+      "start": 369.99,
+      "end": 372.01,
+      "text": "I’ll just say Dario. Why not?",
+      "translation": "我就猜 Dario（Anthropic 老板）吧，为什么不呢？"
+    },
+    {
+      "id": "s031c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 372.01,
+      "end": 376.19,
+      "text": "Okay, I don’t think they’ve had an earnings call yet. That’s true.",
+      "translation": "嗯，我觉得他们还没开过财报电话会吧。也是。"
+    },
+    {
+      "id": "s031c02",
+      "speaker": "Shira Avi-Yonah",
+      "start": 376.19,
+      "end": 378.31,
+      "text": "I will put you guys both out of your misery.",
+      "translation": "我就不让你们俩继续受折磨了，直接公布答案。"
+    },
+    {
+      "id": "s031c03",
+      "speaker": "Shira Avi-Yonah",
+      "start": 378.31,
+      "end": 380.93,
+      "text": "So this was Nvidia’s Jensen Huang in August.",
+      "translation": "这是英伟达的黄仁勋今年8月说的。"
+    },
+    {
+      "id": "s032c01",
+      "speaker": "Ethan Wu",
+      "start": 380.93,
+      "end": 383.35,
+      "text": "In August. Okay.",
+      "translation": "8月啊，行。"
+    },
+    {
+      "id": "s032c02",
+      "speaker": "Ethan Wu",
+      "start": 383.35,
+      "end": 384.71,
+      "text": "And no, that’s a good one. He was not.",
+      "translation": "不过不对，这猜得挺妙，他说的不是那个。"
+    },
+    {
+      "id": "s033c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 384.71,
+      "end": 390.27,
+      "text": "He was not referring to his mistresses, although this comment is more funny in retrospect, in my opinion.",
+      "translation": "他说的不是他的情妇，不过我觉得这话现在回头看更好笑。"
+    },
+    {
+      "id": "s033c02",
+      "speaker": "Shira Avi-Yonah",
+      "start": 390.27,
+      "end": 396.61,
+      "text": "He was referring to the fact that the stocks of companies with whose bosses he was seen going",
+      "translation": "他指的是这么回事：那些老板被看见跟他一起吃饭的公司，"
+    },
+    {
+      "id": "s033c03",
+      "speaker": "Shira Avi-Yonah",
+      "start": 396.61,
+      "end": 401.79,
+      "text": "to dinner kept shooting up because people figured that they had signed supplier agreements with Nvidia.",
+      "translation": "股价一路猛涨，因为大家猜这些公司跟英伟达（Nvidia）签了供货协议。"
+    },
+    {
+      "id": "s033c04",
+      "speaker": "Shira Avi-Yonah",
+      "start": 401.79,
+      "end": 403.51,
+      "text": "But now I feel that this—it’s true.",
+      "translation": "不过现在我觉得，这话——还真是真的。"
+    },
+    {
+      "id": "s033c05",
+      "speaker": "Shira Avi-Yonah",
+      "start": 404.51,
+      "end": 408.97,
+      "text": "One of the funnest things to do is to look at who Jensen Huang goes to dinner with.",
+      "translation": "最好玩的事之一，就是看黄仁勋（Jensen Huang）跟谁一起吃饭。"
+    },
+    {
+      "id": "s033c06",
+      "speaker": "Shira Avi-Yonah",
+      "start": 409.55,
+      "end": 412.57,
+      "text": "So it’s taken on a second life. This comment.",
+      "translation": "所以这句评论又有了第二层意思。就那句话。"
+    },
+    {
+      "id": "s034c01",
+      "speaker": "Alice Fulwood",
+      "start": 413.39,
+      "end": 416.53,
+      "text": "My suspicions that it was a Silicon Valley weirdo were correct.",
+      "translation": "我怀疑是硅谷某个怪人，结果猜对了。"
+    },
+    {
+      "id": "s035c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 416.53,
+      "end": 416.87,
+      "text": "Exactly.",
+      "translation": "没错。"
+    },
+    {
+      "id": "s035c02",
+      "speaker": "Shira Avi-Yonah",
+      "start": 416.87,
+      "end": 418.63,
+      "text": "You guys were closer to the mark this time, I think.",
+      "translation": "我觉得你们这次离答案近多了。"
+    },
+    {
+      "id": "s036c01",
+      "speaker": "Alice Fulwood",
+      "start": 418.63,
+      "end": 420.61,
+      "text": "But yeah, not quite, not quite the right one.",
+      "translation": "不过呢，还是差一点，不是那个。"
+    },
+    {
+      "id": "s036c02",
+      "speaker": "Alice Fulwood",
+      "start": 420.61,
+      "end": 422.11,
+      "text": "We probably should have gotten that one.",
+      "translation": "这题我们本来大概该答对的。"
+    },
+    {
+      "id": "s036c03",
+      "speaker": "Alice Fulwood",
+      "start": 422.11,
+      "end": 423.50220103986135,
+      "text": "That that wasn’t on you, sure.",
+      "translation": "这题不怪你们，确实。"
+    },
+    {
+      "id": "s036c04",
+      "speaker": "Alice Fulwood",
+      "start": 423.50220103986135,
+      "end": 424.43,
+      "text": "That’s on us, yeah.",
+      "translation": "怪我们自己，对。"
+    },
+    {
+      "id": "s037c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 424.43,
+      "end": 426.85,
+      "text": "And I’m sure I’m soon to be humbled.",
+      "translation": "我敢肯定，一会儿就要被打脸了。"
+    },
+    {
+      "id": "s037c02",
+      "speaker": "Shira Avi-Yonah",
+      "start": 426.85,
+      "end": 436.41,
+      "text": "But my third question, before that time, is: Which company’s boss said, “I think the customer has spoken”? That’s the punchline.",
+      "translation": "不过趁还没被打脸，我的第三题是：哪家公司的老板说过“我觉得客户已经表态了”？笑点就在这句。"
+    },
+    {
+      "id": "s038c01",
+      "speaker": "Ethan Wu",
+      "start": 436.41,
+      "end": 438.93,
+      "text": "So that’s the punchline as part of the quote. Yes.",
+      "translation": "对，那句话就是原话里的笑点。没错。"
+    },
+    {
+      "id": "s038c02",
+      "speaker": "Ethan Wu",
+      "start": 439.03,
+      "end": 443.15,
+      "text": "What comes to mind first for me is streaming, like the customer spoken on TV.",
+      "translation": "我第一个想到的是流媒体（streaming），就像客户已经在电视上表态了。"
+    },
+    {
+      "id": "s039c01",
+      "speaker": "Alice Fulwood",
+      "start": 443.15,
+      "end": 444.59,
+      "text": "Oh yeah, interesting.",
+      "translation": "哦对，有意思。"
+    },
+    {
+      "id": "s039c02",
+      "speaker": "Alice Fulwood",
+      "start": 444.59,
+      "end": 446.42228495878055,
+      "text": "It’s got to be something where people were like, “Oh,",
+      "translation": "肯定是那种，大家原先都说：“哦，"
+    },
+    {
+      "id": "s039c03",
+      "speaker": "Alice Fulwood",
+      "start": 446.42228495878055,
+      "end": 449.17,
+      "text": "no one’s ever going to pay for this,” and now they are paying for it.",
+      "translation": "没人会为这个掏钱的”，结果现在都在掏钱。"
+    },
+    {
+      "id": "s039c04",
+      "speaker": "Alice Fulwood",
+      "start": 449.17,
+      "end": 452.41,
+      "text": "So I guess streaming could be one.",
+      "translation": "所以我猜流媒体算一个。"
+    },
+    {
+      "id": "s040c01",
+      "speaker": "Ethan Wu",
+      "start": 452.41,
+      "end": 455.45,
+      "text": "I’ll just throw out Ted Sarandos, just for sake of argument.",
+      "translation": "那我就随口报个泰德·萨兰多斯（Ted Sarandos）吧，就当抛个砖。"
+    },
+    {
+      "id": "s041c01",
+      "speaker": "Alice Fulwood",
+      "start": 455.45,
+      "end": 458.06,
+      "text": "There’s such a wide universe of companies, you know.",
+      "translation": "可选的公司实在太多了，对吧。"
+    },
+    {
+      "id": "s041c02",
+      "speaker": "Alice Fulwood",
+      "start": 458.06,
+      "end": 463.8,
+      "text": "Let’s go with Skydance.",
+      "translation": "我选天空之舞（Skydance）吧。"
+    },
+    {
+      "id": "s042c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 463.8,
+      "end": 472.28,
+      "text": "Two more good suggestions, but this was actually Ford CEO Jim Farley talking about why customers had rejected electric vehicles,",
+      "translation": "两个猜测都挺好，不过其实是福特CEO吉姆·法利（Jim Farley）在说，客户为什么不接受电动汽车，"
+    },
+    {
+      "id": "s042c02",
+      "speaker": "Shira Avi-Yonah",
+      "start": 472.28,
+      "end": 474.86,
+      "text": "leading to a net loss last year.",
+      "translation": "这让公司去年净亏了一笔。"
+    },
+    {
+      "id": "s042c03",
+      "speaker": "Shira Avi-Yonah",
+      "start": 474.86,
+      "end": 480.08,
+      "text": "And he was uncharacteristically a bit funny, saying, “All you can say is that the customer has spoken,",
+      "translation": "他难得开了句玩笑，说：“只能说，客户已经表态了，"
+    },
+    {
+      "id": "s042c04",
+      "speaker": "Shira Avi-Yonah",
+      "start": 480.08,
+      "end": 482.86,
+      "text": "but American car makers have certainly listened.",
+      "translation": "但美国车企肯定也听见了。"
+    },
+    {
+      "id": "s042c05",
+      "speaker": "Shira Avi-Yonah",
+      "start": 482.86,
+      "end": 484.74,
+      "text": "Have taken billions and billions in write-offs as a result.”",
+      "translation": "结果为此计提了好几百亿的减值（write-offs）。”"
+    },
+    {
+      "id": "s043c01",
+      "speaker": "Ethan Wu",
+      "start": 485.56,
+      "end": 487.9,
+      "text": "With all respect to Mr.",
+      "translation": "我无意冒犯法利先生，"
+    },
+    {
+      "id": "s043c02",
+      "speaker": "Ethan Wu",
+      "start": 488.14,
+      "end": 489.52,
+      "text": "Farley, has the customer spoken?",
+      "translation": "可客户真的表态了吗？"
+    },
+    {
+      "id": "s043c03",
+      "speaker": "Ethan Wu",
+      "start": 489.52,
+      "end": 491.18,
+      "text": "Like the Chinese EVs are not allowed in the U.S.",
+      "translation": "毕竟中国电动车压根进不了美国。"
+    },
+    {
+      "id": "s043c04",
+      "speaker": "Ethan Wu",
+      "start": 491.6,
+      "end": 494.08,
+      "text": "You know, like let’s let those in and then see what the customer says.",
+      "translation": "要不先让它们进来，再看看客户怎么说，对吧。"
+    },
+    {
+      "id": "s044c01",
+      "speaker": "Alice Fulwood",
+      "start": 494.08,
+      "end": 495.48,
+      "text": "The customer has spoken about four TVs.",
+      "translation": "客户表态的只是福特的电动车。"
+    },
+    {
+      "id": "s045c01",
+      "speaker": "Ethan Wu",
+      "start": 495.48,
+      "end": 496.9220803782506,
+      "text": "Yes.",
+      "translation": "对。"
+    },
+    {
+      "id": "s046c01",
+      "speaker": "Alice Fulwood",
+      "start": 496.9220803782506,
+      "end": 497.92,
+      "text": "That’s for sure.",
+      "translation": "这倒是真的。"
+    },
+    {
+      "id": "s046c02",
+      "speaker": "Alice Fulwood",
+      "start": 497.92,
+      "end": 500.74,
+      "text": "Maybe they haven’t spoken about the class as a whole.",
+      "translation": "也许他们还没对整个电动车品类表态。"
+    },
+    {
+      "id": "s047c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 500.74,
+      "end": 501.78,
+      "text": "That’s true. That’s true.",
+      "translation": "没错，没错。"
+    },
+    {
+      "id": "s047c02",
+      "speaker": "Shira Avi-Yonah",
+      "start": 501.78,
+      "end": 506.72,
+      "text": "Maybe the customer has only taken a tactical pause before speaking again.",
+      "translation": "也许客户只是先观望一下，回头再表态。"
+    },
+    {
+      "id": "s047c03",
+      "speaker": "Shira Avi-Yonah",
+      "start": 507.22,
+      "end": 516.58,
+      "text": "Anyhow, I recognise that maybe expecting you guys to like LLMs have invested every earnings call this year is perhaps unfair.",
+      "translation": "总之，我承认，要求你们今年每场财报电话会都听过，可能确实不太公平。"
+    },
+    {
+      "id": "s048c01",
+      "speaker": "Ethan Wu",
+      "start": 516.58,
+      "end": 521.02,
+      "text": "I think these were really good questions, actually, and I just feel embarrassed that I got none of them.",
+      "translation": "其实我觉得这几题出得都挺好的，就是一题都没答对，挺不好意思的。"
+    },
+    {
+      "id": "s049c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 521.02,
+      "end": 523.98,
+      "text": "But yeah, great round, zeros across the board.",
+      "translation": "不过这轮挺好玩，结果全员挂零。"
+    },
+    {
+      "id": "s049c02",
+      "speaker": "Shira Avi-Yonah",
+      "start": 523.98,
+      "end": 526.46,
+      "text": "I do feel like there’s some flawed incentives in this,",
+      "translation": "我确实觉得，这游戏的规则有点毛病："
+    },
+    {
+      "id": "s049c03",
+      "speaker": "Shira Avi-Yonah",
+      "start": 526.46,
+      "end": 533.92,
+      "text": "and that surely we’re all incentivized to make our rounds very difficult in order to make life difficult for the other people.",
+      "translation": "每个人都会把自己那轮出得特别难，好让别人不好过。"
+    },
+    {
+      "id": "s049c04",
+      "speaker": "Shira Avi-Yonah",
+      "start": 533.92,
+      "end": 535.18,
+      "text": "But maybe that’s not.",
+      "translation": "不过也许也不一定。"
+    },
+    {
+      "id": "s050c01",
+      "speaker": "Alice Fulwood",
+      "start": 535.18,
+      "end": 536.04,
+      "text": "Question the rules of.",
+      "translation": "质疑一下这个规则，"
+    },
+    {
+      "id": "s051c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 536.04,
+      "end": 536.9119999999999,
+      "text": "The quiz, Shira.",
+      "translation": "质疑一下这个问答的规则，Shira。"
+    },
+    {
+      "id": "s051c02",
+      "speaker": "Shira Avi-Yonah",
+      "start": 536.9119999999999,
+      "end": 540.4,
+      "text": "We just, we just said it. Fair enough. Okay. On that note.",
+      "translation": "我们刚才不就是这么说的嘛。行吧，有道理。好，那就接着来。"
+    },
+    {
+      "id": "s052c01",
+      "speaker": "Ethan Wu",
+      "start": 540.4,
+      "end": 546.9,
+      "text": "Okay, well, my round is on a favourite theme of mine, and I know one of Alice’s too. It’s currencies.",
+      "translation": "好，我这一轮的主题是我自己最喜欢的一个，我知道 Alice 也喜欢。就是货币。"
+    },
+    {
+      "id": "s052c02",
+      "speaker": "Ethan Wu",
+      "start": 546.9,
+      "end": 549.1,
+      "text": "Now there are a lot of currency pairs,",
+      "translation": "货币对（currency pairs）有很多，"
+    },
+    {
+      "id": "s052c03",
+      "speaker": "Ethan Wu",
+      "start": 549.1,
+      "end": 553.72,
+      "text": "so I figured maybe a kind of hint upfront would be helpful because I don’t want everyone",
+      "translation": "所以我想先给点提示会比较好，免得大家"
+    },
+    {
+      "id": "s052c04",
+      "speaker": "Ethan Wu",
+      "start": 553.72,
+      "end": 555.46,
+      "text": "to be guessing just you know random pairs.",
+      "translation": "在那儿瞎猜一堆没边没际的组合。"
+    },
+    {
+      "id": "s052c05",
+      "speaker": "Ethan Wu",
+      "start": 555.46,
+      "end": 559.24,
+      "text": "So everything in this quiz is about currencies against the U.S.",
+      "translation": "所以这轮每道题，都是某种货币跟美元比，"
+    },
+    {
+      "id": "s052c06",
+      "speaker": "Ethan Wu",
+      "start": 559.24,
+      "end": 564.16,
+      "text": "Dollar, and all of these are about big stories, big headlines that happened this year.",
+      "translation": "而且都出自今年发生的大事、大新闻。"
+    },
+    {
+      "id": "s052c07",
+      "speaker": "Ethan Wu",
+      "start": 564.16,
+      "end": 565.6,
+      "text": "So no kind of random.",
+      "translation": "所以不是随便挑的。"
+    },
+    {
+      "id": "s052c08",
+      "speaker": "Ethan Wu",
+      "start": 565.94,
+      "end": 567.7,
+      "text": "Do you know what happened with the South African rand?",
+      "translation": "你知道南非兰特（South African rand）今年出了什么事吗？"
+    },
+    {
+      "id": "s052c09",
+      "speaker": "Ethan Wu",
+      "start": 567.7,
+      "end": 573.64,
+      "text": "Actually, maybe there are some big stories I just don’t know about with South Africa, but nothing too obscure in this quiz.",
+      "translation": "其实说不定南非也有什么大事是我不知道的，不过这轮题目不会出太冷门的东西。"
+    },
+    {
+      "id": "s052c10",
+      "speaker": "Ethan Wu",
+      "start": 573.64,
+      "end": 578.6,
+      "text": "So the first question is: What currency was this year’s year-to-date worst performer against the dollar?",
+      "translation": "第一题：今年以来，哪种货币对美元跌得最惨？"
+    },
+    {
+      "id": "s052c11",
+      "speaker": "Ethan Wu",
+      "start": 582.26,
+      "end": 587.62,
+      "text": "And I’ll give you a small hint: the worst performer this year did a bit better than it did in 2025.",
+      "translation": "再给个小提示：今年表现最差的这个，比2025年稍微好一点。"
+    },
+    {
+      "id": "s053c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 587.62,
+      "end": 591.34,
+      "text": "My instinct is that at least one of these questions is going to be about the yen,",
+      "translation": "我直觉这里至少有一题会问日元，"
+    },
+    {
+      "id": "s053c02",
+      "speaker": "Shira Avi-Yonah",
+      "start": 592.26,
+      "end": 596.94,
+      "text": "since that feels like it was the big currency story to me. Yeah.",
+      "translation": "因为我觉得日元算是今年汇市最大的故事了。对。"
+    },
+    {
+      "id": "s053c03",
+      "speaker": "Shira Avi-Yonah",
+      "start": 596.94,
+      "end": 598.8403192594692,
+      "text": "So that’s that’s going to be my guess.",
+      "translation": "所以我就猜日元。"
+    },
+    {
+      "id": "s053c04",
+      "speaker": "Shira Avi-Yonah",
+      "start": 598.8403192594692,
+      "end": 604.0659695853406,
+      "text": "But I just I feel like we’re not going to get through this round without like insert Scott Bessent I am the",
+      "translation": "不过我总觉得，这轮不把贝森特（Scott Bessent）搬出来，来一句“我是庄家”之类的，就过不去，"
+    },
+    {
+      "id": "s053c05",
+      "speaker": "Shira Avi-Yonah",
+      "start": 604.0659695853406,
+      "end": 606.2039425710777,
+      "text": "house or an Argentinian is a pretty good guess.",
+      "translation": "要么猜阿根廷也挺靠谱。"
+    },
+    {
+      "id": "s054c01",
+      "speaker": "Ethan Wu",
+      "start": 606.2039425710777,
+      "end": 609.846145272504,
+      "text": "Both good guesses, and Argentina’s not too far, but it’s actually the Venezuelan Bolivar.",
+      "translation": "两个都猜得不错，阿根廷也差不太多，不过答案是委内瑞拉玻利瓦尔（bolívar）。"
+    },
+    {
+      "id": "s055c01",
+      "speaker": "Alice Fulwood",
+      "start": 609.846145272504,
+      "end": 611.2629621233589,
+      "text": "Oh yeah, fair enough.",
+      "translation": "哦对，有道理。"
+    },
+    {
+      "id": "s055c02",
+      "speaker": "Alice Fulwood",
+      "start": 611.2629621233589,
+      "end": 612.6788684235383,
+      "text": "It’s always South America.",
+      "translation": "每次都是南美洲。"
+    },
+    {
+      "id": "s055c03",
+      "speaker": "Alice Fulwood",
+      "start": 612.6788684235383,
+      "end": 616.22,
+      "text": "Those Latin American currencies—they—they do all kinds of crazy stuff.",
+      "translation": "拉美那些货币啊，真是啥离谱事都干得出来。"
+    },
+    {
+      "id": "s056c01",
+      "speaker": "Ethan Wu",
+      "start": 616.22,
+      "end": 617.46,
+      "text": "Yeah, keep that in mind for question two.",
+      "translation": "对，第二题也记着这点。"
+    },
+    {
+      "id": "s056c02",
+      "speaker": "Ethan Wu",
+      "start": 617.46,
+      "end": 626.1,
+      "text": "Okay, the Bolivar was down sixty-eight percent at recording time in twenty twenty-six, which was amazingly an improvement.",
+      "translation": "好，录这期节目的时候，玻利瓦尔在2026年已经跌了68%，可神奇的是，这居然算有进步。"
+    },
+    {
+      "id": "s056c03",
+      "speaker": "Ethan Wu",
+      "start": 626.1,
+      "end": 628.52,
+      "text": "It lost eighty-four percent in twenty twenty-five.",
+      "translation": "2025年它跌了84%。"
+    },
+    {
+      "id": "s056c04",
+      "speaker": "Ethan Wu",
+      "start": 629.04,
+      "end": 636.68,
+      "text": "So I mean, you know, maybe Donald Trump’s you know abduction of the president had some kind of positive FX effect.",
+      "translation": "所以我是说，说不定特朗普绑架了人家总统这事儿，对汇率（FX）反倒有点正面影响。"
+    },
+    {
+      "id": "s056c05",
+      "speaker": "Ethan Wu",
+      "start": 636.68,
+      "end": 638.22,
+      "text": "We shouldn’t joke about that; it’s very serious.",
+      "translation": "不过这可不该拿来开玩笑，这事很严肃。"
+    },
+    {
+      "id": "s056c06",
+      "speaker": "Ethan Wu",
+      "start": 638.22,
+      "end": 640.12,
+      "text": "But it was a slightly better year for the Bolivar.",
+      "translation": "但玻利瓦尔这一年确实稍微好过了一点。"
+    },
+    {
+      "id": "s057c01",
+      "speaker": "Alice Fulwood",
+      "start": 640.12,
+      "end": 641.5,
+      "text": "Still, pretty bad.",
+      "translation": "不过还是惨得很。"
+    },
+    {
+      "id": "s058c01",
+      "speaker": "Ethan Wu",
+      "start": 641.5,
+      "end": 643.48,
+      "text": "Okay, question two.",
+      "translation": "好，第二题。"
+    },
+    {
+      "id": "s058c02",
+      "speaker": "Ethan Wu",
+      "start": 643.48,
+      "end": 645.82,
+      "text": "So the first question was the worst performer.",
+      "translation": "第一题问的是跌得最惨的货币。"
+    },
+    {
+      "id": "s058c03",
+      "speaker": "Ethan Wu",
+      "start": 645.82,
+      "end": 650.62,
+      "text": "The second question is which currency was the most volatile against the U.S. Dollar.",
+      "translation": "第二题是：哪种货币对美元波动最大？"
+    },
+    {
+      "id": "s058c04",
+      "speaker": "Ethan Wu",
+      "start": 650.62,
+      "end": 659.36,
+      "text": "And so the way I’ve measured this is realised volatility, not implied, and it’s one-day volatility over the past 360 trading days.",
+      "translation": "我用的口径是已实现波动率（realised volatility），不是隐含波动率（implied volatility），取的是过去360个交易日里单日的波动。"
+    },
+    {
+      "id": "s058c05",
+      "speaker": "Ethan Wu",
+      "start": 659.36,
+      "end": 667.54,
+      "text": "So I’m fudging it a little bit; it’s not exactly 2026, but yeah, this year’s most volatile major currency against the U.S. Dollar.",
+      "translation": "所以这里稍微打了个擦边球，时间没正好卡在2026年，不过大体就是今年对美元波动最大的主要货币。"
+    },
+    {
+      "id": "s059c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 667.54,
+      "end": 672.24,
+      "text": "I mean, do you consider the Iranian currency to be a major currency?",
+      "translation": "那你觉得伊朗货币算主要货币吗？"
+    },
+    {
+      "id": "s059c02",
+      "speaker": "Shira Avi-Yonah",
+      "start": 672.24,
+      "end": 675.68,
+      "text": "I guess I feel like it has been insanely volatile.",
+      "translation": "反正我觉得它波动得离谱。"
+    },
+    {
+      "id": "s059c03",
+      "speaker": "Shira Avi-Yonah",
+      "start": 675.68,
+      "end": 679.02,
+      "text": "If not, then I’m gonna guess the yen for this one again.",
+      "translation": "要是不算，那这题我还是猜日元。"
+    },
+    {
+      "id": "s060c01",
+      "speaker": "Alice Fulwood",
+      "start": 679.02,
+      "end": 681.7021068249259,
+      "text": "I think I might also guess Argentina.",
+      "translation": "我大概也会猜阿根廷。"
+    },
+    {
+      "id": "s060c02",
+      "speaker": "Alice Fulwood",
+      "start": 681.7021068249259,
+      "end": 684.0,
+      "text": "It’s always Latin America, you know.",
+      "translation": "反正总是拉美，对吧。"
+    },
+    {
+      "id": "s060c03",
+      "speaker": "Alice Fulwood",
+      "start": 684.0,
+      "end": 687.5,
+      "text": "I don’t know if Iran is counts as a major currency in my book.",
+      "translation": "我也说不好，按我的标准，伊朗到底算不算主要货币。"
+    },
+    {
+      "id": "s061c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 687.5,
+      "end": 688.6,
+      "text": "Also, I guess volatility.",
+      "translation": "对了，说到波动，"
+    },
+    {
+      "id": "s061c02",
+      "speaker": "Shira Avi-Yonah",
+      "start": 688.6,
+      "end": 689.8,
+      "text": "Do you mean like swings?",
+      "translation": "你说的波动是指上上下下地晃吗？"
+    },
+    {
+      "id": "s061c03",
+      "speaker": "Shira Avi-Yonah",
+      "start": 689.8,
+      "end": 691.66,
+      "text": "Because I think for Iran, it’s really been a one-way path down.",
+      "translation": "因为我觉得伊朗货币基本是一路往下，没回头过。"
+    },
+    {
+      "id": "s062c01",
+      "speaker": "Ethan Wu",
+      "start": 692.52,
+      "end": 694.22,
+      "text": "I use standard deviation for this.",
+      "translation": "我算的是标准差（standard deviation）。"
+    },
+    {
+      "id": "s062c02",
+      "speaker": "Ethan Wu",
+      "start": 694.22,
+      "end": 694.8179238754325,
+      "text": "That was the best.",
+      "translation": "这个说法最妙。"
+    },
+    {
+      "id": "s063c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 694.8179238754325,
+      "end": 695.3,
+      "text": "Maybe Brazil?",
+      "translation": "会不会是巴西？"
+    },
+    {
+      "id": "s063c02",
+      "speaker": "Shira Avi-Yonah",
+      "start": 695.3,
+      "end": 700.02,
+      "text": "Oh, because I feel like it’s had quite a rough ride this year, at least.",
+      "translation": "哦，因为我觉得它今年至少过得挺折腾的。"
+    },
+    {
+      "id": "s063c03",
+      "speaker": "Shira Avi-Yonah",
+      "start": 700.02,
+      "end": 704.48,
+      "text": "What with all the election, it’s Bolsonaro, it’s Lula, it’s Bolsonaro, it’s Lula, etc.",
+      "translation": "又是大选，一会儿博索纳罗，一会儿卢拉，一会儿博索纳罗，一会儿卢拉，乱得很。"
+    },
+    {
+      "id": "s064c01",
+      "speaker": "Alice Fulwood",
+      "start": 704.52,
+      "end": 707.56,
+      "text": "This is a good theory, Ethan. Is she right?",
+      "translation": "这个思路不错，Ethan。她说得对吗？"
+    },
+    {
+      "id": "s064c02",
+      "speaker": "Alice Fulwood",
+      "start": 707.84,
+      "end": 709.54,
+      "text": "What was your guess, Alice? Sorry, my guess.",
+      "translation": "你猜的什么来着，Alice？啊抱歉，是问我的猜测。"
+    },
+    {
+      "id": "s064c03",
+      "speaker": "Alice Fulwood",
+      "start": 709.54,
+      "end": 715.1,
+      "text": "I went with Argentina again, just because Argentina is always a good guess for insanity with currencies. Okay.",
+      "translation": "我还是猜阿根廷，因为阿根廷在货币发疯这事儿上，永远是个靠谱答案。好。"
+    },
+    {
+      "id": "s065c01",
+      "speaker": "Ethan Wu",
+      "start": 715.5,
+      "end": 717.9,
+      "text": "Disgrace and shame for Alice, honour and glory for Shira.",
+      "translation": "Alice 这下丢脸丢大了，Shira 倒是又光荣又风光。"
+    },
+    {
+      "id": "s065c02",
+      "speaker": "Ethan Wu",
+      "start": 717.9,
+      "end": 719.78,
+      "text": "It is the Brazilian real.",
+      "translation": "答案是巴西雷亚尔（real）。"
+    },
+    {
+      "id": "s065c03",
+      "speaker": "Ethan Wu",
+      "start": 720.4,
+      "end": 724.24,
+      "text": "Lula’s crazy comeback created all these wild currency swings.",
+      "translation": "卢拉（Lula）这波惊人的回归，把汇率搅得大起大落。"
+    },
+    {
+      "id": "s065c04",
+      "speaker": "Ethan Wu",
+      "start": 724.24,
+      "end": 727.3,
+      "text": "Though again, Argentina, you know, pretty close behind. Pretty close behind.",
+      "translation": "不过话说回来，阿根廷（Argentina）也紧追着呢，差得不多，差得不多。"
+    },
+    {
+      "id": "s066c01",
+      "speaker": "Alice Fulwood",
+      "start": 727.3,
+      "end": 730.68,
+      "text": "I seem to be doomed to be perennially in second.",
+      "translation": "我好像命中注定年年只能拿第二。"
+    },
+    {
+      "id": "s066c02",
+      "speaker": "Alice Fulwood",
+      "start": 730.68,
+      "end": 732.21,
+      "text": "A good guess, just not right.",
+      "translation": "猜得挺靠谱，就是不对。"
+    },
+    {
+      "id": "s066c03",
+      "speaker": "Alice Fulwood",
+      "start": 732.21,
+      "end": 733.74,
+      "text": "Basically, it’s all that going on.",
+      "translation": "说白了，情况大概就是这么回事。"
+    },
+    {
+      "id": "s067c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 733.74,
+      "end": 736.96,
+      "text": "Well, I think that’s even better though,",
+      "translation": "不过我觉得这反而更好，"
+    },
+    {
+      "id": "s067c02",
+      "speaker": "Shira Avi-Yonah",
+      "start": 736.96,
+      "end": 743.74,
+      "text": "because surely being consistently close to the mark suggests better things about your financial markets knowledge than occasionally being right,",
+      "translation": "因为老是很接近答案，总比偶尔蒙对一回更能说明你懂金融市场吧，"
+    },
+    {
+      "id": "s067c03",
+      "speaker": "Shira Avi-Yonah",
+      "start": 743.74,
+      "end": 745.24,
+      "text": "but mostly being completely off.",
+      "translation": "而大多数时候错得离谱。"
+    },
+    {
+      "id": "s068c01",
+      "speaker": "Alice Fulwood",
+      "start": 745.24,
+      "end": 746.04,
+      "text": "It’s very kind, Shira.",
+      "translation": "Shira，谢谢你这么说，真贴心。"
+    },
+    {
+      "id": "s068c02",
+      "speaker": "Alice Fulwood",
+      "start": 746.04,
+      "end": 748.06,
+      "text": "You can you can come back next year.",
+      "translation": "你、你明年还能再来的。"
+    },
+    {
+      "id": "s069c01",
+      "speaker": "Ethan Wu",
+      "start": 749.02,
+      "end": 754.12,
+      "text": "So the third question is about an Asian currency, but it’s not the yen; it is the Korean won,",
+      "translation": "第三题问的是一种亚洲货币，不是日元，是韩元（won），"
+    },
+    {
+      "id": "s069c02",
+      "speaker": "Ethan Wu",
+      "start": 754.66,
+      "end": 758.72,
+      "text": "which I mean to me has just been one of the craziest FX stories of the year.",
+      "translation": "在我看，这可是今年最离谱的外汇（FX）行情之一。"
+    },
+    {
+      "id": "s069c03",
+      "speaker": "Ethan Wu",
+      "start": 759.08,
+      "end": 762.22,
+      "text": "What’s interesting about the won is that for a lot of this year,",
+      "translation": "韩元有意思的地方在于，今年大半时间里，"
+    },
+    {
+      "id": "s069c04",
+      "speaker": "Ethan Wu",
+      "start": 762.22,
+      "end": 769.46,
+      "text": "it’s been weakening despite a massive AI-driven stock boom and really unprecedented interest in South Korea.",
+      "translation": "它一直在走弱，尽管 AI 掀起了股市大涨，外界对韩国的兴趣也空前高涨。"
+    },
+    {
+      "id": "s069c05",
+      "speaker": "Ethan Wu",
+      "start": 769.46,
+      "end": 776.04,
+      "text": "But with that said, the currency and the stock market in Korea shared an interesting milestone together,",
+      "translation": "不过话虽如此，韩国的汇率和股市倒是撞上了一个挺巧的节点，"
+    },
+    {
+      "id": "s069c06",
+      "speaker": "Ethan Wu",
+      "start": 776.04,
+      "end": 779.28,
+      "text": "which is that the won’s bottom and the stock market’s peak.",
+      "translation": "就是韩元跌到最低、股市冲到最高，"
+    },
+    {
+      "id": "s069c07",
+      "speaker": "Ethan Wu",
+      "start": 779.28,
+      "end": 781.74,
+      "text": "Happened in the same month, June of this year.",
+      "translation": "都发生在同一个月，今年六月。"
+    },
+    {
+      "id": "s069c08",
+      "speaker": "Ethan Wu",
+      "start": 781.74,
+      "end": 784.62,
+      "text": "Since then, they’ve gone in opposite directions.",
+      "translation": "从那以后，两者就彻底反着走了。"
+    },
+    {
+      "id": "s069c09",
+      "speaker": "Ethan Wu",
+      "start": 784.62,
+      "end": 788.62,
+      "text": "The market has plunged, and the Korean won has rallied against the dollar.",
+      "translation": "股市一路暴跌，韩元对美元反而走强了。"
+    },
+    {
+      "id": "s069c10",
+      "speaker": "Ethan Wu",
+      "start": 788.62,
+      "end": 792.62,
+      "text": "And that has an interesting implication, which is kind of the crux of this question.",
+      "translation": "这就引出一个有意思的结果，也正是这道题的关键。"
+    },
+    {
+      "id": "s069c11",
+      "speaker": "Ethan Wu",
+      "start": 792.62,
+      "end": 798.46,
+      "text": "If you’re a foreign investor, a foreign dollar investor who held the Korean stock market,",
+      "translation": "假如你是个外国投资者，一个拿美元、买了韩国股票的外国投资者，"
+    },
+    {
+      "id": "s069c12",
+      "speaker": "Ethan Wu",
+      "start": 798.46,
+      "end": 804.08,
+      "text": "the rally in the won would have cushioned the blow from the decline in stocks.",
+      "translation": "韩元升值就能帮你缓冲一下股市下跌的打击。"
+    },
+    {
+      "id": "s069c13",
+      "speaker": "Ethan Wu",
+      "start": 804.08,
+      "end": 808.02,
+      "text": "So the question is, to the nearest percentage point.",
+      "translation": "所以题目是，答案取到最接近的整数百分点："
+    },
+    {
+      "id": "s069c14",
+      "speaker": "Ethan Wu",
+      "start": 808.02,
+      "end": 815.98,
+      "text": "How much would a dollar investor who bought Korean stocks at the top of the market have lost in 2026?",
+      "translation": "在股市最高点买入韩国股票的美元投资者，到 2026 年会亏掉多少？"
+    },
+    {
+      "id": "s070c01",
+      "speaker": "Alice Fulwood",
+      "start": 815.98,
+      "end": 817.2,
+      "text": "What a fun question!",
+      "translation": "这题真有意思！"
+    },
+    {
+      "id": "s070c02",
+      "speaker": "Alice Fulwood",
+      "start": 817.2,
+      "end": 824.26,
+      "text": "To the nearest percentage point, suggests that it can’t be like thirty percentage points.",
+      "translation": "都要求精确到百分点了，那答案应该不至于像 30 个百分点那么夸张吧。"
+    },
+    {
+      "id": "s070c03",
+      "speaker": "Alice Fulwood",
+      "start": 824.42,
+      "end": 826.62,
+      "text": "You know, otherwise you’d have to give us a wider margin.",
+      "translation": "不然的话，出题人得给我们放宽点误差范围才行。"
+    },
+    {
+      "id": "s070c04",
+      "speaker": "Alice Fulwood",
+      "start": 826.62,
+      "end": 832.6089574979951,
+      "text": "So I’m going to go like fourteen percentage points.",
+      "translation": "所以我猜 14 个百分点左右吧。"
+    },
+    {
+      "id": "s071c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 832.6089574979951,
+      "end": 834.04,
+      "text": "It’s funny. I think Alice,",
+      "translation": "有意思。我觉得 Alice，"
+    },
+    {
+      "id": "s071c02",
+      "speaker": "Shira Avi-Yonah",
+      "start": 834.04,
+      "end": 838.24,
+      "text": "you and I had a similar instinct in terms of magnitude because my emotional response was that it’s like thirty percent.",
+      "translation": "你我在数量级上的直觉差不多，因为我第一反应也是大概 30%。"
+    },
+    {
+      "id": "s072c01",
+      "speaker": "Alice Fulwood",
+      "start": 838.24,
+      "end": 839.56,
+      "text": "Yeah.",
+      "translation": "对。"
+    },
+    {
+      "id": "s073c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 839.56,
+      "end": 845.38,
+      "text": "So I think instead of you know doing something sneaky and just picking 15 in order to be one more than you,",
+      "translation": "所以我想，与其耍点小聪明，故意报 15 就为了比你多 1 个百分点，"
+    },
+    {
+      "id": "s073c02",
+      "speaker": "Shira Avi-Yonah",
+      "start": 845.38,
+      "end": 849.48,
+      "text": "I’m going to stick with the spirit of quizzing and say 28 percent.",
+      "translation": "我还是按答题的规矩来，报 28%。"
+    },
+    {
+      "id": "s074c01",
+      "speaker": "Ethan Wu",
+      "start": 849.48,
+      "end": 851.98,
+      "text": "Okay, both of you had the right instinct.",
+      "translation": "好，你们俩直觉方向都对。"
+    },
+    {
+      "id": "s074c02",
+      "speaker": "Ethan Wu",
+      "start": 851.98,
+      "end": 854.4,
+      "text": "It was minus thirty-five percent.",
+      "translation": "答案是负 35%。"
+    },
+    {
+      "id": "s075c01",
+      "speaker": "Alice Fulwood",
+      "start": 854.4,
+      "end": 855.86,
+      "text": "I should have trusted my gut.",
+      "translation": "我早该相信自己的直觉。"
+    },
+    {
+      "id": "s075c02",
+      "speaker": "Alice Fulwood",
+      "start": 855.86,
+      "end": 856.5,
+      "text": "I mean, we both.",
+      "translation": "我是说，我们俩都该信。"
+    },
+    {
+      "id": "s076c01",
+      "speaker": "Ethan Wu",
+      "start": 856.5,
+      "end": 857.48,
+      "text": "But.",
+      "translation": "可是。"
+    },
+    {
+      "id": "s077c01",
+      "speaker": "Alice Fulwood",
+      "start": 857.48,
+      "end": 858.46,
+      "text": "You’ve been too clever.",
+      "translation": "你聪明过头了。"
+    },
+    {
+      "id": "s078c01",
+      "speaker": "Ethan Wu",
+      "start": 858.46,
+      "end": 862.919,
+      "text": "The won has rallied almost twenty percent from its weakest point this year.",
+      "translation": "韩元从今年最低点已经反弹了将近 20%。"
+    },
+    {
+      "id": "s078c02",
+      "speaker": "Ethan Wu",
+      "start": 862.919,
+      "end": 865.32,
+      "text": "It’s a pretty dramatic currency rally. Yeah.",
+      "translation": "这波汇率反弹挺猛的。对。"
+    },
+    {
+      "id": "s079c01",
+      "speaker": "Alice Fulwood",
+      "start": 865.32,
+      "end": 868.78,
+      "text": "That’s a lot for a currency, especially not like it’s not an EM currency.",
+      "translation": "对一种货币来说，这涨幅可不小，尤其它还不是新兴市场（EM）货币。"
+    },
+    {
+      "id": "s079c02",
+      "speaker": "Alice Fulwood",
+      "start": 868.78,
+      "end": 871.4090909090909,
+      "text": "You know, like Korea is a is a grown up country now.",
+      "translation": "你知道，韩国现在也算是个成熟国家了。"
+    },
+    {
+      "id": "s079c03",
+      "speaker": "Alice Fulwood",
+      "start": 871.4090909090909,
+      "end": 873.6,
+      "text": "Well, well, I guess this is a perennial debate, right?",
+      "translation": "哎呀，这个争论可一直没停过，对吧？"
+    },
+    {
+      "id": "s079c04",
+      "speaker": "Alice Fulwood",
+      "start": 873.6,
+      "end": 875.18,
+      "text": "But it’s not like it’s not like Indonesia.",
+      "translation": "不过它跟印尼可不一样。"
+    },
+    {
+      "id": "s079c05",
+      "speaker": "Alice Fulwood",
+      "start": 875.68,
+      "end": 877.7,
+      "text": "You know, it’s a different kind of thing. It’s nuts.",
+      "translation": "那是另一回事。这涨幅太离谱了。"
+    },
+    {
+      "id": "s079c06",
+      "speaker": "Alice Fulwood",
+      "start": 877.7,
+      "end": 882.34,
+      "text": "Those are mental figures for their stock market and the currency.",
+      "translation": "他们股市和汇率上的这些数字，听着都让人发懵。"
+    },
+    {
+      "id": "s080c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 882.34,
+      "end": 884.3,
+      "text": "Not to constantly be talking about the yen,",
+      "translation": "老提日元也不太好，"
+    },
+    {
+      "id": "s080c02",
+      "speaker": "Shira Avi-Yonah",
+      "start": 884.3,
+      "end": 890.18,
+      "text": "but I’ve now realised that I should have known because I’ve recently seen lots of news articles about South Korean tourists having",
+      "translation": "但我现在想想，其实早该想到，因为我最近看了好多新闻，说韩国游客"
+    },
+    {
+      "id": "s080c03",
+      "speaker": "Shira Avi-Yonah",
+      "start": 890.18,
+      "end": 895.16,
+      "text": "an amazing time shopping in Japan because the won has rallied against the yen a lot as well,",
+      "translation": "在日本买东西买得特别爽，因为韩元对日元也涨了一大截，"
+    },
+    {
+      "id": "s080c04",
+      "speaker": "Shira Avi-Yonah",
+      "start": 895.16,
+      "end": 896.64,
+      "text": "so they feel rich.",
+      "translation": "所以感觉自己特有钱。"
+    },
+    {
+      "id": "s081c01",
+      "speaker": "Ethan Wu",
+      "start": 896.64,
+      "end": 897.78,
+      "text": "Very good.",
+      "translation": "答得不错。"
+    },
+    {
+      "id": "s081c02",
+      "speaker": "Ethan Wu",
+      "start": 897.78,
+      "end": 899.78,
+      "text": "I feel like Shira Shira got pretty close. Twenty eight.",
+      "translation": "我觉得 Shira 猜得挺接近了，28%。"
+    },
+    {
+      "id": "s081c03",
+      "speaker": "Ethan Wu",
+      "start": 899.78,
+      "end": 901.92,
+      "text": "That’s pretty close to thirty five.",
+      "translation": "跟 35% 差得不算远。"
+    },
+    {
+      "id": "s082c01",
+      "speaker": "Alice Fulwood",
+      "start": 901.92,
+      "end": 905.48,
+      "text": "I guess she’s the only one who has any points at this point in the game.",
+      "translation": "这么看，到这会儿只有她一个人拿到分了。"
+    },
+    {
+      "id": "s082c02",
+      "speaker": "Alice Fulwood",
+      "start": 905.48,
+      "end": 910.62,
+      "text": "I actually can’t now score, so I’m I’m confirmed nil points.",
+      "translation": "我反正已经不可能得分了，等于板上钉钉零分。"
+    },
+    {
+      "id": "s082c03",
+      "speaker": "Alice Fulwood",
+      "start": 910.62,
+      "end": 912.1,
+      "text": "This is very unfortunate for me.",
+      "translation": "这对我可太惨了。"
+    },
+    {
+      "id": "s082c04",
+      "speaker": "Alice Fulwood",
+      "start": 912.48,
+      "end": 918.42,
+      "text": "So Ethan, basically, it’s if you want to be kind, you’re only putting your own horse back in the race.",
+      "translation": "所以 Ethan，说白了，你要是想行个好，也不过是把自己重新拉回赛场罢了。"
+    },
+    {
+      "id": "s082c05",
+      "speaker": "Alice Fulwood",
+      "start": 918.42,
+      "end": 919.18,
+      "text": "But it’s up to it’s up to you.",
+      "translation": "不过，这、这事由你定。"
+    },
+    {
+      "id": "s083c01",
+      "speaker": "Ethan Wu",
+      "start": 919.18,
+      "end": 925.92,
+      "text": "I’m going to act extremely selfishly and deny Shira the point, so that I have some possibility of winning this quiz.",
+      "translation": "我就要自私到底了，不给 Shira 这分，好让自己还留点赢下这场问答的可能。"
+    },
+    {
+      "id": "s083c02",
+      "speaker": "Ethan Wu",
+      "start": 925.92,
+      "end": 928.24,
+      "text": "Which I think I’m not going to at this rate.",
+      "translation": "不过照这个架势，我大概也赢不了。"
+    },
+    {
+      "id": "s083c03",
+      "speaker": "Ethan Wu",
+      "start": 928.24,
+      "end": 929.74,
+      "text": "Shira got two of three; that’s pretty good.",
+      "translation": "Shira 三题答对两题，已经挺不错了。"
+    },
+    {
+      "id": "s083c04",
+      "speaker": "Ethan Wu",
+      "start": 929.74,
+      "end": 932.16,
+      "text": "But let’s say she only got one of three, just to make it interesting.",
+      "translation": "不过咱就算她只答对一题吧，图个有意思。"
+    },
+    {
+      "id": "s084c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 932.16,
+      "end": 933.64,
+      "text": "I think that that’s that will make me.",
+      "translation": "我觉得这样反倒会让我……"
+    },
+    {
+      "id": "s084c02",
+      "speaker": "Shira Avi-Yonah",
+      "start": 933.64,
+      "end": 938.2,
+      "text": "I feel guilty because I feel like I’ll come off like I made my round too difficult in order",
+      "translation": "我有点心虚，因为听起来好像我故意把自己那轮题出得太难，好"
+    },
+    {
+      "id": "s084c03",
+      "speaker": "Shira Avi-Yonah",
+      "start": 938.2,
+      "end": 939.74,
+      "text": "to create a strategic advantage.",
+      "translation": "给自己捞点策略上的便宜。"
+    },
+    {
+      "id": "s084c04",
+      "speaker": "Shira Avi-Yonah",
+      "start": 939.74,
+      "end": 941.22,
+      "text": "So that almost makes me feel better.",
+      "translation": "这么一想，心里倒是好受了一点点。"
+    },
+    {
+      "id": "s084c05",
+      "speaker": "Shira Avi-Yonah",
+      "start": 941.22,
+      "end": 943.48,
+      "text": "I think Ethan is often the villain of this.",
+      "translation": "我觉得这种事里，Ethan 老爱当那个坏人。"
+    },
+    {
+      "id": "s085c01",
+      "speaker": "Alice Fulwood",
+      "start": 943.48,
+      "end": 944.36,
+      "text": "Indeed.",
+      "translation": "没错。"
+    },
+    {
+      "id": "s085c02",
+      "speaker": "Alice Fulwood",
+      "start": 944.36,
+      "end": 947.52,
+      "text": "Last year I made my round too easy, and I have course corrected this year.",
+      "translation": "去年我把自己那轮题出得太简单，今年就纠偏了。"
+    },
+    {
+      "id": "s085c03",
+      "speaker": "Alice Fulwood",
+      "start": 947.52,
+      "end": 950.5332743362832,
+      "text": "So, Ethan, I don’t know that you’re you’re over the shot.",
+      "translation": "所以 Ethan，我倒不觉得你这次做得太过分。"
+    },
+    {
+      "id": "s085c04",
+      "speaker": "Alice Fulwood",
+      "start": 950.5332743362832,
+      "end": 953.82,
+      "text": "We could be we we could have another very low scoring round.",
+      "translation": "我们、我们这轮说不定又是得分超低的一轮。"
+    },
+    {
+      "id": "s085c05",
+      "speaker": "Alice Fulwood",
+      "start": 953.82,
+      "end": 960.28,
+      "text": "But my theme is under the Christmas tree, so it is a gift and festive themed round.",
+      "translation": "不过我这轮的主题是‘圣诞树下’，也就是礼物和节日氛围题。"
+    },
+    {
+      "id": "s085c06",
+      "speaker": "Alice Fulwood",
+      "start": 960.28,
+      "end": 963.86,
+      "text": "First question: According to analysis of Operation Santa letters,",
+      "translation": "第一题：根据对圣诞老人行动（Operation Santa）信件的分析，"
+    },
+    {
+      "id": "s085c07",
+      "speaker": "Alice Fulwood",
+      "start": 963.86,
+      "end": 967.86,
+      "text": "a programme that’s organised by the mail service here to deliver toys to kids,",
+      "translation": "这是当地邮政部门办的一个项目，负责给孩子们送玩具，"
+    },
+    {
+      "id": "s085c08",
+      "speaker": "Alice Fulwood",
+      "start": 967.86,
+      "end": 971.6,
+      "text": "the most commonly requested toy brand by kids this year was Lego.",
+      "translation": "今年孩子们点名要得最多的玩具品牌是乐高（Lego）。"
+    },
+    {
+      "id": "s085c09",
+      "speaker": "Alice Fulwood",
+      "start": 971.6,
+      "end": 976.24,
+      "text": "My question about Lego relates to the sort of gift that it gives employees when they start.",
+      "translation": "我这道关于乐高的题，问的是它给新员工入职时送的那种礼物。"
+    },
+    {
+      "id": "s085c10",
+      "speaker": "Alice Fulwood",
+      "start": 976.24,
+      "end": 981.7,
+      "text": "Every new employee at Lego is given six Lego bricks, classic Lego bricks, four stud by two stud.",
+      "translation": "乐高每位新员工都会拿到六块经典乐高积木，就是四个凸点乘两个凸点那种。"
+    },
+    {
+      "id": "s085c11",
+      "speaker": "Alice Fulwood",
+      "start": 981.7,
+      "end": 985.68,
+      "text": "They are asked to make a duck because a duck was one of the first toys that the company made.",
+      "translation": "公司让他们拼一只鸭子，因为鸭子是公司最早做出来的玩具之一。"
+    },
+    {
+      "id": "s085c12",
+      "speaker": "Alice Fulwood",
+      "start": 985.68,
+      "end": 993.48,
+      "text": "But how many ways is it possible to combine those classic six Lego bricks of the same colour?",
+      "translation": "那么把这六块同色的经典乐高积木拼到一起，一共有多少种拼法？"
+    },
+    {
+      "id": "s085c13",
+      "speaker": "Alice Fulwood",
+      "start": 993.48,
+      "end": 996.36,
+      "text": "That’s a great question.",
+      "translation": "这题问得好！"
+    },
+    {
+      "id": "s086c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 996.36,
+      "end": 998.76,
+      "text": "I think I remember the order of magnitude.",
+      "translation": "我记得个大概的数量级（order of magnitude）。"
+    },
+    {
+      "id": "s086c02",
+      "speaker": "Shira Avi-Yonah",
+      "start": 998.76,
+      "end": 1002.36,
+      "text": "I think it’s something like two hundred and eighteen.",
+      "translation": "好像是 218 左右吧。"
+    },
+    {
+      "id": "s087c01",
+      "speaker": "Ethan Wu",
+      "start": 1002.36,
+      "end": 1004.0,
+      "text": "I’m gonna go over on that.",
+      "translation": "那我往高了猜。"
+    },
+    {
+      "id": "s087c02",
+      "speaker": "Ethan Wu",
+      "start": 1004.0,
+      "end": 1007.7,
+      "text": "I’ll say three hundred sixty. Why not? Okay.",
+      "translation": "我猜 360。干嘛不呢？就这么定了。"
+    },
+    {
+      "id": "s088c01",
+      "speaker": "Alice Fulwood",
+      "start": 1007.7,
+      "end": 1008.28,
+      "text": "I should have said.",
+      "translation": "我早该先提醒一句的。"
+    },
+    {
+      "id": "s088c02",
+      "speaker": "Alice Fulwood",
+      "start": 1008.28,
+      "end": 1013.04,
+      "text": "I guess I would have given it to one of you if you’d been in even remotely the right ballpark.",
+      "translation": "我想只要你们哪位哪怕稍微挨点谱，这分我就给了。"
+    },
+    {
+      "id": "s088c03",
+      "speaker": "Alice Fulwood",
+      "start": 1013.06,
+      "end": 1015.86,
+      "text": "But the number of ways you can combine six Lego bricks is nine hundred fifteen million one hundred",
+      "translation": "可六块乐高积木能拼出的花样，一共是九亿一千五百一十万"
+    },
+    {
+      "id": "s088c04",
+      "speaker": "Alice Fulwood",
+      "start": 1018.94,
+      "end": 1021.34,
+      "text": "and three thousand seven hundred and sixty-five.",
+      "translation": "三千七百六十五种。"
+    },
+    {
+      "id": "s088c05",
+      "speaker": "Alice Fulwood",
+      "start": 1021.34,
+      "end": 1023.92,
+      "text": "It’s like an exploding number of combinations.",
+      "translation": "组合数简直是爆炸式往上涨。"
+    },
+    {
+      "id": "s088c06",
+      "speaker": "Alice Fulwood",
+      "start": 1023.92,
+      "end": 1026.12,
+      "text": "You can one brick is one way. Two is twenty-four.",
+      "translation": "一块积木只有一种拼法，两块就有 24 种。"
+    },
+    {
+      "id": "s088c07",
+      "speaker": "Alice Fulwood",
+      "start": 1026.12,
+      "end": 1029.327828034035,
+      "text": "By three, you’re already up to over fifteen thousand.",
+      "translation": "到三块，就已经超过一万五千种了。"
+    },
+    {
+      "id": "s088c08",
+      "speaker": "Alice Fulwood",
+      "start": 1029.327828034035,
+      "end": 1030.7533990147783,
+      "text": "So well, that’s shameful.",
+      "translation": "所以嘛，咳，这猜得也太丢人了。"
+    },
+    {
+      "id": "s089c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1030.7533990147783,
+      "end": 1033.98,
+      "text": "Also, can you can you derive this through just like math,",
+      "translation": "另外，这个是能、能光靠数学推算出来的吗，"
+    },
+    {
+      "id": "s089c02",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1033.98,
+      "end": 1036.58,
+      "text": "or do you need to know the fact that it’s about Lego bricks?",
+      "translation": "还是得先知道它说的是乐高积木才行？"
+    },
+    {
+      "id": "s089c03",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1036.58,
+      "end": 1041.52,
+      "text": "Because if you think about the six like little pegs, that counts as different ways, right?",
+      "translation": "因为你想，那六块带小凸点的积木，摆的位置不一样就算不同的拼法，对吧？"
+    },
+    {
+      "id": "s090c01",
+      "speaker": "Alice Fulwood",
+      "start": 1041.6,
+      "end": 1046.54,
+      "text": "Yeah, so all of the pegs, like if you had a small Lego brick, say just like two by two,",
+      "translation": "对，所有凸点都得算上，比如换一块小点的乐高积木，像 2×2 的那种，"
+    },
+    {
+      "id": "s090c02",
+      "speaker": "Alice Fulwood",
+      "start": 1046.6,
+      "end": 1049.54,
+      "text": "there wouldn’t be as many combinations, right? Obviously.",
+      "translation": "拼法就没这么多了，对吧？那还用说。"
+    },
+    {
+      "id": "s091c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1049.54,
+      "end": 1056.117410909091,
+      "text": "So it’s like way more than the number of combinations of like six items. Yeah, endless possibilities.",
+      "translation": "所以这可比六个东西能排出的组合多太多了。对，简直没完没了。"
+    },
+    {
+      "id": "s091c02",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1056.117410909091,
+      "end": 1059.6,
+      "text": "Ethan’s closer to being his direction. Sure, sure. Yeah.",
+      "translation": "Ethan 倒是更接近正确方向。对对，是啊。"
+    },
+    {
+      "id": "s092c01",
+      "speaker": "Alice Fulwood",
+      "start": 1059.6,
+      "end": 1061.06,
+      "text": "I mean, if he’s not giving you twenty eight percent,",
+      "translation": "我是说，他连 28% 都不肯给你，"
+    },
+    {
+      "id": "s092c02",
+      "speaker": "Alice Fulwood",
+      "start": 1061.06,
+      "end": 1067.8895652173912,
+      "text": "I’m not giving him off by nine hundred fifteen million one hundred seven thousand and like two.",
+      "translation": "那他差了九亿一千五百一十万七千零二那么远，我也不会给他分。"
+    },
+    {
+      "id": "s092c03",
+      "speaker": "Alice Fulwood",
+      "start": 1067.8895652173912,
+      "end": 1070.3,
+      "text": "You know, that’s fair. That’s fair.",
+      "translation": "也是，这挺公平的，公平。"
+    },
+    {
+      "id": "s092c04",
+      "speaker": "Alice Fulwood",
+      "start": 1070.3,
+      "end": 1073.46,
+      "text": "Okay, question two is about Disney.",
+      "translation": "好，第二题关于迪士尼。"
+    },
+    {
+      "id": "s092c05",
+      "speaker": "Alice Fulwood",
+      "start": 1073.46,
+      "end": 1078.38,
+      "text": "Disney owns, of course, much of the intellectual property behind all of the stories that define modern childhood,",
+      "translation": "那些定义了现代童年的故事，背后的知识产权（intellectual property）大半都在迪士尼手里，"
+    },
+    {
+      "id": "s092c06",
+      "speaker": "Alice Fulwood",
+      "start": 1078.38,
+      "end": 1083.98,
+      "text": "and it’s made huge amounts of money from selling related merchandise that would often be under a Christmas tree.",
+      "translation": "它靠卖相关周边赚得盆满钵满，那些东西常常就摆在圣诞树下。"
+    },
+    {
+      "id": "s092c07",
+      "speaker": "Alice Fulwood",
+      "start": 1083.98,
+      "end": 1092.5,
+      "text": "But perhaps the best Disney themed gift would be tickets to Walt Disney World in Orlando, place I recently went.",
+      "translation": "不过要说最棒的迪士尼主题礼物，大概还是奥兰多（Orlando）迪士尼世界（Disney World）的门票，我前阵子刚去过那儿。"
+    },
+    {
+      "id": "s092c08",
+      "speaker": "Alice Fulwood",
+      "start": 1092.5,
+      "end": 1097.58,
+      "text": "My question is relating to transport at Disney World.",
+      "translation": "我这道题问的是迪士尼世界里的交通。"
+    },
+    {
+      "id": "s092c09",
+      "speaker": "Alice Fulwood",
+      "start": 1097.58,
+      "end": 1104.92,
+      "text": "Walt Disney was obsessed with trains, and three monorail lines have been constructed in Walt Disney World to ferry guests around.",
+      "translation": "华特·迪士尼（Walt Disney）特别迷火车，迪士尼世界里修了三条单轨铁路（monorail），专门载游客来回跑。"
+    },
+    {
+      "id": "s092c10",
+      "speaker": "Alice Fulwood",
+      "start": 1104.92,
+      "end": 1107.28,
+      "text": "If Walt Disney World were a city,",
+      "translation": "要是把迪士尼世界当座城市来看，"
+    },
+    {
+      "id": "s092c11",
+      "speaker": "Alice Fulwood",
+      "start": 1107.28,
+      "end": 1113.78,
+      "text": "where would it rank by number of urban rail lines compared with all other major American cities?",
+      "translation": "跟美国其他大城市比，它的城市轨道线路数量能排第几？"
+    },
+    {
+      "id": "s093c01",
+      "speaker": "Ethan Wu",
+      "start": 1114.32,
+      "end": 1117.76,
+      "text": "I’m just trying to size it up next to cities I’m familiar with. Doesn’t D.C.",
+      "translation": "我只能拿自己熟的城市比一比。华盛顿特区（D.C.）不是有"
+    },
+    {
+      "id": "s093c02",
+      "speaker": "Ethan Wu",
+      "start": 1117.76,
+      "end": 1119.54,
+      "text": "Have four or five lines?",
+      "translation": "四五条线吗？"
+    },
+    {
+      "id": "s094c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1119.54,
+      "end": 1120.46,
+      "text": "It does, yeah.",
+      "translation": "对，是有。"
+    },
+    {
+      "id": "s094c02",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1120.56,
+      "end": 1123.18,
+      "text": "Atlanta as well has MARTA, right?",
+      "translation": "亚特兰大（Atlanta）也有 MARTA，对吧？"
+    },
+    {
+      "id": "s094c03",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1123.7,
+      "end": 1124.88,
+      "text": "San Francisco has BART.",
+      "translation": "旧金山有 BART。"
+    },
+    {
+      "id": "s095c01",
+      "speaker": "Ethan Wu",
+      "start": 1125.38,
+      "end": 1126.5,
+      "text": "I feel like it’d be quite high.",
+      "translation": "我觉得排名应该挺靠前的。"
+    },
+    {
+      "id": "s095c02",
+      "speaker": "Ethan Wu",
+      "start": 1126.5,
+      "end": 1130.88,
+      "text": "I mean, we don’t we don’t really do trains in America, at least not kind of metro ones.",
+      "translation": "我是说，美国本来就不太搞铁路，至少地铁那种不太搞。"
+    },
+    {
+      "id": "s095c03",
+      "speaker": "Ethan Wu",
+      "start": 1130.88,
+      "end": 1132.62,
+      "text": "Let me say eighth.",
+      "translation": "我猜第八吧。"
+    },
+    {
+      "id": "s096c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1132.82,
+      "end": 1133.96,
+      "text": "Do I want to take the over or under on Ethan?",
+      "translation": "我该赌比 Ethan 的数字大还是小呢？"
+    },
+    {
+      "id": "s096c02",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1134.92,
+      "end": 1139.32,
+      "text": "Just for fun, in case it’s shocking, I guess I’ll take the under and say seventh.",
+      "translation": "图个好玩，万一结果很惊人呢，我就押小一点，猜第七。"
+    },
+    {
+      "id": "s097c01",
+      "speaker": "Alice Fulwood",
+      "start": 1139.32,
+      "end": 1145.46,
+      "text": "I am going to give this to the person who is closest, which was in fact Ethan. Nice.",
+      "translation": "这题我把分给猜得最接近的人，其实就是 Ethan。不错嘛。"
+    },
+    {
+      "id": "s097c02",
+      "speaker": "Alice Fulwood",
+      "start": 1145.46,
+      "end": 1147.58,
+      "text": "Disney World would be twelfth among major American cities.",
+      "translation": "迪士尼世界（Disney World）要是算进美国大城市里，能排第十二。"
+    },
+    {
+      "id": "s097c03",
+      "speaker": "Alice Fulwood",
+      "start": 1149.42,
+      "end": 1152.2,
+      "text": "I think roughly in line with like places like Detroit,",
+      "translation": "我觉得差不多跟底特律（Detroit）这类地方一个水平，"
+    },
+    {
+      "id": "s097c04",
+      "speaker": "Alice Fulwood",
+      "start": 1152.2,
+      "end": 1156.52,
+      "text": "because you just have to have like a couple of trams or those kinds of things to be",
+      "translation": "因为要上这个榜，起码得有几条有轨电车之类的吧，"
+    },
+    {
+      "id": "s097c05",
+      "speaker": "Alice Fulwood",
+      "start": 1156.52,
+      "end": 1157.32,
+      "text": "to be on this list.",
+      "translation": "有这些才算榜上有名。"
+    },
+    {
+      "id": "s097c06",
+      "speaker": "Alice Fulwood",
+      "start": 1157.32,
+      "end": 1162.06,
+      "text": "Because as you say, although there are a very large number of large American cities, they’re not really into rail,",
+      "translation": "因为就像你说的，美国大城市虽然一大堆，可他们不太爱修铁路，"
+    },
+    {
+      "id": "s097c07",
+      "speaker": "Alice Fulwood",
+      "start": 1162.06,
+      "end": 1164.3,
+      "text": "so this this list gets thin pretty quickly.",
+      "translation": "所以这个名单很快就凑不齐几个人了。"
+    },
+    {
+      "id": "s097c08",
+      "speaker": "Alice Fulwood",
+      "start": 1164.76,
+      "end": 1169.78,
+      "text": "Okay, so I think at this point, scores on the doors, you actually each have one point.",
+      "translation": "好，现在算算分，你们俩其实各得了一分。"
+    },
+    {
+      "id": "s097c09",
+      "speaker": "Alice Fulwood",
+      "start": 1169.78,
+      "end": 1172.8,
+      "text": "And that means that it is all to play for.",
+      "translation": "也就是说，这局还完全没分胜负。"
+    },
+    {
+      "id": "s097c10",
+      "speaker": "Alice Fulwood",
+      "start": 1172.8,
+      "end": 1176.0,
+      "text": "And this question, one of you should be able to guess, hopefully.",
+      "translation": "接下来这题，但愿你们当中有人能猜对。"
+    },
+    {
+      "id": "s097c11",
+      "speaker": "Alice Fulwood",
+      "start": 1176.0,
+      "end": 1181.6,
+      "text": "So, this under the tree present is for the adults or the older teens.",
+      "translation": "圣诞树底下这份礼物，是给大人或者大一点的孩子准备的。"
+    },
+    {
+      "id": "s097c12",
+      "speaker": "Alice Fulwood",
+      "start": 1181.6,
+      "end": 1183.18,
+      "text": "It’s about Grand Theft Auto.",
+      "translation": "跟《侠盗猎车手》（Grand Theft Auto）有关。"
+    },
+    {
+      "id": "s097c13",
+      "speaker": "Alice Fulwood",
+      "start": 1183.18,
+      "end": 1186.56,
+      "text": "So, after more than a decade, the sort of latest iteration of this game,",
+      "translation": "隔了十多年，这个系列的最新一作，"
+    },
+    {
+      "id": "s097c14",
+      "speaker": "Alice Fulwood",
+      "start": 1186.56,
+      "end": 1189.62,
+      "text": "one of the most popular games of all time, was launched on November nineteenth.",
+      "translation": "也是史上最火的游戏之一，在11月19号发售了。"
+    },
+    {
+      "id": "s097c15",
+      "speaker": "Alice Fulwood",
+      "start": 1190.76,
+      "end": 1193.62,
+      "text": "Many people are probably awaiting this game under their Christmas trees,",
+      "translation": "不少人大概都盼着圣诞树底下能出现这款游戏，"
+    },
+    {
+      "id": "s097c16",
+      "speaker": "Alice Fulwood",
+      "start": 1193.62,
+      "end": 1198.18,
+      "text": "but an awful lot of people couldn’t wait for Christmas Day to start playing.",
+      "translation": "但还有一大堆人等不到圣诞节，就迫不及待开玩了。"
+    },
+    {
+      "id": "s097c17",
+      "speaker": "Alice Fulwood",
+      "start": 1198.18,
+      "end": 1205.7,
+      "text": "According to one survey, what share of American workers said they planned to take the day off to play GTA Six,",
+      "translation": "有项调查问：多少比例的美国上班族说，打算请假一天来玩 GTA 6，"
+    },
+    {
+      "id": "s097c18",
+      "speaker": "Alice Fulwood",
+      "start": 1206.14,
+      "end": 1209.9,
+      "text": "and maybe a bonus point for the share that actually did.",
+      "translation": "要是能猜到真这么干了的人占多少，再加一分。"
+    },
+    {
+      "id": "s098c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1209.9,
+      "end": 1213.4,
+      "text": "I’m going to say about a fifth feels correct.",
+      "translation": "我猜大概五分之一吧，感觉差不多。"
+    },
+    {
+      "id": "s098c02",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1213.4,
+      "end": 1215.54,
+      "text": "That’s my my intuition.",
+      "translation": "凭直觉猜的。"
+    },
+    {
+      "id": "s099c01",
+      "speaker": "Ethan Wu",
+      "start": 1215.54,
+      "end": 1217.3,
+      "text": "I’m gonna take the over on that.",
+      "translation": "那我猜得比这个高。"
+    },
+    {
+      "id": "s099c02",
+      "speaker": "Ethan Wu",
+      "start": 1217.3,
+      "end": 1221.16,
+      "text": "I mean, GTA sold in the tens of millions of copies at this point. I think.",
+      "translation": "我是说，GTA 到现在卖了几千万份了，我印象里是。"
+    },
+    {
+      "id": "s099c03",
+      "speaker": "Ethan Wu",
+      "start": 1221.16,
+      "end": 1221.58,
+      "text": "Yeah, I think that’s right.",
+      "translation": "对，应该没错。"
+    },
+    {
+      "id": "s099c04",
+      "speaker": "Ethan Wu",
+      "start": 1221.9,
+      "end": 1226.22,
+      "text": "And a survey response would be above sales, presumably. Yeah.",
+      "translation": "而且调查里说想玩的人，按理说比真买的人还多吧。对。"
+    },
+    {
+      "id": "s099c05",
+      "speaker": "Ethan Wu",
+      "start": 1226.22,
+      "end": 1229.9572694459484,
+      "text": "So I’m gonna go with forty percent said they would.",
+      "translation": "所以我猜40%的人说会请假。"
+    },
+    {
+      "id": "s099c06",
+      "speaker": "Ethan Wu",
+      "start": 1229.9572694459484,
+      "end": 1231.452420140769,
+      "text": "Five percent actually did.",
+      "translation": "真请假的只有5%。"
+    },
+    {
+      "id": "s100c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1231.452420140769,
+      "end": 1232.6281357155751,
+      "text": "You’re so right.",
+      "translation": "你说得太对了。"
+    },
+    {
+      "id": "s100c02",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1232.6281357155751,
+      "end": 1239.68,
+      "text": "I guess I’m I’m trusting in the American Puritan work ethic that people wanted to play GTA 6,",
+      "translation": "我大概是太相信美国那种清教徒工作伦理（Puritan work ethic）了，觉得大家就算想玩 GTA 6，"
+    },
+    {
+      "id": "s100c03",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1239.68,
+      "end": 1246.24,
+      "text": "but they would never let productivity statistics down by saying in a survey that they planned to do so.",
+      "translation": "也绝不会在调查里直说要请假，把生产效率的数据给拉下来。"
+    },
+    {
+      "id": "s100c04",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1246.24,
+      "end": 1251.14,
+      "text": "So I feel like I’m going to stick with my answer in all fairness, but I do think Ethan is probably right.",
+      "translation": "所以公平点说，我还是留着我那个答案吧，不过我觉得 Ethan 八成是对的。"
+    },
+    {
+      "id": "s101c01",
+      "speaker": "Ethan Wu",
+      "start": 1251.14,
+      "end": 1252.98,
+      "text": "I like your faith in the Protestant work ethic,",
+      "translation": "我还挺喜欢你对新教工作伦理（Protestant work ethic）这份信念的，"
+    },
+    {
+      "id": "s101c02",
+      "speaker": "Ethan Wu",
+      "start": 1252.98,
+      "end": 1256.2,
+      "text": "but I feel like church attendance is going down and GTA playing is going up.",
+      "translation": "不过我看去教堂的人越来越少，玩 GTA 的人倒是越来越多。"
+    },
+    {
+      "id": "s102c01",
+      "speaker": "Alice Fulwood",
+      "start": 1258.28,
+      "end": 1260.72,
+      "text": "Well, the survey result actually was eighteen percent. Wow!",
+      "translation": "结果调查出来是18%。哇！"
+    },
+    {
+      "id": "s102c02",
+      "speaker": "Alice Fulwood",
+      "start": 1260.72,
+      "end": 1264.26,
+      "text": "So Shira is basically spot on.",
+      "translation": "所以 Shira 基本猜中了。"
+    },
+    {
+      "id": "s102c03",
+      "speaker": "Alice Fulwood",
+      "start": 1264.26,
+      "end": 1269.66,
+      "text": "I think that people can really want to play GTA Six and also think that they can wait for the weekend. You know,",
+      "translation": "我觉得吧，人可以特别想玩 GTA 6，同时又觉得能等到周末再玩。懂吧，"
+    },
+    {
+      "id": "s102c04",
+      "speaker": "Alice Fulwood",
+      "start": 1269.66,
+      "end": 1274.62,
+      "text": "this was people who were so enthusiastic to play that they they couldn’t even bear waiting",
+      "translation": "这拨人是太上头了，连等一等都受不了，"
+    },
+    {
+      "id": "s102c05",
+      "speaker": "Alice Fulwood",
+      "start": 1274.62,
+      "end": 1277.6792781316346,
+      "text": "for the the evening or the weekend to begin.",
+      "translation": "连当天晚上或者周末都等不到。"
+    },
+    {
+      "id": "s102c06",
+      "speaker": "Alice Fulwood",
+      "start": 1277.6792781316346,
+      "end": 1282.1003208303844,
+      "text": "And it’s probably only as high as about two percent actually did it.",
+      "translation": "真请假的估计也就2%左右。"
+    },
+    {
+      "id": "s102c07",
+      "speaker": "Alice Fulwood",
+      "start": 1282.1003208303844,
+      "end": 1283.46,
+      "text": "So Shira, you’re right.",
+      "translation": "所以 Shira，你猜对了。"
+    },
+    {
+      "id": "s102c08",
+      "speaker": "Alice Fulwood",
+      "start": 1283.46,
+      "end": 1286.32,
+      "text": "The Americans, they’re not shirkers.",
+      "translation": "美国人可不是爱摸鱼的人。"
+    },
+    {
+      "id": "s102c09",
+      "speaker": "Alice Fulwood",
+      "start": 1286.46,
+      "end": 1288.22,
+      "text": "You know, it’s a nation of strivers.",
+      "translation": "这可是个拼命干活的国家。"
+    },
+    {
+      "id": "s103c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1288.22,
+      "end": 1289.78,
+      "text": "Total vibarian victory.",
+      "translation": "这叫气氛拉满的完胜。"
+    },
+    {
+      "id": "s104c01",
+      "speaker": "Alice Fulwood",
+      "start": 1289.78,
+      "end": 1293.76,
+      "text": "I think that means that Shira, you are our grand winner.",
+      "translation": "这么说，Shira，你就是咱们的总冠军了。"
+    },
+    {
+      "id": "s104c02",
+      "speaker": "Alice Fulwood",
+      "start": 1294.02,
+      "end": 1295.78,
+      "text": "Please guzzle your sherry in delight.",
+      "translation": "快高兴地把你那杯雪莉酒（sherry）一口闷了吧。"
+    },
+    {
+      "id": "s104c03",
+      "speaker": "Alice Fulwood",
+      "start": 1295.78,
+      "end": 1302.36,
+      "text": "Obviously, all your chat about how impossible your round was now does seem quite quite deliberate,",
+      "translation": "显然，你之前一直说你这轮题有多难答，现在看还挺像是故意放烟幕弹，"
+    },
+    {
+      "id": "s104c04",
+      "speaker": "Alice Fulwood",
+      "start": 1302.46,
+      "end": 1305.38,
+      "text": "but we’ll we’ll bear that in mind for next year.",
+      "translation": "不过明年我们可记住了。"
+    },
+    {
+      "id": "s105c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1305.38,
+      "end": 1311.08,
+      "text": "Truly, although I do think that this is a good endorsement, listeners, alcohol helps.",
+      "translation": "真的，不过各位听众，我觉得这倒是个挺靠谱的推荐：喝酒管用。"
+    },
+    {
+      "id": "s105c02",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1311.08,
+      "end": 1317.8506702412867,
+      "text": "But anyway, yes, I do now feel kind of racked with guilt about my round, and in my opinion,",
+      "translation": "总之吧，现在我确实对自己那一轮有点愧疚，而且我觉得，"
+    },
+    {
+      "id": "s105c03",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1317.8506702412867,
+      "end": 1322.84,
+      "text": "there is no better way to enter the new year than feeling feeling guilty.",
+      "translation": "带着愧疚感跨进新年，再没有比这更合适的了。"
+    },
+    {
+      "id": "s106c01",
+      "speaker": "Ethan Wu",
+      "start": 1322.84,
+      "end": 1328.12,
+      "text": "Yes, many congratulations to Shira, our newbie, for running away with the quiz.",
+      "translation": "对，恭喜咱们的新人 Shira，一路领先把答题赛赢了。"
+    },
+    {
+      "id": "s106c02",
+      "speaker": "Ethan Wu",
+      "start": 1328.12,
+      "end": 1333.14,
+      "text": "I think there is a certain amount of beginner’s luck because I think I also won the first time I showed up on this quiz.",
+      "translation": "我看多少有点新人运气吧，因为我第一次来参加这个问答好像也赢了。"
+    },
+    {
+      "id": "s106c03",
+      "speaker": "Ethan Wu",
+      "start": 1333.14,
+      "end": 1334.26,
+      "text": "Oh, you did.",
+      "translation": "哦，你真赢了。"
+    },
+    {
+      "id": "s107c01",
+      "speaker": "Alice Fulwood",
+      "start": 1334.26,
+      "end": 1336.44,
+      "text": "I’m not sure I’ve ever won. Maybe one year.",
+      "translation": "我都不确定自己赢过没有。也许有一年吧。"
+    },
+    {
+      "id": "s107c02",
+      "speaker": "Alice Fulwood",
+      "start": 1336.5,
+      "end": 1337.5,
+      "text": "Maybe it was the first year I was doing it.",
+      "translation": "说不定就是我参加的第一年。"
+    },
+    {
+      "id": "s107c03",
+      "speaker": "Alice Fulwood",
+      "start": 1337.96,
+      "end": 1341.4,
+      "text": "Maybe Mike is the only person who never won, and you know he’s not here anymore.",
+      "translation": "说不定只有 Mike 一次都没赢过，可他现在已经不来了。"
+    },
+    {
+      "id": "s107c04",
+      "speaker": "Alice Fulwood",
+      "start": 1341.4,
+      "end": 1344.44,
+      "text": "So tells you what that does for your track record.",
+      "translation": "所以你看，这战绩说明不了啥。"
+    },
+    {
+      "id": "s108c01",
+      "speaker": "Ethan Wu",
+      "start": 1344.44,
+      "end": 1347.64,
+      "text": "I think it’s time for our stats of the year.",
+      "translation": "我觉得该说说咱们的年度数据了。"
+    },
+    {
+      "id": "s108c02",
+      "speaker": "Ethan Wu",
+      "start": 1347.64,
+      "end": 1351.16,
+      "text": "Shira, what’s caught your eye in 2026?",
+      "translation": "Shira，2026 年哪个数字最让你印象深刻？"
+    },
+    {
+      "id": "s109c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1351.16,
+      "end": 1353.0,
+      "text": "So my stat of the year is eighteen,",
+      "translation": "我选的年度数据是 18，"
+    },
+    {
+      "id": "s109c02",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1353.54,
+      "end": 1358.28,
+      "text": "which is guess I’m not going to make you guys guess because we’re not in quizzing mode anymore.",
+      "translation": "就不让你们猜了啊，咱们已经不在答题模式了。"
+    },
+    {
+      "id": "s109c03",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1358.28,
+      "end": 1362.08,
+      "text": "But it’s the number of private companies that are valued at more than forty billion.",
+      "translation": "这是估值超过 400 亿的私营公司数量。"
+    },
+    {
+      "id": "s109c04",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1362.08,
+      "end": 1365.92,
+      "text": "So it’s including things like Cognition, Databricks, Stripe, and Revolut.",
+      "translation": "像 Cognition、Databricks、Stripe 和 Revolut 都算在内。"
+    },
+    {
+      "id": "s109c05",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1366.48,
+      "end": 1371.24,
+      "text": "And the reason why this has been on my mind is I feel like there was a lot of talk this year of mega IPOs,",
+      "translation": "我一直惦记这个数，是因为今年老有人聊超大规模 IPO（首次公开募股），"
+    },
+    {
+      "id": "s109c06",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1371.24,
+      "end": 1375.54,
+      "text": "and that the biggest IPOs tend to come at the end of a wave.",
+      "translation": "而且最大的那几笔 IPO，往往出现在一波行情的尾声。"
+    },
+    {
+      "id": "s109c07",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1375.54,
+      "end": 1383.68,
+      "text": "So now that we’ve seen SpaceX and Anthropic go public, one question I have for 2027 is What of these eighteen giants?",
+      "translation": "现在 SpaceX 和 Anthropic 都上市了，我 2027 年就有一个疑问：这 18 家巨头怎么办？"
+    },
+    {
+      "id": "s109c08",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1383.68,
+      "end": 1385.22,
+      "text": "Like, what do you do? The wave’s over.",
+      "translation": "说白了，接下来咋办？这波已经过去了。"
+    },
+    {
+      "id": "s109c09",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1385.22,
+      "end": 1386.46,
+      "text": "Maybe the window has passed.",
+      "translation": "也许上市的窗口已经关了。"
+    },
+    {
+      "id": "s109c10",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1386.46,
+      "end": 1390.251693230235,
+      "text": "Are you just going to keep trucking along as a private company forever?",
+      "translation": "难道就一直当私营公司，这么一路走下去？"
+    },
+    {
+      "id": "s110c01",
+      "speaker": "Alice Fulwood",
+      "start": 1390.251693230235,
+      "end": 1396.8866403661038,
+      "text": "I do think the funniest thing for Stripe to do, being basically like the most hotly anticipated IPO every year,",
+      "translation": "Stripe 每年基本都是大家最盼着上市的那家，要我说，它最好玩的做法，"
+    },
+    {
+      "id": "s110c02",
+      "speaker": "Alice Fulwood",
+      "start": 1396.8866403661038,
+      "end": 1399.54,
+      "text": "is just never go public. You know, just.",
+      "translation": "就是干脆永远不上市。就，干脆不上了。"
+    },
+    {
+      "id": "s111c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1399.54,
+      "end": 1401.38,
+      "text": "Stay private forever. Yeah, why not?",
+      "translation": "永远不上市。对啊，凭什么非要上？"
+    },
+    {
+      "id": "s111c02",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1401.38,
+      "end": 1406.64,
+      "text": "I mean, if you don’t have a like cash-guzzling, insane capex build out, yeah, maybe no reason to.",
+      "translation": "我是说，要是你又不用砸大钱搞那种烧钱的资本开支（capex）建设，那确实可能没必要上市。"
+    },
+    {
+      "id": "s112c01",
+      "speaker": "Ethan Wu",
+      "start": 1406.64,
+      "end": 1409.64,
+      "text": "Well, my stat of the year is also AI adjacent,",
+      "translation": "我选的年度数据也跟 AI 沾点边，"
+    },
+    {
+      "id": "s112c02",
+      "speaker": "Ethan Wu",
+      "start": 1409.64,
+      "end": 1412.18,
+      "text": "and this feels like one of those numbers that you know we’re going to look back on",
+      "translation": "而且这种数字，感觉过些年回头一看，"
+    },
+    {
+      "id": "s112c03",
+      "speaker": "Ethan Wu",
+      "start": 1413.34,
+      "end": 1415.42,
+      "text": "and think this was really the start of something quite big.",
+      "translation": "都会觉得：哦，原来那时候就是件大事的开头。"
+    },
+    {
+      "id": "s112c04",
+      "speaker": "Ethan Wu",
+      "start": 1415.42,
+      "end": 1416.86,
+      "text": "And the stat is fifty percent.",
+      "translation": "这个数字是 50%。"
+    },
+    {
+      "id": "s112c05",
+      "speaker": "Ethan Wu",
+      "start": 1418.16,
+      "end": 1426.92,
+      "text": "That is the uptick in cyber attack incidents over the past two months, reported by the CEO of Palo Alto Networks,",
+      "translation": "这是过去两个月里网络攻击事件增加的比例，由帕洛阿尔托网络（Palo Alto Networks）的首席执行官（CEO）披露，"
+    },
+    {
+      "id": "s112c06",
+      "speaker": "Ethan Wu",
+      "start": 1426.92,
+      "end": 1427.96,
+      "text": "one of the world’s biggest cybersecurity firms.",
+      "translation": "这家是全球最大的网络安全公司之一。"
+    },
+    {
+      "id": "s112c07",
+      "speaker": "Ethan Wu",
+      "start": 1428.68,
+      "end": 1432.6,
+      "text": "Fifty percent increase in cyber incidents in two months.",
+      "translation": "两个月，网络攻击事件涨了 50%。"
+    },
+    {
+      "id": "s112c08",
+      "speaker": "Ethan Wu",
+      "start": 1432.6,
+      "end": 1434.52,
+      "text": "I mean, that is.",
+      "translation": "我就是说，这……"
+    },
+    {
+      "id": "s112c09",
+      "speaker": "Ethan Wu",
+      "start": 1434.52,
+      "end": 1438.72,
+      "text": "On the exponential curve, if I’ve ever seen it before, and you know, Alice,",
+      "translation": "这要不是指数级曲线，我都没见过指数级曲线了。而且 Alice，"
+    },
+    {
+      "id": "s112c10",
+      "speaker": "Ethan Wu",
+      "start": 1438.72,
+      "end": 1440.94,
+      "text": "I know this is something that you’re really interested in.",
+      "translation": "我知道你一直特别关注这个。"
+    },
+    {
+      "id": "s112c11",
+      "speaker": "Ethan Wu",
+      "start": 1440.94,
+      "end": 1443.7558047466061,
+      "text": "It’s just staggering how swift the uptick has been,",
+      "translation": "涨得这么快，真是吓人，"
+    },
+    {
+      "id": "s112c12",
+      "speaker": "Ethan Wu",
+      "start": 1443.7558047466061,
+      "end": 1450.64,
+      "text": "and it feels like you know the accumulated technical deficits of all the internet infrastructure we’ve built over the past thirty years",
+      "translation": "感觉就像咱们过去三十年搭起来的整套互联网基础设施，攒下的技术债（technical deficits），"
+    },
+    {
+      "id": "s112c13",
+      "speaker": "Ethan Wu",
+      "start": 1450.64,
+      "end": 1453.8,
+      "text": "is suddenly becoming a problem for everyone at the same time.",
+      "translation": "突然一下子，同时变成了所有人的麻烦。"
+    },
+    {
+      "id": "s113c01",
+      "speaker": "Alice Fulwood",
+      "start": 1453.9,
+      "end": 1454.88,
+      "text": "Yeah, it seems bad.",
+      "translation": "对，听着是不太妙。"
+    },
+    {
+      "id": "s113c02",
+      "speaker": "Alice Fulwood",
+      "start": 1456.16,
+      "end": 1462.86,
+      "text": "Massive hacks wrecking the internet because AI has broken into all of the encryption that we used.",
+      "translation": "大规模黑客攻击把互联网给搞瘫痪，因为 AI 把我们用的加密全给破了。"
+    },
+    {
+      "id": "s113c03",
+      "speaker": "Alice Fulwood",
+      "start": 1462.86,
+      "end": 1467.66,
+      "text": "Is like, it’s the setup for a lot of science fiction novels that are quite dystopian.",
+      "translation": "这简直就是好多反乌托邦（dystopian）科幻小说的开场设定。"
+    },
+    {
+      "id": "s113c04",
+      "speaker": "Alice Fulwood",
+      "start": 1468.42,
+      "end": 1471.04,
+      "text": "Yeah, could be bad. Is my main.",
+      "translation": "对，搞不好真会出大事。我就想说这个。"
+    },
+    {
+      "id": "s114c01",
+      "speaker": "Ethan Wu",
+      "start": 1471.04,
+      "end": 1473.8,
+      "text": "Because he’s my main son. Could be bad.",
+      "translation": "因为他是我的头号儿子嘛。搞不好真会出事。"
+    },
+    {
+      "id": "s115c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1473.8,
+      "end": 1478.08,
+      "text": "I saw this termed as like the Anthropic tax in a newsletter yesterday.",
+      "translation": "昨天我在一份邮件通讯（newsletter）里看到，有人管这叫「Anthropic 税」。"
+    },
+    {
+      "id": "s115c02",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1478.08,
+      "end": 1485.2043878160462,
+      "text": "That the question of whether the losses from AI-induced cyber will outweigh the possible productivity gains.",
+      "translation": "就是问：AI 带来的网络攻击损失，会不会超过它可能带来的效率提升。"
+    },
+    {
+      "id": "s115c03",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1485.2043878160462,
+      "end": 1495.0,
+      "text": "Because the more AI you implement, the more risk you are putting in, or the more you have to spend on cyber.",
+      "translation": "因为你用的 AI 越多，冒的风险就越大，或者得往网络安全上花的钱就越多。"
+    },
+    {
+      "id": "s115c04",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1495.0,
+      "end": 1497.68,
+      "text": "Which I thought was a fascinating possibility.",
+      "translation": "我觉得这个说法挺有意思的。"
+    },
+    {
+      "id": "s116c01",
+      "speaker": "Ethan Wu",
+      "start": 1497.68,
+      "end": 1499.42,
+      "text": "Indeed. Bleak.",
+      "translation": "确实。挺丧的。"
+    },
+    {
+      "id": "s116c02",
+      "speaker": "Ethan Wu",
+      "start": 1499.42,
+      "end": 1502.64,
+      "text": "Sorry, this wasn’t this wasn’t too festive. I apologise. No.",
+      "translation": "不好意思，这话聊得不太应景。抱歉啊。没事。"
+    },
+    {
+      "id": "s117c01",
+      "speaker": "Alice Fulwood",
+      "start": 1502.64,
+      "end": 1504.1,
+      "text": "Mine isn’t that festive either.",
+      "translation": "我那个也没那么喜庆。"
+    },
+    {
+      "id": "s117c02",
+      "speaker": "Alice Fulwood",
+      "start": 1504.36,
+      "end": 1512.2,
+      "text": "My stat of the year this year is 100, and that is the value of America’s debt relative to GDP.",
+      "translation": "我今年的年度数据是 100，就是美国债务与 GDP（国内生产总值）之比。"
+    },
+    {
+      "id": "s117c03",
+      "speaker": "Alice Fulwood",
+      "start": 1512.2,
+      "end": 1514.48,
+      "text": "It crossed that threshold this year.",
+      "translation": "今年越过了这条线。"
+    },
+    {
+      "id": "s117c04",
+      "speaker": "Alice Fulwood",
+      "start": 1514.48,
+      "end": 1520.08,
+      "text": "Yeah, also a big scary risk that looms somewhat forebodingly over America’s future.",
+      "translation": "也是个挺吓人的大风险，隐隐压在美国未来头上。"
+    },
+    {
+      "id": "s117c05",
+      "speaker": "Alice Fulwood",
+      "start": 1520.72,
+      "end": 1525.12,
+      "text": "Maybe not quite as urgent as cyber risk, but still could be bad.",
+      "translation": "也许没网络风险那么急迫，但照样可能出大事。"
+    },
+    {
+      "id": "s118c01",
+      "speaker": "Ethan Wu",
+      "start": 1525.12,
+      "end": 1528.86,
+      "text": "I think this is because you and I didn’t bring alcoholic drinks to this taping, Alice.",
+      "translation": "我觉得是因为咱俩今天录节目没带酒来，Alice。"
+    },
+    {
+      "id": "s118c02",
+      "speaker": "Ethan Wu",
+      "start": 1528.86,
+      "end": 1531.28,
+      "text": "That we’ve ended up with such gloomy statistics.",
+      "translation": "所以才聊出这么一堆阴郁的数字。"
+    },
+    {
+      "id": "s118c03",
+      "speaker": "Ethan Wu",
+      "start": 1531.28,
+      "end": 1533.22,
+      "text": "We needed to booze up a bit.",
+      "translation": "得先喝点酒才对。"
+    },
+    {
+      "id": "s119c01",
+      "speaker": "Alice Fulwood",
+      "start": 1533.22,
+      "end": 1536.42,
+      "text": "Like this is what you get if you imbibe water during Christmas festivities—just like depression and sadness and fear.",
+      "translation": "圣诞过节光喝水，就落得这个下场——满脑子沮丧、难过和害怕。"
+    },
+    {
+      "id": "s120c01",
+      "speaker": "Ethan Wu",
+      "start": 1542.6,
+      "end": 1543.78,
+      "text": "And with that,",
+      "translation": "那到这儿，"
+    },
+    {
+      "id": "s120c02",
+      "speaker": "Ethan Wu",
+      "start": 1543.78,
+      "end": 1549.44,
+      "text": "I think that all that’s left to do is say a very big thank you to Shira Avi-Yonah for joining us today.",
+      "translation": "剩下要做的就是特别感谢 Shira Avi-Yonah 今天来参加节目。"
+    },
+    {
+      "id": "s121c01",
+      "speaker": "Shira Avi-Yonah",
+      "start": 1549.46,
+      "end": 1551.76,
+      "text": "Thanks for having me, and sorry.",
+      "translation": "谢谢邀请我，也不好意思啊。"
+    },
+    {
+      "id": "s122c01",
+      "speaker": "Ethan Wu",
+      "start": 1552.28,
+      "end": 1558.62,
+      "text": "Before I forget, we do need to send a very big thank you to one listener in particular, Ben Adler from Oakland,",
+      "translation": "趁没忘，得特别感谢一位听众，来自奥克兰（Oakland）的 Ben Adler，"
+    },
+    {
+      "id": "s122c02",
+      "speaker": "Ethan Wu",
+      "start": 1558.88,
+      "end": 1568.2,
+      "text": "California, who sent in an incredible, if rather uncanny, animated CGI video of us Money Talks hosts as singing steampunk birds.",
+      "translation": "他人在加州，发来一段特别惊艳、不过也有点诡异的电脑动画（CGI）视频，把咱们 Money Talks 的主持人画成了会唱歌的蒸汽朋克（steampunk）小鸟。"
+    },
+    {
+      "id": "s122c03",
+      "speaker": "Ethan Wu",
+      "start": 1568.86,
+      "end": 1571.66,
+      "text": "It is a thing of wonder and a thing of horror.",
+      "translation": "既让人惊叹，又让人后背发凉。"
+    },
+    {
+      "id": "s122c04",
+      "speaker": "Ethan Wu",
+      "start": 1571.66,
+      "end": 1573.98,
+      "text": "We’ll see if we can find a way to share it with all of you.",
+      "translation": "我们看看能不能想办法分享给大家看。"
+    },
+    {
+      "id": "s122c05",
+      "speaker": "Ethan Wu",
+      "start": 1573.98,
+      "end": 1576.9,
+      "text": "But I just wanted to say that our listeners are the best.",
+      "translation": "不过就是想说，咱们的听众是最棒的。"
+    },
+    {
+      "id": "s122c06",
+      "speaker": "Ethan Wu",
+      "start": 1576.9,
+      "end": 1579.14,
+      "text": "We really appreciate the mail you send us.",
+      "translation": "特别感谢大家给我们寄来的邮件。"
+    },
+    {
+      "id": "s122c07",
+      "speaker": "Ethan Wu",
+      "start": 1579.14,
+      "end": 1580.5,
+      "text": "Makes the job worth doing.",
+      "translation": "有这些，这活儿就值了。"
+    },
+    {
+      "id": "s122c08",
+      "speaker": "Ethan Wu",
+      "start": 1580.5,
+      "end": 1583.14,
+      "text": "And it certainly gives us a lot of festive cheer.",
+      "translation": "也确实给我们添了不少节日气氛。"
+    },
+    {
+      "id": "s122c09",
+      "speaker": "Ethan Wu",
+      "start": 1583.6,
+      "end": 1588.48,
+      "text": "We look forward to seeing you all in 2027, and please write in if you have things to share. podcasts@economist.com",
+      "translation": "2027 年再见啦，有东西想分享就给我们写信：podcasts@economist.com"
+    },
+    {
+      "id": "s123c01",
+      "speaker": "Alice Fulwood",
+      "start": 1590.62,
+      "end": 1594.34,
+      "text": "If you know someone who might enjoy this podcast who is not an Economist subscriber,",
+      "translation": "要是你认识谁可能喜欢这档播客，但还不是《经济学人》的订户，"
+    },
+    {
+      "id": "s123c02",
+      "speaker": "Alice Fulwood",
+      "start": 1594.34,
+      "end": 1596.3,
+      "text": "there is a way to share it with them.",
+      "translation": "有个办法可以分享给他。"
+    },
+    {
+      "id": "s123c03",
+      "speaker": "Alice Fulwood",
+      "start": 1596.3,
+      "end": 1600.58,
+      "text": "Find the episode on the Economist app, click the share button, then select “Give us a gift.”",
+      "translation": "在《经济学人》app 里找到这一期，点分享按钮，再选「送我们一份礼物（Give us a gift）」。"
+    },
+    {
+      "id": "s124c01",
+      "speaker": "Ethan Wu",
+      "start": 1600.58,
+      "end": 1605.42,
+      "text": "Today’s show was produced by Tom Wolfenden, and our sound engineer is David Crackles.",
+      "translation": "本期节目由 Tom Wolfenden 制作，音效工程师是 David Crackles。"
+    },
+    {
+      "id": "s125c01",
+      "speaker": "Alice Fulwood",
+      "start": 1605.42,
+      "end": 1608.72,
+      "text": "Dan Asher is our editor, and the executive producer is Hannah Mourinho.",
+      "translation": "编辑是 Dan Asher，执行制片人是 Hannah Mourinho。"
+    },
+    {
+      "id": "s126c01",
+      "speaker": "Ethan Wu",
+      "start": 1608.72,
+      "end": 1610.3,
+      "text": "I’m Ethan Wu.",
+      "translation": "我是 Ethan Wu。"
+    },
+    {
+      "id": "s126c02",
+      "speaker": "Ethan Wu",
+      "start": 1610.3,
+      "end": 1613.22,
+      "text": "I’m Alice Fulwood, and this is the Economist.",
+      "translation": "我是 Alice Fulwood，这里是《经济学人》。"
+    },
+    {
+      "id": "s126c03",
+      "speaker": "Ethan Wu",
+      "start": 1613.22,
+      "end": 1615.62,
+      "text": "A very merry Christmas to you.",
+      "translation": "祝大家圣诞快乐。"
+    }
+  ]
+}

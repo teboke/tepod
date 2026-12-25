@@ -1,6 +1,94 @@
 {
   "episodes": [
     {
+      "id": "another-money-talks-christmas-quiz",
+      "meta": {
+        "id": "another-money-talks-christmas-quiz",
+        "title": "Another Money Talks Christmas quiz",
+        "show": "Money Talks · The Economist",
+        "audioSrc": "./audio/another-money-talks-christmas-quiz.mp3",
+        "date": "2026-12-24",
+        "summary": "雪莉酒、CEO金句和乐高积木，谁能赢下圣诞竞猜？",
+        "duration": 1634.116,
+        "speakers": [
+          {
+            "name": "Ethan Wu",
+            "color": "#fed370"
+          },
+          {
+            "name": "Alice Fulwood",
+            "color": "#7fb2d9"
+          },
+          {
+            "name": "Shira Avi-Yonah",
+            "color": "#b9a7d8"
+          }
+        ]
+      },
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "圣诞酒水与竞猜规则",
+          "start": 0,
+          "end": 202
+        },
+        {
+          "id": "ch02",
+          "title": "Chipotle 用户金句",
+          "start": 202,
+          "end": 331
+        },
+        {
+          "id": "ch03",
+          "title": "黄仁勋的晚餐名单",
+          "start": 331,
+          "end": 424
+        },
+        {
+          "id": "ch04",
+          "title": "福特电动车与客户表态",
+          "start": 424,
+          "end": 540
+        },
+        {
+          "id": "ch05",
+          "title": "最弱与最波动货币",
+          "start": 540,
+          "end": 749
+        },
+        {
+          "id": "ch06",
+          "title": "韩元与计分争议",
+          "start": 749,
+          "end": 943
+        },
+        {
+          "id": "ch07",
+          "title": "乐高组合与迪士尼轨交",
+          "start": 943,
+          "end": 1141
+        },
+        {
+          "id": "ch08",
+          "title": "GTA 6 与冠军揭晓",
+          "start": 1141,
+          "end": 1322
+        },
+        {
+          "id": "ch09",
+          "title": "年度数字：18家与50%",
+          "start": 1322,
+          "end": 1502
+        },
+        {
+          "id": "ch10",
+          "title": "债务破百与圣诞告别",
+          "start": 1502,
+          "end": 1634.115
+        }
+      ]
+    },
+    {
       "id": "think-like-a-chess-pro",
       "meta": {
         "id": "think-like-a-chess-pro",
