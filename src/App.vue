@@ -8,6 +8,7 @@ import EpisodeLibrary from './components/EpisodeLibrary.vue';
 import PlayerView from './components/PlayerView.vue';
 import EntryEditor from './components/EntryEditor.vue';
 import ActionDock from './components/ActionDock.vue';
+import {vibrate} from './haptics';
 import type {Entry, TodoItem} from './types';
 
 const library = useLibrary();
@@ -149,9 +150,16 @@ function editEntry(id: string, itemId?: string): void {
   window.location.hash = `#/edit/${encodeURIComponent(id)}${query}`;
 }
 
+// 主页/搜索结果勾选待办：状态切换时给一次轻触确认
+function onToggleItem(entryId: string, itemId: string): void {
+  entries.toggleItem(entryId, itemId);
+  vibrate('tick');
+}
+
 // 播放器标记：同一时间点复用已有笔记，否则新建；都打开编辑页让用户写内容
 function markAt(at: number): void {
   if (!selectedEpisode.value) return;
+  vibrate('confirm');
   const target = entries.findOrCreateMarker(selectedEpisode.value.meta.id, at);
   editEntry(target.id);
 }
@@ -196,6 +204,7 @@ function onPageHide(): void {
 // 删除后回主页，替换掉编辑页那条历史，侧滑不会弹回已删条目
 function deleteEntry(): void {
   if (editorId.value) {
+    vibrate('delete');
     entries.remove(editorId.value);
     editorId.value = null;
   }
@@ -261,7 +270,7 @@ onBeforeUnmount(() => {
         :entries="allEntries"
         :library-ready="libraryReady"
         @select="openEpisode"
-        @toggle="entries.toggleItem"
+        @toggle="onToggleItem"
         @edit="editEntry"
       />
       <ActionDock @create="openEditor" />

@@ -3,6 +3,7 @@ import {computed, onBeforeUnmount, onMounted, ref} from 'vue';
 import type {SleepMode} from '../types';
 import {useOutsideClick} from '../composables/useOutsideClick';
 import {useFavorites} from '../composables/useFavorites';
+import {vibrate} from '../haptics';
 import {formatTime} from '../utils';
 import BookmarkIcon from './BookmarkIcon.vue';
 
@@ -101,6 +102,11 @@ function chooseSleep(value: SleepMode): void {
   emit('set:sleep', value);
   openMenu.value = null;
 }
+
+function onToggleFavorite(): void {
+  favorites.toggle(props.episodeId);
+  vibrate('tick');
+}
 </script>
 
 <template>
@@ -152,7 +158,7 @@ function chooseSleep(value: SleepMode): void {
               :class="{active: favorites.isFavorite(props.episodeId)}"
               :aria-label="favorites.isFavorite(props.episodeId) ? '取消收藏' : '收藏这期'"
               :aria-pressed="favorites.isFavorite(props.episodeId)"
-              @click="favorites.toggle(props.episodeId)"
+              @click="onToggleFavorite"
             >
               <BookmarkIcon />
             </button>

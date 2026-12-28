@@ -2,6 +2,7 @@
 import {computed, nextTick, onMounted, ref, watch} from 'vue';
 import type {Entry, Episode, TodoItem} from '../types';
 import {useOutsideClick} from '../composables/useOutsideClick';
+import {vibrate} from '../haptics';
 import DatePicker from './DatePicker.vue';
 import BottomSheet from './BottomSheet.vue';
 import EpisodePickerSheet from './EpisodePickerSheet.vue';
@@ -93,6 +94,7 @@ function requestRemove(item: TodoItem): void {
 }
 
 function confirmRemove(id: string): void {
+  vibrate('delete');
   removeItem(id);
   confirmingRemoveId.value = null;
 }
@@ -239,6 +241,7 @@ function moveItem(index: number, delta: number): void {
 }
 
 function toggleItemDone(item: TodoItem): void {
+  vibrate('tick');
   item.done = !item.done;
   if (item.done) item.completedAt = Date.now();
   else delete item.completedAt;
