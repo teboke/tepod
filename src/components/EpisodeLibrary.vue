@@ -2,17 +2,14 @@
 import {computed, nextTick, onBeforeUnmount, onMounted, ref, watch} from 'vue';
 import type {Entry, Episode} from '../types';
 import {useFavorites} from '../composables/useFavorites';
-import {buildTimeline} from '../timeline';
-import {formatDuration, formatMonthDay, formatTime, linkifyHtml, progressPercent, readProgress, showName} from '../utils';
-import CheckIcon from './CheckIcon.vue';
+import {buildTimeline, type TimelineItem} from '../timeline';
+import {formatMonthDay} from '../utils';
 import SearchSheet from './SearchSheet.vue';
 import SignatureHeader from './SignatureHeader.vue';
+import TimelineUnit from './TimelineUnit.vue';
 
 // 收藏过滤与头部 tab、播放器书签共享同一份单例状态
 const favorites = useFavorites();
-
-const RING_RADIUS = 7;
-const RING_CIRCUMFERENCE = 2 * Math.PI * RING_RADIUS;
 
 const props = defineProps<{episodes: Episode[]; entries: Entry[]; libraryReady: boolean}>();
 const emit = defineEmits<{
@@ -39,6 +36,9 @@ function onSearchSelect(id: string, start?: number): void {
 function onSearchEdit(id: string, itemId?: string): void {
   favorites.filterFavorites.value = false;
   emit('edit', id, itemId);
+}
+function onSearchToggle(id: string, itemId: string): void {
+  emit('toggle', id, itemId);
 }
 
 let loopId = 0;
@@ -189,45 +189,8 @@ const items = computed(() =>
   })
 );
 
-// 截止日期标签：今天/日期/已过期
-function dueLabel(due: string): string {
-  const today = new Date();
-  const t0 = new Date(today.getFullYear(), today.getMonth(), today.getDate()).getTime();
-  const d = new Date(`${due}T00:00:00`);
-  const days = Math.round((d.getTime() - t0) / 86400000);
-  if (days === 0) return '今天截止';
-  if (days === 1) return '明天截止';
-  if (days < 0) return `已过期 ${Math.abs(days)} 天`;
-  return `截止 ${d.getMonth() + 1}/${d.getDate()}`;
-}
-
-function dueOverdue(due: string): boolean {
-  const today = new Date();
-  const t0 = new Date(today.getFullYear(), today.getMonth(), today.getDate()).getTime();
-  return new Date(`${due}T00:00:00`).getTime() < t0;
-}
-
-function completedAtLabel(at?: number): string | undefined {
-  return at ? `完成于 ${new Date(at).toLocaleDateString('zh-CN')}` : undefined;
-}
-
-function progress(episode: Episode): number {
-  return progressPercent(readProgress(episode.meta.id), episode.meta.duration);
-}
-
-function ringDash(episode: Episode): string {
-  const filled = RING_CIRCUMFERENCE * (progress(episode) / 100);
-  return `${filled} ${RING_CIRCUMFERENCE - filled}`;
-}
-
-function open(episode: Episode): void {
-  emit('select', episode.meta.id);
-}
-
-// 文字包在 button 里，链接点击要阻止冒泡，否则会同时触发进入编辑页
-function onLinkClick(event: MouseEvent): void {
-  const target = event.target as HTMLElement;
-  if (target.closest('a.tl-link')) event.stopPropagation();
+function meta(item: TimelineItem): {date: string; timestamp: number} {
+  return {date: String(item.date), timestamp: item.timestamp};
 }
 </script>
 
@@ -239,7 +202,7 @@ function onLinkClick(event: MouseEvent): void {
     </header>
 
     <div class="sheet">
-      <div ref="timelineEl" class="timeline" @click.capture="onLinkClick">
+      <div ref="timelineEl" class="timeline">
         <div class="view-tabs" :class="{'is-pending': !libraryReady}">
           <div class="view-tabs-inner" role="tablist" aria-label="节目视图">
             <button
@@ -267,158 +230,55 @@ function onLinkClick(event: MouseEvent): void {
           <span class="tl-date">{{ formatMonthDay(item.date) }}</span>
           <div class="tl-body">
             <template v-if="item.type === 'episode'">
-              <button class="tl-entry" type="button" @click="open(item.episode)">
-                <p class="tl-show">
-                  <span>{{ showName(item.episode) }}</span>
-                  <span class="tl-dot">·</span>
-                  <span class="tl-time">
-                    <span class="tl-duration">{{ formatDuration(item.episode.meta.duration) }}</span>
-                    <svg
-                      v-if="progress(item.episode) > 0"
-                      class="progress-ring"
-                      viewBox="0 0 18 18"
-                      aria-hidden="true"
-                    >
-                      <circle class="ring-track" cx="9" cy="9" :r="RING_RADIUS" />
-                      <circle
-                        class="ring-fill"
-                        cx="9"
-                        cy="9"
-                        :r="RING_RADIUS"
-                        :stroke-dasharray="ringDash(item.episode)"
-                      />
-                    </svg>
-                  </span>
-                </p>
-                <h2>{{ item.episode.meta.title }}</h2>
-                <p v-if="item.episode.meta.summary" class="tl-summary">
-                  {{ item.episode.meta.summary }}
-                </p>
-              </button>
+              <TimelineUnit
+                :unit="{kind: 'episode', ...meta(item), episode: item.episode}"
+                @select="(id, start) => emit('select', id, start)"
+                @toggle="(id, itemId) => emit('toggle', id, itemId)"
+                @edit="(id, itemId) => emit('edit', id, itemId)"
+              />
 
               <div v-if="item.todos.length || item.notes.length" class="tl-linked">
                 <div v-if="item.todos.length" class="linked-group">
                   <p class="linked-group-head">待办 · {{ item.todos.length }}</p>
-                  <template v-for="group in item.todoGroups" :key="group.entryId">
-                    <button
-                      v-if="group.title.trim()"
-                      type="button"
-                      class="entry-title secondary-title"
-                      @click="emit('edit', group.entryId)"
-                    >
-                      <h3 v-html="linkifyHtml(group.title)"></h3>
-                    </button>
-                    <div v-for="row in group.rows" :key="row.key" class="linked-todo">
-                      <span
-                        v-if="row.item.dueDate && !row.item.done"
-                        class="due-tag"
-                        :class="{'is-overdue': dueOverdue(row.item.dueDate)}"
-                      >
-                        {{ dueLabel(row.item.dueDate) }}
-                      </span>
-                      <div class="linked-row">
-                        <button
-                          type="button"
-                          class="tl-check"
-                          :class="{'is-done': row.item.done}"
-                          :aria-label="row.item.done ? '标记为未完成' : '标记为完成'"
-                          :title="completedAtLabel(row.item.completedAt)"
-                          @click="emit('toggle', row.entryId, row.item.id)"
-                        >
-                          <CheckIcon />
-                        </button>
-                        <button type="button" class="linked-text entry-body" @click="emit('edit', row.entryId, row.item.id)">
-                          <span :class="{'is-done': row.item.done}" v-html="linkifyHtml(row.item.text)"></span>
-                        </button>
-                      </div>
-                    </div>
-                  </template>
+                  <TimelineUnit
+                    v-for="group in item.todoGroups"
+                    :key="group.entryId"
+                    :unit="{kind: 'linked-group', ...meta(item), episode: item.episode, entryId: group.entryId, title: group.title, rows: group.rows}"
+                    @toggle="(id, itemId) => emit('toggle', id, itemId)"
+                    @edit="(id, itemId) => emit('edit', id, itemId)"
+                  />
                 </div>
                 <div v-if="item.notes.length" class="linked-group">
                   <p class="linked-group-head">笔记 · {{ item.notes.length }}</p>
-                <div v-for="note in item.notes" :key="note.id" class="linked-note-block">
-                  <button
-                    v-if="note.title.trim()"
-                    type="button"
-                    class="entry-title secondary-title"
-                    @click="emit('edit', note.id)"
-                  >
-                    <h3 v-html="linkifyHtml(note.title)"></h3>
-                  </button>
-                  <button type="button" class="linked-note entry-body" @click="emit('edit', note.id)">
-                    <span v-html="linkifyHtml(note.body)"></span>
-                  </button>
-                  <button
-                    v-if="note.at !== undefined"
-                    type="button"
-                    class="note-timestamp"
-                    @click="emit('select', item.episode.meta.id, note.at)"
-                  >
-                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6v6l4 2M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z" /></svg>
-                    {{ formatTime(note.at) }} · 跳转播放
-                  </button>
-                </div>
+                  <TimelineUnit
+                    v-for="note in item.notes"
+                    :key="note.id"
+                    :unit="{kind: 'linked-note', ...meta(item), episode: item.episode, entry: note}"
+                    @select="(id, start) => emit('select', id, start)"
+                    @edit="(id, itemId) => emit('edit', id, itemId)"
+                  />
                 </div>
               </div>
             </template>
 
-            <div v-else-if="item.type === 'todo-group'" class="tl-todo tl-todo-group">
-              <button
-                v-if="item.title.trim()"
-                type="button"
-                class="entry-title secondary-title"
-                @click="emit('edit', item.entryId)"
-              >
-                <h2 v-html="linkifyHtml(item.title)"></h2>
-              </button>
-              <div class="tl-group-items">
-                <div v-for="row in item.rows" :key="row.key" class="tl-group-row">
-                  <span
-                    v-if="row.item.dueDate && !row.item.done"
-                    class="due-tag"
-                    :class="{'is-overdue': dueOverdue(row.item.dueDate)}"
-                  >
-                    {{ dueLabel(row.item.dueDate) }}
-                  </span>
-                  <div class="linked-row">
-                    <button
-                      type="button"
-                      class="tl-check"
-                      :class="{'is-done': row.item.done}"
-                      :aria-label="row.item.done ? '标记为未完成' : '标记为完成'"
-                      :title="completedAtLabel(row.item.completedAt)"
-                      @click="emit('toggle', row.entryId, row.item.id)"
-                    >
-                      <CheckIcon />
-                    </button>
-                    <button type="button" class="linked-text entry-body" @click="emit('edit', row.entryId, row.item.id)">
-                      <span :class="{'is-done': row.item.done}" v-html="linkifyHtml(row.item.text)"></span>
-                    </button>
-                  </div>
-                </div>
-              </div>
-            </div>
+            <TimelineUnit
+              v-else-if="item.type === 'todo-group'"
+              :unit="{kind: 'todo-group', ...meta(item), entryId: item.entryId, title: item.title, rows: item.rows}"
+              @toggle="(id, itemId) => emit('toggle', id, itemId)"
+              @edit="(id, itemId) => emit('edit', id, itemId)"
+            />
 
-            <div v-else-if="item.type === 'todo-empty'" class="tl-todo">
-              <button type="button" class="entry-title" @click="emit('edit', item.entry.id)">
-                <h2 v-html="linkifyHtml(item.entry.title)"></h2>
-              </button>
-              <p class="linked-group-head">空清单 · 点此继续添加</p>
-            </div>
+            <TimelineUnit
+              v-else-if="item.type === 'todo-empty'"
+              :unit="{kind: 'todo-empty', ...meta(item), entry: item.entry}"
+              @edit="(id, itemId) => emit('edit', id, itemId)"
+            />
 
-            <div v-else class="tl-note">
-              <button
-                v-if="item.entry.title.trim()"
-                type="button"
-                class="entry-title secondary-title"
-                @click="emit('edit', item.entry.id)"
-              >
-                <h2 v-html="linkifyHtml(item.entry.title)"></h2>
-              </button>
-              <button type="button" class="tl-entry" @click="emit('edit', item.entry.id)">
-                <p class="tl-note-full entry-body" v-html="linkifyHtml(item.entry.body)"></p>
-              </button>
-            </div>
+            <TimelineUnit
+              v-else
+              :unit="{kind: 'loose-note', ...meta(item), entry: item.entry}"
+              @edit="(id, itemId) => emit('edit', id, itemId)"
+            />
           </div>
         </article>
       </div>
@@ -430,6 +290,7 @@ function onLinkClick(event: MouseEvent): void {
       :entries="entries"
       @close="searchOpen = false"
       @select="onSearchSelect"
+      @toggle="onSearchToggle"
       @edit="onSearchEdit"
     />
   </section>

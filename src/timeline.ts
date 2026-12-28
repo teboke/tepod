@@ -17,7 +17,7 @@ export interface TodoGroup {
 
 export type TimelineItem =
   | {
-      key: string;
+      key?: string;
       date: string;
       timestamp: number;
       type: 'episode';
@@ -159,4 +159,85 @@ export function buildTimeline(
   return [...fromEpisodes, ...looseItems, ...emptyItems, ...looseNotes].sort(
     (a, b) => b.timestamp - a.timestamp
   );
+}
+
+// 主页与搜索共用的最小渲染单元：主页按时间线组装，搜索只挑命中的单元渲染。
+// 同一条内容在两处始终是同一个单元，不再另造一套结果结构。
+export type TimelineUnit =
+  | {kind: 'episode'; key?: string; date: string; timestamp: number; episode: Episode}
+  | {
+      kind: 'linked-group';
+      key?: string;
+      date: string;
+      timestamp: number;
+      episode: Episode;
+      entryId: string;
+      title: string;
+      rows: TodoRow[];
+    }
+  | {kind: 'todo-row'; key?: string; date: string; timestamp: number; row: TodoRow}
+  | {
+      kind: 'linked-note';
+      key?: string;
+      date: string;
+      timestamp: number;
+      episode: Episode;
+      entry: NoteEntry;
+    }
+  | {
+      kind: 'todo-group';
+      key?: string;
+      date: string;
+      timestamp: number;
+      entryId: string;
+      title: string;
+      rows: TodoRow[];
+    }
+  | {kind: 'todo-empty'; key?: string; date: string; timestamp: number; entry: TodoEntry}
+  | {kind: 'loose-note'; key?: string; date: string; timestamp: number; entry: NoteEntry};
+
+export function buildTimelineUnits(timeline: TimelineItem[]): TimelineUnit[] {
+  const units: TimelineUnit[] = [];
+  for (const item of timeline) {
+    const meta = {date: String(item.date), timestamp: item.timestamp};
+    if (item.type === 'episode') {
+      units.push({kind: 'episode', key: `episode:${item.episode.meta.id}`, episode: item.episode, ...meta});
+      for (const group of item.todoGroups) {
+        // 节目内待办组名与它的子项是一块：搜索命中组名时一并显示子项，不产出孤立标题
+        units.push({
+          kind: 'linked-group',
+          key: `linked-group:${group.entryId}`,
+          episode: item.episode,
+          entryId: group.entryId,
+          title: group.title,
+          rows: group.rows,
+          ...meta,
+        });
+      }
+      for (const note of item.notes) {
+        units.push({
+          kind: 'linked-note',
+          key: `linked-note:${note.id}`,
+          episode: item.episode,
+          entry: note,
+          ...meta,
+        });
+      }
+    } else if (item.type === 'todo-group') {
+      // 散落待办组在主页整块渲染，子项不单独拆成单元；命中子项时搜索整块展示
+      units.push({
+        kind: 'todo-group',
+        key: `todo-group:${item.entryId}`,
+        entryId: item.entryId,
+        title: item.title,
+        rows: item.rows,
+        ...meta,
+      });
+    } else if (item.type === 'todo-empty') {
+      units.push({kind: 'todo-empty', key: `todo-empty:${item.entry.id}`, entry: item.entry, ...meta});
+    } else {
+      units.push({kind: 'loose-note', key: `loose-note:${item.entry.id}`, entry: item.entry, ...meta});
+    }
+  }
+  return units;
 }

@@ -1,4 +1,4 @@
-import type {Caption, Entry, Episode} from './types';
+import type {Caption, Entry, Episode, HighlightRange} from './types';
 import {ENTRIES_KEY, parseEntriesPayload, serializeEntries} from './entriesStorage';
 
 // 字幕匹配：原文与译文任一命中即算命中，picker 与字幕搜索共用此规则
@@ -212,15 +212,71 @@ function titleFromSlug(raw: string): string {
   }
 }
 
-// 把文本里的 URL 转成可点击链接；先转义全文防注入，再替换
+const URL_RE = /https?:\/\/[^\s<]+/g;
+
+// 与 entryHtml 共用的可见文本口径：URL 段按等长空格屏蔽，下标仍对齐原文，
+// 保证搜索不会命中一段被渲染成链接、无法打高亮的原始地址。
+export function searchableText(text: string): string {
+  return text.replace(URL_RE, (url) => ' '.repeat(url.length));
+}
+
+// 条目文本的唯一渲染管线：URL 转链接与命中高亮走同一次切分，互不破坏。
+// ranges 相对原始 text；主页不传 ranges，行为与纯链接化完全一致。
+export function entryHtml(text: string, ranges: HighlightRange[] = []): string {
+  const urls = [...text.matchAll(URL_RE)].map((match) => ({
+    start: match.index ?? 0,
+    end: (match.index ?? 0) + match[0].length,
+    raw: match[0],
+  }));
+
+  // 高亮裁掉落在 URL 内的部分，避免把标签插进 <a> 破坏链接
+  let pieces = ranges.filter((r) => r.start < r.end && r.end > r.start);
+  for (const url of urls) {
+    pieces = pieces.flatMap((piece) => {
+      if (piece.end <= url.start || piece.start >= url.end) return [piece];
+      const cut: HighlightRange[] = [];
+      if (piece.start < url.start) cut.push({start: piece.start, end: url.start});
+      if (piece.end > url.end) cut.push({start: url.end, end: piece.end});
+      return cut;
+    });
+  }
+  const merged: HighlightRange[] = [];
+  for (const piece of pieces.sort((a, b) => a.start - b.start || a.end - b.end)) {
+    const last = merged[merged.length - 1];
+    if (last && piece.start <= last.end) last.end = Math.max(last.end, piece.end);
+    else merged.push({...piece});
+  }
+
+  const cuts = new Set<number>([0, text.length]);
+  for (const url of urls) {
+    cuts.add(url.start);
+    cuts.add(url.end);
+  }
+  for (const range of merged) {
+    cuts.add(range.start);
+    cuts.add(range.end);
+  }
+  const points = [...cuts].sort((a, b) => a - b);
+  let html = '';
+  for (let i = 0; i < points.length - 1; i++) {
+    const start = points[i];
+    const end = points[i + 1];
+    if (start === end) continue;
+    const url = urls.find((item) => item.start === start && item.end === end);
+    if (url) {
+      const clean = url.raw.replace(/[.,;:!?)\]]+$/, '');
+      const tail = url.raw.slice(clean.length);
+      const label = titleFromSlug(clean);
+      html += `<a class="tl-link" href="${escapeHtml(clean)}" target="_blank" rel="noopener noreferrer">${escapeHtml(label)}</a>${escapeHtml(tail)}`;
+      continue;
+    }
+    const safe = escapeHtml(text.slice(start, end));
+    const hit = merged.some((range) => range.start <= start && range.end >= end);
+    html += hit ? `<mark>${safe}</mark>` : safe;
+  }
+  return html;
+}
+
 export function linkifyHtml(text: string): string {
-  const safe = escapeHtml(text);
-  // 匹配转义后的 URL：& 变成 &amp;，需允许其作为查询串的一部分
-  return safe.replace(/https?:\/\/[^\s<]+/g, (raw) => {
-    // 去掉结尾可能粘上的标点
-    const url = raw.replace(/[.,;:!?)\]]+$/, '');
-    const tail = raw.slice(url.length);
-    const label = escapeHtml(titleFromSlug(url.replace(/&amp;/g, '&')));
-    return `<a class="tl-link" href="${url}" target="_blank" rel="noopener noreferrer">${label}</a>${tail}`;
-  });
+  return entryHtml(text);
 }

@@ -1,15 +1,19 @@
 <script setup lang="ts">
 import {computed, nextTick, onBeforeUnmount, onMounted, ref, watch} from 'vue';
-import {buildSearchResults, type SearchResult} from '../search';
+import {buildSearchHits, type SearchHit} from '../search';
 import {searchQuery} from '../searchState';
 import {isComposing, shouldCommitOnEnter, type CompositionLike} from '../signatureStorage';
+import type {TimelineUnit} from '../timeline';
 import type {Entry, Episode} from '../types';
-import CheckIcon from './CheckIcon.vue';
+import TimelineUnitView from './TimelineUnit.vue';
 
+// modal 只做筛选容器：展示的是主页时间线的同一批单元，
+// 模板、样式与动作全部来自 TimelineUnit，不另造搜索结果视图。
 const props = defineProps<{episodes: Episode[]; entries: Entry[]}>();
 const emit = defineEmits<{
   close: [];
-  select: [id: string];
+  select: [id: string, start?: number];
+  toggle: [entryId: string, itemId: string];
   edit: [id: string, itemId?: string];
 }>();
 
@@ -36,44 +40,42 @@ function onCompositionEnd(): void {
   compositionEndedAt = Date.now();
 }
 
-const allResults = computed(() => buildSearchResults(searchQuery.value, props.episodes, props.entries));
+const allHits = computed(() => buildSearchHits(searchQuery.value, props.episodes, props.entries));
 const trimmedQuery = computed(() => searchQuery.value.trim());
-const overThreshold = computed(() => allResults.value.length > 50);
+// 唯一的展示上限：每组预览条数；展开按钮与可见条数都由此推导
+const PREVIEW_LIMIT = 5;
 
-const SCOPE_FIELDS = '节目标题、摘要、笔记和待办';
+const SCOPE_FIELDS = '节目标题、摘要、来源、笔记和待办';
+
+function groupOf(unit: TimelineUnit): GroupKey {
+  if (unit.kind === 'episode') return 'episode';
+  if (unit.kind === 'linked-note' || unit.kind === 'loose-note') return 'note';
+  return 'todo';
+}
 
 interface Group {
   key: GroupKey;
   label: string;
-  results: SearchResult[];
+  hits: SearchHit[];
   total: number;
 }
 const groups = computed<Group[]>(() => {
-  const byKey = (key: GroupKey, label: string, kinds: SearchResult['kind'][]): Group => {
-    const list = allResults.value.filter((r) => kinds.includes(r.kind));
-    return {key, label, results: list.slice(0, expanded.value.has(key) ? list.length : 5), total: list.length};
+  const byKey = (key: GroupKey, label: string): Group => {
+    const list = allHits.value.filter((hit) => groupOf(hit.unit) === key);
+    return {
+      key,
+      label,
+      hits: list.slice(0, expanded.value.has(key) ? list.length : PREVIEW_LIMIT),
+      total: list.length,
+    };
   };
-  return [
-    byKey('episode', '节目', ['episode']),
-    byKey('note', '笔记', ['note']),
-    byKey('todo', '待办', ['todo-group', 'todo-item']),
-  ].filter((g) => g.total > 0);
+  return [byKey('episode', '节目'), byKey('note', '笔记'), byKey('todo', '待办')].filter(
+    (g) => g.total > 0
+  );
 });
 
 // 键盘导航所见的扁平列表：与渲染顺序一致，只含展开后真正可见的条目
-const visibleResults = computed(() => groups.value.flatMap((g) => g.results));
-
-function segments(result: SearchResult): {text: string; hit: boolean}[] {
-  const out: {text: string; hit: boolean}[] = [];
-  let pos = 0;
-  for (const range of result.ranges) {
-    if (range.start > pos) out.push({text: result.snippet.slice(pos, range.start), hit: false});
-    out.push({text: result.snippet.slice(range.start, range.end), hit: true});
-    pos = range.end;
-  }
-  if (pos < result.snippet.length) out.push({text: result.snippet.slice(pos), hit: false});
-  return out;
-}
+const visibleHits = computed(() => groups.value.flatMap((g) => g.hits));
 
 function toggleGroup(key: GroupKey): void {
   const next = new Set(expanded.value);
@@ -102,14 +104,33 @@ function requestClose(): void {
   visible.value = false;
 }
 function onLeaveDone(): void {
+  // 离场动画结束后清空：下次打开是干净状态，不残留上次的词
+  searchQuery.value = '';
   emit('close');
 }
 
-function openResult(result: SearchResult): void {
-  if (result.kind === 'episode') emit('select', result.episode.meta.id);
-  else if (result.kind === 'note') emit('edit', result.entry.id);
-  else if (result.kind === 'todo-group') emit('edit', result.entryId);
-  else emit('edit', result.entryId, result.itemId);
+// Enter 触发单元的主动作，与主页点击该单元的主入口一致
+function primaryAction(hit: SearchHit): void {
+  const unit = hit.unit;
+  switch (unit.kind) {
+    case 'episode':
+      emit('select', unit.episode.meta.id);
+      break;
+    case 'linked-note':
+    case 'loose-note':
+      emit('edit', unit.entry.id);
+      break;
+    case 'todo-row':
+      emit('edit', unit.row.entryId, unit.row.item.id);
+      break;
+    case 'todo-group':
+    case 'linked-group':
+      emit('edit', unit.entryId);
+      break;
+    case 'todo-empty':
+      emit('edit', unit.entry.id);
+      break;
+  }
 }
 
 function onKeydown(event: KeyboardEvent): void {
@@ -122,26 +143,43 @@ function onKeydown(event: KeyboardEvent): void {
   }
   if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
     if (isComposing(like)) return;
-    if (!visibleResults.value.length) return;
+    if (!visibleHits.value.length) return;
     event.preventDefault();
     const step = event.key === 'ArrowDown' ? 1 : -1;
     const current = activeIndex.value < 0 ? (step > 0 ? -1 : 0) : activeIndex.value;
-    activeIndex.value = (current + step + visibleResults.value.length) % visibleResults.value.length;
+    activeIndex.value = (current + step + visibleHits.value.length) % visibleHits.value.length;
     return;
-  }
-  if (event.key === 'Enter') {
-    if (!shouldCommitOnEnter(like, composing, Date.now(), compositionEndedAt)) return;
-    const target = visibleResults.value[activeIndex.value];
-    if (!target) return;
-    event.preventDefault();
-    openResult(target);
   }
 }
 
-// 查询变化后旧的高亮下标失效，重置导航位置
+// Enter 只由搜索框持有：面板内按钮的 Enter 交还其原生激活，避免被导航 activeIndex 劫持
+function onInputEnter(event: KeyboardEvent): void {
+  const like = event as KeyboardEvent & CompositionLike;
+  if (!shouldCommitOnEnter(like, composing, Date.now(), compositionEndedAt)) return;
+  const target = visibleHits.value[activeIndex.value];
+  if (!target) return;
+  event.preventDefault();
+  primaryAction(target);
+}
+
+// 查询变化后旧的高亮下标与滚动位置失效，统一由查询这个唯一来源重置
 watch(searchQuery, () => {
   activeIndex.value = -1;
   expanded.value = new Set();
+  void nextTick(() => panelEl.value?.querySelector('.search-results')?.scrollTo({top: 0}));
+});
+
+// 键盘导航跟随可见区：只滚动结果容器，不牵动页面
+watch(activeIndex, () => {
+  void nextTick(() => {
+    const results = panelEl.value?.querySelector<HTMLElement>('.search-results');
+    const active = results?.querySelector<HTMLElement>('.search-hit.active');
+    if (!results || !active) return;
+    const r = results.getBoundingClientRect();
+    const a = active.getBoundingClientRect();
+    if (a.top < r.top) results.scrollTop -= r.top - a.top + 8;
+    else if (a.bottom > r.bottom) results.scrollTop += a.bottom - r.bottom + 8;
+  });
 });
 
 // 顶部留白锚定到 header 实际底部：按视口比例猜会压住标题，且安全区/机型一变就失准。
@@ -169,12 +207,12 @@ function blockBackgroundScroll(event: TouchEvent): void {
   event.preventDefault();
 }
 
-watch(
-  () => allResults.value.length,
-  () => nextTick(() => panelEl.value?.querySelector('.search-results')?.scrollTo({top: 0}))
-);
+let background: HTMLElement | null = null;
 
 onMounted(() => {
+  // modal 打开时让背景整体 inert：焦点与读屏都留在面板内，兑现 aria-modal
+  background = document.querySelector<HTMLElement>('.app');
+  background?.setAttribute('inert', '');
   syncViewport();
   window.visualViewport?.addEventListener('resize', syncViewport);
   window.visualViewport?.addEventListener('scroll', syncViewport);
@@ -189,6 +227,8 @@ onBeforeUnmount(() => {
   window.visualViewport?.removeEventListener('resize', syncViewport);
   window.visualViewport?.removeEventListener('scroll', syncViewport);
   document.removeEventListener('touchmove', blockBackgroundScroll);
+  background?.removeAttribute('inert');
+  background = null;
   document.body.classList.remove('search-open');
 });
 </script>
@@ -227,6 +267,7 @@ onBeforeUnmount(() => {
             spellcheck="false"
             @compositionstart="onCompositionStart"
             @compositionend="onCompositionEnd"
+            @keydown.enter="onInputEnter"
           />
           <button
             v-if="searchQuery"
@@ -238,51 +279,34 @@ onBeforeUnmount(() => {
         </div>
 
         <div class="search-results">
+          <p class="sr-only" aria-live="polite">{{ trimmedQuery ? `找到 ${allHits.length} 条结果` : '' }}</p>
           <p v-if="!trimmedQuery" class="search-hint search-hint--empty">
-            <span class="search-hint-main">搜节目标题、摘要、笔记、待办</span>
+            <span class="search-hint-main">搜节目标题、摘要、来源、笔记、待办</span>
             <span class="search-hint-sub">空格分隔多个词</span>
           </p>
           <template v-else>
-            <p v-if="overThreshold" class="search-warning">结果太多，换个更具体的词</p>
-            <p v-else-if="!allResults.length" class="search-hint">
+            <p v-if="!allHits.length" class="search-hint">
               在{{ SCOPE_FIELDS }}中没有找到“{{ trimmedQuery }}”
             </p>
             <section v-for="group in groups" :key="group.key" class="search-group">
               <p class="search-group-head">{{ group.label }} · {{ group.total }}</p>
-              <button
-                v-for="(result, index) in group.results"
-                :key="result.key"
-                type="button"
-                class="search-result"
-                :class="{
-                  active: visibleResults[index] && visibleResults.indexOf(result) === activeIndex,
-                  'is-done': result.kind === 'todo-item' && result.done,
-                }"
-                @click="openResult(result)"
+              <div
+                v-for="hit in group.hits"
+                :key="hit.key"
+                class="search-hit"
+                :class="{active: visibleHits[activeIndex] === hit}"
               >
-                <!-- 待办子项的小字显示所属清单名；todo-group 的 snippet 本身就是清单名，不重复标注 -->
-                <span
-                  v-if="result.kind !== 'todo-group'"
-                  class="search-result-field"
-                >{{ result.kind === 'todo-item' ? result.groupTitle : result.field }}</span>
-                <span class="search-result-line">
-                  <!-- 待办沿用主页的勾选方框：只读展示完成态，勾选仍到编辑页操作 -->
-                  <span
-                    v-if="result.kind === 'todo-item'"
-                    class="search-result-check"
-                    :class="{'is-done': result.done}"
-                    aria-hidden="true"
-                  ><CheckIcon /></span>
-                  <span class="search-result-snippet">
-                    <template v-for="(seg, i) in segments(result)" :key="i">
-                      <mark v-if="seg.hit">{{ seg.text }}</mark>
-                      <template v-else>{{ seg.text }}</template>
-                    </template>
-                  </span>
-                </span>
-              </button>
+                <TimelineUnitView
+                  :unit="hit.unit"
+                  :highlights="hit.highlights"
+                  show-source
+                  @select="(id, start) => emit('select', id, start)"
+                  @toggle="(id, itemId) => emit('toggle', id, itemId)"
+                  @edit="(id, itemId) => emit('edit', id, itemId)"
+                />
+              </div>
               <button
-                v-if="group.total > group.results.length"
+                v-if="group.total > group.hits.length"
                 type="button"
                 class="search-more"
                 @click="toggleGroup(group.key)"

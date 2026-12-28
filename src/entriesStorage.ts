@@ -75,7 +75,13 @@ export function parseEntriesPayload(raw: string | null): ParsedEntries {
     return {format: 'invalid', formatInvalid: true, entries: [], raw: text};
   }
 
-  const entries = candidates.filter(isEntry);
+  // 旧版标签字段已废弃：读入时剥掉，避免死数据留在内存并继续写盘
+  const entries = candidates.filter(isEntry).map((entry) => {
+    if (entry.kind !== 'note' || !('tags' in entry)) return entry;
+    const clean = {...entry} as Entry & {tags?: unknown};
+    delete clean.tags;
+    return clean;
+  });
   return {format: 'envelope', formatInvalid: false, entries, raw: text};
 }
 

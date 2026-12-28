@@ -1,3 +1,19 @@
+export interface HighlightRange {
+  start: number; // 相对原始文本的字符下标（含起始）
+  end: number; // 不含
+}
+
+// 单个渲染单元内的命中高亮，按字段名索引；
+// rows 用于散落待办组，按子项 key 分别高亮，避免整组共用同一组区间。
+export interface HighlightMap {
+  title?: HighlightRange[];
+  summary?: HighlightRange[];
+  show?: HighlightRange[];
+  body?: HighlightRange[];
+  text?: HighlightRange[];
+  rows?: Record<string, HighlightRange[]>;
+}
+
 export interface Speaker {
   name: string;
   // 兼容旧数据：对话生成脚本仍会写入该字段，但 UI 颜色已改由主题的说话人调色板决定
