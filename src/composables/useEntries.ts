@@ -1,5 +1,5 @@
 import {ref} from 'vue';
-import type {Entry, NoteEntry, TodoEntry, TodoItem} from '../types';
+import type {Entry, NoteEntry, NoteTag, TodoEntry, TodoItem} from '../types';
 import {buildCommitSnapshot, ENTRIES_KEY} from '../entriesStorage';
 import {readEntriesResult, writeEntries, type EntryStorage} from '../utils';
 
@@ -146,6 +146,7 @@ export function useEntries(storage?: EntryStorage) {
       items?: TodoItem[];
       episodeId?: string;
       dueDate?: string;
+      tags?: NoteTag[];
     }
   ): void {
     const target = byId(id);
@@ -153,6 +154,17 @@ export function useEntries(storage?: EntryStorage) {
     if (fields.title !== undefined) target.title = fields.title;
     if (fields.items !== undefined && target.kind === 'todo') target.items = fields.items;
     if (fields.body !== undefined && target.kind === 'note') target.body = fields.body;
+    if (target.kind === 'note' && fields.tags !== undefined) {
+      const before = target.tags ?? [];
+      if (fields.tags.length) {
+        target.tags = fields.tags;
+        // 只在新增标签时刷新标记时间；正文或标题编辑不会让生词本顺序漂移
+        if (fields.tags.some((tag) => !before.includes(tag))) target.taggedAt = Date.now();
+      } else {
+        delete target.tags;
+        delete target.taggedAt;
+      }
+    }
     // 关联：待办在子项上（随 items 整体写入），笔记仍在整条
     if (target.kind === 'note' && fields.episodeId !== undefined) {
       target.episodeId = fields.episodeId || undefined;

@@ -242,6 +242,23 @@ export function buildTimelineUnits(timeline: TimelineItem[]): TimelineUnit[] {
   return units;
 }
 
+export type NoteUnit = Extract<TimelineUnit, {kind: 'linked-note' | 'loose-note'}>;
+
+// 生词本只是主页时间线中带「生词」标签的笔记单元，按点亮标签的时间倒序，不另造数据结构
+export function buildVocabUnits(episodes: Episode[], entries: Entry[]): NoteUnit[] {
+  return buildTimelineUnits(buildTimeline(episodes, entries))
+    .filter(
+      (unit): unit is NoteUnit =>
+        (unit.kind === 'linked-note' || unit.kind === 'loose-note') &&
+        unit.entry.tags?.includes('vocab') === true
+    )
+    .sort((a, b) => vocabOrderTime(b.entry) - vocabOrderTime(a.entry));
+}
+
+function vocabOrderTime(entry: NoteEntry): number {
+  return entry.taggedAt ?? entry.createdAt;
+}
+
 function clamp01(value: number): number {
   return Math.max(0, Math.min(1, value));
 }

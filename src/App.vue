@@ -7,9 +7,10 @@ import {FAVORITES_KEY} from './favoritesStorage';
 import EpisodeLibrary from './components/EpisodeLibrary.vue';
 import PlayerView from './components/PlayerView.vue';
 import EntryEditor from './components/EntryEditor.vue';
+import VocabView from './components/VocabView.vue';
 import ActionDock from './components/ActionDock.vue';
 import {vibrate} from './haptics';
-import type {Entry, TodoItem} from './types';
+import type {Entry, NoteTag, TodoItem} from './types';
 
 const library = useLibrary();
 const entries = useEntries();
@@ -17,7 +18,7 @@ const favorites = useFavorites();
 const episodes = library.episodes;
 const selectedEpisode = library.selectedEpisode;
 const captions = library.captions;
-const view = ref<'library' | 'player' | 'editor'>('library');
+const view = ref<'library' | 'player' | 'editor' | 'vocab'>('library');
 const libraryReady = ref(false);
 const captionsLoading = ref(false);
 const editorKind = ref<'todo' | 'note'>('todo');
@@ -45,7 +46,7 @@ const markedTimes = computed<number[]>(() =>
 );
 
 interface Route {
-  view: 'library' | 'player' | 'editor';
+  view: 'library' | 'player' | 'editor' | 'vocab';
   episodeId?: string;
   editorId?: string;
   focusItemId?: string;
@@ -67,6 +68,8 @@ function parseRoute(): Route {
       focusItemId: params.get('item') ?? undefined,
     };
   }
+
+  if (path === '/vocab') return {view: 'vocab'};
 
   return {view: 'library'};
 }
@@ -106,6 +109,14 @@ function syncView(): void {
     focusItemId.value = route.focusItemId ?? null;
     editorKind.value = entries.byId(route.editorId)?.kind ?? 'todo';
     view.value = 'editor';
+  } else if (route.view === 'vocab') {
+    if (leavingEditorId) entries.removeIfBlank(leavingEditorId);
+    entries.flush();
+    detailToken++;
+    captionsLoading.value = false;
+    library.select(null);
+    editorId.value = null;
+    view.value = 'vocab';
   } else {
     // 离开编辑页时清掉没填内容的草稿，并立即写盘
     if (leavingEditorId) entries.removeIfBlank(leavingEditorId);
@@ -143,6 +154,11 @@ function openEditor(kind: 'todo' | 'note'): void {
   editorKind.value = kind;
   window.history.pushState(null, '', `#/edit/${encodeURIComponent(created.id)}`);
   syncView();
+}
+
+// 搜索 modal 底栏通往生词本页：modal 随主页卸载，inert 与滚动锁一并清理
+function openVocab(): void {
+  window.location.hash = '#/vocab';
 }
 
 function editEntry(id: string, itemId?: string): void {
@@ -188,6 +204,7 @@ function onEditorChange(fields: {
   body?: string;
   items?: TodoItem[];
   episodeId?: string;
+  tags?: NoteTag[];
 }): void {
   if (editorId.value) entries.update(editorId.value, fields);
 }
@@ -272,9 +289,18 @@ onBeforeUnmount(() => {
         @select="openEpisode"
         @toggle="onToggleItem"
         @edit="editEntry"
+        @vocab="openVocab"
       />
       <ActionDock @create="openEditor" />
     </template>
+    <VocabView
+      v-else-if="view === 'vocab'"
+      :episodes="episodes"
+      :entries="allEntries"
+      @select="openEpisode"
+      @toggle="onToggleItem"
+      @edit="editEntry"
+    />
     <PlayerView
       v-else-if="view === 'player' && selectedEpisode"
       :key="selectedEpisode.meta.id"

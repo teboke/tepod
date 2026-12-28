@@ -1,6 +1,6 @@
 import {buildTimeline, buildTimelineUnits, type TimelineUnit} from './timeline';
 import type {Entry, Episode, HighlightMap, HighlightRange} from './types';
-import {searchableText, showName} from './utils';
+import {searchableText, showName, tagLabel} from './utils';
 
 // 搜索不再自造结果视图：直接对时间线的最小渲染单元做筛选与高亮。
 // 命中条目交给 TimelineUnit 渲染，主页与 modal 因此始终是同一份模板、同一套动作。
@@ -14,7 +14,7 @@ export interface SearchHit {
   timestamp: number;
 }
 
-type FieldKey = 'title' | 'summary' | 'show' | 'body' | 'text';
+type FieldKey = 'title' | 'summary' | 'show' | 'body' | 'text' | 'tags';
 
 interface Field {
   key: FieldKey;
@@ -53,6 +53,11 @@ function fieldsOf(unit: TimelineUnit): Field[] {
       return [
         {key: 'title', rank: 0, text: unit.entry.title},
         {key: 'body', rank: 1, text: unit.entry.body},
+        {
+          key: 'tags',
+          rank: 1,
+          text: unit.entry.tags?.map(tagLabel).join(' ') ?? '',
+        },
       ];
     case 'todo-row':
       return [{key: 'text', rank: 1, text: unit.row.item.text}];
@@ -149,7 +154,7 @@ function matchUnit(unit: TimelineUnit, tokens: string[]): {score: number; highli
   const sortRanges = (list?: HighlightRange[]): void => {
     list?.sort((a, b) => a.start - b.start || a.end - b.end);
   };
-  for (const key of ['title', 'summary', 'show', 'body', 'text'] as const) sortRanges(highlights[key]);
+  for (const key of ['title', 'summary', 'show', 'body', 'text', 'tags'] as const) sortRanges(highlights[key]);
   for (const list of Object.values(highlights.rows ?? {})) sortRanges(list);
   return {score, highlights};
 }

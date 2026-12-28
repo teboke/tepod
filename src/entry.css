@@ -865,6 +865,38 @@
   color: var(--upcoming);
 }
 
+/* 笔记标签：与底部操作行同族的轻量开关，点亮时不改变行高 */
+.editor-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 10px;
+  margin-left: -10px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  font-family: var(--sans-zh);
+  font-size: 13px;
+  line-height: 1;
+  color: var(--upcoming);
+  cursor: pointer;
+  transition: color 0.2s, background 0.2s;
+}
+
+.editor-tag svg {
+  display: block;
+  flex: 0 0 auto;
+}
+
+.editor-tag:hover {
+  color: var(--hover-fg);
+}
+
+.editor-tag.is-on {
+  color: var(--ember);
+  background: var(--ember-a10);
+}
+
 .editor-delete:hover {
   color: var(--hover-fg);
 }

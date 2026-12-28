@@ -22,6 +22,7 @@ const emit = defineEmits<{
   select: [id: string, start?: number];
   toggle: [id: string, itemId: string];
   edit: [id: string, itemId?: string];
+  vocab: [];
 }>();
 
 // 顶部只显示当前月日，与参考图 Feb 29 一致
@@ -331,6 +332,7 @@ function meta(item: TimelineItem): {date: string; timestamp: number} {
       @select="onSearchSelect"
       @toggle="onSearchToggle"
       @edit="onSearchEdit"
+      @vocab="emit('vocab')"
     />
   </section>
 </template>

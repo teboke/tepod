@@ -3,7 +3,7 @@ import {computed, nextTick, onBeforeUnmount, onMounted, ref, watch} from 'vue';
 import {buildSearchHits, type SearchHit} from '../search';
 import {searchQuery} from '../searchState';
 import {isComposing, shouldCommitOnEnter, type CompositionLike} from '../signatureStorage';
-import type {TimelineUnit} from '../timeline';
+import {buildVocabUnits, type TimelineUnit} from '../timeline';
 import type {Entry, Episode} from '../types';
 import TimelineUnitView from './TimelineUnit.vue';
 
@@ -15,6 +15,7 @@ const emit = defineEmits<{
   select: [id: string, start?: number];
   toggle: [entryId: string, itemId: string];
   edit: [id: string, itemId?: string];
+  vocab: [];
 }>();
 
 type GroupKey = 'episode' | 'note' | 'todo';
@@ -77,6 +78,9 @@ const groups = computed<Group[]>(() => {
 // 键盘导航所见的扁平列表：与渲染顺序一致，只含展开后真正可见的条目
 const visibleHits = computed(() => groups.value.flatMap((g) => g.hits));
 
+// 底栏入口只显示计数，真正的列表由生词本页渲染
+const vocabCount = computed(() => buildVocabUnits(props.episodes, props.entries).length);
+
 function toggleGroup(key: GroupKey): void {
   const next = new Set(expanded.value);
   if (next.has(key)) next.delete(key);
@@ -110,8 +114,7 @@ function onLeaveDone(): void {
 }
 
 // Enter 触发单元的主动作，与主页点击该单元的主入口一致
-function primaryAction(hit: SearchHit): void {
-  const unit = hit.unit;
+function primaryAction(unit: TimelineUnit): void {
   switch (unit.kind) {
     case 'episode':
       emit('select', unit.episode.meta.id);
@@ -159,7 +162,7 @@ function onInputEnter(event: KeyboardEvent): void {
   const target = visibleHits.value[activeIndex.value];
   if (!target) return;
   event.preventDefault();
-  primaryAction(target);
+  primaryAction(target.unit);
 }
 
 // 查询变化后旧的高亮下标与滚动位置失效，统一由查询这个唯一来源重置
@@ -319,6 +322,10 @@ onBeforeUnmount(() => {
             </section>
           </template>
         </div>
+        <button type="button" class="search-vocab-entry" @click="emit('vocab')">
+          <span>前往生词本</span>
+          <span class="search-vocab-entry-count">{{ vocabCount }}</span>
+        </button>
       </div>
     </div>
     </Transition>

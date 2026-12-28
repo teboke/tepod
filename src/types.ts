@@ -11,6 +11,7 @@ export interface HighlightMap {
   show?: HighlightRange[];
   body?: HighlightRange[];
   text?: HighlightRange[];
+  tags?: HighlightRange[];
   rows?: Record<string, HighlightRange[]>;
 }
 
@@ -90,6 +91,10 @@ export interface TodoEntry extends EntryBase {
   items: TodoItem[];
 }
 
+// 标签集合由产品侧封闭控制：新增标签只需在这里登记，写入时按白名单校验
+export const NOTE_TAGS = {vocab: '生词'} as const;
+export type NoteTag = keyof typeof NOTE_TAGS;
+
 export interface NoteEntry extends EntryBase {
   kind: 'note';
   title: string;
@@ -98,6 +103,10 @@ export interface NoteEntry extends EntryBase {
   episodeId?: string;
   // 播放器标记：记下产生这条笔记时的播放秒数
   at?: number;
+  // 封闭标签集，仅挂在笔记上
+  tags?: NoteTag[];
+  // 最近一次点亮标签的时间；生词本按此倒序，旧数据缺省时回退 createdAt
+  taggedAt?: number;
 }
 
 export type Entry = TodoEntry | NoteEntry;

@@ -602,6 +602,32 @@
   margin-bottom: 10px;
 }
 
+.note-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.tl-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: var(--ember-a10);
+  color: var(--ember);
+  font-family: var(--sans-zh);
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.tl-tag svg {
+  display: block;
+  flex: 0 0 auto;
+}
+
 .note-timestamp {
   display: inline-flex;
   align-items: center;
@@ -615,6 +641,10 @@
   font-family: var(--mono);
   font-size: 11px;
   cursor: pointer;
+}
+
+.note-meta .note-timestamp {
+  margin-top: 0;
 }
 
 .note-timestamp svg {
@@ -794,6 +824,56 @@
 .search-clear:focus-visible {
   color: var(--ember);
   outline: none;
+}
+
+/* 搜索 modal 内的生词本入口与返回头部 */
+.search-vocab-entry {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: none;
+  width: 100%;
+  padding: 12px 14px;
+  border: 0;
+  border-top: 1px solid var(--line);
+  background: transparent;
+  color: var(--bright);
+  font-family: var(--sans-zh);
+  font-size: 14px;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.search-vocab-entry:hover {
+  background: var(--hover-bg);
+}
+
+.search-vocab-entry-count {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--ember-a10);
+  color: var(--ember);
+  font-family: var(--mono);
+  font-size: 11px;
+}
+
+.search-vocab-count {
+  margin: 0;
+  color: var(--bright);
+  font-family: var(--sans-zh);
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.vocab-view {
+  max-width: 520px;
+  margin: 0 auto;
+  padding-bottom: 40px;
+}
+
+.vocab-list {
+  border-bottom: 1px solid color-mix(in srgb, var(--line) 50%, transparent);
 }
 
 .search-results {

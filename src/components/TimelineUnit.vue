@@ -1,9 +1,10 @@
 <script setup lang="ts">
 import {computed} from 'vue';
-import type {HighlightMap} from '../types';
-import {entryHtml, formatDuration, formatTime, progressPercent, readProgress, showName} from '../utils';
+import {NOTE_TAGS, type HighlightMap, type NoteEntry, type NoteTag} from '../types';
+import {entryHtml, formatDuration, formatTime, progressPercent, readProgress, showName, tagLabel} from '../utils';
 import type {TimelineUnit} from '../timeline';
 import CheckIcon from './CheckIcon.vue';
+import TagIcon from './TagIcon.vue';
 
 // 主页时间线与搜索 modal 共用的最小渲染单元：同一份模板、同一套动作、同一套样式。
 // highlights 是可选的命中高亮，主页不传，搜索按命中字段传入。
@@ -50,6 +51,12 @@ function completedAtLabel(at?: number): string | undefined {
 function html(field: keyof Omit<HighlightMap, 'rows'>, text: string, rowKey?: string): string {
   const ranges = rowKey ? props.highlights?.rows?.[rowKey] : props.highlights?.[field];
   return entryHtml(text, ranges);
+}
+
+const tagEntries = Object.entries(NOTE_TAGS) as [NoteTag, string][];
+
+function activeTags(entry: NoteEntry): [NoteTag, string][] {
+  return tagEntries.filter(([tag]) => entry.tags?.includes(tag));
 }
 
 // 拍平展示时（搜索）补上主页靠节目卡嵌套提供的归属上下文
@@ -176,15 +183,22 @@ function onLinkClick(event: MouseEvent): void {
     >
       <span v-html="html('body', unit.entry.body)"></span>
     </button>
-    <button
-      v-if="unit.entry.at !== undefined"
-      type="button"
-      class="note-timestamp"
-      @click="emit('select', unit.episode.meta.id, unit.entry.at)"
-    >
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6v6l4 2M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z" /></svg>
-      {{ formatTime(unit.entry.at) }} · 跳转播放
-    </button>
+    <div v-if="activeTags(unit.entry).length || unit.entry.at !== undefined" class="note-meta">
+      <span
+        v-for="[tag, label] in activeTags(unit.entry)"
+        :key="tag"
+        class="tl-tag"
+      ><TagIcon /><span v-html="html('tags', tagLabel(tag))"></span></span>
+      <button
+        v-if="unit.entry.at !== undefined"
+        type="button"
+        class="note-timestamp"
+        @click="emit('select', unit.episode.meta.id, unit.entry.at)"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6v6l4 2M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z" /></svg>
+        {{ formatTime(unit.entry.at) }} · 跳转播放
+      </button>
+    </div>
   </div>
 
   <!-- 散落待办组 -->
@@ -253,5 +267,12 @@ function onLinkClick(event: MouseEvent): void {
     <button type="button" class="tl-entry" @click="emit('edit', unit.entry.id)" @click.capture="onLinkClick">
       <p class="tl-note-full entry-body" v-html="html('body', unit.entry.body)"></p>
     </button>
+    <div v-if="activeTags(unit.entry).length" class="note-meta">
+      <span
+        v-for="[tag, label] in activeTags(unit.entry)"
+        :key="tag"
+        class="tl-tag"
+      ><TagIcon /><span v-html="html('tags', tagLabel(tag))"></span></span>
+    </div>
   </div>
 </template>

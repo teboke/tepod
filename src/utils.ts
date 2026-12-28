@@ -1,5 +1,10 @@
-import type {Caption, Entry, Episode, HighlightRange} from './types';
+import {NOTE_TAGS, type Caption, type Entry, type Episode, type HighlightRange, type NoteTag} from './types';
 import {ENTRIES_KEY, parseEntriesPayload, serializeEntries} from './entriesStorage';
+
+// 标签的展示文本：chip 与搜索索引共用同一口径
+export function tagLabel(tag: NoteTag): string {
+  return NOTE_TAGS[tag];
+}
 
 // 字幕匹配：原文与译文任一命中即算命中，picker 与字幕搜索共用此规则
 export function matchCaption(caption: Caption, term: string): boolean {

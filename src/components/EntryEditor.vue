@@ -1,12 +1,13 @@
 <script setup lang="ts">
 import {computed, nextTick, onMounted, ref, watch} from 'vue';
-import type {Entry, Episode, TodoItem} from '../types';
+import {NOTE_TAGS, type Entry, type Episode, type NoteTag, type TodoItem} from '../types';
 import {useOutsideClick} from '../composables/useOutsideClick';
 import {vibrate} from '../haptics';
 import DatePicker from './DatePicker.vue';
 import BottomSheet from './BottomSheet.vue';
 import EpisodePickerSheet from './EpisodePickerSheet.vue';
 import TrashIcon from './TrashIcon.vue';
+import TagIcon from './TagIcon.vue';
 import CheckIcon from './CheckIcon.vue';
 import LinkIcon from './LinkIcon.vue';
 import CalendarIcon from './CalendarIcon.vue';
@@ -21,7 +22,7 @@ const props = defineProps<{
 }>();
 
 const emit = defineEmits<{
-  change: [fields: {title?: string; body?: string; items?: TodoItem[]; episodeId?: string}];
+  change: [fields: {title?: string; body?: string; items?: TodoItem[]; episodeId?: string; tags?: NoteTag[]}];
   delete: [];
 }>();
 
@@ -32,8 +33,12 @@ const body = ref(props.entry?.kind === 'note' ? props.entry.body : '');
 const items = ref<TodoItem[]>(
   props.entry?.kind === 'todo' ? props.entry.items.map((item) => ({...item})) : []
 );
-// 笔记的关联仍在整条上
+// 笔记的关联与标签都在整条上
 const linked = ref(props.entry?.kind === 'note' ? props.entry.episodeId ?? '' : '');
+const tags = ref<NoteTag[]>(
+  props.entry?.kind === 'note' ? [...(props.entry.tags ?? [])] : []
+);
+const tagEntries = Object.entries(NOTE_TAGS) as [NoteTag, string][];
 const titleEl = ref<HTMLInputElement | null>(null);
 const bodyEl = ref<HTMLTextAreaElement | null>(null);
 
@@ -136,14 +141,14 @@ function dueLabel(item: TodoItem): string {
 let applying = false;
 // 输入即同步到内存（App 层再防抖写盘），保证离开时数据已在
 watch(
-  [title, body, items, linked],
+  [title, body, items, linked, tags],
   () => {
     if (applying) return;
     emit(
       'change',
       props.kind === 'todo'
         ? {title: title.value, items: items.value}
-        : {title: title.value, body: body.value, episodeId: linked.value}
+        : {title: title.value, body: body.value, episodeId: linked.value, tags: tags.value}
     );
   },
   {deep: true}
@@ -164,6 +169,7 @@ watch(
     } else if (props.entry?.kind === 'note') {
       body.value = props.entry.body;
       linked.value = props.entry.episodeId ?? '';
+      tags.value = [...(props.entry.tags ?? [])];
     }
     nextTick(() => {
       applying = false;
@@ -261,6 +267,12 @@ async function onItemEnter(event: KeyboardEvent): Promise<void> {
   growAll();
   const inputs = itemInputs();
   inputs[inputs.length - 1]?.focus();
+}
+
+function toggleTag(tag: NoteTag): void {
+  tags.value = tags.value.includes(tag)
+    ? tags.value.filter((item) => item !== tag)
+    : [...tags.value, tag];
 }
 
 function onDelete(): void {
@@ -402,6 +414,17 @@ function onItemInput(event: Event): void {
     />
 
     <div v-if="entry" class="editor-delete-row">
+      <template v-if="kind === 'note'">
+        <button
+          v-for="[tag, label] in tagEntries"
+          :key="tag"
+          type="button"
+          class="editor-tag"
+          :class="{'is-on': tags.includes(tag)}"
+          :aria-pressed="tags.includes(tag)"
+          @click="toggleTag(tag)"
+        ><TagIcon /><span>{{ label }}</span></button>
+      </template>
       <template v-if="confirmingDelete">
         <button type="button" class="editor-delete is-confirming" @click="onDelete">{{ confirmDeleteLabel }}</button>
         <button type="button" class="editor-delete-cancel" @click="confirmingDelete = false">取消</button>
