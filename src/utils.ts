@@ -98,9 +98,16 @@ export function formatDate(iso: string): string {
   ).padStart(2, '0')}`;
 }
 
+// YYYY-MM-DD 按本地零点解析：直接传给 Date 会按 UTC 零点处理，在负时区会落到前一天
+export function localDayTime(value: string): number {
+  const parts = value.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if (!parts) return new Date(value).getTime();
+  return new Date(Number(parts[1]), Number(parts[2]) - 1, Number(parts[3])).getTime();
+}
+
 // 时间轴胶囊只显示月日，与参考图 Feb 29 一致
 export function formatMonthDay(value: string | number): string {
-  const date = new Date(value);
+  const date = new Date(typeof value === 'string' ? localDayTime(value) : value);
   if (Number.isNaN(date.getTime())) return '';
   return `${String(date.getMonth() + 1).padStart(2, '0')}.${String(date.getDate()).padStart(2, '0')}`;
 }

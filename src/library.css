@@ -293,12 +293,12 @@
   will-change: transform;
 }
 
-/* 竖线挂在整行上：胶囊下方起、上下留白；颜色随已读弹簧连续变化 */
+/* 竖线挂在整行上：胶囊下方固定留 13px，颜色随滚动弹簧连续变化 */
 .tl-item::before {
   content: '';
   position: absolute;
   left: var(--rail-x);
-  top: 31px;
+  top: calc(var(--pill-height) + 13px);
   bottom: 6px;
   border-left: 1px dashed color-mix(in srgb, var(--ember) calc(clamp(0, var(--passed), 1) * 100%), var(--line));
 }
@@ -684,11 +684,6 @@
 
   .tl-item {
     padding-bottom: 24px;
-  }
-
-  .tl-item::before {
-    top: 30px;
-    bottom: 6px;
   }
 
   .tl-date {

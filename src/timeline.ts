@@ -241,3 +241,46 @@ export function buildTimelineUnits(timeline: TimelineItem[]): TimelineUnit[] {
   }
   return units;
 }
+
+function clamp01(value: number): number {
+  return Math.max(0, Math.min(1, value));
+}
+
+export interface FocalAnchorInput {
+  vh: number;
+  scrollY: number;
+  maxScroll: number;
+  // 视口坐标下的首/末胶囊中心与相邻胶囊平均间距
+  firstCenter: number;
+  lastCenter: number;
+  daySpan: number;
+}
+
+// 滚动焦点参考线：默认落在视口 35% 处；接近首尾时收敛到端胶囊下方，
+// 让头尾各只有一天落在高亮过渡带内。纯滚动反馈，不代表已读。
+export function focalAnchorY(input: FocalAnchorInput): number {
+  const {vh, scrollY, maxScroll, firstCenter, lastCenter, daySpan} = input;
+  const range = vh * 0.5;
+  // 与 passedWeight 的过渡半宽一致：anchor - center = range * 0.125 时权重到达 1
+  const halfBand = range * 0.125;
+  // 偏移落在 [halfBand, daySpan - halfBand] 内，保证端头当天满亮、次日全暗
+  const offset =
+    daySpan > halfBand * 2
+      ? Math.max(halfBand, Math.min(daySpan - halfBand, daySpan * 0.5))
+      : 0;
+  let anchor = vh * 0.35;
+  const topMix = 1 - clamp01(scrollY / range);
+  anchor = anchor * (1 - topMix) + (firstCenter + offset) * topMix;
+  const bottomMix = 1 - clamp01((maxScroll - scrollY) / range);
+  return anchor * (1 - bottomMix) + (lastCenter + offset) * bottomMix;
+}
+
+// 胶囊权重：距焦点线 range 内线性衰减，驱动边框/底色/缩放
+export function capsuleWeight(centerY: number, anchorY: number, vh: number): number {
+  return clamp01(1 - Math.abs(centerY - anchorY) / (vh * 0.5));
+}
+
+// 虚线推进权重：焦点线以上的胶囊满亮，附近 1/4 range 内平滑过渡
+export function passedWeight(centerY: number, anchorY: number, vh: number): number {
+  return clamp01((anchorY - centerY) / (vh * 0.5 * 0.25) + 0.5);
+}

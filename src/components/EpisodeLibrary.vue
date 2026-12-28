@@ -2,7 +2,13 @@
 import {computed, nextTick, onBeforeUnmount, onMounted, ref, watch} from 'vue';
 import type {Entry, Episode} from '../types';
 import {useFavorites} from '../composables/useFavorites';
-import {buildTimeline, type TimelineItem} from '../timeline';
+import {
+  buildTimeline,
+  capsuleWeight,
+  focalAnchorY,
+  passedWeight,
+  type TimelineItem,
+} from '../timeline';
 import {formatMonthDay} from '../utils';
 import SearchSheet from './SearchSheet.vue';
 import SignatureHeader from './SignatureHeader.vue';
@@ -59,35 +65,55 @@ interface Spring {
   el: HTMLElement;
 }
 let springs: Spring[] = [];
+// 只在布局变化时读取几何：缓存胶囊文档坐标，滚动期间不触发布局回流
+let centers: number[] = [];
+let daySpan = 0;
+let maxScroll = 0;
 
-// 读取当前布局，更新每个弹簧的目标值
-function sample(): void {
-  const anchorY = window.innerHeight * 0.35;
-  const range = window.innerHeight * 0.5;
+function anchorAt(scrollY: number, vh: number): number {
+  return focalAnchorY({
+    vh,
+    scrollY,
+    maxScroll,
+    firstCenter: (centers[0] ?? 0) - scrollY,
+    lastCenter: (centers[centers.length - 1] ?? 0) - scrollY,
+    daySpan,
+  });
+}
+
+function applyTargets(anchor: number, vh: number, scrollY: number): void {
+  for (let i = 0; i < springs.length; i++) {
+    const centerY = centers[i] - scrollY;
+    springs[i].target = capsuleWeight(centerY, anchor, vh);
+    springs[i].passedTarget = passedWeight(centerY, anchor, vh);
+  }
+}
+
+// 布局变化后重新测量胶囊中心，保留已有弹簧状态
+function measure(): void {
+  const root = timelineEl.value;
+  if (!root) return;
+  const scrollY = window.scrollY;
   const vh = window.innerHeight;
-  const root = timelineEl.value ?? document.querySelector<HTMLElement>('.timeline');
-  const items = root
-    ? Array.from(root.querySelectorAll<HTMLElement>('.tl-item')).filter((el) => el.isConnected)
-    : [];
-
-  springs = items.map((el, index) => {
-    const previous = springs[index];
+  const dates = Array.from(root.querySelectorAll<HTMLElement>('.tl-date')).filter(
+    (el) => el.isConnected
+  );
+  centers = dates.map((el) => {
     const rect = el.getBoundingClientRect();
-    let target = 0;
-    let passedTarget = 0;
-    if (rect.bottom >= -range && rect.top <= vh + range) {
-      const dateEl = el.querySelector<HTMLElement>('.tl-date');
-      if (dateEl) {
-        const dateRect = dateEl.getBoundingClientRect();
-        const centerY = dateRect.top + dateRect.height / 2;
-        target = Math.max(0, Math.min(1, 1 - Math.abs(centerY - anchorY) / range));
-        // 胶囊中心越过参考线即为已读，附近 1/4 range 内平滑过渡
-        passedTarget = Math.max(0, Math.min(1, (anchorY - centerY) / (range * 0.25) + 0.5));
-      }
-    }
-    if (previous) {
-      return {...previous, el, target, passedTarget};
-    }
+    return rect.top + rect.height / 2 + scrollY;
+  });
+  daySpan =
+    centers.length > 1 ? (centers[centers.length - 1] - centers[0]) / (centers.length - 1) : 0;
+  maxScroll = Math.max(0, document.documentElement.scrollHeight - vh);
+
+  const anchor = anchorAt(scrollY, vh);
+  springs = dates.map((el, index) => {
+    const item = el.closest<HTMLElement>('.tl-item') ?? el;
+    const previous = springs[index];
+    if (previous && previous.el === item) return previous;
+    const centerY = centers[index] - scrollY;
+    const target = capsuleWeight(centerY, anchor, vh);
+    const passedTarget = passedWeight(centerY, anchor, vh);
     return {
       value: target,
       velocity: 0,
@@ -95,9 +121,17 @@ function sample(): void {
       passed: passedTarget,
       passedVelocity: 0,
       passedTarget,
-      el,
+      el: item,
     };
   });
+  applyTargets(anchor, vh, scrollY);
+}
+
+// 滚动时只更新弹簧目标，不读 DOM 布局
+function sample(): void {
+  const vh = window.innerHeight;
+  const scrollY = window.scrollY;
+  applyTargets(anchorAt(scrollY, vh), vh, scrollY);
 }
 
 // 每帧推进弹簧，收敛后自动停止循环
@@ -117,8 +151,8 @@ function tick(): void {
     }
     spring.el.style.setProperty('--w', spring.value.toFixed(4));
 
-    const readForce = (spring.passedTarget - spring.passed) * STIFFNESS;
-    spring.passedVelocity = (spring.passedVelocity + readForce) * DAMPING;
+    const passedForce = (spring.passedTarget - spring.passed) * STIFFNESS;
+    spring.passedVelocity = (spring.passedVelocity + passedForce) * DAMPING;
     spring.passed += spring.passedVelocity;
     if (
       Math.abs(spring.passedTarget - spring.passed) < 0.001 &&
@@ -149,16 +183,21 @@ function scheduleUpdate(): void {
   }
 }
 
+function onLayoutChange(): void {
+  measure();
+  scheduleUpdate();
+}
+
 onMounted(async () => {
   // 等模板 ref 与布局就绪后再算；双重 rAF 确保在绘制帧之后
   await nextTick();
   if (unmounted) return;
-  requestAnimationFrame(() => requestAnimationFrame(scheduleUpdate));
+  requestAnimationFrame(() => requestAnimationFrame(onLayoutChange));
   window.addEventListener('scroll', scheduleUpdate, {passive: true});
-  window.addEventListener('resize', scheduleUpdate);
+  window.addEventListener('resize', onLayoutChange);
 });
 
-// 剧集与新增条目都是异步到达的，数量或内容变化后必须重算弹簧
+// 剧集与新增条目都是异步到达的，数量或内容变化后必须重测几何
 watch(
   () => [
     props.episodes.length,
@@ -170,7 +209,7 @@ watch(
   ],
   async () => {
     await nextTick();
-    scheduleUpdate();
+    onLayoutChange();
   }
 );
 
@@ -179,7 +218,7 @@ onBeforeUnmount(() => {
   springs = [];
   if (loopId) cancelAnimationFrame(loopId);
   window.removeEventListener('scroll', scheduleUpdate);
-  window.removeEventListener('resize', scheduleUpdate);
+  window.removeEventListener('resize', onLayoutChange);
 });
 
 // 时间线合成抽成纯函数（src/timeline.ts），组件只负责渲染，收藏过滤分支可独立测试
