@@ -1,3 +1,17 @@
+/* 顶部渐隐：与底栏上沿的渐隐对称，收住滚向状态栏/安全区的字幕。
+   高度盖到吸顶章节头上沿再多 10px，且低于章节头 z-index，保留毛玻璃下的滚动连续感 */
+.player-view::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 9;
+  height: calc(var(--safe-top) + var(--app-pad-top) + 10px);
+  background: linear-gradient(to bottom, var(--bg) 0%, var(--bg) 60%, transparent 100%);
+  pointer-events: none;
+}
+
 /* 底部固定栏：译文面板 + 播放器 */
 .bottom-dock {
   position: fixed;
