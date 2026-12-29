@@ -299,10 +299,25 @@
   border-color: var(--line);
 }
 
+/* 点亮态只高亮文字或图标本身，不铺底色与边框（含 hover） */
 .mp-icon.active {
   color: var(--ember);
-  border-color: var(--ember);
-  background: var(--ember-a10);
+}
+
+.mp-icon.active:hover,
+.mp-speed.active:hover {
+  border-color: transparent;
+}
+
+.mp-icon:disabled {
+  cursor: default;
+  opacity: 0.4;
+}
+
+.mp-loop {
+  font-family: var(--sans-zh);
+  font-size: 13px;
+  line-height: 1;
 }
 
 /* 睡眠定时的剩余时长角标：激活时贴图标右下角，避免撑宽按钮 */
@@ -351,6 +366,10 @@
 .mp-speed:hover {
   color: var(--bright);
   border-color: var(--line);
+}
+
+.mp-speed.active {
+  color: var(--ember);
 }
 
 .mp-anchor {

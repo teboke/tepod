@@ -31,16 +31,54 @@ useWakeLock(player.playing);
 // 主动跳转即恢复跟随，不额外增加可见控件。
 const followResumeToken = ref(0);
 function onSeek(time: number): void {
+  exitLoop();
   player.seek(time);
   followResumeToken.value++;
 }
 function onSeekAndPlay(time: number): void {
+  exitLoop();
   player.seekAndPlay(time);
   followResumeToken.value++;
 }
 function onSkip(delta: number): void {
+  exitLoop();
   player.skip(delta);
   followResumeToken.value++;
+}
+
+// 单句循环：锁住一句字幕的起止时间；点字幕可换句，拖动/快进则退出循环。
+const loopIndex = ref<number | null>(null);
+const loopActive = computed(() => loopIndex.value !== null);
+function setLoopCaption(index: number | null): void {
+  loopIndex.value = index;
+  const caption = index === null ? null : props.captions[index];
+  player.setLoop(caption ? {start: caption.start, end: caption.end} : null);
+}
+function exitLoop(): void {
+  if (loopIndex.value !== null) setLoopCaption(null);
+}
+function onToggleLoop(): void {
+  if (loopIndex.value !== null) {
+    setLoopCaption(null);
+    return;
+  }
+  const index = activeIndex.value;
+  if (index < 0) return;
+  setLoopCaption(index);
+  player.seek(props.captions[index].start);
+  followResumeToken.value++;
+}
+function onCaptionSeek(time: number): void {
+  if (loopIndex.value !== null) {
+    const index = findCaptionIndex(time);
+    if (index >= 0) {
+      setLoopCaption(index);
+      player.seekAndPlay(props.captions[index].start);
+      followResumeToken.value++;
+      return;
+    }
+  }
+  onSeekAndPlay(time);
 }
 
 const media = useMediaSession(
@@ -57,23 +95,24 @@ const captionSearchOpen = ref(false);
 function onCaptionSelect(time: number): void {
   captionSearchOpen.value = false;
   query.value = '';
-  onSeekAndPlay(time);
+  onCaptionSeek(time);
 }
 
 const chapters = computed(() => props.episode.chapters);
 const captions = computed(() => props.captions);
+const canLoop = computed(() => activeIndex.value >= 0);
 
 // 二分查找定位当前字幕：取 start 已过、且最靠近当前时间的一句。
 // 不再用 end+容差判断——Whisper 真实对齐后句间有真实停顿（最长10秒），
 // 停顿期间保持上一句，直到下一句开始才切换，避免译文面板闪回占位符。
-const activeIndex = computed(() => {
+function findCaptionIndex(time: number): number {
   const list = captions.value;
   let low = 0;
   let high = list.length - 1;
   let found = -1;
   while (low <= high) {
     const middle = (low + high) >> 1;
-    if (list[middle].start <= player.currentTime.value + 0.02) {
+    if (list[middle].start <= time + 0.02) {
       found = middle;
       low = middle + 1;
     } else {
@@ -81,11 +120,14 @@ const activeIndex = computed(() => {
     }
   }
   return found;
-});
+}
+const activeIndex = computed(() => findCaptionIndex(player.currentTime.value));
 
-const activeCaption = computed<Caption | null>(() =>
-  activeIndex.value >= 0 ? captions.value[activeIndex.value] : null
-);
+// 循环期间锁定译文与原文高亮，避免句尾停顿期间闪到下一句
+const activeCaption = computed<Caption | null>(() => {
+  if (loopIndex.value !== null) return captions.value[loopIndex.value] ?? null;
+  return activeIndex.value >= 0 ? captions.value[activeIndex.value] : null;
+});
 
 function onKeydown(event: KeyboardEvent): void {
   const target = event.target as HTMLElement;
@@ -147,8 +189,11 @@ onBeforeUnmount(() => {
         :sleep-remaining="player.sleepRemaining.value"
         :title="episode.meta.title"
         :episode-id="episode.meta.id"
+        :loop-active="loopActive"
+        :can-loop="canLoop"
         @search="captionSearchOpen = true"
         @set:speed="player.applySpeed"
+        @toggle:loop="onToggleLoop"
         @toggle="player.togglePlay"
         @seek="onSeek"
         @set:sleep="player.setSleep"
@@ -164,7 +209,7 @@ onBeforeUnmount(() => {
       :follow-enabled="!captionSearchOpen"
       :follow-resume-token="followResumeToken"
       :marked-times="markedTimes"
-      @seek="onSeekAndPlay"
+      @seek="onCaptionSeek"
       @mark="onMark"
     />
 

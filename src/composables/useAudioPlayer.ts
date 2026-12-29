@@ -14,6 +14,8 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
   const playing = ref(false);
   const loading = ref(false);
   const speed = ref(1);
+  // 单句循环区间：由内容页在按下「单」时锁定一句字幕的起止时间
+  const loopRange = ref<{start: number; end: number} | null>(null);
 
   // audio 元素挂载晚于偏好恢复，挂载后同步已保存的倍速
   watch(audioEl, (el) => {
@@ -91,6 +93,19 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
     tickerId = 0;
   }
 
+  function setLoop(range: {start: number; end: number} | null): void {
+    loopRange.value = range && range.end > range.start ? {start: range.start, end: range.end} : null;
+  }
+
+  // 单句循环到句尾即跳回句首，保持播放态；rAF 与 timeupdate 共用，
+  // 保证前台跟手、切后台时也不会顺着往下播。
+  function applyLoop(audio: HTMLAudioElement): void {
+    const range = loopRange.value;
+    if (!range || audio.currentTime < range.end) return;
+    audio.currentTime = range.start;
+    currentTime.value = range.start;
+  }
+
   // timeupdate 只有约 4Hz，播放中用 rAF 跟住音频时钟，切句不再慢半拍。
   function tick(): void {
     const audio = audioEl.value;
@@ -99,6 +114,7 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
       return;
     }
     currentTime.value = audio.currentTime;
+    applyLoop(audio);
     tickerId = requestAnimationFrame(tick);
   }
 
@@ -171,6 +187,7 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
 
   // 播完本集：先复用 onPause 同步播放状态，再清除一次性定时偏好
   function onEnded(): void {
+    setLoop(null);
     onPause();
     if (sleepUntilEnd.value) {
       sleepUntilEnd.value = false;
@@ -221,6 +238,7 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
     const audio = audioEl.value;
     if (!audio) return;
     currentTime.value = audio.currentTime;
+    applyLoop(audio);
 
     if (sleepEndsAt.value > 0) {
       sleepRemaining.value = Math.max(0, Math.ceil((sleepEndsAt.value - Date.now()) / 1000));
@@ -289,6 +307,8 @@ export function useAudioPlayer(episode: Ref<Episode | null>) {
     sleepMinutes,
     sleepRemaining,
     sleepMode,
+    loopRange,
+    setLoop,
     seek,
     seekAndPlay,
     togglePlay,

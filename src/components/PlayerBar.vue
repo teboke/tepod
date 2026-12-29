@@ -17,6 +17,8 @@ const props = defineProps<{
   sleepRemaining: number;
   title: string;
   episodeId: string;
+  loopActive: boolean;
+  canLoop: boolean;
 }>();
 
 // 收藏是模块级单例，播放器只读状态并切换；主页头部 tab 与列表即时同步
@@ -24,6 +26,7 @@ const favorites = useFavorites();
 
 const emit = defineEmits<{
   toggle: [];
+  'toggle:loop': [];
   search: [];
   seek: [time: number];
   'set:speed': [value: number];
@@ -131,9 +134,20 @@ function onToggleFavorite(): void {
 
     <div class="mini-player" :class="{'menu-open': openMenu !== null}">
       <div class="mp-left">
+        <button
+          type="button"
+          class="mp-icon mp-loop"
+          :class="{active: loopActive}"
+          :disabled="!canLoop"
+          :aria-label="loopActive ? '关闭单句循环' : '单句循环'"
+          :aria-pressed="loopActive"
+          title="单句循环"
+          @click="emit('toggle:loop')"
+        >单</button>
         <div class="mp-anchor">
           <button
             class="mp-speed"
+            :class="{active: speed !== 1}"
             title="Playback speed"
             aria-label="Playback speed"
             @click="toggleMenu('speed')"
