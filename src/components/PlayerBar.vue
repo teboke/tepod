@@ -132,7 +132,7 @@ function onToggleFavorite(): void {
       />
     </div>
 
-    <div class="mini-player" :class="{'menu-open': openMenu !== null}">
+    <div class="mini-player">
       <div class="mp-left">
         <button
           type="button"

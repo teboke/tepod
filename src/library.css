@@ -228,7 +228,7 @@
 }
 
 .sheet {
-  margin-bottom: var(--app-pad-x);
+  margin-bottom: var(--sheet-gap);
   border: 1px solid color-mix(in srgb, var(--line) 62%, transparent);
   border-radius: 18px;
   background: color-mix(in srgb, var(--panel) 80%, transparent);
@@ -683,8 +683,10 @@
   word-break: break-word;
 }
 
+/* 主页没有常驻底栏，底部留白与内容页独立；卡片底距与页面水平留白同宽 */
 .app.library-view {
   --app-pad-bottom: 80px;
+  --sheet-gap: var(--app-pad-x);
 }
 
 @media (max-width: 760px) {

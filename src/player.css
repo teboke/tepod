@@ -85,6 +85,7 @@
   pointer-events: none;
 }
 
+/* 播控默认融进背景；桌面端保留卡片形态 */
 .mini-player {
   position: relative;
   display: grid;
@@ -92,10 +93,15 @@
   align-items: center;
   gap: 4px;
   padding: 38px 10px 10px;
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  background: var(--panel-solid);
-  box-shadow: var(--shadow-player);
+}
+
+@media (width > 760px) {
+  .mini-player {
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--panel-solid);
+    box-shadow: var(--shadow-player);
+  }
 }
 
 .mp-left {
@@ -240,10 +246,9 @@
   text-overflow: ellipsis;
   min-width: 0;
   max-width: 100%;
-  transition: opacity 0.25s ease;
 }
 
-/* 收藏书签：与标题同行，空心/实心两态；阅读态下随标题一起淡出 */
+/* 收藏书签：与标题同行，空心/实心两态 */
 .mp-fav {
   display: grid;
   place-items: center;
@@ -255,7 +260,7 @@
   background: transparent;
   color: var(--upcoming);
   cursor: pointer;
-  transition: color 0.18s ease, opacity 0.25s ease;
+  transition: color 0.18s ease;
 }
 
 .mp-fav svg {
@@ -291,7 +296,7 @@
   background: transparent;
   color: var(--upcoming);
   cursor: pointer;
-  transition: color 0.18s, border-color 0.18s, opacity 0.25s ease;
+  transition: color 0.18s, border-color 0.18s;
 }
 
 .mp-icon:hover {
@@ -360,7 +365,7 @@
   font-size: 11px;
   font-variant-numeric: tabular-nums;
   cursor: pointer;
-  transition: color 0.18s, border-color 0.18s, opacity 0.25s ease;
+  transition: color 0.18s, border-color 0.18s;
 }
 
 .mp-speed:hover {
@@ -735,10 +740,6 @@ mark {
 
   .mini-player {
     padding: 38px 8px 10px;
-    border: 0;
-    border-radius: 0;
-    background: none;
-    box-shadow: none;
   }
 
   .mp-play {
