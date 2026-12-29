@@ -174,11 +174,49 @@
   top: 14px;
   right: var(--lib-inset);
   z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 8px;
 }
 
-/* 节目库加载完成前不展示过滤器，避免对空数据下结论。 */
-.view-tabs.is-pending {
+/* 节目库加载完成前不展示过滤器，避免对空数据下结论；主题切换不受影响。 */
+.view-tabs-inner.is-pending {
   visibility: hidden;
+}
+
+/* 深浅切换：与过滤器同处首屏，但独立于 tablist；透明命中区扩到 36px */
+.theme-toggle {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--upcoming);
+  cursor: pointer;
+  transition: color 0.18s ease;
+}
+
+.theme-toggle::after {
+  content: '';
+  position: absolute;
+  inset: -7px -6px;
+}
+
+.theme-toggle:hover {
+  color: var(--ember);
+}
+
+.theme-toggle svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: var(--icon-stroke);
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .view-tabs-inner {

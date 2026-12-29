@@ -5,10 +5,11 @@ import './searchModal.css';
 import './library.css';
 import './player.css';
 import './entry.css';
-import {syncPlatformColors} from './platformColors';
+import {initTheme} from './platformColors';
 
+// 挂载前定好主题，让组件初始读到正确的 themeMode，并同步平台栏颜色
+initTheme();
 createApp(App).mount('#app');
-syncPlatformColors();
 
 // 开发模式注销 PWA Service Worker：它缓存的是 Vite 实时模块，会让热更新后的代码停在旧版本。
 // 生产构建才注册；file:// 的离线/单文件版本跳过。
