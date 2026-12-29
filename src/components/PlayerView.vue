@@ -4,6 +4,7 @@ import type {Caption, Episode} from '../types';
 import {useAudioPlayer} from '../composables/useAudioPlayer';
 import {useMediaSession} from '../composables/useMediaSession';
 import {useWakeLock} from '../composables/useWakeLock';
+import CaptionSearchSheet from './CaptionSearchSheet.vue';
 import PlayerBar from './PlayerBar.vue';
 import TranslationPanel from './TranslationPanel.vue';
 import TranscriptView from './TranscriptView.vue';
@@ -50,30 +51,13 @@ const media = useMediaSession(
   onSeek
 );
 
+// 搜索由播放器入口唤起，面板打开期间冻结字幕自动跟随，避免背景在遮罩下滚动。
 const query = ref('');
-const searchVisible = ref(true);
-const searchFocused = ref(false);
-// 搜索栏收起意味着用户正在向下阅读字幕，播放器进入低干扰状态。
-const readingFocus = computed(() => !searchVisible.value);
-let lastScrollY = 0;
-
-// 搜索栏随滚动方向显隐。定位基准已与搜索栏状态解耦（见 TranscriptView 的
-// stickyTopInset），因此程序化字幕跟随同样能触发收起，且不会让定位失准。
-function onScroll(): void {
-  const y = window.scrollY;
-  const delta = y - lastScrollY;
-  if (delta > 4 && !searchFocused.value) searchVisible.value = false;
-  else if (delta < -4) searchVisible.value = true;
-  lastScrollY = y;
-}
-
-// .tools 的真实高度：章节头吸顶偏移与滑出位移都据此推导，避免手写常量与实际布局漂移
-const toolsEl = ref<HTMLElement | null>(null);
-const toolsStyle = ref<Record<string, string>>({});
-let toolsObserver: ResizeObserver | null = null;
-function syncToolsHeight(): void {
-  const el = toolsEl.value;
-  if (el) toolsStyle.value = {'--tools-h': `${el.getBoundingClientRect().height}px`};
+const captionSearchOpen = ref(false);
+function onCaptionSelect(time: number): void {
+  captionSearchOpen.value = false;
+  query.value = '';
+  onSeekAndPlay(time);
 }
 
 const chapters = computed(() => props.episode.chapters);
@@ -132,16 +116,11 @@ function onVisibilityChange(): void {
 onMounted(async () => {
   player.duration.value = props.episode.meta.duration;
   window.scrollTo({top: 0});
-  lastScrollY = 0;
   // 侧滑/系统返回等离开场景兜底保存进度
   window.addEventListener('pagehide', saveOnLeave);
   document.addEventListener('visibilitychange', onVisibilityChange);
   window.addEventListener('keydown', onKeydown);
-  window.addEventListener('scroll', onScroll, {passive: true});
   await nextTick();
-  syncToolsHeight();
-  toolsObserver = new ResizeObserver(syncToolsHeight);
-  if (toolsEl.value) toolsObserver.observe(toolsEl.value);
   media.setup();
 });
 
@@ -151,17 +130,11 @@ onBeforeUnmount(() => {
   window.removeEventListener('pagehide', saveOnLeave);
   document.removeEventListener('visibilitychange', onVisibilityChange);
   window.removeEventListener('keydown', onKeydown);
-  window.removeEventListener('scroll', onScroll);
-  toolsObserver?.disconnect();
 });
 </script>
 
 <template>
-  <div
-    class="player-view"
-    :class="{'search-off': !searchVisible, 'reading-focus': readingFocus}"
-    :style="toolsStyle"
-  >
+  <div class="player-view">
     <div class="bottom-dock">
       <TranslationPanel :caption="activeCaption" />
       <PlayerBar
@@ -174,28 +147,12 @@ onBeforeUnmount(() => {
         :sleep-remaining="player.sleepRemaining.value"
         :title="episode.meta.title"
         :episode-id="episode.meta.id"
+        @search="captionSearchOpen = true"
         @set:speed="player.applySpeed"
         @toggle="player.togglePlay"
         @seek="onSeek"
         @set:sleep="player.setSleep"
       />
-    </div>
-
-    <div class="tools" ref="toolsEl">
-      <div class="search-wrap">
-        <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
-          <circle cx="11" cy="11" r="7" />
-          <path d="M20 20l-4.5-4.5" />
-        </svg>
-        <input
-          v-model="query"
-          type="search"
-          placeholder="搜索字幕…"
-          @focus="searchFocused = true"
-          @blur="searchFocused = false"
-        />
-        <span class="hint">点字幕即播 · 句尾标记 · 空格暂停 · 方向键前后 5 秒</span>
-      </div>
     </div>
 
     <TranscriptView
@@ -204,12 +161,22 @@ onBeforeUnmount(() => {
       :loading="captionsLoading"
       :speakers="episode.meta.speakers"
       :active-caption-id="activeCaption?.id ?? null"
-      :query="query"
-      :follow-enabled="!searchFocused"
+      :follow-enabled="!captionSearchOpen"
       :follow-resume-token="followResumeToken"
       :marked-times="markedTimes"
       @seek="onSeekAndPlay"
       @mark="onMark"
+    />
+
+    <CaptionSearchSheet
+      v-if="captionSearchOpen"
+      v-model:query="query"
+      :captions="captions"
+      :chapters="chapters"
+      :speakers="episode.meta.speakers"
+      :loading="captionsLoading"
+      @close="captionSearchOpen = false"
+      @select="onCaptionSelect"
     />
 
     <audio

@@ -6,14 +6,74 @@ export function tagLabel(tag: NoteTag): string {
   return NOTE_TAGS[tag];
 }
 
-// 字幕匹配：原文与译文任一命中即算命中，picker 与字幕搜索共用此规则
-export function matchCaption(caption: Caption, term: string): boolean {
-  const needle = term.trim().toLowerCase();
-  if (!needle) return true;
+// 搜索匹配内核：主页时间线检索与内容页字幕检索共用同一套分词、词边界与高亮口径。
+// 空查询返回空 token 列表；AND 语义要求每个 token 都有命中。
+export function tokenize(query: string): string[] {
+  return query.trim().toLowerCase().split(/\s+/).filter(Boolean);
+}
+
+const BOUNDARY = /[\s\p{P}]/u;
+const ASCII_WORD = /[a-z0-9]/i;
+const ASCII_LETTER = /[a-z]/i;
+
+export function isWordStart(text: string, index: number): boolean {
+  if (index === 0) return true;
+  return BOUNDARY.test(text[index - 1] ?? '');
+}
+
+// 含英文字母的 token 按完整单词匹配，挡掉 heck / bal 这类半截词；
+// 纯中文、纯数字 token 保持子串包含，避免中文不分词带来的误伤。
+export function isWordToken(token: string): boolean {
+  return ASCII_LETTER.test(token);
+}
+
+export function hasWordBoundary(text: string, start: number, length: number): boolean {
+  const before = text[start - 1];
+  const after = text[start + length];
   return (
-    caption.text.toLowerCase().includes(needle) ||
-    (caption.translation?.toLowerCase().includes(needle) ?? false)
+    (before === undefined || !ASCII_WORD.test(before)) &&
+    (after === undefined || !ASCII_WORD.test(after))
   );
+}
+
+export function findOccurrences(lower: string, token: string): number[] {
+  const word = isWordToken(token);
+  const out: number[] = [];
+  let from = 0;
+  while (true) {
+    const at = lower.indexOf(token, from);
+    if (at === -1) break;
+    if (!word || hasWordBoundary(lower, at, token.length)) out.push(at);
+    from = at + (word ? 1 : token.length);
+  }
+  return out;
+}
+
+// 命中区间按起点排序并合并重叠部分，供纯文本高亮渲染使用
+export function mergeRanges(ranges: HighlightRange[]): HighlightRange[] {
+  const merged: HighlightRange[] = [];
+  for (const piece of ranges
+    .filter((r) => r.start < r.end && r.end > r.start)
+    .sort((a, b) => a.start - b.start || a.end - b.end)) {
+    const last = merged[merged.length - 1];
+    if (last && piece.start <= last.end) last.end = Math.max(last.end, piece.end);
+    else merged.push({...piece});
+  }
+  return merged;
+}
+
+// 纯文本按命中区间包 <mark>；字幕原文与译文共用此渲染器
+export function renderHighlightHtml(text: string, ranges: HighlightRange[] = []): string {
+  let html = '';
+  let cursor = 0;
+  for (const {start, end} of mergeRanges(ranges)) {
+    const from = Math.max(cursor, Math.min(start, text.length));
+    const to = Math.max(from, Math.min(end, text.length));
+    html += escapeHtml(text.slice(cursor, from));
+    html += `<mark>${escapeHtml(text.slice(from, to))}</mark>`;
+    cursor = to;
+  }
+  return html + escapeHtml(text.slice(cursor));
 }
 
 // 把译文里的全角/半角括号夹注拆成普通文本与注释片段，供面板分层渲染。
@@ -39,23 +99,14 @@ export function sortCaptionsByStart(captions: Caption[]): Caption[] {
     .map(({caption}) => caption);
 }
 
-// 章节头吸顶后的下沿基准：搜索栏可见时，工具条连同间距一起占据顶部空间。
+// 章节头吸顶后的下沿基准：顶部偏移 + 章节头高度 + 呼吸间距
 export function stickyCaptionTopInset(geometry: {
   topOffset: number;
-  toolsHeight: number;
-  searchGap: number;
   chapterHeadHeight: number;
   breathingSpace: number;
-  searchVisible: boolean;
 }): number {
-  const {topOffset, toolsHeight, searchGap, chapterHeadHeight, breathingSpace, searchVisible} =
-    geometry;
-  return (
-    topOffset +
-    chapterHeadHeight +
-    breathingSpace +
-    (searchVisible ? toolsHeight + searchGap : 0)
-  );
+  const {topOffset, chapterHeadHeight, breathingSpace} = geometry;
+  return topOffset + chapterHeadHeight + breathingSpace;
 }
 
 // 字幕越界时只算回到安全区所需的最小位移，避免把当前行重新锚定到固定位置。
@@ -189,14 +240,6 @@ export function escapeHtml(text: string): string {
     .replace(/'/g, '&#39;');
 }
 
-export function highlightHtml(text: string, query: string): string {
-  const safe = escapeHtml(text);
-  const term = query.trim();
-  if (!term) return safe;
-  const safeTerm = escapeHtml(term).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  return safe.replace(new RegExp(safeTerm, 'gi'), (match) => `<mark>${match}</mark>`);
-}
-
 // 常见缩写还原为大写，让 slug 生成的标题更自然
 const ACRONYMS: Record<string, string> = {
   ai: 'AI', api: 'API', url: 'URL', cpu: 'CPU', llm: 'LLM',
@@ -252,12 +295,7 @@ export function entryHtml(text: string, ranges: HighlightRange[] = []): string {
       return cut;
     });
   }
-  const merged: HighlightRange[] = [];
-  for (const piece of pieces.sort((a, b) => a.start - b.start || a.end - b.end)) {
-    const last = merged[merged.length - 1];
-    if (last && piece.start <= last.end) last.end = Math.max(last.end, piece.end);
-    else merged.push({...piece});
-  }
+  const merged = mergeRanges(pieces);
 
   const cuts = new Set<number>([0, text.length]);
   for (const url of urls) {

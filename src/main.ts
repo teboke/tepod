@@ -1,6 +1,7 @@
 import {createApp} from 'vue';
 import App from './App.vue';
 import './style.css';
+import './searchModal.css';
 import './library.css';
 import './player.css';
 import './entry.css';

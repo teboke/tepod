@@ -98,30 +98,6 @@
   box-shadow: var(--shadow-player);
 }
 
-/* 字幕阅读态：次要控件退到背景，交互时恢复；播放键与译文保持清晰 */
-.player-view.reading-focus .progress-float:not(.dragging):not(:hover),
-.player-view.reading-focus .mp-speed,
-.player-view.reading-focus .mp-sleep,
-.player-view.reading-focus .mp-title,
-.player-view.reading-focus .mp-fav {
-  opacity: 0.35;
-}
-
-.player-view.reading-focus .mini-player:hover .mp-speed,
-.player-view.reading-focus .mini-player:hover .mp-sleep,
-.player-view.reading-focus .mini-player:hover .mp-title,
-.player-view.reading-focus .mini-player:hover .mp-fav,
-.player-view.reading-focus .mini-player:focus-within .mp-speed,
-.player-view.reading-focus .mini-player:focus-within .mp-sleep,
-.player-view.reading-focus .mini-player:focus-within .mp-title,
-.player-view.reading-focus .mini-player:focus-within .mp-fav,
-.player-view.reading-focus .mini-player.menu-open .mp-speed,
-.player-view.reading-focus .mini-player.menu-open .mp-sleep,
-.player-view.reading-focus .mini-player.menu-open .mp-title,
-.player-view.reading-focus .mini-player.menu-open .mp-fav {
-  opacity: 1;
-}
-
 .mp-left {
   display: flex;
   align-items: center;
@@ -423,89 +399,6 @@
   right: auto;
 }
 
-/* 搜索与导航：向上滑出，向下滑隐藏。
-   吸顶位置与静止位置都取 --app-pad-top（.app 的 padding-top 就是它），
-   两者落在同一处，滚动跨越 sticky 阈值时不再跳动。 */
-.tools {
-  position: sticky;
-  top: calc(var(--safe-top) + var(--app-pad-top));
-  z-index: 20;
-  display: flex;
-  align-items: center;
-  gap: 18px;
-  margin: 0 0 var(--search-gap);
-  padding: 0;
-  background: transparent;
-  transition: transform 0.25s ease, opacity 0.25s ease;
-}
-
-.player-view.search-off .tools {
-  transform: translateY(calc(-100% - var(--app-pad-top)));
-  opacity: 0;
-  pointer-events: none;
-}
-
-/* 吸顶标题偏移：搜索栏可见时让出实测高度+间距，隐藏时只留呼吸间距，
-   章节头随之上移补位，不留空白。--tools-h 由 PlayerView 用 ResizeObserver 写入，
-   未就绪时回退到 --search-h。定位基准在 TranscriptView 按滚动后状态同步计算。 */
-.player-view {
-  --tools-visible: var(--app-pad-top);
-}
-
-.player-view:not(.search-off) {
-  --tools-visible: calc(var(--app-pad-top) + var(--tools-h, var(--search-h)) + var(--search-gap));
-}
-
-.search-wrap {
-  position: relative;
-  flex: 1;
-  min-width: 0;
-}
-
-.search-icon {
-  position: absolute;
-  left: 13px;
-  top: 50%;
-  transform: translateY(-50%);
-  width: 16px;
-  height: 16px;
-  fill: none;
-  stroke: var(--ember);
-  stroke-width: var(--icon-stroke);
-  stroke-linecap: round;
-  pointer-events: none;
-}
-
-.tools input {
-  width: 100%;
-  background: var(--panel);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  color: var(--bright);
-  padding: 11px 280px 11px 38px;
-  outline: none;
-}
-
-.tools input::-webkit-search-cancel-button {
-  opacity: 0.5;
-}
-
-.tools input:focus {
-  border-color: var(--ember);
-}
-
-.hint {
-  position: absolute;
-  right: 13px;
-  top: 50%;
-  transform: translateY(-50%);
-  color: var(--upcoming);
-  font-size: 12px;
-  letter-spacing: 0.04em;
-  white-space: nowrap;
-  pointer-events: none;
-}
-
 /* 转录文本：高度由内容决定，使用页面整体滚动 */
 .chapter {
   margin-bottom: 36px;
@@ -513,7 +406,7 @@
 
 .chapter-head {
   position: sticky;
-  top: calc(var(--safe-top) + var(--tools-visible));
+  top: calc(var(--safe-top) + var(--app-pad-top));
   z-index: 10;
   display: flex;
   align-items: center;
@@ -639,9 +532,9 @@
 }
 
 .caption {
+  position: relative;
   display: flex;
   align-items: stretch;
-  gap: 4px;
   width: 100%;
   padding: 8px 12px;
   border-radius: var(--radius);
@@ -657,7 +550,8 @@
   gap: 12px;
   flex: 1;
   min-width: 0;
-  padding: 0;
+  /* 为右上角书签留出位置，避免绝对定位后盖住正文 */
+  padding: 0 40px 0 0;
   border: 0;
   background: transparent;
   color: inherit;
@@ -681,13 +575,14 @@
   background: var(--ember-a10);
 }
 
+/* 脱离行内 flex 流：无论 hover 是否可见都不再挤占正文宽度 */
 .caption-mark {
-  position: relative;
+  position: absolute;
+  top: 8px;
+  right: 12px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  align-self: flex-start;
-  flex: 0 0 auto;
   width: 36px;
   height: 20px;
   padding: 0;
@@ -790,14 +685,6 @@ mark {
 }
 
 @media (max-width: 760px) {
-  .hint {
-    display: none;
-  }
-
-  .tools input {
-    padding-right: 14px;
-  }
-
   /* 底栏贴到物理底边：原来的悬浮距离转成播放器底部内边距。
      dock 增加的高度与 bottom 减少的量相同，顶边与按钮位置保持不变 */
   .bottom-dock {
@@ -838,9 +725,11 @@ mark {
     padding: 9px 10px;
   }
 
+  /* 第三列留给右上角书签，正文跨满三列，不再被书签挤窄 */
   .caption-main {
-    grid-template-columns: 1fr auto;
+    grid-template-columns: 1fr auto 40px;
     gap: 0 10px;
+    padding-right: 0;
   }
 
   .speaker {
@@ -859,6 +748,8 @@ mark {
 
   /* 手机上标记常驻可见（无 hover），并放大触控区 */
   .caption-mark {
+    top: 9px;
+    right: 10px;
     width: 40px;
     opacity: 1;
   }
@@ -877,4 +768,58 @@ mark {
   .chapter-picker-row:active {
     background: var(--ember-a14);
   }
+}
+
+/* 字幕搜索结果：与正文说话人配色一致，原文与译文分别高亮 */
+.caption-hit {
+  padding: 0;
+}
+.caption-hit-main {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 100%;
+  padding: 10px 14px;
+  border: 0;
+  background: none;
+  color: var(--past);
+  font-family: var(--serif);
+  text-align: left;
+  cursor: pointer;
+}
+.caption-hit-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.caption-hit-speaker {
+  font-family: var(--sans-mix);
+  font-size: 12px;
+  font-weight: 600;
+}
+.caption-hit-speaker::before {
+  content: '';
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin-right: 6px;
+  border-radius: 50%;
+  background: var(--tone, var(--speaker-fallback));
+  vertical-align: 1px;
+}
+.caption-hit-stamp {
+  color: var(--upcoming);
+  font-family: var(--mono);
+  font-size: 11px;
+}
+.caption-hit-text {
+  color: var(--bright);
+  font-size: 15px;
+  line-height: 1.45;
+}
+.caption-hit-translation {
+  color: var(--upcoming);
+  font-family: var(--sans-zh);
+  font-size: 13px;
+  line-height: 1.45;
 }

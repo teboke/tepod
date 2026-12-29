@@ -1,13 +1,7 @@
 <script setup lang="ts">
 import {computed, nextTick, onBeforeUnmount, onMounted, ref, watch} from 'vue';
 import type {Caption, Chapter, Speaker} from '../types';
-import {
-  formatTime,
-  highlightHtml,
-  matchCaption,
-  scrollDeltaForCaption,
-  stickyCaptionTopInset,
-} from '../utils';
+import {formatTime, scrollDeltaForCaption, stickyCaptionTopInset} from '../utils';
 import {useOutsideClick} from '../composables/useOutsideClick';
 import ChevronIcon from './ChevronIcon.vue';
 
@@ -17,7 +11,6 @@ const props = defineProps<{
   loading: boolean;
   speakers: Speaker[];
   activeCaptionId: string | null;
-  query: string;
   followEnabled: boolean;
   followResumeToken: number;
   markedTimes: number[];
@@ -47,15 +40,13 @@ function toneClass(name: string): string {
   return index < 0 ? '' : `speaker-tone-${(index % SPEAKER_TONE_COUNT) + 1}`;
 }
 
+// 正文始终展示全量字幕；搜索由顶部输入框驱动的 modal 承载，不再就地过滤
 const filtered = computed(() => {
   return props.chapters
     .map((chapter) => ({
       ...chapter,
       items: props.captions.filter(
-        (caption) =>
-          caption.start >= chapter.start &&
-          caption.start < chapter.end &&
-          matchCaption(caption, props.query)
+        (caption) => caption.start >= chapter.start && caption.start < chapter.end
       ),
     }))
     .filter((chapter) => chapter.items.length > 0);
@@ -75,7 +66,8 @@ function openPicker(event: MouseEvent, chapterId: string) {
     closePicker();
     return;
   }
-  const rect = (event.currentTarget as HTMLElement).getBoundingClientRect();
+  const rect = (event.currentTarget as HTMLElement | null)?.getBoundingClientRect();
+  if (!rect) return;
   pickerStyle.value = {
     left: `${rect.left}px`,
     top: `${rect.bottom + 6}px`,
@@ -122,18 +114,13 @@ function cssPixel(name: string): number {
 }
 
 // 当前行已在舒适可视区内时不滚动；用户手动滑动后短暂让出控制权。
-// 顶部基准 = 章节头吸顶后的下沿。搜索栏收起时章节头上移补位，基准随之去掉
-// 工具条与搜索间距；传入滚动结束后预期的搜索栏状态，避免滚动途中基准漂移。
-function stickyTopInset(element: HTMLElement, searchVisibleAtRest: boolean): number {
-  const tools = document.querySelector<HTMLElement>('.tools');
+// 顶部基准 = 章节头吸顶后的下沿，不随其他 UI 状态漂移。
+function stickyTopInset(element: HTMLElement): number {
   const chapterHead = element.closest('.chapter')?.querySelector<HTMLElement>('.chapter-head');
   return stickyCaptionTopInset({
     topOffset: cssPixel('--safe-top') + cssPixel('--app-pad-top'),
-    toolsHeight: tools?.offsetHeight ?? 0,
-    searchGap: cssPixel('--search-gap'),
     chapterHeadHeight: chapterHead?.offsetHeight ?? 0,
     breathingSpace: STICKY_HEAD_GAP,
-    searchVisible: searchVisibleAtRest,
   });
 }
 
@@ -178,22 +165,9 @@ function followActiveCaption(id = props.activeCaptionId): void {
   const rect = element.getBoundingClientRect();
   const bottomLimit = window.innerHeight - bottomInset();
 
-  // 先按当前搜索栏状态判断是否越界：向上修正会让搜索栏展开，向下则收起。
-  // 再用滚动结束后的基准计算实际位移，避免滚到一半基准变化。
-  const searchVisibleNow = !document
-    .querySelector('.player-view')
-    ?.classList.contains('search-off');
-  const probe = scrollDeltaForCaption(
-    rect,
-    stickyTopInset(element, searchVisibleNow),
-    bottomLimit,
-    SCROLL_MARGIN
-  );
-  if (probe === 0) return;
-  const searchVisibleAtRest = probe < 0;
   const delta = scrollDeltaForCaption(
     rect,
-    stickyTopInset(element, searchVisibleAtRest),
+    stickyTopInset(element),
     bottomLimit,
     SCROLL_MARGIN
   );
@@ -264,7 +238,7 @@ onBeforeUnmount(() => {
             {{ caption.speaker }}
           </span>
           <span class="stamp">{{ formatTime(caption.start) }}</span>
-          <span class="text" v-html="highlightHtml(caption.text, query)"></span>
+          <span class="text">{{ caption.text }}</span>
         </button>
         <button
           type="button"
@@ -280,7 +254,7 @@ onBeforeUnmount(() => {
       </div>
     </section>
     <p v-if="props.loading" class="empty">正在加载字幕…</p>
-    <p v-else-if="!filtered.length" class="empty">No captions match “{{ query }}”.</p>
+    <p v-else-if="!filtered.length" class="empty">暂无字幕</p>
   </div>
 
   <Teleport to="body">

@@ -24,6 +24,7 @@ const favorites = useFavorites();
 
 const emit = defineEmits<{
   toggle: [];
+  search: [];
   seek: [time: number];
   'set:speed': [value: number];
   'set:sleep': [value: SleepMode];
@@ -180,6 +181,18 @@ function onToggleFavorite(): void {
       </div>
 
       <div class="mp-right">
+        <button
+          type="button"
+          class="mp-icon mp-search"
+          title="搜索本集字幕"
+          aria-label="搜索本集字幕"
+          @click="emit('search')"
+        >
+          <svg class="ic" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M16.5 7A7 7 0 1 0 16.2 15.8" />
+            <path d="M16.4 15.6l4.1 4.4" />
+          </svg>
+        </button>
         <div class="mp-anchor">
           <button
             class="mp-icon mp-sleep"
