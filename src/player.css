@@ -685,11 +685,14 @@ mark {
 }
 
 @media (max-width: 760px) {
-  /* 底栏贴到物理底边：原来的悬浮距离转成播放器底部内边距。
-     dock 增加的高度与 bottom 减少的量相同，顶边与按钮位置保持不变 */
+  /* 底栏全宽铺到物理底边，但最底部的安全区回归页面背景色，
+     让手机圆角属于页面而不是播放器；两侧留白与内边距一起保持按钮位置不变 */
   .bottom-dock {
     bottom: 0;
     gap: 0;
+    width: 100%;
+    padding: 0 calc(var(--dock-inset) / 2) max(16px, var(--safe-bottom));
+    background: var(--bg);
   }
 
   .translation-panel {
@@ -700,9 +703,8 @@ mark {
   }
 
   .mini-player {
-    padding: 38px 8px calc(10px + var(--dock-bottom) + var(--safe-bottom));
-    border-bottom-color: transparent;
-    border-radius: var(--radius) var(--radius) 0 0;
+    padding: 38px 8px 10px;
+    border-radius: var(--radius);
   }
 
   .mp-play {
