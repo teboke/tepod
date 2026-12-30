@@ -48,6 +48,20 @@ const root = ref<HTMLElement | null>(null);
 const dragging = ref(false);
 const previewTime = ref(0);
 const openMenu = ref<MenuName | null>(null);
+// 触屏没有 hover，操作后短暂唤醒工具区，停手再回到沉浸态
+const awake = ref(false);
+const WAKE_MS = 2500;
+let wakeTimer: ReturnType<typeof setTimeout> | undefined;
+function wake(): void {
+  awake.value = true;
+  if (wakeTimer) clearTimeout(wakeTimer);
+  wakeTimer = setTimeout(() => {
+    awake.value = false;
+  }, WAKE_MS);
+}
+const immersive = computed(
+  () => props.playing && !dragging.value && !openMenu.value && !awake.value
+);
 
 const displayTime = computed(() => (dragging.value ? previewTime.value : props.currentTime));
 const progressPercent = computed(() =>
@@ -81,7 +95,10 @@ function onKeydown(event: KeyboardEvent): void {
   }
 }
 onMounted(() => document.addEventListener('keydown', onKeydown));
-onBeforeUnmount(() => document.removeEventListener('keydown', onKeydown));
+onBeforeUnmount(() => {
+  document.removeEventListener('keydown', onKeydown);
+  if (wakeTimer) clearTimeout(wakeTimer);
+});
 
 function onProgressInput(event: Event): void {
   previewTime.value = Number((event.target as HTMLInputElement).value);
@@ -114,8 +131,8 @@ function onToggleFavorite(): void {
 </script>
 
 <template>
-  <div class="player-stack" ref="root">
-    <div class="progress-float" :class="{faded: playing && !dragging, dragging}">
+  <div class="player-stack" :class="{immersive}" ref="root" @pointerdown="wake">
+    <div class="progress-float">
       <div v-if="dragging" class="progress-bubble" :style="{left: bubbleLeft}">
         {{ previewLabel }}
       </div>

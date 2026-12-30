@@ -55,13 +55,34 @@
   font-size: 14px;
 }
 
-/* 播放器 */
+/* 播放器：用一组透明度变量统一控制沉浸播放态，译文卡不属于工具区，不受影响 */
 .player-stack {
   --mp-row-top: 38px;
   --mp-pop-gap: 10px;
+  --dim-progress: 1;
+  --dim-meta: 1;
+  --dim-utility: 1;
+  --dim-primary: 1;
   display: flex;
   flex-direction: column;
   width: 100%;
+}
+
+/* 播放且未操作时按语义分档退后：进度条最淡，标题与低频工具次之，播放键与已生效模式保留可读 */
+.player-stack.immersive {
+  --dim-progress: 0.35;
+  --dim-meta: 0.45;
+  --dim-utility: 0.45;
+  --dim-primary: 0.7;
+}
+
+/* 悬停或键盘聚焦整组唤醒，不必精准命中进度条 */
+.player-stack.immersive:hover,
+.player-stack.immersive:focus-within {
+  --dim-progress: 1;
+  --dim-meta: 1;
+  --dim-utility: 1;
+  --dim-primary: 1;
 }
 
 .progress-float {
@@ -70,16 +91,8 @@
   width: calc(100% - 24px);
   margin: 0 auto;
   background: transparent;
+  opacity: var(--dim-progress);
   transition: opacity 0.4s;
-}
-
-.progress-float.faded {
-  opacity: 0.35;
-}
-
-.progress-float.dragging,
-.progress-float:hover {
-  opacity: 1;
 }
 
 .progress-bubble {
@@ -203,6 +216,8 @@
   border: 0;
   background: transparent;
   color: var(--ember);
+  opacity: var(--dim-primary);
+  transition: opacity 0.4s;
   cursor: pointer;
 }
 
@@ -244,6 +259,8 @@
   gap: 1px;
   width: calc(100% - 100px);
   min-width: 0;
+  opacity: var(--dim-meta);
+  transition: opacity 0.4s;
 }
 
 .mp-title-row {
@@ -311,8 +328,15 @@
   border-radius: var(--radius-sm);
   background: transparent;
   color: var(--upcoming);
+  opacity: var(--dim-utility);
+  transition: color 0.18s, border-color 0.18s, opacity 0.4s;
   cursor: pointer;
-  transition: color 0.18s, border-color 0.18s;
+}
+
+/* 激活态属于「正在生效的模式」，与播放键同档，不跟普通工具一起深淡 */
+.mp-icon.active,
+.mp-speed.active {
+  opacity: var(--dim-primary);
 }
 
 .mp-icon:hover {
@@ -371,8 +395,9 @@
   font-family: var(--mono);
   font-size: 11px;
   font-variant-numeric: tabular-nums;
+  opacity: var(--dim-utility);
+  transition: color 0.18s, border-color 0.18s, opacity 0.4s;
   cursor: pointer;
-  transition: color 0.18s, border-color 0.18s;
 }
 
 .mp-speed:hover {
