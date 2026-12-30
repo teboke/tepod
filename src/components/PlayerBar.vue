@@ -195,6 +195,29 @@ function onToggleFavorite(): void {
       </div>
 
       <div class="mp-right">
+        <div class="mp-anchor">
+          <button
+            class="mp-icon mp-sleep"
+            :class="{active: sleepActive}"
+            title="Sleep timer"
+            :aria-label="sleepLabel ? `Sleep ${sleepLabel}` : 'Sleep timer'"
+            @click="toggleMenu('sleep')"
+          >
+            <span v-if="sleepLabel" class="mp-sleep-label">{{ sleepLabel }}</span>
+            <svg v-else class="ic" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+              <path d="M16 4h4l-4 4h4" />
+            </svg>
+          </button>
+          <div v-if="openMenu === 'sleep'" class="mp-pop mp-pop-left">
+            <button
+              v-for="option in sleepOptions"
+              :key="String(option.value)"
+              :class="{on: sleepMode === option.value}"
+              @click="chooseSleep(option.value)"
+            >{{ option.label }}</button>
+          </div>
+        </div>
         <button
           type="button"
           class="mp-icon mp-search"
@@ -207,29 +230,6 @@ function onToggleFavorite(): void {
             <path d="M16.4 15.6l4.1 4.4" />
           </svg>
         </button>
-        <div class="mp-anchor">
-          <button
-            class="mp-icon mp-sleep"
-            :class="{active: sleepActive}"
-            title="Sleep timer"
-            :aria-label="sleepLabel ? `Sleep ${sleepLabel}` : 'Sleep timer'"
-            @click="toggleMenu('sleep')"
-          >
-            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
-              <path d="M16 4h4l-4 4h4" />
-            </svg>
-            <span v-if="sleepLabel" class="mp-sleep-badge">{{ sleepLabel }}</span>
-          </button>
-          <div v-if="openMenu === 'sleep'" class="mp-pop">
-            <button
-              v-for="option in sleepOptions"
-              :key="String(option.value)"
-              :class="{on: sleepMode === option.value}"
-              @click="chooseSleep(option.value)"
-            >{{ option.label }}</button>
-          </div>
-        </div>
       </div>
     </div>
   </div>

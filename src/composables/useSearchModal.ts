@@ -1,5 +1,6 @@
 import {computed, nextTick, onBeforeUnmount, onMounted, ref, watch, type ComputedRef, type Ref} from 'vue';
 import {isComposing, shouldCommitOnEnter, type CompositionLike} from '../signatureStorage';
+import {useScrollLock} from './useScrollLock';
 
 // 搜索 modal 的共享行为：进场/离场、视口同步、背景 inert 与滚动锁、
 // IME 组合态、Esc/方向键/Enter 导航、清除与查询重置。
@@ -130,14 +131,8 @@ export function useSearchModal<T>(options: UseSearchModalOptions<T>) {
     sheetHeight.value = Math.max(160, Math.min(viewportH - topGap.value - 16, 560));
   }
 
-  // iOS Safari 上 body{overflow:hidden} 挡不住触摸滚动，必须在 touchmove 阶段拦截。
-  // 搜索结果列表自身的滚动要放行，输入区内的触摸（移动光标）也不拦。
-  function blockBackgroundScroll(event: TouchEvent): void {
-    const target = event.target as HTMLElement | null;
-    const results = panelEl.value?.querySelector('.search-results');
-    if (results?.contains(target) || target?.closest('.search-field')) return;
-    event.preventDefault();
-  }
+  // 搜索结果列表与输入区允许自身滚动/移动光标，其余触摸滚动一律拦截
+  useScrollLock(() => '.search-results, .search-field', true);
 
   let background: HTMLElement | null = null;
 
@@ -148,7 +143,6 @@ export function useSearchModal<T>(options: UseSearchModalOptions<T>) {
     syncViewport();
     window.visualViewport?.addEventListener('resize', syncViewport);
     window.visualViewport?.addEventListener('scroll', syncViewport);
-    document.addEventListener('touchmove', blockBackgroundScroll, {passive: false});
     document.body.classList.add('search-open');
     // 兜底：入场动画未触发 transitionend 时也要聚焦
     focusTimer = window.setTimeout(focusInput, 360);
@@ -158,7 +152,6 @@ export function useSearchModal<T>(options: UseSearchModalOptions<T>) {
     if (focusTimer) window.clearTimeout(focusTimer);
     window.visualViewport?.removeEventListener('resize', syncViewport);
     window.visualViewport?.removeEventListener('scroll', syncViewport);
-    document.removeEventListener('touchmove', blockBackgroundScroll);
     background?.removeAttribute('inert');
     background = null;
     document.body.classList.remove('search-open');

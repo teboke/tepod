@@ -168,11 +168,6 @@
   cursor: pointer;
 }
 
-/* 搜索面板打开时锁背景滚动：桌面靠 overflow，iOS 触摸滚动由 composable 的 touchmove 拦截兜底 */
-body.search-open {
-  overflow: hidden;
-}
-
 /* 搜索面板打开时隐藏底部新增栏，给结果区让出空间 */
 body.search-open .action-dock {
   opacity: 0;

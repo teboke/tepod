@@ -2,7 +2,7 @@
 import {computed, nextTick, onBeforeUnmount, onMounted, ref, watch} from 'vue';
 import type {Caption, Chapter, Speaker} from '../types';
 import {formatTime, scrollDeltaForCaption, stickyCaptionTopInset} from '../utils';
-import {useOutsideClick} from '../composables/useOutsideClick';
+import {useScrollLock} from '../composables/useScrollLock';
 import ChevronIcon from './ChevronIcon.vue';
 
 const props = defineProps<{
@@ -29,7 +29,6 @@ const activeStart = computed(() =>
 
 const container = ref<HTMLElement | null>(null);
 const pickerOpen = ref(false);
-const pickerStyle = ref({left: '0px', top: '0px', width: '0px'});
 const openChapterId = ref<string | null>(null);
 
 const SPEAKER_TONE_COUNT = 6;
@@ -61,18 +60,11 @@ const activeChapterId = computed(() => {
   )?.id ?? null;
 });
 
-function openPicker(event: MouseEvent, chapterId: string) {
+function openPicker(chapterId: string) {
   if (pickerOpen.value && openChapterId.value === chapterId) {
     closePicker();
     return;
   }
-  const rect = (event.currentTarget as HTMLElement | null)?.getBoundingClientRect();
-  if (!rect) return;
-  pickerStyle.value = {
-    left: `${rect.left}px`,
-    top: `${rect.bottom + 6}px`,
-    width: `${rect.width}px`,
-  };
   openChapterId.value = chapterId;
   pickerOpen.value = true;
 }
@@ -81,6 +73,10 @@ function closePicker() {
   pickerOpen.value = false;
   openChapterId.value = null;
 }
+
+// 章节菜单打开时锁住背景滚动，避免下拉菜单脱离吸顶章节头悬在正文上
+const {lock: lockScroll, unlock: unlockScroll} = useScrollLock(() => '.chapter-picker');
+watch(pickerOpen, (open) => (open ? lockScroll() : unlockScroll()));
 
 function scrollToChapter(chapter: Chapter) {
   const element = container.value?.querySelector<HTMLElement>(
@@ -95,7 +91,12 @@ function scrollToChapter(chapter: Chapter) {
   closePicker();
 }
 
-useOutsideClick(container, closePicker, ['.chapter-picker', '.chapter-head']);
+function onKeydown(event: KeyboardEvent): void {
+  if (event.key === 'Escape' && pickerOpen.value) {
+    event.stopPropagation();
+    closePicker();
+  }
+}
 
 let unmounted = false;
 
@@ -108,17 +109,12 @@ const SCROLL_TWEEN_MS = 180;
 let manualScrollUntil = 0;
 let programmaticScrollUntil = 0;
 
-function cssPixel(name: string): number {
-  const value = Number.parseFloat(getComputedStyle(document.documentElement).getPropertyValue(name));
-  return Number.isFinite(value) ? value : 0;
-}
-
 // 当前行已在舒适可视区内时不滚动；用户手动滑动后短暂让出控制权。
-// 顶部基准 = 章节头吸顶后的下沿，不随其他 UI 状态漂移。
+// 顶部基准 = 章节头吸顶后的下沿（章节头已吸顶到 0 且包含安全区高度）。
 function stickyTopInset(element: HTMLElement): number {
   const chapterHead = element.closest('.chapter')?.querySelector<HTMLElement>('.chapter-head');
   return stickyCaptionTopInset({
-    topOffset: cssPixel('--safe-top') + cssPixel('--app-pad-top'),
+    topOffset: 0,
     chapterHeadHeight: chapterHead?.offsetHeight ?? 0,
     breathingSpace: STICKY_HEAD_GAP,
   });
@@ -157,7 +153,7 @@ function scrollByWithTween(delta: number): void {
 }
 
 function followActiveCaption(id = props.activeCaptionId): void {
-  if (!id || !props.followEnabled || unmounted) return;
+  if (!id || !props.followEnabled || pickerOpen.value || unmounted) return;
   if (performance.now() < manualScrollUntil || performance.now() < programmaticScrollUntil) return;
   const element = document.querySelector<HTMLElement>(`[data-caption-id="${id}"]`);
   if (!element) return;
@@ -180,7 +176,7 @@ function followActiveCaption(id = props.activeCaptionId): void {
 watch(
   () => props.activeCaptionId,
   async (id) => {
-    if (!id || !props.followEnabled || unmounted) return;
+    if (!id || !props.followEnabled || pickerOpen.value || unmounted) return;
     if (performance.now() < manualScrollUntil) return;
     await nextTick();
     followActiveCaption(id);
@@ -201,28 +197,41 @@ onMounted(() => {
   programmaticScrollUntil = performance.now() + AUTO_SCROLL_LOCK_MS;
   window.addEventListener('touchstart', onUserTouch, {passive: true});
   window.addEventListener('scroll', onWindowScroll, {passive: true});
+  window.addEventListener('keydown', onKeydown);
 });
 
 onBeforeUnmount(() => {
   unmounted = true;
   window.removeEventListener('touchstart', onUserTouch);
   window.removeEventListener('scroll', onWindowScroll);
+  window.removeEventListener('keydown', onKeydown);
 });
 </script>
 
 <template>
   <div ref="container" class="transcript">
     <section v-for="chapter in filtered" :key="chapter.id" :data-chapter-id="chapter.id" class="chapter">
-      <button
-        class="chapter-head"
-        :class="{open: pickerOpen && openChapterId === chapter.id}"
-        @click="openPicker($event, chapter.id)"
-      >
-        <span class="chapter-number">{{ chapter.id.replace('ch', '') }}</span>
-        <h2>{{ chapter.title }}</h2>
-        <span class="chapter-time">{{ formatTime(chapter.start) }}</span>
-        <ChevronIcon class="chapter-caret" direction="down" />
-      </button>
+      <div class="chapter-bar" :class="{open: pickerOpen && openChapterId === chapter.id}">
+        <button class="chapter-head" @click="openPicker(chapter.id)">
+          <span class="chapter-number">{{ chapter.id.replace('ch', '') }}</span>
+          <h2>{{ chapter.title }}</h2>
+          <span class="chapter-time">{{ formatTime(chapter.start) }}</span>
+          <ChevronIcon class="chapter-caret" direction="down" />
+        </button>
+        <div v-if="pickerOpen && openChapterId === chapter.id" class="chapter-picker">
+          <button
+            v-for="item in chapters"
+            :key="item.id"
+            class="chapter-picker-row"
+            :class="{current: item.id === activeChapterId}"
+            @click="scrollToChapter(item)"
+          >
+            <span class="num">{{ item.id.replace('ch', '') }}</span>
+            <span class="name">{{ item.title }}</span>
+            <span class="at">{{ formatTime(item.start) }}</span>
+          </button>
+        </div>
+      </div>
       <div
         v-for="caption in chapter.items"
         :key="caption.id"
@@ -258,18 +267,6 @@ onBeforeUnmount(() => {
   </div>
 
   <Teleport to="body">
-    <div v-if="pickerOpen" class="chapter-picker" :style="pickerStyle">
-      <button
-        v-for="chapter in chapters"
-        :key="chapter.id"
-        class="chapter-picker-row"
-        :class="{current: chapter.id === activeChapterId}"
-        @click="scrollToChapter(chapter)"
-      >
-        <span class="num">{{ chapter.id.replace('ch', '') }}</span>
-        <span class="name">{{ chapter.title }}</span>
-        <span class="at">{{ formatTime(chapter.start) }}</span>
-      </button>
-    </div>
+    <div v-if="pickerOpen" class="picker-backdrop" @click="closePicker" />
   </Teleport>
 </template>

@@ -77,6 +77,8 @@
   --app-pad-x: 28px;
   --app-pad-top: 30px;
   --app-pad-bottom: 260px;
+  /* 吸顶章节头的内部上呼吸：安全区之外再留一点，背景仍盖满顶边 */
+  --chapter-head-top-gap: 12px;
 
   /* 底部栏 */
   --dock-bottom: 24px;
@@ -105,6 +107,11 @@ body {
   min-height: 100%;
 }
 
+/* 预留滚动条槽位：浮层锁滚动时文档宽度不跳变，下拉菜单与章节头始终等宽 */
+html {
+  scrollbar-gutter: stable;
+}
+
 body {
   background: var(--bg);
   color: var(--past);
@@ -128,6 +135,16 @@ select {
   max-width: 1180px;
   margin: 0 auto;
   padding: calc(var(--app-pad-top) + var(--safe-top)) var(--app-pad-x) var(--app-pad-bottom);
+}
+
+/* 内容页顶部零留白：安全区由吸顶章节头自身吸收，不再额外空出一段 */
+.app.is-player {
+  padding-top: 0;
+}
+
+/* 浮层打开时锁背景滚动：桌面靠 overflow，iOS 触摸滚动由 useScrollLock 拦截 */
+body.scroll-locked {
+  overflow: hidden;
 }
 
 /* 数据写保护提示：格式损坏或写失败时置顶显示 */

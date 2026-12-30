@@ -267,7 +267,14 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <div class="app" :class="{'library-view': view === 'library', 'is-locked': entries.formatInvalid.value}">
+  <div
+    class="app"
+    :class="{
+      'library-view': view === 'library',
+      'is-player': view === 'player',
+      'is-locked': entries.formatInvalid.value,
+    }"
+  >
     <div v-if="entries.formatInvalid.value" class="data-notice data-notice--danger" role="alert">
       <span>本地数据格式损坏，已暂停写入以保护原始内容。此时无法编辑或新增内容，写的内容不会保存。请先导出原文留存，或清空后重新开始。</span>
       <button type="button" @click="downloadDamaged">导出损坏原文</button>
