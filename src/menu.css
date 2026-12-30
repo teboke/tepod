@@ -213,14 +213,17 @@
   margin: 0;
   padding: calc(var(--app-pad-top) + var(--safe-top)) var(--app-pad-x) 0;
 }
-/* 播放页预览顶部留白与底部栏留白对称：章节卡片上沿 = 播控下沿 = --dock-bottom */
+/* 播放页预览顶部给状态栏留呼吸，底部播控贴底，视觉重心更接近真机 */
 .preview-screen > .transcript {
-  padding: var(--dock-bottom) var(--app-pad-x) 0;
+  padding: 24px var(--app-pad-x) 0;
 }
 /* 胶囊与底栏保持真实尺寸和移动端样式，只把 fixed 改为相对预览画面绝对定位 */
 .preview-screen .action-dock,
 .preview-screen .bottom-dock {
   position: absolute;
+}
+.preview-screen.mobile-layout .bottom-dock {
+  padding-bottom: 10px;
 }
 
 /* 成套色板：上半底色、左下主色、右下强调色，点选后描边加勾 */
