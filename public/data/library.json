@@ -1,6 +1,84 @@
 {
   "episodes": [
     {
+      "id": "chinas-regional-cuisines-are-having-a-moment",
+      "meta": {
+        "id": "chinas-regional-cuisines-are-having-a-moment",
+        "title": "China's regional cuisines are having a moment",
+        "show": "Drum Tower · The Economist",
+        "audioSrc": "./audio/chinas-regional-cuisines-are-having-a-moment.mp3",
+        "date": "2026-12-29",
+        "summary": "从福州蛋燕面到纽约夜宵：地方菜凭什么突然翻身？",
+        "duration": 2070.752,
+        "speakers": [
+          {
+            "name": "Sarah Wu",
+            "color": "#fed370"
+          },
+          {
+            "name": "Xiao Yang",
+            "color": "#7fb2d9"
+          },
+          {
+            "name": "Liao Huiquan",
+            "color": "#b9a7d8"
+          },
+          {
+            "name": "Xie Wenqing",
+            "color": "#d99a8f"
+          },
+          {
+            "name": "Evan Li",
+            "color": "#8fbfa8"
+          }
+        ]
+      },
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "蛋燕面与申遗",
+          "start": 0,
+          "end": 298
+        },
+        {
+          "id": "ch02",
+          "title": "依国拌面与闽菜风味",
+          "start": 298,
+          "end": 573
+        },
+        {
+          "id": "ch03",
+          "title": "老字号与闽菜博物馆",
+          "start": 573,
+          "end": 901
+        },
+        {
+          "id": "ch04",
+          "title": "地方菜的产业政策",
+          "start": 901,
+          "end": 997
+        },
+        {
+          "id": "ch05",
+          "title": "金鲤的酒糟与跃龙门",
+          "start": 997,
+          "end": 1351
+        },
+        {
+          "id": "ch06",
+          "title": "纽约福建人的寻味",
+          "start": 1351,
+          "end": 1766
+        },
+        {
+          "id": "ch07",
+          "title": "从吃饱到吃好",
+          "start": 1766,
+          "end": 2070.752
+        }
+      ]
+    },
+    {
       "id": "another-money-talks-christmas-quiz",
       "meta": {
         "id": "another-money-talks-christmas-quiz",
