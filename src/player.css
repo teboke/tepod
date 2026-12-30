@@ -25,14 +25,15 @@
   margin: 0 auto;
 }
 
+/* 背景贴近页面、保持不透明，靠带一点 ember 的细边框与轻阴影立住边界 */
 .translation-panel {
   position: relative;
   min-height: 62px;
   padding: 12px 13px;
-  border: 1px solid var(--line);
+  border: 1px solid color-mix(in srgb, var(--ember) 30%, var(--line));
   border-radius: var(--radius);
-  background: var(--panel-solid);
-  box-shadow: var(--shadow-player);
+  background: color-mix(in srgb, var(--panel) 45%, var(--bg));
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
   font-family: var(--sans-mix);
   font-size: var(--panel-text-size);
   line-height: 1.55;
