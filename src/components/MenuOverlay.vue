@@ -7,6 +7,7 @@ import {closeMenu, menuOpen} from '../menuState';
 
 const top = ref(0);
 const {lock, unlock} = useScrollLock(() => '.menu-overlay');
+let headObserver: ResizeObserver | null = null;
 
 // 覆盖层从吸顶后的顶部区域下沿开始，保证顶部零位移
 function measureTop(): void {
@@ -17,10 +18,22 @@ function measureTop(): void {
 watch(menuOpen, async (open) => {
   if (open) {
     await nextTick();
-    measureTop();
+    // 等吸顶布局落定后再测，并持续跟随 header 高度变化，避免覆盖层压住顶部区域
+    requestAnimationFrame(() => {
+      if (!menuOpen.value) return;
+      measureTop();
+      headObserver?.disconnect();
+      const head = document.querySelector('.library-head');
+      if (head) {
+        headObserver = new ResizeObserver(measureTop);
+        headObserver.observe(head);
+      }
+    });
     lock();
     return;
   }
+  headObserver?.disconnect();
+  headObserver = null;
   unlock();
 });
 

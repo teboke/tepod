@@ -217,6 +217,22 @@ export function paletteOf(mode: ThemeMode, accent: string): ThemePalette | null 
   return PALETTES.find((p) => p.mode === mode && effectiveAccent(p.mode, p.accent) === current) ?? null;
 }
 
+// 预览画面按当前主色派生同一套语义变量，供主题预览与译文预览共用
+export function previewPaletteVars(colors: ThemePalette['colors']): Record<string, string> {
+  const derived = deriveAccentColors(colors.accent, colors.bg);
+  return {
+    '--pv-bg': colors.bg,
+    '--pv-panel': colors.panel,
+    '--pv-bright': colors.bright,
+    '--pv-accent': colors.accent,
+    '--pv-gold': derived.gold,
+    '--pv-link': derived.link,
+    ...Object.fromEntries(
+      derived.speakers.map((color, index) => [`--pv-speaker-${index + 1}`, color]),
+    ),
+  };
+}
+
 export {
   MIN_ACCENT_CONTRAST,
   backgroundOf,

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import {computed, nextTick, onBeforeUnmount, onMounted, ref, watch} from 'vue';
 import type {Caption, Chapter, Speaker} from '../types';
-import {formatTime, scrollDeltaForCaption, stickyCaptionTopInset} from '../utils';
+import {formatTime, scrollDeltaForCaption, splitTranslationAnnotations, stickyCaptionTopInset} from '../utils';
 import {useScrollLock} from '../composables/useScrollLock';
 import ChevronIcon from './ChevronIcon.vue';
 
@@ -14,6 +14,7 @@ const props = defineProps<{
   followEnabled: boolean;
   followResumeToken: number;
   markedTimes: number[];
+  inlineTranslation?: boolean;
 }>();
 const emit = defineEmits<{seek: [time: number]; mark: [time: number]}>();
 const markedSet = computed(() => new Set(props.markedTimes));
@@ -250,6 +251,9 @@ onBeforeUnmount(() => {
           </span>
           <span class="stamp">{{ formatTime(caption.start) }}</span>
           <span class="text">{{ caption.text }}</span>
+          <span v-if="props.inlineTranslation && caption.translation" class="inline-translation">
+            <template v-for="(part, index) in splitTranslationAnnotations(caption.translation)" :key="index"><span :class="{anno: part.anno}">{{ part.text }}</span></template>
+          </span>
         </button>
         <button
           type="button"

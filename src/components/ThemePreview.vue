@@ -1,7 +1,7 @@
 <script setup lang="ts">
-// 主题预览：两张按 iPhone 17 Pro（393×852）固定比例缩小的真实画面，跨设备完全一致
-import {computed, onMounted, ref} from 'vue';
-import {deriveAccentColors, type ThemePalette} from '../theme';
+// 主题预览：两张按 iPhone 17 Pro（393×852）比例缩放的真实画面，铺满卡片内宽
+import {computed, onBeforeUnmount, onMounted, ref} from 'vue';
+import {previewPaletteVars, type ThemePalette} from '../theme';
 import {loadThemePreviewEpisode, type ThemePreviewEpisode} from '../themePreviewData';
 import PlayerBar from './PlayerBar.vue';
 import ThemePreviewHome from './ThemePreviewHome.vue';
@@ -15,32 +15,41 @@ onMounted(async () => {
   episode.value = await loadThemePreviewEpisode();
 });
 
-// 逻辑屏幕与固定缩略宽度：不随窗口或设备视口变化
+// 逻辑屏幕固定 393×852；按容器实测宽度等比缩放，手机端回到线上 155px，宽屏铺满卡片
 const SCREEN_WIDTH = 393;
-const PREVIEW_WIDTH = 155;
-const SCALE = PREVIEW_WIDTH / SCREEN_WIDTH;
+const DEFAULT_SCALE = 155 / SCREEN_WIDTH;
+const scales = ref<number[]>([DEFAULT_SCALE, DEFAULT_SCALE]);
+const shotEls: (HTMLElement | null)[] = [null, null];
+let observer: ResizeObserver | null = null;
+
+function setShotRef(index: number, el: unknown): void {
+  const node = el instanceof HTMLElement ? el : null;
+  shotEls[index] = node;
+  if (node) observer?.observe(node);
+}
+
+onMounted(() => {
+  observer = new ResizeObserver((entries) => {
+    for (const entry of entries) {
+      const index = shotEls.indexOf(entry.target as HTMLElement);
+      if (index >= 0) scales.value[index] = (entry.contentRect.width || 155) / SCREEN_WIDTH;
+    }
+  });
+  shotEls.forEach((el) => el && observer?.observe(el));
+});
+
+onBeforeUnmount(() => observer?.disconnect());
 
 // 与主应用同一套派生逻辑，保证预览里的说话人色、链接色与主色同步
-const derived = computed(() => deriveAccentColors(props.colors.accent, props.colors.bg));
-const paletteVars = computed(() => ({
-  '--pv-bg': props.colors.bg,
-  '--pv-panel': props.colors.panel,
-  '--pv-bright': props.colors.bright,
-  '--pv-accent': props.colors.accent,
-  '--pv-gold': derived.value.gold,
-  '--pv-link': derived.value.link,
-  ...Object.fromEntries(
-    derived.value.speakers.map((color, index) => [`--pv-speaker-${index + 1}`, color]),
-  ),
-}));
+const paletteVars = computed(() => previewPaletteVars(props.colors));
 </script>
 
 <template>
   <div class="theme-preview-row" :style="paletteVars" aria-hidden="true">
     <div class="theme-preview">
       <span class="theme-preview-caption">主页</span>
-      <div class="preview-shot">
-        <div class="preview-screen mobile-layout" :style="{transform: `scale(${SCALE})`}">
+      <div class="preview-shot" :ref="(el) => setShotRef(0, el)">
+        <div class="preview-screen mobile-layout" :style="{transform: `scale(${scales[0]})`}">
           <ThemePreviewHome />
         </div>
       </div>
@@ -48,8 +57,8 @@ const paletteVars = computed(() => ({
 
     <div class="theme-preview">
       <span class="theme-preview-caption">播放页</span>
-      <div class="preview-shot">
-        <div class="preview-screen mobile-layout" :style="{transform: `scale(${SCALE})`}">
+      <div class="preview-shot" :ref="(el) => setShotRef(1, el)">
+        <div class="preview-screen mobile-layout" :style="{transform: `scale(${scales[1]})`}">
           <template v-if="episode">
             <TranscriptView
               :chapters="episode.episode.chapters"
@@ -60,6 +69,7 @@ const paletteVars = computed(() => ({
               :follow-enabled="false"
               :follow-resume-token="0"
               :marked-times="[]"
+              :inline-translation="false"
             />
             <div class="bottom-dock">
               <TranslationPanel :caption="episode.captions[0] ?? null" />

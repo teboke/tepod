@@ -4,6 +4,7 @@ import type {Caption, Episode} from '../types';
 import {useAudioPlayer} from '../composables/useAudioPlayer';
 import {useMediaSession} from '../composables/useMediaSession';
 import {useWakeLock} from '../composables/useWakeLock';
+import {translationMode} from '../translationMode';
 import CaptionSearchSheet from './CaptionSearchSheet.vue';
 import PlayerBar from './PlayerBar.vue';
 import TranslationPanel from './TranslationPanel.vue';
@@ -178,7 +179,7 @@ onBeforeUnmount(() => {
 <template>
   <div class="player-view">
     <div class="bottom-dock">
-      <TranslationPanel :caption="activeCaption" />
+      <TranslationPanel v-if="translationMode === 'panel'" :caption="activeCaption" />
       <PlayerBar
         :playing="player.playing.value"
         :loading="player.loading.value"
@@ -209,6 +210,7 @@ onBeforeUnmount(() => {
       :follow-enabled="!captionSearchOpen"
       :follow-resume-token="followResumeToken"
       :marked-times="markedTimes"
+      :inline-translation="translationMode === 'inline'"
       @seek="onCaptionSeek"
       @mark="onMark"
     />

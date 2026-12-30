@@ -628,6 +628,23 @@
   cursor: pointer;
 }
 
+/* 行内译文：跟在英文原文下方，明度降一档，不抢正文 */
+.inline-translation {
+  grid-column: 3 / -1;
+  margin-top: 6px;
+  color: var(--upcoming);
+  font-family: var(--sans-zh);
+  font-size: 14px;
+  line-height: 1.6;
+  text-align: left;
+}
+
+.inline-translation .anno {
+  color: var(--gold);
+  font-size: 0.9em;
+  font-weight: 500;
+}
+
 .caption.past {
   color: var(--past);
 }
@@ -824,6 +841,10 @@ mark {
 }
 
 .mobile-layout .text {
+  grid-column: 1 / -1;
+}
+
+.mobile-layout .inline-translation {
   grid-column: 1 / -1;
 }
 

@@ -74,7 +74,8 @@
 .menu-overlay-inner {
   max-width: 520px;
   margin: 0 auto;
-  padding: 22px 4px 80px;
+  /* 顶部留白代替引子：给「Hi, you.」与四行入口之间一次呼吸 */
+  padding: 44px 4px 80px;
 }
 .menu-overlay-wrap-enter-active,
 .menu-overlay-wrap-leave-active {
@@ -85,31 +86,167 @@
   opacity: 0;
 }
 
-/* 覆盖层内容：两个带标题的区块，靠底色差与留白分层，不画边框 */
+/* 覆盖层内容：默认只有四行纯文字入口，点开后才浮出对应内容 */
 .menu-sheet {
   display: flex;
   flex-direction: column;
-  gap: 28px;
+  gap: 22px;
 }
 .menu-section-title {
-  margin: 0 0 16px;
-  color: var(--bright);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--past);
   font-family: var(--sans-zh);
-  font-size: 16px;
-  font-weight: 500;
+  font-size: 19px;
+  font-weight: 400;
+  text-align: left;
+  cursor: pointer;
+  transition: color 160ms ease;
 }
-.menu-section-body {
-  padding: 14px;
+.menu-section-title:hover,
+.menu-section-title:focus-visible,
+.menu-section-title[aria-expanded='true'] {
+  color: var(--ember);
+  font-weight: 500;
+  outline: none;
+}
+.menu-section-arrow {
+  width: 18px;
+  height: 18px;
+  flex: none;
+  fill: none;
+  stroke: var(--upcoming);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), stroke 160ms ease;
+}
+.menu-section-title:hover .menu-section-arrow,
+.menu-section-title:focus-visible .menu-section-arrow,
+.menu-section-title[aria-expanded='true'] .menu-section-arrow {
+  stroke: var(--ember);
+}
+.menu-section-title[aria-expanded='true'] .menu-section-arrow {
+  transform: rotate(180deg);
+}
+/* 首次打开菜单：四行入口依次轻亮并归位，只播一次，不留常驻装饰 */
+@keyframes menu-entry-nudge {
+  0% {
+    opacity: 0.45;
+    transform: translateX(6px);
+    color: var(--ember);
+  }
+  55% {
+    opacity: 1;
+    transform: none;
+    color: var(--ember);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+    color: var(--past);
+  }
+}
+.menu-hint-first .menu-section-title {
+  animation: menu-entry-nudge 420ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+.menu-hint-first .menu-section:nth-child(2) .menu-section-title {
+  animation-delay: 90ms;
+}
+.menu-hint-first .menu-section:nth-child(3) .menu-section-title {
+  animation-delay: 180ms;
+}
+.menu-hint-first .menu-section:nth-child(4) .menu-section-title {
+  animation-delay: 270ms;
+}
+/* 纯 CSS 高度过渡：0fr 到 1fr，无需测量 scrollHeight */
+.menu-section-collapse {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 180ms ease;
+}
+.menu-section-collapse.is-open {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+.menu-section-collapse-inner {
+  min-height: 0;
+  overflow: hidden;
+}
+/* 展开内容卡片：与入口标题左对齐，靠留白与标题分开 */
+.menu-card {
+  margin-top: 14px;
+  padding: 16px;
   border-radius: var(--radius);
   background: var(--panel);
 }
-.menu-section-body--theme {
+.menu-theme-card {
   padding: 18px 16px 20px;
 }
-/* 预览与两组色点共用一列，保证左右边界和间距节奏一致 */
-.theme-controls {
-  max-width: 322px;
+/* 译文位置两行纯文字，与预览图列同宽左对齐；选中项靠强调色标识 */
+.menu-option-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.menu-option {
+  width: 100%;
+  padding: 9px 0;
+  border: 0;
+  background: none;
+  color: var(--past);
+  font-family: var(--sans-zh);
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: left;
+  cursor: pointer;
+  transition: color 140ms ease;
+}
+.menu-option:hover,
+.menu-option:focus-visible {
+  color: var(--ember);
+  outline: none;
+}
+.menu-option.is-selected {
+  color: var(--ember);
+}
+/* 支持作者：说明文字是正文，主题色衬底托住透明底赞赏码 */
+.about-qr-caption {
+  margin: 0 0 16px;
+  color: var(--bright);
+  font-family: var(--sans-zh);
+  font-size: 14px;
+  line-height: 1.6;
+  text-align: center;
+}
+.about-qr-wrap {
+  width: 100%;
+  padding: 16px;
+  border: 1px solid color-mix(in srgb, var(--ember) 22%, var(--line));
+  border-radius: 14px;
+  background: var(--panel);
+}
+.about-qr {
+  display: block;
+  width: min(300px, 100%);
+  height: auto;
   margin: 0 auto;
+  /* 白底已抠成透明，只保留圆形静区保证赞赏码可扫；底色随主题微调 */
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--panel) 12%, #fff);
+}
+/* 主题内容铺满卡片内宽，左右只留卡片内边距；色块在列内左对齐 */
+.theme-controls {
+  width: 100%;
 }
 .theme-group + .theme-group {
   margin-top: 22px;
@@ -124,17 +261,23 @@
   text-align: center;
   border: 0;
   border-radius: var(--radius-sm);
-  background: none;
-  color: var(--past);
+  background: var(--bg);
+  color: var(--bright);
   font-family: var(--sans-zh);
   font-size: 14px;
   cursor: pointer;
   transition: background-color 140ms ease, color 140ms ease;
 }
+.menu-action:hover,
+.menu-action:focus-visible {
+  background: var(--hover-bg);
+  color: var(--hover-fg);
+  outline: none;
+}
 /* 两张固定 155px 宽的 17 Pro 画面（393:852），不随设备或窗口伸缩 */
 .theme-preview-row {
   display: grid;
-  grid-template-columns: repeat(2, 155px);
+  grid-template-columns: repeat(2, 1fr);
   gap: 12px;
   margin: 0 0 26px;
 }
@@ -225,6 +368,40 @@
 .preview-screen.mobile-layout .bottom-dock {
   padding-bottom: 10px;
 }
+/* 译文位置预览：只截取真实播放页的两句字幕与底部译文，紧凑到一眼可辨两种模式 */
+.preview-screen.translation-preview {
+  --caption-text-size: 17px;
+  --panel-text-size: 13px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 220px;
+  margin: 0 0 16px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.preview-screen.translation-preview > .transcript {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  padding: 10px var(--app-pad-x) 0;
+}
+.preview-screen.translation-preview .chapter-bar,
+.preview-screen.translation-preview .caption .speaker {
+  display: none;
+}
+.preview-screen.translation-preview .inline-translation {
+  font-size: 12px;
+  margin-top: 4px;
+}
+.preview-screen.translation-preview .translation-panel {
+  flex: none;
+  min-height: 0;
+  margin: 0 var(--app-pad-x) 12px;
+  padding: 8px 12px;
+  font-size: 12px;
+}
 
 /* 成套色板：上半底色、左下主色、右下强调色，点选后描边加勾 */
 .theme-palette-row {
@@ -269,16 +446,6 @@
   stroke-linecap: round;
   stroke-linejoin: round;
   filter: drop-shadow(0 0 2px color-mix(in srgb, var(--pv-bg) 80%, transparent));
-}
-.menu-action:hover,
-.menu-action:focus-visible {
-  background: var(--hover-bg);
-  color: var(--hover-fg);
-  outline: none;
-}
-.menu-action {
-  background: var(--bg);
-  color: var(--bright);
 }
 .menu-subtitle {
   margin: 0 0 12px;
@@ -339,7 +506,7 @@
 
 @media (max-width: 760px) {
   .menu-overlay-inner {
-    padding: 20px calc(var(--app-pad-x) + 4px) 48px;
+    padding: 40px calc(var(--app-pad-x) + 4px) 48px;
   }
 }
 
@@ -349,7 +516,14 @@
   .head-search,
   .head-menu .menu-bars,
   .head-menu .menu-cross,
-  .menu-action {
+  .menu-section-title,
+  .menu-section-arrow,
+  .menu-section-collapse,
+  .menu-action,
+  .menu-option {
     transition: none;
+  }
+  .menu-hint-first .menu-section-title {
+    animation: none;
   }
 }
