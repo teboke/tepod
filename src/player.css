@@ -124,8 +124,9 @@
   padding: var(--mp-row-top) 10px 10px;
 }
 
+/* 桌面卡片形态只作用于主应用，主题预览始终走移动端播控 */
 @media (width > 760px) {
-  .mini-player {
+  :root:not(.mobile-layout) .app .mini-player {
     border: 1px solid var(--line);
     border-radius: var(--radius);
     background: var(--panel-solid);
@@ -751,103 +752,102 @@ mark {
   text-align: center;
 }
 
-@media (max-width: 760px) {
-  /* 底栏与页面背景融为一体：安全区归 --bg，上沿用渐隐收住滚动的正文，
-     两侧留白与内边距一起保持按钮位置不变 */
-  .bottom-dock {
-    bottom: 0;
-    gap: 0;
-    width: 100%;
-    padding: 0 calc(var(--dock-inset) / 2) max(16px, var(--safe-bottom));
-    background: var(--bg);
-  }
+/* 移动端播放布局：主应用窄视口与主题预览共用 */
+/* 底栏与页面背景融为一体：安全区归 --bg，上沿用渐隐收住滚动的正文，
+   两侧留白与内边距一起保持按钮位置不变 */
+.mobile-layout .bottom-dock {
+  bottom: 0;
+  gap: 0;
+  width: 100%;
+  padding: 0 calc(var(--dock-inset) / 2) max(16px, var(--safe-bottom));
+  background: var(--bg);
+}
 
-  .bottom-dock::before {
-    content: '';
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: 100%;
-    height: 28px;
-    background: linear-gradient(to bottom, transparent, var(--bg));
-    pointer-events: none;
-  }
+.mobile-layout .bottom-dock::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 100%;
+  height: 28px;
+  background: linear-gradient(to bottom, transparent, var(--bg));
+  pointer-events: none;
+}
 
-  /* 译文是内容，保留卡片与正文区分；播控是工具，融进背景 */
-  .translation-panel {
-    display: flex;
-    align-items: center;
-    min-height: 76px;
-    font-size: 19px;
-  }
+/* 译文是内容，保留卡片与正文区分；播控是工具，融进背景 */
+.mobile-layout .translation-panel {
+  display: flex;
+  align-items: center;
+  min-height: 76px;
+  font-size: 19px;
+}
 
-  .mini-player {
-    padding: var(--mp-row-top) 8px 10px;
-  }
+.mobile-layout .mini-player {
+  padding: var(--mp-row-top) 8px 10px;
+}
 
-  .mp-play {
-    width: 46px;
-    height: 46px;
-  }
+.mobile-layout .mp-play {
+  width: 46px;
+  height: 46px;
+}
 
-  .mp-icon {
-    width: 44px;
-    height: 44px;
-  }
+.mobile-layout .mp-icon {
+  width: 44px;
+  height: 44px;
+}
 
-  /* 书签视觉尺寸不变，触控区扩到 28px */
-  .mp-fav {
-    width: 28px;
-    height: 28px;
-  }
+/* 书签视觉尺寸不变，触控区扩到 28px */
+.mobile-layout .mp-fav {
+  width: 28px;
+  height: 28px;
+}
 
-  .caption {
-    padding: 9px 10px;
-  }
+.mobile-layout .caption {
+  padding: 9px 10px;
+}
 
-  /* 第三列留给右上角书签，正文跨满三列，不再被书签挤窄 */
-  .caption-main {
-    grid-template-columns: 1fr auto 40px;
-    gap: 0 10px;
-    padding-right: 0;
-  }
+/* 第三列留给右上角书签，正文跨满三列，不再被书签挤窄 */
+.mobile-layout .caption-main {
+  grid-template-columns: 1fr auto 40px;
+  gap: 0 10px;
+  padding-right: 0;
+}
 
-  .speaker {
-    grid-column: 1;
-    line-height: 1.2;
-  }
+.mobile-layout .speaker {
+  grid-column: 1;
+  line-height: 1.2;
+}
 
-  .stamp {
-    grid-column: 2;
-    grid-row: 1;
-  }
+.mobile-layout .stamp {
+  grid-column: 2;
+  grid-row: 1;
+}
 
-  .text {
-    grid-column: 1 / -1;
-  }
+.mobile-layout .text {
+  grid-column: 1 / -1;
+}
 
-  /* 手机上标记常驻可见（无 hover），并放大触控区 */
-  .caption-mark {
-    top: 9px;
-    right: 10px;
-    width: 40px;
-    opacity: 1;
-  }
+/* 手机上标记常驻可见（无 hover），并放大触控区 */
+.mobile-layout .caption-mark {
+  top: 9px;
+  right: 10px;
+  width: 40px;
+  opacity: 1;
+}
 
-  .caption-mark::before {
-    inset: -10px 0;
-  }
+.mobile-layout .caption-mark::before {
+  inset: -10px 0;
+}
 
-  .caption-mark svg {
-    width: 20px;
-    height: 20px;
-  }
+.mobile-layout .caption-mark svg {
+  width: 20px;
+  height: 20px;
+}
 
-  .caption:not(.active):active,
-  .chapter-head:active,
-  .chapter-picker-row:active {
-    background: var(--ember-a14);
-  }
+.mobile-layout .caption:not(.active):active,
+.mobile-layout .chapter-head:active,
+.mobile-layout .chapter-picker-row:active {
+  background: var(--ember-a14);
 }
 
 /* 字幕搜索结果：与正文说话人配色一致，原文与译文分别高亮 */

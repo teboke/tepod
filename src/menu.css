@@ -1,0 +1,351 @@
+/* 顶部区域不动：菜单打开时把主页头部吸顶，日期、署名与汉堡坐标保持原位 */
+.app.menu-open .library-head {
+  position: fixed;
+  top: calc(var(--app-pad-top) + var(--safe-top));
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 121;
+  width: min(520px, calc(100% - 2 * var(--app-pad-x)));
+  margin-bottom: 0;
+  padding: 0 4px;
+  background: var(--bg);
+}
+
+/* 搜索按钮淡出、汉堡原地变形为 X */
+.head-search {
+  transition: opacity 160ms ease, transform 160ms ease, color 140ms ease, background-color 140ms ease;
+}
+.head-search.is-hidden {
+  opacity: 0;
+  transform: scale(0.85);
+  pointer-events: none;
+}
+.head-menu .menu-bars,
+.head-menu .menu-cross {
+  transform-origin: 12px 12px;
+  transition: opacity 160ms ease, transform 160ms ease;
+}
+.head-menu .menu-cross {
+  opacity: 0;
+  transform: rotate(-45deg) scale(0.72);
+}
+.head-menu.is-open .menu-bars {
+  opacity: 0;
+  transform: rotate(45deg) scale(0.72);
+}
+.head-menu.is-open .menu-cross {
+  opacity: 1;
+  transform: none;
+}
+
+/* 顶部遮罩：盖住主页内容卡片在顶部区域周围透出的阴影 */
+.menu-top-cover {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 119;
+  background: var(--bg);
+  pointer-events: none;
+}
+
+/* 触屏点击后会滞留 :hover 与系统 tap 高亮，导致 X 下方出现方块边缘或细线 */
+@media (hover: none) {
+  .head-menu,
+  .head-menu:hover,
+  .head-menu.is-open,
+  .head-menu.is-open:hover {
+    background: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* 顶部区域下沿铺到视口底部的覆盖层 */
+.menu-overlay {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 120;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: var(--bg);
+}
+.menu-overlay-inner {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 22px 4px 80px;
+}
+.menu-overlay-wrap-enter-active,
+.menu-overlay-wrap-leave-active {
+  transition: opacity 180ms ease;
+}
+.menu-overlay-wrap-enter-from,
+.menu-overlay-wrap-leave-to {
+  opacity: 0;
+}
+
+/* 覆盖层内容：两个带标题的区块，靠底色差与留白分层，不画边框 */
+.menu-sheet {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+.menu-section-title {
+  margin: 0 0 16px;
+  color: var(--bright);
+  font-family: var(--sans-zh);
+  font-size: 16px;
+  font-weight: 500;
+}
+.menu-section-body {
+  padding: 14px;
+  border-radius: var(--radius);
+  background: var(--panel);
+}
+.menu-section-body--theme {
+  padding: 18px 16px 20px;
+}
+/* 预览与两组色点共用一列，保证左右边界和间距节奏一致 */
+.theme-controls {
+  max-width: 322px;
+  margin: 0 auto;
+}
+.theme-group + .theme-group {
+  margin-top: 22px;
+}
+.menu-action-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.menu-action {
+  padding: 8px 12px;
+  text-align: center;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: none;
+  color: var(--past);
+  font-family: var(--sans-zh);
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 140ms ease, color 140ms ease;
+}
+/* 两张固定 155px 宽的 17 Pro 画面（393:852），不随设备或窗口伸缩 */
+.theme-preview-row {
+  display: grid;
+  grid-template-columns: repeat(2, 155px);
+  gap: 12px;
+  margin: 0 0 26px;
+}
+.theme-preview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+.theme-preview-caption {
+  color: var(--upcoming);
+  font-family: var(--sans-zh);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+}
+.preview-shot {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 393 / 852;
+  border-radius: 10px;
+  background: var(--pv-bg);
+  overflow: hidden;
+  pointer-events: none;
+}
+
+/* 按预览主色覆盖整套语义变量，让真实组件无需改动即可跟随变色 */
+.preview-screen {
+  --bg: var(--pv-bg);
+  --panel: var(--pv-panel);
+  --bright: var(--pv-bright);
+  --ember: var(--pv-accent);
+  --gold: var(--pv-gold);
+  --link: var(--pv-link);
+  --speaker-fallback: var(--pv-link);
+  --speaker-1: var(--pv-speaker-1);
+  --speaker-2: var(--pv-speaker-2);
+  --speaker-3: var(--pv-speaker-3);
+  --speaker-4: var(--pv-speaker-4);
+  --speaker-5: var(--pv-speaker-5);
+  --speaker-6: var(--pv-speaker-6);
+  --line: color-mix(in srgb, var(--pv-bright) 24%, var(--pv-bg));
+  --upcoming: color-mix(in srgb, var(--pv-bright) 52%, var(--pv-bg));
+  --past: color-mix(in srgb, var(--pv-bright) 80%, var(--pv-bg));
+  --chapter-head-number: var(--upcoming);
+  --chapter-head-fg: var(--past);
+  --chapter-head-muted: var(--upcoming);
+  --ember-a10: color-mix(in srgb, var(--ember) 10%, transparent);
+  --ember-a14: color-mix(in srgb, var(--ember) 14%, transparent);
+  --ember-a70: color-mix(in srgb, var(--ember) 70%, transparent);
+  --gold-a08: color-mix(in srgb, var(--gold) 8%, transparent);
+  --gold-a22: color-mix(in srgb, var(--gold) 22%, transparent);
+  --panel-solid: color-mix(in srgb, var(--panel) 96%, var(--bg));
+  --hover-fg: var(--ember);
+  --hover-bg: var(--ember-a10);
+  --active-bg: var(--ember-a14);
+  /* 17 Pro 标准画面：锁定安全区为 0，彻底脱离宿主设备的刘海与底部安全区 */
+  --safe-top: 0px;
+  --safe-bottom: 0px;
+  --app-pad-bottom: 48px;
+  --shadow-player: none;
+  --shadow-pop: none;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 393px;
+  height: 852px;
+  transform-origin: top left;
+  background: var(--pv-bg);
+  overflow: hidden;
+  pointer-events: none;
+}
+/* 预览里的主页与播放页直接挂在容器上，补回真实 .app 原本提供的内边距 */
+.preview-screen > .library {
+  width: 100%;
+  margin: 0;
+  padding: calc(var(--app-pad-top) + var(--safe-top)) var(--app-pad-x) 0;
+}
+.preview-screen > .transcript {
+  padding: calc(var(--safe-top) + var(--chapter-head-status-gap)) var(--app-pad-x) 0;
+}
+/* 胶囊与底栏保持真实尺寸和移动端样式，只把 fixed 改为相对预览画面绝对定位 */
+.preview-screen .action-dock,
+.preview-screen .bottom-dock {
+  position: absolute;
+}
+
+/* 成套色板：上半底色、左下主色、右下强调色，点选后描边加勾 */
+.theme-palette-row {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.theme-palette {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+/* 主题圆：正圆、无半透明杂色描边，选中环取该主题自身强调色 */
+.theme-palette-dot {
+  position: relative;
+  display: block;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
+  background:
+    linear-gradient(to bottom, var(--pv-bg) 0 50%, transparent 50% 100%),
+    linear-gradient(
+      to right,
+      color-mix(in srgb, var(--pv-bright) 22%, var(--pv-panel)) 0 50%,
+      var(--pv-accent) 50% 100%
+    );
+}
+.theme-palette.is-selected .theme-palette-dot {
+  box-shadow: 0 0 0 3px var(--pv-accent);
+}
+.theme-palette-check {
+  position: absolute;
+  inset: 0;
+  width: 18px;
+  height: 18px;
+  margin: auto;
+  fill: none;
+  stroke: var(--pv-bright);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  filter: drop-shadow(0 0 2px color-mix(in srgb, var(--pv-bg) 80%, transparent));
+}
+.menu-action:hover,
+.menu-action:focus-visible {
+  background: var(--hover-bg);
+  color: var(--hover-fg);
+  outline: none;
+}
+.menu-action {
+  background: var(--bg);
+  color: var(--bright);
+}
+.menu-subtitle {
+  margin: 0 0 12px;
+  color: var(--upcoming);
+  font-family: var(--sans-zh);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+}
+.menu-swatches {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.menu-swatch {
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.menu-swatch.is-selected {
+  box-shadow: 0 0 0 3px var(--bright);
+}
+.menu-hint {
+  margin: 12px 0 0;
+  color: var(--ember);
+  font-family: var(--sans-zh);
+  font-size: 12px;
+  line-height: 1.6;
+}
+.menu-summary {
+  margin: 12px 0 0;
+  color: var(--past);
+  font-family: var(--sans-zh);
+  font-size: 13px;
+  line-height: 1.8;
+}
+.menu-stat-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ember);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.menu-stat-link:hover,
+.menu-stat-link:focus-visible {
+  color: var(--hover-fg);
+  text-decoration: underline;
+  outline: none;
+}
+.menu-file-input {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  .menu-overlay-inner {
+    padding: 20px calc(var(--app-pad-x) + 4px) 48px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menu-overlay-wrap-enter-active,
+  .menu-overlay-wrap-leave-active,
+  .head-search,
+  .head-menu .menu-bars,
+  .head-menu .menu-cross,
+  .menu-action {
+    transition: none;
+  }
+}

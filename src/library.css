@@ -130,8 +130,9 @@
   gap: 14px;
 }
 
-/* 搜索入口：视觉 20px 与汉堡一致，热区撑到 28px 防误触 */
-.head-search {
+/* 搜索与汉堡入口：视觉 20px，热区撑到 28px 防误触 */
+.head-search,
+.head-menu {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -147,7 +148,7 @@
   transition: color 140ms ease, background-color 140ms ease;
 }
 .head-search svg,
-.head-menu {
+.head-menu svg {
   width: 20px;
   height: 20px;
   fill: none;
@@ -156,15 +157,12 @@
   stroke-linecap: round;
 }
 .head-search:hover,
-.head-search:focus-visible {
+.head-search:focus-visible,
+.head-menu:hover,
+.head-menu:focus-visible {
   color: var(--hover-fg);
   background: var(--hover-bg);
   outline: none;
-}
-
-/* 汉堡是纯装饰，不参与署名编辑的点击区域 */
-.head-menu {
-  color: var(--upcoming);
 }
 
 /* 视图切换：绝对定位到时间线第一行，与第一条日期胶囊共享同一行。
@@ -691,59 +689,58 @@
   --sheet-gap: var(--app-pad-x);
 }
 
-@media (max-width: 760px) {
-  .app.library-view {
-    --app-pad-bottom: 48px;
-  }
+/* 移动端主页布局：主应用窄视口与主题预览共用 */
+.mobile-layout .app.library-view {
+  --app-pad-bottom: 48px;
+}
 
-  .library {
-    --lib-inset: 14px;
-    --pill-offset: 0px;
-    --pill-width: 48px;
-    --pill-height: 17px;
-  }
+.mobile-layout .library {
+  --lib-inset: 14px;
+  --pill-offset: 0px;
+  --pill-width: 48px;
+  --pill-height: 17px;
+}
 
-  .head-title {
-    font-size: 32px;
-  }
+.mobile-layout .head-title {
+  font-size: 32px;
+}
 
-  .sig-byline {
-    margin-left: 10px;
-    font-size: 14px;
-  }
+.mobile-layout .sig-byline {
+  margin-left: 10px;
+  font-size: 14px;
+}
 
-  .timeline {
-    padding: 14px var(--lib-inset) 20px;
-  }
+.mobile-layout .timeline {
+  padding: 14px var(--lib-inset) 20px;
+}
 
-  .tl-item {
-    padding-bottom: 24px;
-  }
+.mobile-layout .tl-item {
+  padding-bottom: 24px;
+}
 
-  .tl-date {
-    padding: 0 6px;
-    font-size: 9px;
-  }
+.mobile-layout .tl-date {
+  padding: 0 6px;
+  font-size: 9px;
+}
 
-  /* 与移动端日期胶囊中心对齐：tab 高 22px */
-  .view-tabs {
-    top: 14px;
-  }
+/* 与移动端日期胶囊中心对齐：tab 高 22px */
+.mobile-layout .view-tabs {
+  top: 14px;
+}
 
-  .view-tab {
-    min-width: 36px;
-    padding: 0 6px;
-  }
+.mobile-layout .view-tab {
+  min-width: 36px;
+  padding: 0 6px;
+}
 
-  .tl-entry h2 {
-    font-size: 16px;
-  }
+.mobile-layout .tl-entry h2 {
+  font-size: 16px;
+}
 
-  /* 手机屏窄，关联内容的缩进收紧 */
-  .tl-linked {
-    margin-left: 8px;
-    padding-left: 8px;
-  }
+/* 手机屏窄，关联内容的缩进收紧 */
+.mobile-layout .tl-linked {
+  margin-left: 8px;
+  padding-left: 8px;
 }
 
 /* 搜索 modal 内的生词本入口与返回头部 */

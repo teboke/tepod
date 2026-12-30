@@ -1,8 +1,10 @@
 import {computed, ref, type Ref} from 'vue';
 import {
+  LIBRARY_PHRASE,
   segmentSignature,
   shouldTypeAnimation,
   signatureLength,
+  type SignaturePhrase,
   type TypedSegments,
 } from '../signatureTyping';
 
@@ -36,6 +38,8 @@ export interface UseSignatureTypingOptions {
   playedThisPageLoad: {value: boolean};
   prefersReducedMotion: boolean;
   finishIntro: () => void;
+  // 当前文案模板；切换模板不重置逐字进度，只换 lead/by/dot
+  phrase?: Ref<SignaturePhrase>;
   scheduler?: TypingScheduler;
 }
 
@@ -57,6 +61,7 @@ export function useSignatureTyping(options: UseSignatureTypingOptions): Signatur
     playedThisPageLoad,
     prefersReducedMotion,
     finishIntro,
+    phrase = computed(() => LIBRARY_PHRASE),
     scheduler = defaultScheduler,
   } = options;
 
@@ -69,9 +74,9 @@ export function useSignatureTyping(options: UseSignatureTypingOptions): Signatur
   let disposed = false;
   let edited = false;
 
-  const totalLength = computed(() => signatureLength(name.value));
+  const totalLength = computed(() => signatureLength(name.value, phrase.value));
   const revealed = computed(() => (typingDone.value ? totalLength.value : typingCount.value));
-  const segments = computed(() => segmentSignature(name.value, revealed.value));
+  const segments = computed(() => segmentSignature(name.value, revealed.value, phrase.value));
   // 首启光标：整句就位、未在编辑、且用户还没点过名字落标记
   const showCursor = computed(
     () => typingDone.value && !editing.value && !introSeen.value,

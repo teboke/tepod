@@ -6,10 +6,12 @@ const typingFlag = {value: false};
 </script>
 
 <script setup lang="ts">
-import {nextTick, onBeforeUnmount, onMounted, ref} from 'vue';
+import {computed, nextTick, onBeforeUnmount, onMounted, ref} from 'vue';
 
 import {useSignature} from '../composables/useSignature';
 import {useSignatureTyping} from '../composables/useSignatureTyping';
+import {closeMenu, menuOpen, openMenu} from '../menuState';
+import {LIBRARY_PHRASE, MENU_PHRASE} from '../signatureTyping';
 import {
   filterDraft,
   isComposing,
@@ -19,6 +21,9 @@ import {
 
 const signature = useSignature();
 const emit = defineEmits<{search: []}>();
+
+// 菜单视图只换 lead/by 文案，字号、字体、逐字进度、编辑与光标全部沿用同一套状态机
+const phrase = computed(() => (menuOpen.value ? MENU_PHRASE : LIBRARY_PHRASE));
 
 // 逐字动画：冷启动播一次；路由切回或 reduced-motion 直接跳过
 const prefersReduced =
@@ -31,6 +36,7 @@ const typing = useSignatureTyping({
   playedThisPageLoad: typingFlag,
   prefersReducedMotion: prefersReduced,
   finishIntro: () => signature.finishIntro(),
+  phrase,
 });
 const {editing, segments, showCursor} = typing;
 
@@ -118,7 +124,7 @@ function cancel(): void {
   editing.value = false;
 }
 
-// 长按兜底：点不中名字按钮时，长按名字也能进编辑（汉堡是装饰，不参与）
+// 长按兜底：点不中名字按钮时，长按名字也能进编辑（汉堡是独立入口，不参与）
 function onPressStart(): void {
   if (pressTimer) window.clearTimeout(pressTimer);
   pressTimer = window.setTimeout(() => {
@@ -183,7 +189,9 @@ onBeforeUnmount(() => {
       <button
         type="button"
         class="head-search"
+        :class="{'is-hidden': menuOpen}"
         aria-label="搜索主页内容"
+        :tabindex="menuOpen ? -1 : 0"
         @click="emit('search')"
       >
         <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -191,11 +199,26 @@ onBeforeUnmount(() => {
           <path d="M16.4 15.6l4.1 4.4" />
         </svg>
       </button>
-      <svg class="head-menu" viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M4.2 7.1q6.5-0.7 15.4 0.2" />
-        <path d="M4.4 12.2q5.2 0.5 10.4-0.3" />
-        <path d="M4.1 17.3q4.2-0.6 7.2 0.1" />
-      </svg>
+      <button
+        type="button"
+        class="head-menu"
+        :class="{'is-open': menuOpen}"
+        :aria-label="menuOpen ? '关闭更多页面' : '打开更多页面'"
+        :aria-expanded="menuOpen"
+        @click="menuOpen ? closeMenu() : openMenu()"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <g class="menu-bars">
+            <path d="M4.2 7.1q6.5-0.7 15.4 0.2" />
+            <path d="M4.4 12.2q5.2 0.5 10.4-0.3" />
+            <path d="M4.1 17.3q4.2-0.6 7.2 0.1" />
+          </g>
+          <g class="menu-cross">
+            <path d="M5.4 5.6q6.6 6.2 13.2 12.8" />
+            <path d="M18.6 5.8q-6.4 6.4-13 12.6" />
+          </g>
+        </svg>
+      </button>
     </div>
   </div>
 </template>

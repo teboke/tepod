@@ -9,6 +9,8 @@ import PlayerView from './components/PlayerView.vue';
 import EntryEditor from './components/EntryEditor.vue';
 import VocabView from './components/VocabView.vue';
 import ActionDock from './components/ActionDock.vue';
+import MenuOverlay from './components/MenuOverlay.vue';
+import {menuOpen} from './menuState';
 import {vibrate} from './haptics';
 import type {Entry, NoteTag, TodoItem} from './types';
 
@@ -18,7 +20,17 @@ const favorites = useFavorites();
 const episodes = library.episodes;
 const selectedEpisode = library.selectedEpisode;
 const captions = library.captions;
-const view = ref<'library' | 'player' | 'editor' | 'vocab'>('library');
+
+// 菜单覆盖层不占 hash 路由，这里只识别原有四个视图
+const STATIC_VIEWS = ['library', 'vocab'] as const;
+type StaticView = (typeof STATIC_VIEWS)[number];
+type View = 'player' | 'editor' | StaticView;
+const STATIC_ROUTES: Record<string, StaticView> = {
+  '': 'library',
+  '/vocab': 'vocab',
+};
+
+const view = ref<View>('library');
 const libraryReady = ref(false);
 const captionsLoading = ref(false);
 const editorKind = ref<'todo' | 'note'>('todo');
@@ -46,7 +58,7 @@ const markedTimes = computed<number[]>(() =>
 );
 
 interface Route {
-  view: 'library' | 'player' | 'editor' | 'vocab';
+  view: View;
   episodeId?: string;
   editorId?: string;
   focusItemId?: string;
@@ -69,9 +81,7 @@ function parseRoute(): Route {
     };
   }
 
-  if (path === '/vocab') return {view: 'vocab'};
-
-  return {view: 'library'};
+  return {view: STATIC_ROUTES[path] ?? 'library'};
 }
 
 let detailToken = 0;
@@ -109,14 +119,6 @@ function syncView(): void {
     focusItemId.value = route.focusItemId ?? null;
     editorKind.value = entries.byId(route.editorId)?.kind ?? 'todo';
     view.value = 'editor';
-  } else if (route.view === 'vocab') {
-    if (leavingEditorId) entries.removeIfBlank(leavingEditorId);
-    entries.flush();
-    detailToken++;
-    captionsLoading.value = false;
-    library.select(null);
-    editorId.value = null;
-    view.value = 'vocab';
   } else {
     // 离开编辑页时清掉没填内容的草稿，并立即写盘
     if (leavingEditorId) entries.removeIfBlank(leavingEditorId);
@@ -125,7 +127,9 @@ function syncView(): void {
     captionsLoading.value = false;
     library.select(null);
     editorId.value = null;
-    view.value = 'library';
+    view.value = STATIC_VIEWS.includes(route.view as StaticView)
+      ? (route.view as StaticView)
+      : 'library';
   }
 }
 
@@ -271,6 +275,7 @@ onBeforeUnmount(() => {
     class="app"
     :class="{
       'library-view': view === 'library',
+      'menu-open': menuOpen,
       'is-player': view === 'player',
       'is-locked': entries.formatInvalid.value,
     }"
@@ -329,5 +334,6 @@ onBeforeUnmount(() => {
       @change="onEditorChange"
       @delete="deleteEntry"
     />
+    <MenuOverlay />
   </div>
 </template>
