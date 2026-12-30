@@ -1,3 +1,16 @@
+/* 状态栏与章节头之间的实色遮带：盖住滚过顶部的字幕，不用渐隐也不留渐变尾巴 */
+.app.is-player::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 9;
+  height: calc(var(--safe-top) + var(--chapter-head-status-gap));
+  background: var(--bg);
+  pointer-events: none;
+}
+
 /* 底部固定栏：译文面板 + 播放器 */
 .bottom-dock {
   position: fixed;
@@ -43,6 +56,8 @@
 
 /* 播放器 */
 .player-stack {
+  --mp-row-top: 38px;
+  --mp-pop-gap: 10px;
   display: flex;
   flex-direction: column;
   width: 100%;
@@ -92,7 +107,7 @@
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
   gap: 4px;
-  padding: 38px 10px 10px;
+  padding: var(--mp-row-top) 10px 10px;
 }
 
 @media (width > 760px) {
@@ -368,14 +383,12 @@
   color: var(--ember);
 }
 
-.mp-anchor {
-  position: relative;
-}
-
+/* 倍速与睡眠共用的弹出菜单：固定在播控行上方居中，切换时位置不变 */
 .mp-pop {
   position: absolute;
-  bottom: calc(100% + 10px);
-  right: 0;
+  bottom: calc(100% - var(--mp-row-top) + var(--mp-pop-gap));
+  left: 50%;
+  transform: translateX(-50%);
   z-index: 10;
   display: flex;
   flex-direction: column;
@@ -409,11 +422,6 @@
   background: var(--ember-a14);
 }
 
-.mp-pop-left {
-  left: 0;
-  right: auto;
-}
-
 /* 转录文本：高度由内容决定，使用页面整体滚动 */
 .chapter {
   margin-bottom: 36px;
@@ -422,7 +430,7 @@
 /* 吸顶栏承载章节头与下拉菜单：菜单随栏定位，宽度直接等同章节头 */
 .chapter-bar {
   position: sticky;
-  top: 0;
+  top: calc(var(--safe-top) + var(--chapter-head-status-gap));
   z-index: 10;
   margin: 0 0 10px;
 }
@@ -431,13 +439,13 @@
   z-index: 70;
 }
 
-/* 吸顶到物理顶边，把状态栏/安全区收进自身上内边距：顶部无留白，字幕也不会露在章节头上方 */
+/* 章节头只保留内部上呼吸，安全区由吸顶位置与顶部遮带处理 */
 .chapter-head {
   display: flex;
   align-items: center;
   gap: 12px;
   width: 100%;
-  padding: calc(var(--safe-top) + var(--chapter-head-top-gap)) 12px 8px;
+  padding: var(--chapter-head-top-gap) 12px 8px;
   border: 0;
   border-bottom: 1px solid var(--line);
   border-radius: var(--radius);
@@ -748,7 +756,7 @@ mark {
   }
 
   .mini-player {
-    padding: 38px 8px 10px;
+    padding: var(--mp-row-top) 8px 10px;
   }
 
   .mp-play {

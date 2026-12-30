@@ -71,7 +71,7 @@ useOutsideClick(
     openMenu.value = null;
   },
   [],
-  ['.mp-pop', '.mp-anchor > button']
+  ['.mp-pop', '.mp-speed', '.mp-sleep']
 );
 
 function onKeydown(event: KeyboardEvent): void {
@@ -144,23 +144,13 @@ function onToggleFavorite(): void {
           title="单句循环"
           @click="emit('toggle:loop')"
         >单</button>
-        <div class="mp-anchor">
-          <button
-            class="mp-speed"
-            :class="{active: speed !== 1}"
-            title="Playback speed"
-            aria-label="Playback speed"
-            @click="toggleMenu('speed')"
-          >{{ speed }}×</button>
-          <div v-if="openMenu === 'speed'" class="mp-pop mp-pop-left">
-            <button
-              v-for="option in speedOptions"
-              :key="option"
-              :class="{on: speed === option}"
-              @click="chooseSpeed(option)"
-            >{{ option.toFixed(2) }}×</button>
-          </div>
-        </div>
+        <button
+          class="mp-speed"
+          :class="{active: speed !== 1}"
+          title="Playback speed"
+          aria-label="Playback speed"
+          @click="toggleMenu('speed')"
+        >{{ speed }}×</button>
       </div>
 
       <div class="mp-center">
@@ -195,29 +185,19 @@ function onToggleFavorite(): void {
       </div>
 
       <div class="mp-right">
-        <div class="mp-anchor">
-          <button
-            class="mp-icon mp-sleep"
-            :class="{active: sleepActive}"
-            title="Sleep timer"
-            :aria-label="sleepLabel ? `Sleep ${sleepLabel}` : 'Sleep timer'"
-            @click="toggleMenu('sleep')"
-          >
-            <span v-if="sleepLabel" class="mp-sleep-label">{{ sleepLabel }}</span>
-            <svg v-else class="ic" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
-              <path d="M16 4h4l-4 4h4" />
-            </svg>
-          </button>
-          <div v-if="openMenu === 'sleep'" class="mp-pop mp-pop-left">
-            <button
-              v-for="option in sleepOptions"
-              :key="String(option.value)"
-              :class="{on: sleepMode === option.value}"
-              @click="chooseSleep(option.value)"
-            >{{ option.label }}</button>
-          </div>
-        </div>
+        <button
+          class="mp-icon mp-sleep"
+          :class="{active: sleepActive}"
+          title="Sleep timer"
+          :aria-label="sleepLabel ? `Sleep ${sleepLabel}` : 'Sleep timer'"
+          @click="toggleMenu('sleep')"
+        >
+          <span v-if="sleepLabel" class="mp-sleep-label">{{ sleepLabel }}</span>
+          <svg v-else class="ic" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            <path d="M16 4h4l-4 4h4" />
+          </svg>
+        </button>
         <button
           type="button"
           class="mp-icon mp-search"
@@ -230,6 +210,26 @@ function onToggleFavorite(): void {
             <path d="M16.4 15.6l4.1 4.4" />
           </svg>
         </button>
+      </div>
+
+      <!-- 倍速与睡眠共用同一个弹出容器与位置，只按当前菜单切换选项 -->
+      <div v-if="openMenu" class="mp-pop">
+        <template v-if="openMenu === 'speed'">
+          <button
+            v-for="option in speedOptions"
+            :key="option"
+            :class="{on: speed === option}"
+            @click="chooseSpeed(option)"
+          >{{ option.toFixed(2) }}×</button>
+        </template>
+        <template v-else>
+          <button
+            v-for="option in sleepOptions"
+            :key="String(option.value)"
+            :class="{on: sleepMode === option.value}"
+            @click="chooseSleep(option.value)"
+          >{{ option.label }}</button>
+        </template>
       </div>
     </div>
   </div>

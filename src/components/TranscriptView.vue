@@ -110,11 +110,13 @@ let manualScrollUntil = 0;
 let programmaticScrollUntil = 0;
 
 // 当前行已在舒适可视区内时不滚动；用户手动滑动后短暂让出控制权。
-// 顶部基准 = 章节头吸顶后的下沿（章节头已吸顶到 0 且包含安全区高度）。
+// 顶部基准 = 章节栏吸顶后的下沿；静止位与吸顶位一致，直接取实测 top 避免重复写死安全区常量。
 function stickyTopInset(element: HTMLElement): number {
-  const chapterHead = element.closest('.chapter')?.querySelector<HTMLElement>('.chapter-head');
+  const chapter = element.closest('.chapter');
+  const chapterBar = chapter?.querySelector<HTMLElement>('.chapter-bar');
+  const chapterHead = chapter?.querySelector<HTMLElement>('.chapter-head');
   return stickyCaptionTopInset({
-    topOffset: 0,
+    topOffset: chapterBar?.getBoundingClientRect().top ?? 0,
     chapterHeadHeight: chapterHead?.offsetHeight ?? 0,
     breathingSpace: STICKY_HEAD_GAP,
   });

@@ -77,7 +77,8 @@
   --app-pad-x: 28px;
   --app-pad-top: 30px;
   --app-pad-bottom: 260px;
-  /* 吸顶章节头的内部上呼吸：安全区之外再留一点，背景仍盖满顶边 */
+  /* 吸顶章节头与状态栏的间隔，以及头部内部的上呼吸 */
+  --chapter-head-status-gap: 3px;
   --chapter-head-top-gap: 12px;
 
   /* 底部栏 */
@@ -137,9 +138,9 @@ select {
   padding: calc(var(--app-pad-top) + var(--safe-top)) var(--app-pad-x) var(--app-pad-bottom);
 }
 
-/* 内容页顶部零留白：安全区由吸顶章节头自身吸收，不再额外空出一段 */
+/* 内容页只留状态栏高度与 3px 分隔，不再有额外留白 */
 .app.is-player {
-  padding-top: 0;
+  padding-top: calc(var(--safe-top) + var(--chapter-head-status-gap));
 }
 
 /* 浮层打开时锁背景滚动：桌面靠 overflow，iOS 触摸滚动由 useScrollLock 拦截 */
