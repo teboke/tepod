@@ -1,46 +1,4 @@
-// 平台色同步与主题状态：页面配色定义在 style.css 的 --bg，这里把它投影到浏览器与 PWA 的平台 UI。
-// 切换主题后重新同步，保证状态栏与 manifest 底色跟随 --bg。
-import {ref} from 'vue';
-
-const THEME_KEY = 'tepod:theme';
-
-export type ThemeMode = 'dark' | 'light';
-export const themeMode = ref<ThemeMode>('dark');
-
-export function setTheme(mode: ThemeMode, persist = true): void {
-  themeMode.value = mode;
-  if (mode === 'light') document.documentElement.dataset.theme = 'light';
-  else delete document.documentElement.dataset.theme;
-
-  if (persist) {
-    try {
-      localStorage.setItem(THEME_KEY, mode);
-    } catch {
-      // file:// 下存储可能被拒绝，忽略即可
-    }
-  }
-  syncPlatformColors();
-}
-
-export function toggleTheme(): void {
-  setTheme(themeMode.value === 'dark' ? 'light' : 'dark');
-}
-
-// ?theme=light / ?theme=dark 可直达指定主题，优先于本地偏好；其余按偏好恢复
-export function initTheme(): void {
-  const fromUrl = new URLSearchParams(window.location.search).get('theme');
-  let mode: ThemeMode = 'dark';
-  if (fromUrl === 'light' || fromUrl === 'dark') mode = fromUrl;
-  else {
-    try {
-      if (localStorage.getItem(THEME_KEY) === 'light') mode = 'light';
-    } catch {
-      // 忽略存储不可用的情况
-    }
-  }
-  setTheme(mode, false);
-}
-
+// 平台色同步：页面配色定义在 style.css 的 --bg，这里把它投影到浏览器与 PWA 的平台 UI。
 let manifestObjectUrl = '';
 
 async function syncManifest(background: string): Promise<void> {
