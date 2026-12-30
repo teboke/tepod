@@ -213,8 +213,9 @@
   margin: 0;
   padding: calc(var(--app-pad-top) + var(--safe-top)) var(--app-pad-x) 0;
 }
+/* 播放页预览顶部留白与底部栏留白对称：章节卡片上沿 = 播控下沿 = --dock-bottom */
 .preview-screen > .transcript {
-  padding: calc(var(--safe-top) + var(--chapter-head-status-gap)) var(--app-pad-x) 0;
+  padding: var(--dock-bottom) var(--app-pad-x) 0;
 }
 /* 胶囊与底栏保持真实尺寸和移动端样式，只把 fixed 改为相对预览画面绝对定位 */
 .preview-screen .action-dock,
