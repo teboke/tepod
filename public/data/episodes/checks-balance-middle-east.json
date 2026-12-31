@@ -3785,20 +3785,20 @@
       "translation": "烟熏的。"
     },
     {
-      "id": "s065c01",
-      "speaker": "Charlotte Howard",
-      "start": 2320.42,
-      "end": 2320.7200000000003,
-      "text": "That was a very.",
-      "translation": "这可真是个。"
-    },
-    {
       "id": "s065c02",
       "speaker": "Charlotte Howard",
       "start": 2319.74,
       "end": 2322.7,
       "text": "I thought that was a very very good clue.",
       "translation": "我觉得这是个非常非常好的提示。"
+    },
+    {
+      "id": "s065c01",
+      "speaker": "Charlotte Howard",
+      "start": 2320.42,
+      "end": 2320.7200000000003,
+      "text": "That was a very.",
+      "translation": "这可真是个。"
     },
     {
       "id": "s066c01",

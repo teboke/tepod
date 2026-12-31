@@ -1,6 +1,88 @@
 {
   "episodes": [
     {
+      "id": "the-real-stephen-hawking",
+      "meta": {
+        "id": "the-real-stephen-hawking",
+        "title": "The real Stephen Hawking",
+        "show": "Babbage · The Economist",
+        "audioSrc": "./audio/the-real-stephen-hawking.mp3",
+        "date": "2026-12-30",
+        "summary": "被诊断只剩两年，霍金怎么活成最著名的物理学家？",
+        "duration": 2315.729,
+        "speakers": [
+          {
+            "name": "Alok Jha",
+            "color": "#fed370"
+          },
+          {
+            "name": "Graham Farmelo",
+            "color": "#7fb2d9"
+          },
+          {
+            "name": "Stephen Hawking",
+            "color": "#b9a7d8"
+          }
+        ]
+      },
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "家喻户晓的天才",
+          "start": 0,
+          "end": 131
+        },
+        {
+          "id": "ch02",
+          "title": "作者想弄懂的问题",
+          "start": 131,
+          "end": 234
+        },
+        {
+          "id": "ch03",
+          "title": "牛津三年的千小时",
+          "start": 234,
+          "end": 459
+        },
+        {
+          "id": "ch04",
+          "title": "确诊之后的转折点",
+          "start": 459,
+          "end": 702
+        },
+        {
+          "id": "ch05",
+          "title": "奇点、黑洞与宇宙开端",
+          "start": 702,
+          "end": 1006
+        },
+        {
+          "id": "ch06",
+          "title": "霍金辐射与诺奖遗憾",
+          "start": 1006,
+          "end": 1498
+        },
+        {
+          "id": "ch07",
+          "title": "自私与真实的人性",
+          "start": 1498,
+          "end": 1857
+        },
+        {
+          "id": "ch08",
+          "title": "时间简史与科普之路",
+          "start": 1857,
+          "end": 2167
+        },
+        {
+          "id": "ch09",
+          "title": "童年与幸运的时机",
+          "start": 2167,
+          "end": 2315.728
+        }
+      ]
+    },
+    {
       "id": "chinas-regional-cuisines-are-having-a-moment",
       "meta": {
         "id": "chinas-regional-cuisines-are-having-a-moment",

@@ -1,0 +1,4868 @@
+{
+  "captions": [
+    {
+      "id": "s001c01",
+      "speaker": "Alok Jha",
+      "start": 6,
+      "end": 13.357,
+      "text": "For listeners of a certain age, if I asked you to close your eyes and imagine a scientist,",
+      "translation": "如果是有一定年纪的听众，我让你闭上眼睛想象一位科学家，"
+    },
+    {
+      "id": "s001c02",
+      "speaker": "Alok Jha",
+      "start": 13.357,
+      "end": 20.304,
+      "text": "I’m almost certain that the person who would first spring to mind is the physicist Stephen Hawking.",
+      "translation": "我几乎敢肯定，第一个蹦出来的就是物理学家斯蒂芬·霍金。"
+    },
+    {
+      "id": "s001c03",
+      "speaker": "Alok Jha",
+      "start": 20.304,
+      "end": 27.661,
+      "text": "Until he died, almost a decade ago now, Professor Hawking was the popular archetype of the modern genius.",
+      "translation": "直到大约十年前去世前，霍金教授一直是大众心目中现代天才的范本。"
+    },
+    {
+      "id": "s001c04",
+      "speaker": "Alok Jha",
+      "start": 27.661,
+      "end": 36.243,
+      "text": "He’d spent a career at Cambridge University, peering into the weirdness of black holes and exploring the origins of the universe.",
+      "translation": "他在剑桥大学待了一辈子，盯着黑洞的诡异之处，追问宇宙的起源。"
+    },
+    {
+      "id": "s001c05",
+      "speaker": "Alok Jha",
+      "start": 36.243,
+      "end": 41.965,
+      "text": "The fact that he couldn’t speak or walk didn’t seem to slow him down.",
+      "translation": "可他既不能说话也不能走路，似乎一点也没拖慢他。"
+    },
+    {
+      "id": "s001c06",
+      "speaker": "Alok Jha",
+      "start": 41.965,
+      "end": 49.73,
+      "text": "He travelled the world in his instantly recognisable motorised wheelchair, gave lectures and appeared on television and in films,",
+      "translation": "他坐着那辆一眼就能认出的电动轮椅跑遍世界，做演讲、上电视、拍电影，"
+    },
+    {
+      "id": "s001c07",
+      "speaker": "Alok Jha",
+      "start": 49.73,
+      "end": 53,
+      "text": "where he spoke with his distinctive artificial voice.",
+      "translation": "用他那把辨识度极高的合成嗓音说话。"
+    },
+    {
+      "id": "s002c01",
+      "speaker": "Stephen Hawking",
+      "start": 53,
+      "end": 62,
+      "text": "It has become my trademark, and I wouldn’t change it for a more natural voice with a British accent.",
+      "translation": "这成了我的招牌，我才不想换成更自然、带英国口音的声音。"
+    },
+    {
+      "id": "s003c01",
+      "speaker": "Alok Jha",
+      "start": 62,
+      "end": 66.312,
+      "text": "But like all legendary stories, Stephen Hawking’s contains multitudes.",
+      "translation": "但和所有传奇故事一样，霍金的故事也不只有一面。"
+    },
+    {
+      "id": "s003c02",
+      "speaker": "Alok Jha",
+      "start": 66.312,
+      "end": 73.021,
+      "text": "Alongside his great thoughts, there were also stories of arrogance, dismissiveness, and sometimes cruelty.",
+      "translation": "除了那些了不起的思想，还有傲慢、轻慢，有时甚至刻薄的故事。"
+    },
+    {
+      "id": "s003c03",
+      "speaker": "Alok Jha",
+      "start": 73.021,
+      "end": 74.938,
+      "text": "In a new book,",
+      "translation": "在新书里，"
+    },
+    {
+      "id": "s003c04",
+      "speaker": "Alok Jha",
+      "start": 74.938,
+      "end": 85,
+      "text": "our guest today untangles the warts and all story of one of the most famous scientists of the past few decades.",
+      "translation": "今天的嘉宾把这位近几十年最著名科学家不饰瑕疵（warts and all）的一生理了个清楚。"
+    },
+    {
+      "id": "s004c01",
+      "speaker": "Graham Farmelo",
+      "start": 85,
+      "end": 90.727,
+      "text": "What I didn’t want to do was to continue any kind of false impression that he was some kind of saint.",
+      "translation": "我不想继续给人造成那种假象，好像他是个圣人。"
+    },
+    {
+      "id": "s004c02",
+      "speaker": "Graham Farmelo",
+      "start": 90.727,
+      "end": 94.0,
+      "text": "In fact, I would say, all things considered, he wasn’t a saint.",
+      "translation": "其实说句公道话，他不是圣人。"
+    },
+    {
+      "id": "s004c03",
+      "speaker": "Graham Farmelo",
+      "start": 94.0,
+      "end": 95.364,
+      "text": "He was better than that.",
+      "translation": "他比那更好。"
+    },
+    {
+      "id": "s004c04",
+      "speaker": "Graham Farmelo",
+      "start": 95.364,
+      "end": 97,
+      "text": "He was actually a human being.",
+      "translation": "他就是一个活生生的人。"
+    },
+    {
+      "id": "s005c01",
+      "speaker": "Alok Jha",
+      "start": 97,
+      "end": 102.077,
+      "text": "Graham Farmelo is an author particularly well suited to this task,",
+      "translation": "格雷厄姆·法梅洛（Graham Farmelo）特别适合写这本书，"
+    },
+    {
+      "id": "s005c02",
+      "speaker": "Alok Jha",
+      "start": 102.077,
+      "end": 107.615,
+      "text": "having previously written the canonical biography of the quantum physicist Paul Dirac,",
+      "translation": "他此前写过量子物理学家保罗·狄拉克（Paul Dirac）的权威传记，"
+    },
+    {
+      "id": "s005c03",
+      "speaker": "Alok Jha",
+      "start": 107.615,
+      "end": 115,
+      "text": "and also another book about the amazing usefulness of mathematics when trying to understand the universe.",
+      "translation": "还写过另一本讲数学在理解宇宙时有多好用的书。"
+    },
+    {
+      "id": "s006c01",
+      "speaker": "Alok Jha",
+      "start": 115,
+      "end": 122.222,
+      "text": "I’m Alok Jha, and this is Babbage from The Economist.",
+      "translation": "我是阿洛克·杰哈，这里是《经济学人》的巴贝奇（Babbage）科技播客。"
+    },
+    {
+      "id": "s006c02",
+      "speaker": "Alok Jha",
+      "start": 122.222,
+      "end": 128,
+      "text": "Today: Graham Farmelo reveals the real Stephen Hawking.",
+      "translation": "今天，格雷厄姆·法梅洛带我们看清真实的斯蒂芬·霍金。"
+    },
+    {
+      "id": "s007c01",
+      "speaker": "Alok Jha",
+      "start": 128,
+      "end": 130,
+      "text": "Graham Farmelo, welcome to Babbage.",
+      "translation": "格雷厄姆·法梅洛，欢迎来到巴贝奇。"
+    },
+    {
+      "id": "s008c01",
+      "speaker": "Graham Farmelo",
+      "start": 130,
+      "end": 131,
+      "text": "It’s a pleasure to be here.",
+      "translation": "很高兴来这儿。"
+    },
+    {
+      "id": "s009c01",
+      "speaker": "Alok Jha",
+      "start": 131,
+      "end": 134.966,
+      "text": "Now, when he was alive, Stephen Hawking was the world’s most famous physicist.",
+      "translation": "霍金在世时，是世界上最著名的物理学家。"
+    },
+    {
+      "id": "s009c02",
+      "speaker": "Alok Jha",
+      "start": 134.966,
+      "end": 137.407,
+      "text": "I mean, arguably the world’s most famous scientist.",
+      "translation": "我觉得说他是全世界最著名的科学家也不为过。"
+    },
+    {
+      "id": "s009c03",
+      "speaker": "Alok Jha",
+      "start": 137.407,
+      "end": 139.542,
+      "text": "He regularly met presidents and prime ministers.",
+      "translation": "他经常见总统和首相。"
+    },
+    {
+      "id": "s009c04",
+      "speaker": "Alok Jha",
+      "start": 139.542,
+      "end": 141.983,
+      "text": "You know, he was all over popular culture.",
+      "translation": "他到处出现在流行文化里。"
+    },
+    {
+      "id": "s009c05",
+      "speaker": "Alok Jha",
+      "start": 141.983,
+      "end": 145.339,
+      "text": "Famously in The Simpsons, he had a film made about him.",
+      "translation": "最有名的是《辛普森一家》（The Simpsons）里也有他，还有人专门为他拍了电影。"
+    },
+    {
+      "id": "s009c06",
+      "speaker": "Alok Jha",
+      "start": 145.339,
+      "end": 152.051,
+      "text": "I mean, if there’s anyone after Albert Einstein that was equated with the idea of genius and cleverness, it was Stephen Hawking.",
+      "translation": "要说爱因斯坦之后，还有谁被直接等同于「天才」和「聪明」，那就是斯蒂芬·霍金。"
+    },
+    {
+      "id": "s009c07",
+      "speaker": "Alok Jha",
+      "start": 152.051,
+      "end": 154.797,
+      "text": "And I guess my first question to you is.",
+      "translation": "所以我第一个问题想问您："
+    },
+    {
+      "id": "s009c08",
+      "speaker": "Alok Jha",
+      "start": 154.797,
+      "end": 159.983,
+      "text": "In approaching this project of writing a book about this man, what did you hope to learn?",
+      "translation": "动手写这本关于他的书时，您到底想弄明白什么？"
+    },
+    {
+      "id": "s009c09",
+      "speaker": "Alok Jha",
+      "start": 159.983,
+      "end": 163.034,
+      "text": "Because he was already so much in the public domain,",
+      "translation": "毕竟关于他的公开资料已经那么多了，"
+    },
+    {
+      "id": "s009c10",
+      "speaker": "Alok Jha",
+      "start": 163.034,
+      "end": 167,
+      "text": "what were you thinking that you were going to get out of it?",
+      "translation": "您觉得自己还能从中挖出点什么？"
+    },
+    {
+      "id": "s010c01",
+      "speaker": "Graham Farmelo",
+      "start": 167,
+      "end": 174.328,
+      "text": "The most important thing for me was to try to have at least a sketchy understanding of how he did it.",
+      "translation": "对我来说，最重要的是至少大致搞懂：他是怎么做到的。"
+    },
+    {
+      "id": "s010c02",
+      "speaker": "Graham Farmelo",
+      "start": 174.328,
+      "end": 181.656,
+      "text": "I mean, you just look at what the poor man was faced with just a few days after his twenty-first birthday,",
+      "translation": "你想想，就在他二十一岁生日刚过几天，这人面对的是什么——"
+    },
+    {
+      "id": "s010c03",
+      "speaker": "Graham Farmelo",
+      "start": 181.656,
+      "end": 187.938,
+      "text": "namely a prognosis that said he would be dead probably within two years, maybe five at the outside.",
+      "translation": "一份预后判断（prognosis）：大概活不过两年，最多五年。"
+    },
+    {
+      "id": "s010c04",
+      "speaker": "Graham Farmelo",
+      "start": 187.938,
+      "end": 190.38,
+      "text": "And this was totally devastating for him.",
+      "translation": "这对他来说简直是灭顶之灾。"
+    },
+    {
+      "id": "s010c05",
+      "speaker": "Graham Farmelo",
+      "start": 190.38,
+      "end": 198.057,
+      "text": "And because of the documents that the family kindly made available to me, I saw how that shattered him and his family.",
+      "translation": "多亏家人慷慨把资料给我看，我才看到这件事是怎么把他和全家都击碎的。"
+    },
+    {
+      "id": "s010c06",
+      "speaker": "Graham Farmelo",
+      "start": 198.057,
+      "end": 204.339,
+      "text": "You then cut to his passing away 55 years later, and you just look at what he achieved.",
+      "translation": "再跳到55年后他离世，看看他做成的一切。"
+    },
+    {
+      "id": "s010c07",
+      "speaker": "Graham Farmelo",
+      "start": 204.339,
+      "end": 211.318,
+      "text": "I mean, first of all, being alive, I mean, he really is an outlier on people surviving motor neuron disease.",
+      "translation": "先不说别的，光是活着这一点，他就算得上运动神经元病（motor neuron disease，渐冻症）患者里的异类。"
+    },
+    {
+      "id": "s010c08",
+      "speaker": "Graham Farmelo",
+      "start": 211.318,
+      "end": 215.156,
+      "text": "But you just look at his achievements as a great scientist.",
+      "translation": "再看看他作为伟大科学家的成就。"
+    },
+    {
+      "id": "s010c09",
+      "speaker": "Graham Farmelo",
+      "start": 215.156,
+      "end": 220.391,
+      "text": "The overwhelming majority of his peers think that he was very much one of them.",
+      "translation": "绝大多数同行都认定，他确实就是他们中的一员。"
+    },
+    {
+      "id": "s010c10",
+      "speaker": "Graham Farmelo",
+      "start": 220.391,
+      "end": 225.625,
+      "text": "But also a great communicator, someone that lived life to the full, had children, grandchildren.",
+      "translation": "他还是了不起的传播者，把日子过得满满当当，有孩子、有孙辈。"
+    },
+    {
+      "id": "s010c11",
+      "speaker": "Graham Farmelo",
+      "start": 225.625,
+      "end": 229.115,
+      "text": "All those things seemed extremely implausible back in nineteen sixty-three.",
+      "translation": "放在1963年，这些事看着全都毫无可能。"
+    },
+    {
+      "id": "s010c12",
+      "speaker": "Graham Farmelo",
+      "start": 229.115,
+      "end": 234,
+      "text": "So I wanted to try to form some understanding of how he did it.",
+      "translation": "所以我想试着弄懂，他到底是怎么做到的。"
+    },
+    {
+      "id": "s011c01",
+      "speaker": "Alok Jha",
+      "start": 234,
+      "end": 240.519,
+      "text": "The ingredients for his success were not necessarily clear because if we can just go back to Stephen Hawking as a teenager",
+      "translation": "可他成功的来路并不清楚。我们先回到十几岁的霍金，"
+    },
+    {
+      "id": "s011c02",
+      "speaker": "Alok Jha",
+      "start": 240.519,
+      "end": 242.593,
+      "text": "and a young student at Oxford University,",
+      "translation": "还有在牛津大学读书的那个年轻学生，"
+    },
+    {
+      "id": "s011c03",
+      "speaker": "Alok Jha",
+      "start": 242.593,
+      "end": 246.741,
+      "text": "physics student, clearly very clever person, yes, a little bit idle, can I say?",
+      "translation": "学物理，明显很聪明，不过能说有点懒吗？"
+    },
+    {
+      "id": "s011c04",
+      "speaker": "Alok Jha",
+      "start": 246.741,
+      "end": 248.222,
+      "text": "Is that fair to say?",
+      "translation": "这么说合适吗？"
+    },
+    {
+      "id": "s011c05",
+      "speaker": "Alok Jha",
+      "start": 248.222,
+      "end": 254.148,
+      "text": "I think I mean it’s odd for me to call someone who’s seen as genius an idle person, but anyway,",
+      "translation": "我是觉得，把一个公认的天才叫懒人挺怪的，但不管了，"
+    },
+    {
+      "id": "s011c06",
+      "speaker": "Alok Jha",
+      "start": 254.148,
+      "end": 256.815,
+      "text": "he didn’t really work very hard. Yes, that’s true.",
+      "translation": "他确实没怎么下功夫。对，是这样。"
+    },
+    {
+      "id": "s011c07",
+      "speaker": "Alok Jha",
+      "start": 256.815,
+      "end": 258,
+      "text": "A thousand hours into.",
+      "translation": "总共一千个小时。"
+    },
+    {
+      "id": "s012c01",
+      "speaker": "Graham Farmelo",
+      "start": 258,
+      "end": 259.909,
+      "text": "Thousand hours in total over three years.",
+      "translation": "三年下来一共一千个小时。"
+    },
+    {
+      "id": "s012c02",
+      "speaker": "Graham Farmelo",
+      "start": 259.909,
+      "end": 261,
+      "text": "That was his estimate.",
+      "translation": "这是他自己估的数。"
+    },
+    {
+      "id": "s013c01",
+      "speaker": "Alok Jha",
+      "start": 261,
+      "end": 262.959,
+      "text": "A thousand hours in total, gosh.",
+      "translation": "一共才一千个小时，天哪。"
+    },
+    {
+      "id": "s013c02",
+      "speaker": "Alok Jha",
+      "start": 262.959,
+      "end": 265.898,
+      "text": "And he went to Oxford University to study physics.",
+      "translation": "他去牛津大学学物理，"
+    },
+    {
+      "id": "s013c03",
+      "speaker": "Alok Jha",
+      "start": 265.898,
+      "end": 267.204,
+      "text": "Didn’t do very much.",
+      "translation": "几乎没干什么活。"
+    },
+    {
+      "id": "s013c04",
+      "speaker": "Alok Jha",
+      "start": 267.204,
+      "end": 271.776,
+      "text": "Tell me about his youth before he got his diagnosis of motor neuron disease,",
+      "translation": "跟我说说他在确诊运动神经元病之前的样子吧，"
+    },
+    {
+      "id": "s013c05",
+      "speaker": "Alok Jha",
+      "start": 271.776,
+      "end": 275.041,
+      "text": "because there’s kind of a before the diagnosis and after.",
+      "translation": "毕竟这病把人生分成了确诊前和确诊后。"
+    },
+    {
+      "id": "s013c06",
+      "speaker": "Alok Jha",
+      "start": 275.041,
+      "end": 277,
+      "text": "What was he like before that?",
+      "translation": "确诊之前他是个什么样的人？"
+    },
+    {
+      "id": "s014c01",
+      "speaker": "Graham Farmelo",
+      "start": 277,
+      "end": 279.612,
+      "text": "Well, he was a very bright, talkative person.",
+      "translation": "他非常聪明，特别爱说话。"
+    },
+    {
+      "id": "s014c02",
+      "speaker": "Graham Farmelo",
+      "start": 279.612,
+      "end": 283.531,
+      "text": "He was a motor mouth, very sharp, very funny, loads of interest.",
+      "translation": "是个话匣子，反应快，特别逗，兴趣一大堆。"
+    },
+    {
+      "id": "s014c03",
+      "speaker": "Graham Farmelo",
+      "start": 283.531,
+      "end": 286.143,
+      "text": "He had enormous potential as a young person.",
+      "translation": "小时候的他潜力大得很。"
+    },
+    {
+      "id": "s014c04",
+      "speaker": "Graham Farmelo",
+      "start": 286.143,
+      "end": 288.429,
+      "text": "He had a fantastic start in life.",
+      "translation": "他的人生开局好得不得了。"
+    },
+    {
+      "id": "s014c05",
+      "speaker": "Graham Farmelo",
+      "start": 288.429,
+      "end": 294.306,
+      "text": "He had two parents who were desperate to have children and for them to be intellectuals like themselves.",
+      "translation": "父母特别想要孩子，还盼着孩子跟自己一样当知识分子。"
+    },
+    {
+      "id": "s014c06",
+      "speaker": "Graham Farmelo",
+      "start": 294.306,
+      "end": 297.898,
+      "text": "You know, his father was an eminent expert on tropical diseases.",
+      "translation": "他父亲是热带病方面的知名专家。"
+    },
+    {
+      "id": "s014c07",
+      "speaker": "Graham Farmelo",
+      "start": 297.898,
+      "end": 300.837,
+      "text": "His mother, very articulate, very very ambitious for him.",
+      "translation": "母亲口才极好，对他寄予厚望。"
+    },
+    {
+      "id": "s014c08",
+      "speaker": "Graham Farmelo",
+      "start": 300.837,
+      "end": 304.429,
+      "text": "They wanted all their children to go to Oxford or Cambridge.",
+      "translation": "他们要求几个孩子全都进牛津或剑桥。"
+    },
+    {
+      "id": "s014c09",
+      "speaker": "Graham Farmelo",
+      "start": 304.429,
+      "end": 309,
+      "text": "Like this was the agenda right from the moment they were in the maternity.",
+      "translation": "从还在产房那会儿起，这就成了家里定好的目标。"
+    },
+    {
+      "id": "s015c01",
+      "speaker": "Alok Jha",
+      "start": 309,
+      "end": 311.857,
+      "text": "None of that sounds odd, given where he ended up.",
+      "translation": "考虑到他后来的成就，这听着一点都不奇怪。"
+    },
+    {
+      "id": "s015c02",
+      "speaker": "Alok Jha",
+      "start": 311.857,
+      "end": 317,
+      "text": "Exactly, but I suppose the weird thing is that he kind of didn’t meet those expectations of him.",
+      "translation": "没错，不过有意思的是，他早些年其实并没达到这些期望。"
+    },
+    {
+      "id": "s016c01",
+      "speaker": "Graham Farmelo",
+      "start": 317,
+      "end": 319.149,
+      "text": "Early on, no, that is very true.",
+      "translation": "早年确实没有，这一点没错。"
+    },
+    {
+      "id": "s016c02",
+      "speaker": "Graham Farmelo",
+      "start": 319.149,
+      "end": 321.604,
+      "text": "I would say that he was very unfocused.",
+      "translation": "我得说他很不用心。"
+    },
+    {
+      "id": "s016c03",
+      "speaker": "Graham Farmelo",
+      "start": 321.604,
+      "end": 324.059,
+      "text": "I’m absolutely certain he would agree with that.",
+      "translation": "他本人肯定也同意。"
+    },
+    {
+      "id": "s016c04",
+      "speaker": "Graham Farmelo",
+      "start": 324.059,
+      "end": 325.287,
+      "text": "Certainly, his parents did.",
+      "translation": "他父母当然更这么觉得。"
+    },
+    {
+      "id": "s016c05",
+      "speaker": "Graham Farmelo",
+      "start": 325.287,
+      "end": 330.505,
+      "text": "If you look through their notes, his sisters allowed me to see the diaries of his father.",
+      "translation": "他姐姐让我看了他父亲写的日记。"
+    },
+    {
+      "id": "s016c06",
+      "speaker": "Graham Farmelo",
+      "start": 330.505,
+      "end": 333.881,
+      "text": "And they were some sixty years worth of papers, quite extraordinary.",
+      "translation": "整整六十年的本子，实在惊人。"
+    },
+    {
+      "id": "s016c07",
+      "speaker": "Graham Farmelo",
+      "start": 333.881,
+      "end": 340.02,
+      "text": "Some of it was actually in a kind of Greek code as well to stop prying eyes looking at it.",
+      "translation": "有些还用自造的希腊字母暗码写着，怕被人偷看。"
+    },
+    {
+      "id": "s016c08",
+      "speaker": "Graham Farmelo",
+      "start": 340.02,
+      "end": 346.158,
+      "text": "His father had volumes of notes about his son, who he feared was going to let everyone down, including himself,",
+      "translation": "他父亲写了一大摞关于儿子的笔记，担心儿子不够上心，"
+    },
+    {
+      "id": "s016c09",
+      "speaker": "Graham Farmelo",
+      "start": 346.158,
+      "end": 348,
+      "text": "by just not being focused enough.",
+      "translation": "会让所有人失望，也让他自己失望。"
+    },
+    {
+      "id": "s017c01",
+      "speaker": "Alok Jha",
+      "start": 348,
+      "end": 355.353,
+      "text": "And you write in the book as well about when he got to Oxford University that he mainly enjoyed partying, drinking, smoking cigarettes. That’s right.",
+      "translation": "书里还写到，他上了牛津以后，主要就是聚会、喝酒、抽烟。对，没错。"
+    },
+    {
+      "id": "s017c02",
+      "speaker": "Alok Jha",
+      "start": 355.353,
+      "end": 358,
+      "text": "Stuff that you know just sounded quite cool and.",
+      "translation": "那些事听着又酷又……"
+    },
+    {
+      "id": "s018c01",
+      "speaker": "Graham Farmelo",
+      "start": 358,
+      "end": 358.154,
+      "text": "Edgy.",
+      "translation": "又带点叛逆。"
+    },
+    {
+      "id": "s018c02",
+      "speaker": "Graham Farmelo",
+      "start": 358.154,
+      "end": 359.385,
+      "text": "He wanted to be cool, like many undergraduates.",
+      "translation": "跟很多本科生一样，他想显得很酷。"
+    },
+    {
+      "id": "s018c03",
+      "speaker": "Graham Farmelo",
+      "start": 359.385,
+      "end": 360,
+      "text": "Didn’t do much work.",
+      "translation": "没怎么学习。"
+    },
+    {
+      "id": "s019c01",
+      "speaker": "Alok Jha",
+      "start": 360,
+      "end": 360.966,
+      "text": "Didn’t do much work.",
+      "translation": "没怎么学习。"
+    },
+    {
+      "id": "s019c02",
+      "speaker": "Alok Jha",
+      "start": 360.966,
+      "end": 361.931,
+      "text": "What did you say?",
+      "translation": "你刚说多少？"
+    },
+    {
+      "id": "s019c03",
+      "speaker": "Alok Jha",
+      "start": 361.931,
+      "end": 363.621,
+      "text": "A thousand hours of work in total.",
+      "translation": "一共一千个小时的功夫。"
+    },
+    {
+      "id": "s019c04",
+      "speaker": "Alok Jha",
+      "start": 363.621,
+      "end": 364.586,
+      "text": "That was his estimate.",
+      "translation": "这是他自己估的。"
+    },
+    {
+      "id": "s019c05",
+      "speaker": "Alok Jha",
+      "start": 364.586,
+      "end": 367,
+      "text": "Yes, that’s not the ten thousand hour rule at all.",
+      "translation": "对，这跟一万小时定律（ten thousand hour rule）完全不沾边。"
+    },
+    {
+      "id": "s020c01",
+      "speaker": "Graham Farmelo",
+      "start": 367,
+      "end": 371.571,
+      "text": "No, he basically described his undergraduate years as partying and coxing for the second rowing team.",
+      "translation": "他形容自己的本科岁月，就是聚会，再给赛艇二队当舵手（coxing）。"
+    },
+    {
+      "id": "s020c02",
+      "speaker": "Graham Farmelo",
+      "start": 371.571,
+      "end": 373.571,
+      "text": "Yeah, but he wasn’t particularly enjoying it.",
+      "translation": "不过他其实也不怎么享受。"
+    },
+    {
+      "id": "s020c03",
+      "speaker": "Graham Farmelo",
+      "start": 373.571,
+      "end": 379.571,
+      "text": "Part of the reason he said was he was quite a bit younger than most of the boys in that class,",
+      "translation": "他说部分原因是，他比班上大多数男生小不少，"
+    },
+    {
+      "id": "s020c04",
+      "speaker": "Graham Farmelo",
+      "start": 379.571,
+      "end": 381.286,
+      "text": "and he felt out of place.",
+      "translation": "总觉得格格不入。"
+    },
+    {
+      "id": "s020c05",
+      "speaker": "Graham Farmelo",
+      "start": 381.286,
+      "end": 383.857,
+      "text": "He certainly wasn’t doing a great deal of physics.",
+      "translation": "物理当然也没学多少。"
+    },
+    {
+      "id": "s020c06",
+      "speaker": "Graham Farmelo",
+      "start": 383.857,
+      "end": 388.429,
+      "text": "Him and his lab partner used to just get through as well as they possibly could.",
+      "translation": "他和实验搭档就是能混过去就混过去。"
+    },
+    {
+      "id": "s020c07",
+      "speaker": "Graham Farmelo",
+      "start": 388.429,
+      "end": 393.857,
+      "text": "But there was no way you could say that he was shining as a young genius at that time.",
+      "translation": "那时候谁也说不上他是闪闪发光的少年天才。"
+    },
+    {
+      "id": "s020c08",
+      "speaker": "Graham Farmelo",
+      "start": 393.857,
+      "end": 395.571,
+      "text": "But I will say one thing.",
+      "translation": "但有一点我得说。"
+    },
+    {
+      "id": "s020c09",
+      "speaker": "Graham Farmelo",
+      "start": 395.571,
+      "end": 400.429,
+      "text": "His tutors put on record in interviews later on that they knew he was very, very bright.",
+      "translation": "他的导师后来在采访里留了话，说他们早知道他脑子特别灵。"
+    },
+    {
+      "id": "s020c10",
+      "speaker": "Graham Farmelo",
+      "start": 400.429,
+      "end": 402.143,
+      "text": "Did they know at the time?",
+      "translation": "当时就看出来了吗？"
+    },
+    {
+      "id": "s020c11",
+      "speaker": "Graham Farmelo",
+      "start": 402.143,
+      "end": 405.0,
+      "text": "Well, they said this guy just isn’t working, you know.",
+      "translation": "嗯，他们说这小子就是不用功，你知道吧。"
+    },
+    {
+      "id": "s020c12",
+      "speaker": "Graham Farmelo",
+      "start": 405.0,
+      "end": 409.286,
+      "text": "And later they were still sceptical that he would ever really make the big time",
+      "translation": "后来他们还是怀疑他能不能真成大器（make the big time），"
+    },
+    {
+      "id": "s020c13",
+      "speaker": "Graham Farmelo",
+      "start": 409.286,
+      "end": 413.0,
+      "text": "because they saw just how unfocused he was compared with rowing and partying.",
+      "translation": "因为比起赛艇和聚会，他太不专心了。"
+    },
+    {
+      "id": "s020c14",
+      "speaker": "Graham Farmelo",
+      "start": 413.0,
+      "end": 419.0,
+      "text": "And it’s worth saying as well that his mother did not take it for granted that Stephen would be a scientist.",
+      "translation": "还有一点值得说：他母亲可没想当然地认定斯蒂芬一定会当科学家。"
+    },
+    {
+      "id": "s020c15",
+      "speaker": "Graham Farmelo",
+      "start": 419.0,
+      "end": 423.857,
+      "text": "That was his inclination, but at one point she thought he was going to be an actor.",
+      "translation": "那是他自己的倾向，但有段时间，母亲觉得他会去当演员。"
+    },
+    {
+      "id": "s020c16",
+      "speaker": "Graham Farmelo",
+      "start": 423.857,
+      "end": 425.571,
+      "text": "He loved acting in family plays.",
+      "translation": "他特别爱在家庭戏剧里演戏。"
+    },
+    {
+      "id": "s020c17",
+      "speaker": "Graham Farmelo",
+      "start": 425.571,
+      "end": 431.286,
+      "text": "He was in Julius Caesar, a performance that the school magazine said anyone who saw it will never forget it.",
+      "translation": "他演过《尤利乌斯·凯撒》（Julius Caesar），校刊说看过这场戏的人永远不会忘。"
+    },
+    {
+      "id": "s020c18",
+      "speaker": "Graham Farmelo",
+      "start": 431.286,
+      "end": 433.857,
+      "text": "I’m not quite sure what they meant by that.",
+      "translation": "我不太确定这话是夸还是损。"
+    },
+    {
+      "id": "s020c19",
+      "speaker": "Graham Farmelo",
+      "start": 433.857,
+      "end": 435.571,
+      "text": "It could be either way, really.",
+      "translation": "两种意思都说得通。"
+    },
+    {
+      "id": "s020c20",
+      "speaker": "Graham Farmelo",
+      "start": 435.571,
+      "end": 436.714,
+      "text": "But she thought that.",
+      "translation": "不过他母亲当时真是那么想的。"
+    },
+    {
+      "id": "s020c21",
+      "speaker": "Graham Farmelo",
+      "start": 436.714,
+      "end": 439.286,
+      "text": "And another one is when he went to Oxford.",
+      "translation": "还有一件事，是他刚到牛津的时候。"
+    },
+    {
+      "id": "s020c22",
+      "speaker": "Graham Farmelo",
+      "start": 439.286,
+      "end": 444.714,
+      "text": "One of the first things he did was to sign up to the training course for the Oxford Union.",
+      "translation": "他最早做的事之一，就是报名牛津辩论社（Oxford Union）的培训课。"
+    },
+    {
+      "id": "s020c23",
+      "speaker": "Graham Farmelo",
+      "start": 444.714,
+      "end": 448.143,
+      "text": "And later, he was one of the debaters, barely 17 years old,",
+      "translation": "后来不到17岁的他也上台辩论，"
+    },
+    {
+      "id": "s020c24",
+      "speaker": "Graham Farmelo",
+      "start": 448.143,
+      "end": 452.429,
+      "text": "and he was at one point debating with the future Prime Minister Edward Heath. Right.",
+      "translation": "还跟后来的英国首相爱德华·希思（Edward Heath）对辩过。对。"
+    },
+    {
+      "id": "s020c25",
+      "speaker": "Graham Farmelo",
+      "start": 452.429,
+      "end": 454.143,
+      "text": "This was a very talented guy.",
+      "translation": "这人本来就很有才华。"
+    },
+    {
+      "id": "s020c26",
+      "speaker": "Graham Farmelo",
+      "start": 454.143,
+      "end": 459,
+      "text": "It was by no means certain that this person was on a monorail to greatness in physics.",
+      "translation": "谁也没法笃定他一定会在物理上一路直通顶峰。"
+    },
+    {
+      "id": "s021c01",
+      "speaker": "Alok Jha",
+      "start": 459,
+      "end": 460.514,
+      "text": "Okay, so what happened?",
+      "translation": "那后来呢？"
+    },
+    {
+      "id": "s021c02",
+      "speaker": "Alok Jha",
+      "start": 460.514,
+      "end": 468.459,
+      "text": "How did he become focused, and what set him on that path to what we know him today as, which is,",
+      "translation": "他是怎么变得专心起来，走上我们今天熟知的那条路的——"
+    },
+    {
+      "id": "s021c03",
+      "speaker": "Alok Jha",
+      "start": 468.459,
+      "end": 473,
+      "text": "you know, a great scientist, great communicator, very famous on multiple fronts.",
+      "translation": "既是伟大科学家、了不起的传播者，又在好几个领域都出了名。"
+    },
+    {
+      "id": "s022c01",
+      "speaker": "Graham Farmelo",
+      "start": 473,
+      "end": 478.316,
+      "text": "Well, it may sound cruel, and I apologise if it does, but his mother,",
+      "translation": "这话听着也许有点狠，先道个歉，他母亲是这么看的，"
+    },
+    {
+      "id": "s022c02",
+      "speaker": "Graham Farmelo",
+      "start": 478.316,
+      "end": 485.151,
+      "text": "and indeed she said he was in full agreement of this, was that his terrible diagnosis focused him.",
+      "translation": "而且她说他本人也完全同意：是那场可怕的病让他收了心。"
+    },
+    {
+      "id": "s022c03",
+      "speaker": "Graham Farmelo",
+      "start": 485.151,
+      "end": 493.504,
+      "text": "It took him from somebody who was interested in so many things, as I said, politics, music, history, drama, the lot, basically,",
+      "translation": "从前他什么都感兴趣，政治、音乐、历史、戏剧，样样都来，"
+    },
+    {
+      "id": "s022c04",
+      "speaker": "Graham Farmelo",
+      "start": 493.504,
+      "end": 496.162,
+      "text": "including sciences, to somebody who knuckled down.",
+      "translation": "连科学也算一样，如今却沉下心来（knuckled down）了。"
+    },
+    {
+      "id": "s022c05",
+      "speaker": "Graham Farmelo",
+      "start": 496.162,
+      "end": 499.58,
+      "text": "He said there were two things, right? That one.",
+      "translation": "他说有两件事。头一件就是刚才说的这个。"
+    },
+    {
+      "id": "s022c06",
+      "speaker": "Graham Farmelo",
+      "start": 499.58,
+      "end": 502.238,
+      "text": "Was meeting his first wife, Jane Wilde,",
+      "translation": "第二件，是遇见了第一任妻子简·怀尔德（Jane Wilde），"
+    },
+    {
+      "id": "s022c07",
+      "speaker": "Graham Farmelo",
+      "start": 502.238,
+      "end": 510.591,
+      "text": "who had a hugely important impact on his life because she committed to basically marrying him, saying, “To hell with the diagnosis,",
+      "translation": "她对霍金影响极大，几乎是要嫁给他，说「管它什么诊断，"
+    },
+    {
+      "id": "s022c08",
+      "speaker": "Graham Farmelo",
+      "start": 510.591,
+      "end": 514.768,
+      "text": "we will get through this.” We’re incredibly brave, you could say.",
+      "translation": "我们一定能扛过去」。说她无比勇敢也不为过。"
+    },
+    {
+      "id": "s022c09",
+      "speaker": "Graham Farmelo",
+      "start": 514.768,
+      "end": 518.186,
+      "text": "He said, “His parents were very concerned about this.",
+      "translation": "他说：「他父母特别担心这事，"
+    },
+    {
+      "id": "s022c10",
+      "speaker": "Graham Farmelo",
+      "start": 518.186,
+      "end": 525.02,
+      "text": "Does she realise what she’s taking on?” But she nonetheless took that bold move, and he immediately realised,",
+      "translation": "她到底知不知道自己要扛的是什么？」可她还是迈出了这大胆的一步，他立刻意识到，"
+    },
+    {
+      "id": "s022c11",
+      "speaker": "Graham Farmelo",
+      "start": 525.02,
+      "end": 532.235,
+      "text": "“I have to provide for my family, at least for my wife.” The other thing was at that time.",
+      "translation": "「我得养家，至少得养活我妻子。」另一件事发生在那个时期。"
+    },
+    {
+      "id": "s022c12",
+      "speaker": "Graham Farmelo",
+      "start": 532.235,
+      "end": 537.171,
+      "text": "The great Roger Penrose, just around those months when he was getting engaged,",
+      "translation": "就在他订婚前后那几个月，伟大的罗杰·彭罗斯（Roger Penrose）"
+    },
+    {
+      "id": "s022c13",
+      "speaker": "Graham Farmelo",
+      "start": 537.171,
+      "end": 545.525,
+      "text": "had given the world the most dramatic breakthrough in gravity theory since Einstein discovered the modern version, the general theory of relativity.",
+      "translation": "拿出了自爱因斯坦提出广义相对论（general theory of relativity）以来，引力理论最惊人的突破。"
+    },
+    {
+      "id": "s022c14",
+      "speaker": "Graham Farmelo",
+      "start": 545.525,
+      "end": 547.043,
+      "text": "Who is Roger Penrose?",
+      "translation": "罗杰·彭罗斯是谁？"
+    },
+    {
+      "id": "s022c15",
+      "speaker": "Graham Farmelo",
+      "start": 547.043,
+      "end": 554.258,
+      "text": "Roger Penrose was a very talented mathematician who was lured into cosmology and astrophysics by Stephen’s supervisor Dennis Sciama,",
+      "translation": "他是个极有天赋的数学家，被霍金的导师丹尼斯·夏玛（Dennis Sciama）引进了宇宙学和天体物理学，"
+    },
+    {
+      "id": "s022c16",
+      "speaker": "Graham Farmelo",
+      "start": 554.258,
+      "end": 556.916,
+      "text": "and he wooed Roger into that field.",
+      "translation": "是夏玛把他拉进了这个领域。"
+    },
+    {
+      "id": "s022c17",
+      "speaker": "Graham Farmelo",
+      "start": 556.916,
+      "end": 564.89,
+      "text": "Right of applying this very advanced mathematics to the subject of the Einstein’s general relativity out emerged a Nobel Prize winner,",
+      "translation": "把那套高深数学用到爱因斯坦的广义相对论上，后来就出了位诺贝尔奖得主，"
+    },
+    {
+      "id": "s022c18",
+      "speaker": "Graham Farmelo",
+      "start": 564.89,
+      "end": 566.788,
+      "text": "which Roger Penrose eventually became.",
+      "translation": "也就是罗杰·彭罗斯本人。"
+    },
+    {
+      "id": "s022c19",
+      "speaker": "Graham Farmelo",
+      "start": 566.788,
+      "end": 572.864,
+      "text": "What Roger Penrose did was using mathematics that gravity theories had heard of but didn’t use,",
+      "translation": "彭罗斯做的是：用引力学界听过却一直没用上的数学，"
+    },
+    {
+      "id": "s022c20",
+      "speaker": "Graham Farmelo",
+      "start": 572.864,
+      "end": 580.078,
+      "text": "into demonstrating that if you have a sufficiently heavy star and it basically runs out of fuel and shrinks.",
+      "translation": "证明只要一颗恒星足够重，燃料烧尽后收缩，"
+    },
+    {
+      "id": "s022c21",
+      "speaker": "Graham Farmelo",
+      "start": 580.078,
+      "end": 588.432,
+      "text": "It eventually forms what mathematicians call a singularity, a region of space of infinite density, which appears to make no mathematical sense.",
+      "translation": "最终就会形成数学家所说的奇点（singularity）——一块密度无限大的空间区域，看着在数学上讲不通。"
+    },
+    {
+      "id": "s022c22",
+      "speaker": "Graham Farmelo",
+      "start": 588.432,
+      "end": 596.406,
+      "text": "And on that brilliant framework, very much discovered by Roger Penrose, that opened up a whole new avenue in gravity research.",
+      "translation": "正是彭罗斯发现的这套漂亮框架，为引力研究开出了一整条新路。"
+    },
+    {
+      "id": "s022c23",
+      "speaker": "Graham Farmelo",
+      "start": 596.406,
+      "end": 604,
+      "text": "So Stephen had, just to recap, the wonderful relationship, and also something to really challenge him as a physics researcher.",
+      "translation": "所以总结一下，斯蒂芬既有了一段美好的关系，也有了一个能真正挑战他的物理课题。"
+    },
+    {
+      "id": "s023c01",
+      "speaker": "Alok Jha",
+      "start": 604,
+      "end": 607.556,
+      "text": "Yeah, and just to sort of pause a little bit on the diagnosis of the illness,",
+      "translation": "对，咱们先在这个病上停一下，"
+    },
+    {
+      "id": "s023c02",
+      "speaker": "Alok Jha",
+      "start": 607.556,
+      "end": 609.778,
+      "text": "and we’ll get to the science in just a moment.",
+      "translation": "物理待会儿再讲。"
+    },
+    {
+      "id": "s023c03",
+      "speaker": "Alok Jha",
+      "start": 609.778,
+      "end": 614,
+      "text": "Yeah, how old was he when he got his diagnosis for motor neuron disease, and what was the prognosis?",
+      "translation": "他确诊运动神经元病时多大？医生给的判断是什么？"
+    },
+    {
+      "id": "s024c01",
+      "speaker": "Graham Farmelo",
+      "start": 614,
+      "end": 617,
+      "text": "Twenty-one years old, just just a few days after his twenty-first birthday.",
+      "translation": "21岁，刚过完21岁生日没几天。"
+    },
+    {
+      "id": "s025c01",
+      "speaker": "Alok Jha",
+      "start": 617,
+      "end": 620,
+      "text": "And just explain to listeners as well what was in store for him, as far as you knew.",
+      "translation": "也请给听众讲讲，按当时的了解，等着他的是什么。"
+    },
+    {
+      "id": "s026c01",
+      "speaker": "Graham Farmelo",
+      "start": 620,
+      "end": 625.753,
+      "text": "Basically, he was probably going to die of pneumonia as his various bodily functions wither away.",
+      "translation": "基本就是，随着身体各项机能一点点衰退，他多半会死于肺炎（pneumonia）。"
+    },
+    {
+      "id": "s026c02",
+      "speaker": "Graham Farmelo",
+      "start": 625.753,
+      "end": 631.146,
+      "text": "A key thing, which when I first heard about Stephen Hawking, I hadn’t fully realised,",
+      "translation": "有一点我第一次听说霍金时并没完全意识到，"
+    },
+    {
+      "id": "s026c03",
+      "speaker": "Graham Farmelo",
+      "start": 631.146,
+      "end": 638.697,
+      "text": "was that it doesn’t destroy your brain function, but sadly, other things like your ability to walk, your ability to write,",
+      "translation": "这病并不毁掉大脑功能，但可惜，走路、写字这些能力，"
+    },
+    {
+      "id": "s026c04",
+      "speaker": "Graham Farmelo",
+      "start": 638.697,
+      "end": 641.213,
+      "text": "and even to breathe, they gradually reduce.",
+      "translation": "连呼吸，都会一点点变弱。"
+    },
+    {
+      "id": "s026c05",
+      "speaker": "Graham Farmelo",
+      "start": 641.213,
+      "end": 645.528,
+      "text": "And the research into MND at that time was really quite primitive.",
+      "translation": "而当时对运动神经元病（MND）的研究还非常原始。"
+    },
+    {
+      "id": "s026c06",
+      "speaker": "Graham Farmelo",
+      "start": 645.528,
+      "end": 647.326,
+      "text": "His father was a doctor.",
+      "translation": "他父亲是医生，"
+    },
+    {
+      "id": "s026c07",
+      "speaker": "Graham Farmelo",
+      "start": 647.326,
+      "end": 649.483,
+      "text": "And barely knew anything about it.",
+      "translation": "却几乎一无所知。"
+    },
+    {
+      "id": "s026c08",
+      "speaker": "Graham Farmelo",
+      "start": 649.483,
+      "end": 652,
+      "text": "He knew it was very bad news.",
+      "translation": "只清楚这是极坏的消息。"
+    },
+    {
+      "id": "s027c01",
+      "speaker": "Alok Jha",
+      "start": 652,
+      "end": 658.429,
+      "text": "So he was given this diagnosis at 21 after he’d had some falls and he couldn’t. That’s right.",
+      "translation": "所以21岁时，摔了几次、手脚不听使唤之后，他拿到了这个诊断。对。"
+    },
+    {
+      "id": "s027c02",
+      "speaker": "Alok Jha",
+      "start": 658.429,
+      "end": 662.714,
+      "text": "At university, which he wrote off as basically, well, that’s nothing. Yeah.",
+      "translation": "在大学里出过事，他当时基本当作「没事，没什么」。对。"
+    },
+    {
+      "id": "s027c03",
+      "speaker": "Alok Jha",
+      "start": 662.714,
+      "end": 664.143,
+      "text": "And then I suppose,",
+      "translation": "那我想问，"
+    },
+    {
+      "id": "s027c04",
+      "speaker": "Alok Jha",
+      "start": 664.143,
+      "end": 671.286,
+      "text": "am I right in thinking that with the prognosis that he might only survive for a few more years? Yeah.",
+      "translation": "既然诊断说他可能只剩几年可活，我这么理解对吧？对。"
+    },
+    {
+      "id": "s027c05",
+      "speaker": "Alok Jha",
+      "start": 671.286,
+      "end": 677.714,
+      "text": "Is it too simplistic to think that it focused him into thinking, I want to achieve something. Yes.",
+      "translation": "会不会说得太简单——这场病逼着他心想「我得做出点成就」，对。"
+    },
+    {
+      "id": "s027c06",
+      "speaker": "Alok Jha",
+      "start": 677.714,
+      "end": 682.0,
+      "text": "And therefore, I’m going to focus on my mind on physics. Yes.",
+      "translation": "于是把心思全放到物理上？对。"
+    },
+    {
+      "id": "s027c07",
+      "speaker": "Alok Jha",
+      "start": 682.0,
+      "end": 689.5,
+      "text": "And then we enter this sort of particular moment you said when Roger Penrose had come up with his singularity idea.",
+      "translation": "然后就进入您刚说的那个特殊时刻：罗杰·彭罗斯提出了奇点的想法。"
+    },
+    {
+      "id": "s027c08",
+      "speaker": "Alok Jha",
+      "start": 689.5,
+      "end": 691.286,
+      "text": "Let’s talk about the science.",
+      "translation": "咱们来讲讲科学吧。"
+    },
+    {
+      "id": "s027c09",
+      "speaker": "Alok Jha",
+      "start": 691.286,
+      "end": 699.143,
+      "text": "So you’ve talked about Roger Penrose, who is one of the greats, cosmology wise, won a Nobel Prize a few years ago.",
+      "translation": "您刚提到彭罗斯，他是宇宙学领域的巨头之一，几年前拿了诺贝尔奖。"
+    },
+    {
+      "id": "s027c10",
+      "speaker": "Alok Jha",
+      "start": 699.143,
+      "end": 702,
+      "text": "Just tell me what world was Stephen entering.",
+      "translation": "告诉我，斯蒂芬当时走进的是一个什么样的世界？"
+    },
+    {
+      "id": "s028c01",
+      "speaker": "Graham Farmelo",
+      "start": 702,
+      "end": 706.713,
+      "text": "Well, he was entering a world where the great Einstein’s theory had certain predictions,",
+      "translation": "他走进的世界里，爱因斯坦的伟大理论已经做出一些预言，"
+    },
+    {
+      "id": "s028c02",
+      "speaker": "Graham Farmelo",
+      "start": 706.713,
+      "end": 710.08,
+      "text": "but very little progress had been made towards realising them.",
+      "translation": "但要验证它们的进展少得可怜。"
+    },
+    {
+      "id": "s028c03",
+      "speaker": "Graham Farmelo",
+      "start": 710.08,
+      "end": 715.803,
+      "text": "And the two biggest ones of all were gravitational waves and what we now call black holes.",
+      "translation": "其中最大的两个，就是引力波（gravitational waves）和我们现在说的黑洞。"
+    },
+    {
+      "id": "s028c04",
+      "speaker": "Graham Farmelo",
+      "start": 715.803,
+      "end": 722.2,
+      "text": "Now, just to say what they are, gravitational waves are, in some sense, analogous to electromagnetic waves like light.",
+      "translation": "先说说它们是什么：引力波在某种意义上像光这样的电磁波。"
+    },
+    {
+      "id": "s028c05",
+      "speaker": "Graham Farmelo",
+      "start": 722.2,
+      "end": 723.883,
+      "text": "Like an infrared radiation, X-rays.",
+      "translation": "比如红外线、X射线。"
+    },
+    {
+      "id": "s028c06",
+      "speaker": "Graham Farmelo",
+      "start": 723.883,
+      "end": 728.933,
+      "text": "These are a kind of wave of electricity and magnetism that goes through empty space.",
+      "translation": "那些是穿过真空的电场和磁场波动。"
+    },
+    {
+      "id": "s028c07",
+      "speaker": "Graham Farmelo",
+      "start": 728.933,
+      "end": 731.627,
+      "text": "Gravitational waves are undulations that propagate through space-time.",
+      "translation": "引力波则是在时空（space-time）中传播的起伏。"
+    },
+    {
+      "id": "s028c08",
+      "speaker": "Graham Farmelo",
+      "start": 731.627,
+      "end": 733.983,
+      "text": "Especially noticeable when you have vast collisions.",
+      "translation": "在巨大的碰撞发生时尤其明显。"
+    },
+    {
+      "id": "s028c09",
+      "speaker": "Graham Farmelo",
+      "start": 733.983,
+      "end": 741.727,
+      "text": "Later, the sort of ones that we’re focusing on were between black holes or neutron stars and what have you. Now, black holes.",
+      "translation": "后面我们要重点聊的，是黑洞、中子星（neutron stars）之类相撞产生的引力波。现在说黑洞。"
+    },
+    {
+      "id": "s028c10",
+      "speaker": "Graham Farmelo",
+      "start": 741.727,
+      "end": 745.093,
+      "text": "The things that Einstein was writing made him very sceptical.",
+      "translation": "爱因斯坦写下的那些东西，让他自己都十分怀疑。"
+    },
+    {
+      "id": "s028c11",
+      "speaker": "Graham Farmelo",
+      "start": 745.093,
+      "end": 748.797,
+      "text": "He didn’t use the word black holes; it’s important to say,",
+      "translation": "要注意，他没用过「黑洞」这个词，"
+    },
+    {
+      "id": "s028c12",
+      "speaker": "Graham Farmelo",
+      "start": 748.797,
+      "end": 753.51,
+      "text": "but he didn’t like the idea of singularities in in the theory, for example.",
+      "translation": "比如他也不喜欢理论里出现奇点这种东西。"
+    },
+    {
+      "id": "s028c13",
+      "speaker": "Graham Farmelo",
+      "start": 753.51,
+      "end": 758.897,
+      "text": "But in Penrose’s hands, it becomes the path towards understanding what we now call black holes,",
+      "translation": "但在彭罗斯手里，这成了通往理解黑洞的路——"
+    },
+    {
+      "id": "s028c14",
+      "speaker": "Graham Farmelo",
+      "start": 758.897,
+      "end": 764.283,
+      "text": "which is a region of space into which anything can fall, but nothing can get out,",
+      "translation": "黑洞是这么一块空间：任何东西都能掉进去，却什么也出不来，"
+    },
+    {
+      "id": "s028c15",
+      "speaker": "Graham Farmelo",
+      "start": 764.283,
+      "end": 768.66,
+      "text": "and a region with such strong gravity that even light can’t escape it.",
+      "translation": "引力强到连光都逃不掉。"
+    },
+    {
+      "id": "s028c16",
+      "speaker": "Graham Farmelo",
+      "start": 768.66,
+      "end": 770.007,
+      "text": "Now, it’s really important.",
+      "translation": "有一点特别重要，"
+    },
+    {
+      "id": "s028c17",
+      "speaker": "Graham Farmelo",
+      "start": 770.007,
+      "end": 772.7,
+      "text": "To stress that in the nineteen sixties, right,",
+      "translation": "得强调一下：在六十年代，"
+    },
+    {
+      "id": "s028c18",
+      "speaker": "Graham Farmelo",
+      "start": 772.7,
+      "end": 779.097,
+      "text": "I’ve been told by people who were around then that they were basically seen as the sort of stuff",
+      "translation": "据当时在场的人告诉我，大家基本把这类东西当成"
+    },
+    {
+      "id": "s028c19",
+      "speaker": "Graham Farmelo",
+      "start": 779.097,
+      "end": 781.117,
+      "text": "that would give rise to smirks.",
+      "translation": "会惹人发笑的玩意儿。"
+    },
+    {
+      "id": "s028c20",
+      "speaker": "Graham Farmelo",
+      "start": 781.117,
+      "end": 784.147,
+      "text": "What if you talked about singularities and black holes?",
+      "translation": "你要是聊奇点、聊黑洞，别人会什么反应？"
+    },
+    {
+      "id": "s028c21",
+      "speaker": "Graham Farmelo",
+      "start": 784.147,
+      "end": 791.89,
+      "text": "Well, you talk about black holes, yeah, bit like you would if you were in a seminar on the Loch Ness monster, right?",
+      "translation": "聊黑洞啊，大概就像在一场讨论尼斯湖水怪（Loch Ness monster）的研讨会上开口，是吧？"
+    },
+    {
+      "id": "s028c22",
+      "speaker": "Graham Farmelo",
+      "start": 791.89,
+      "end": 796.603,
+      "text": "Okay, people are saying we’re going to find the yeah, sure you sure, right?",
+      "translation": "「行吧，咱们马上就找到它了」「是啊，你确定？」那种感觉。"
+    },
+    {
+      "id": "s028c23",
+      "speaker": "Graham Farmelo",
+      "start": 796.603,
+      "end": 798.287,
+      "text": "Yeah, and really good scientists.",
+      "translation": "而且说这话的，还是真正厉害的科学家。"
+    },
+    {
+      "id": "s028c24",
+      "speaker": "Graham Farmelo",
+      "start": 798.287,
+      "end": 800.98,
+      "text": "This is honestly not just experts in gravity.",
+      "translation": "这可不光是引力方面的专家，"
+    },
+    {
+      "id": "s028c25",
+      "speaker": "Graham Farmelo",
+      "start": 800.98,
+      "end": 803,
+      "text": "You’re talking about really smart people.",
+      "translation": "是脑子非常好使的一批人。"
+    },
+    {
+      "id": "s029c01",
+      "speaker": "Alok Jha",
+      "start": 803,
+      "end": 807.706,
+      "text": "So Roger Penrose had this idea of the singularity, which could be the central black hole.",
+      "translation": "所以彭罗斯的奇点想法，说的可能就是黑洞的中心。"
+    },
+    {
+      "id": "s029c02",
+      "speaker": "Alok Jha",
+      "start": 807.706,
+      "end": 813,
+      "text": "But what you’re saying is that when Stephen Hawking got into this, it was not a mainstream idea.",
+      "translation": "但您的意思是，霍金开始研究这个时，它并不是主流想法。"
+    },
+    {
+      "id": "s030c01",
+      "speaker": "Graham Farmelo",
+      "start": 813,
+      "end": 814,
+      "text": "Absolutely right.",
+      "translation": "完全正确。"
+    },
+    {
+      "id": "s031c01",
+      "speaker": "Alok Jha",
+      "start": 814,
+      "end": 816,
+      "text": "He was sticking his neck out.",
+      "translation": "他是在冒险出头（sticking his neck out）。"
+    },
+    {
+      "id": "s032c01",
+      "speaker": "Graham Farmelo",
+      "start": 816,
+      "end": 820.5,
+      "text": "He was, and even taking a big risk. He was. He really was. Let’s be clear.",
+      "translation": "没错，甚至担着很大的风险。的确如此。说清楚点，"
+    },
+    {
+      "id": "s032c02",
+      "speaker": "Graham Farmelo",
+      "start": 820.5,
+      "end": 826.406,
+      "text": "He was talking about doing mathematical work on phenomena, if you can call it like that, that nobody had observed, right?",
+      "translation": "他要给一些没人观测到的现象做数学计算——如果那也算现象的话，对吧？"
+    },
+    {
+      "id": "s032c03",
+      "speaker": "Graham Farmelo",
+      "start": 826.406,
+      "end": 830.906,
+      "text": "So you’re not talking about explaining something that an experimenter is giving you data on, right?",
+      "translation": "你不是在解释实验家递给你的数据，对吧？"
+    },
+    {
+      "id": "s032c04",
+      "speaker": "Graham Farmelo",
+      "start": 830.906,
+      "end": 834,
+      "text": "You’re basically saying if these things exist, these things will happen.",
+      "translation": "你是在说：假如这些东西存在，就会发生这些事。"
+    },
+    {
+      "id": "s033c01",
+      "speaker": "Alok Jha",
+      "start": 834,
+      "end": 836.105,
+      "text": "So where did Stephen Hawking take the singularity idea then?",
+      "translation": "那霍金后来把奇点的想法推到哪儿去了？"
+    },
+    {
+      "id": "s033c02",
+      "speaker": "Alok Jha",
+      "start": 836.105,
+      "end": 838,
+      "text": "Where does he go with with Roger Penrose’s idea?",
+      "translation": "他拿彭罗斯的想法做了什么？"
+    },
+    {
+      "id": "s034c01",
+      "speaker": "Graham Farmelo",
+      "start": 838,
+      "end": 843.312,
+      "text": "Well, one of the first things he did in the last year of Stephen’s PhD, and incidentally,",
+      "translation": "博士最后一年，他最早做的事之一——顺带说一句，"
+    },
+    {
+      "id": "s034c02",
+      "speaker": "Graham Farmelo",
+      "start": 843.312,
+      "end": 845.188,
+      "text": "that was when he really flowered.",
+      "translation": "那正是他真正开花结果的时候——"
+    },
+    {
+      "id": "s034c03",
+      "speaker": "Graham Farmelo",
+      "start": 845.188,
+      "end": 848.938,
+      "text": "He took Roger Penrose’s formalism and applied it to the entire universe,",
+      "translation": "是把彭罗斯的数学框架（formalism）拿过来，套到整个宇宙上，"
+    },
+    {
+      "id": "s034c04",
+      "speaker": "Graham Farmelo",
+      "start": 848.938,
+      "end": 853.312,
+      "text": "and showed that at the beginning of the universe is associated with a singularity.",
+      "translation": "证明宇宙的开端与一个奇点相连。"
+    },
+    {
+      "id": "s034c05",
+      "speaker": "Graham Farmelo",
+      "start": 853.312,
+      "end": 858,
+      "text": "And people think, “My goodness, this is an insight into the beginning of the universe.”",
+      "translation": "人们一看：「天哪，这可是对宇宙起源的洞见。」"
+    },
+    {
+      "id": "s035c01",
+      "speaker": "Alok Jha",
+      "start": 858,
+      "end": 861.818,
+      "text": "This is where he sees that the universe that we live in is expanding.",
+      "translation": "他看到我们身处的宇宙正在膨胀。"
+    },
+    {
+      "id": "s035c02",
+      "speaker": "Alok Jha",
+      "start": 861.818,
+      "end": 864,
+      "text": "So if you just wind the clock backwards.",
+      "translation": "所以只要把时钟往回倒。"
+    },
+    {
+      "id": "s036c01",
+      "speaker": "Alok Jha",
+      "start": 864,
+      "end": 865,
+      "text": "That’s right.",
+      "translation": "对。"
+    },
+    {
+      "id": "s037c01",
+      "speaker": "Alok Jha",
+      "start": 865,
+      "end": 869.041,
+      "text": "It gets more and more dense, which is very similar to what you might expect in a singularity,",
+      "translation": "宇宙就会越来越密，这很像奇点里的样子，"
+    },
+    {
+      "id": "s037c02",
+      "speaker": "Alok Jha",
+      "start": 869.041,
+      "end": 871.286,
+      "text": "where there’s lots of matter in a very small point.",
+      "translation": "也就是大量物质挤在极小的一点上。"
+    },
+    {
+      "id": "s037c03",
+      "speaker": "Alok Jha",
+      "start": 871.286,
+      "end": 876,
+      "text": "To wind it all the way back to the beginning, and you have a singularity at the beginning of the universe.",
+      "translation": "一路倒回最开头，宇宙开端就有一个奇点。"
+    },
+    {
+      "id": "s038c01",
+      "speaker": "Graham Farmelo",
+      "start": 876,
+      "end": 878.698,
+      "text": "And that was seen as a really imaginative.",
+      "translation": "这在当时被认为极富想象力。"
+    },
+    {
+      "id": "s038c02",
+      "speaker": "Graham Farmelo",
+      "start": 878.698,
+      "end": 881.058,
+      "text": "Roger himself was very impressed by it.",
+      "translation": "连彭罗斯本人都印象很深。"
+    },
+    {
+      "id": "s038c03",
+      "speaker": "Graham Farmelo",
+      "start": 881.058,
+      "end": 888.14,
+      "text": "In my book, I give Roger’s account of Stephen’s PhD, which is actually quite funny, I think, because first of all,",
+      "translation": "书里我写了彭罗斯回忆霍金读博的事，其实挺好笑的：先说好，"
+    },
+    {
+      "id": "s038c04",
+      "speaker": "Graham Farmelo",
+      "start": 888.14,
+      "end": 889.826,
+      "text": "Roger really admired the work.",
+      "translation": "彭罗斯真心佩服这份工作。"
+    },
+    {
+      "id": "s038c05",
+      "speaker": "Graham Farmelo",
+      "start": 889.826,
+      "end": 892.186,
+      "text": "But Stephen, it’s important to know this.",
+      "translation": "但有一点得知道，霍金，"
+    },
+    {
+      "id": "s038c06",
+      "speaker": "Graham Farmelo",
+      "start": 892.186,
+      "end": 894.209,
+      "text": "We haven’t mentioned it so far.",
+      "translation": "我们前面还没提过，"
+    },
+    {
+      "id": "s038c07",
+      "speaker": "Graham Farmelo",
+      "start": 894.209,
+      "end": 896.907,
+      "text": "Stephen was not a naturally gifted mathematician, right?",
+      "translation": "天生并不是数学高手，对吧？"
+    },
+    {
+      "id": "s038c08",
+      "speaker": "Graham Farmelo",
+      "start": 896.907,
+      "end": 902.977,
+      "text": "Stephen got a second-class pass at university, and when he went up to Cambridge, his supervisor said, “Well,",
+      "translation": "霍金在大学只拿到二等成绩（second-class pass），到剑桥时导师说：「嗯，"
+    },
+    {
+      "id": "s038c09",
+      "speaker": "Graham Farmelo",
+      "start": 902.977,
+      "end": 905,
+      "text": "we’ll steer away from the really.”",
+      "translation": "咱们得绕开真正难的那部分。」"
+    },
+    {
+      "id": "s039c01",
+      "speaker": "Alok Jha",
+      "start": 905,
+      "end": 907,
+      "text": "Are you good enough to be doing this? Oh, not quite.",
+      "translation": "「是嫌我水平不够做这个吗？」哦，不完全是。"
+    },
+    {
+      "id": "s040c01",
+      "speaker": "Graham Farmelo",
+      "start": 907,
+      "end": 908.167,
+      "text": "Oh, not quite that.",
+      "translation": "倒也不是那个意思。"
+    },
+    {
+      "id": "s040c02",
+      "speaker": "Graham Farmelo",
+      "start": 908.167,
+      "end": 911.083,
+      "text": "But you know, this general relativity stuff is really tough.",
+      "translation": "但广义相对论这东西实在太难了。"
+    },
+    {
+      "id": "s040c03",
+      "speaker": "Graham Farmelo",
+      "start": 911.083,
+      "end": 916.917,
+      "text": "And Stephen said, “I came here to do cosmology, and that’s what I’m gonna do.” Bloody mindedness, so to speak.",
+      "translation": "霍金说：「我就是来学宇宙学的，我就要做这个。」可以说是一股轴劲儿（bloody-mindedness）。"
+    },
+    {
+      "id": "s040c04",
+      "speaker": "Graham Farmelo",
+      "start": 916.917,
+      "end": 919.25,
+      "text": "You know, and he completely won his case.",
+      "translation": "最后他完全说服了导师。"
+    },
+    {
+      "id": "s040c05",
+      "speaker": "Graham Farmelo",
+      "start": 919.25,
+      "end": 921.0,
+      "text": "But it wasn’t easy for him.",
+      "translation": "可这对他并不轻松。"
+    },
+    {
+      "id": "s040c06",
+      "speaker": "Graham Farmelo",
+      "start": 921.0,
+      "end": 926.25,
+      "text": "He said quite clearly in his memoir and elsewhere that he struggled to understand this theory at first.",
+      "translation": "他在回忆录和其他地方都直说，一开始理解这套理论很吃力。"
+    },
+    {
+      "id": "s040c07",
+      "speaker": "Graham Farmelo",
+      "start": 926.25,
+      "end": 929.458,
+      "text": "He was very very bright, but he was finding it difficult.",
+      "translation": "他脑子非常灵，但还是觉得难。"
+    },
+    {
+      "id": "s040c08",
+      "speaker": "Graham Farmelo",
+      "start": 929.458,
+      "end": 932.083,
+      "text": "It’s a very difficult theory to deal with. Right.",
+      "translation": "要啃下这门理论真不容易。对。"
+    },
+    {
+      "id": "s040c09",
+      "speaker": "Graham Farmelo",
+      "start": 932.083,
+      "end": 936.75,
+      "text": "But Stephen got his head down and he went to the most advanced classes in mathematics.",
+      "translation": "但霍金埋头苦干，去上了最难的数学课。"
+    },
+    {
+      "id": "s040c10",
+      "speaker": "Graham Farmelo",
+      "start": 936.75,
+      "end": 943.167,
+      "text": "He started to tutor the natural sciences syllabuses with mathematics in it to make sure he was just ahead of the students.",
+      "translation": "他开始给带数学内容的自然科学课程做辅导（tutor），好确保自己总比学生快一步。"
+    },
+    {
+      "id": "s040c11",
+      "speaker": "Graham Farmelo",
+      "start": 943.167,
+      "end": 949.0,
+      "text": "So he really basically addressed that potential weakness in his game and became someone who was very competent in dealing",
+      "translation": "他基本就是补上了自己这块短板，变得很擅长处理"
+    },
+    {
+      "id": "s040c12",
+      "speaker": "Graham Farmelo",
+      "start": 949.0,
+      "end": 952.208,
+      "text": "with this algebraic geometry and topology and stuff like that. Right.",
+      "translation": "代数几何（algebraic geometry）和拓扑学（topology）这类东西。对。"
+    },
+    {
+      "id": "s040c13",
+      "speaker": "Graham Farmelo",
+      "start": 952.208,
+      "end": 956,
+      "text": "So, got to say, I’m enormously impressed with what he did by there.",
+      "translation": "所以必须说，他做到的这些让我非常佩服。"
+    },
+    {
+      "id": "s041c01",
+      "speaker": "Alok Jha",
+      "start": 956,
+      "end": 960,
+      "text": "So the Big Bang being a singularity is one of the things that he is well known for.",
+      "translation": "「大爆炸（Big Bang）是个奇点」，是他最出名的观点之一。"
+    },
+    {
+      "id": "s042c01",
+      "speaker": "Alok Jha",
+      "start": 960,
+      "end": 961,
+      "text": "Yeah.",
+      "translation": "对。"
+    },
+    {
+      "id": "s043c01",
+      "speaker": "Alok Jha",
+      "start": 961,
+      "end": 965.675,
+      "text": "And that sort of set him off on this path of trying to understand black holes.",
+      "translation": "这也把他带上了解释黑洞的路。"
+    },
+    {
+      "id": "s043c02",
+      "speaker": "Alok Jha",
+      "start": 965.675,
+      "end": 969.474,
+      "text": "Black holes are interesting from a physics point of view for many reasons,",
+      "translation": "黑洞从物理角度看有意思的地方很多，"
+    },
+    {
+      "id": "s043c03",
+      "speaker": "Alok Jha",
+      "start": 969.474,
+      "end": 975.61,
+      "text": "but one of them is that they are the boundary between the two great ideas of the 20th century in physics,",
+      "translation": "其中之一是：它正处在20世纪物理学两大思想的交界处，"
+    },
+    {
+      "id": "s043c04",
+      "speaker": "Alok Jha",
+      "start": 975.61,
+      "end": 980.286,
+      "text": "which is general relativity, which we’ve talked about, Albert Einstein’s idea of gravity, and quantum physics,",
+      "translation": "一个是我们说过的广义相对论，也就是爱因斯坦的引力理论；另一个是量子物理（quantum physics），"
+    },
+    {
+      "id": "s043c05",
+      "speaker": "Alok Jha",
+      "start": 980.286,
+      "end": 983.208,
+      "text": "which is the sort of physics of the subatomic world.",
+      "translation": "也就是研究亚原子世界的物理。"
+    },
+    {
+      "id": "s043c06",
+      "speaker": "Alok Jha",
+      "start": 983.208,
+      "end": 986.714,
+      "text": "Of course, these two theories don’t work together, but with black holes,",
+      "translation": "当然，这两套理论互相打架，可碰到黑洞，"
+    },
+    {
+      "id": "s043c07",
+      "speaker": "Alok Jha",
+      "start": 986.714,
+      "end": 990.805,
+      "text": "you have to make them work together because they are all about tiny particles.",
+      "translation": "你就得让它们协同工作，因为涉及的都是极小的粒子。"
+    },
+    {
+      "id": "s043c08",
+      "speaker": "Alok Jha",
+      "start": 990.805,
+      "end": 991.974,
+      "text": "And tiny, tiny things,",
+      "translation": "极小极小的东西，"
+    },
+    {
+      "id": "s043c09",
+      "speaker": "Alok Jha",
+      "start": 991.974,
+      "end": 997.526,
+      "text": "but they have such enormous amounts of mass and gravity that you’ve got to somehow make the physics work.",
+      "translation": "却又带着巨大的质量和引力，所以总得想办法把物理讲通。"
+    },
+    {
+      "id": "s043c10",
+      "speaker": "Alok Jha",
+      "start": 997.526,
+      "end": 1003.955,
+      "text": "Yeah, so black holes are the sort of, kind of the cool sort of way of trying to unify these ideas together,",
+      "translation": "对，黑洞有点像把这两套想法统一起来的酷炫路子，"
+    },
+    {
+      "id": "s043c11",
+      "speaker": "Alok Jha",
+      "start": 1003.955,
+      "end": 1006,
+      "text": "but also understand something about the cosmology.",
+      "translation": "顺便也能多懂一点宇宙学。"
+    },
+    {
+      "id": "s044c01",
+      "speaker": "Graham Farmelo",
+      "start": 1006,
+      "end": 1011.514,
+      "text": "If I may say so, what you describe very vividly there—that is a little bit post-Hawking, yeah.",
+      "translation": "容我说一句，您刚才这番描述很生动，不过它多少带点「后霍金」（post-Hawking）的味道，对。"
+    },
+    {
+      "id": "s044c02",
+      "speaker": "Graham Farmelo",
+      "start": 1011.514,
+      "end": 1016.703,
+      "text": "Because before Stephen did his most consequential work, for which he’s most famous, rightly, rightly so,",
+      "translation": "因为在斯蒂芬做出他最重要、也最当之无愧出名的成果之前，"
+    },
+    {
+      "id": "s044c03",
+      "speaker": "Graham Farmelo",
+      "start": 1016.703,
+      "end": 1019.297,
+      "text": "black holes were described by classical general relativity.",
+      "translation": "黑洞是用经典广义相对论来描述的。"
+    },
+    {
+      "id": "s044c04",
+      "speaker": "Graham Farmelo",
+      "start": 1019.297,
+      "end": 1024.811,
+      "text": "That’s the general relativity theory of gravity that Einstein presented to the world in late 1915. Right.",
+      "translation": "也就是爱因斯坦1915年底公之于世的广义相对论引力理论。对。"
+    },
+    {
+      "id": "s044c05",
+      "speaker": "Graham Farmelo",
+      "start": 1024.811,
+      "end": 1030.324,
+      "text": "In the early 70s, people—it is true—were talking about where’s gravity, where’s quantum mechanics in this, right?",
+      "translation": "七十年代初，大家确实在讨论：引力在哪儿？量子力学（quantum mechanics）又在哪儿？对吧？"
+    },
+    {
+      "id": "s044c06",
+      "speaker": "Graham Farmelo",
+      "start": 1030.324,
+      "end": 1031.622,
+      "text": "And what he did.",
+      "translation": "而他所做的是，"
+    },
+    {
+      "id": "s044c07",
+      "speaker": "Graham Farmelo",
+      "start": 1031.622,
+      "end": 1037.135,
+      "text": "Was after hearing what he regarded as unsatisfactory work done in Russia by some brilliant physicists there,",
+      "translation": "在听了苏联几位出色物理学家做的、他觉得并不令人满意的工作之后，"
+    },
+    {
+      "id": "s044c08",
+      "speaker": "Graham Farmelo",
+      "start": 1037.135,
+      "end": 1043.946,
+      "text": "he started to get interested in what the behaviour of particles might be near the outer boundary of a black hole,",
+      "translation": "开始对黑洞外边界附近粒子的行为产生兴趣，"
+    },
+    {
+      "id": "s044c09",
+      "speaker": "Graham Farmelo",
+      "start": 1043.946,
+      "end": 1051.081,
+      "text": "and it was that calculation which I’ve got to say I still regard as one of the great achievements of twentieth-century physics.",
+      "translation": "而那次计算，我到现在都认为，是二十世纪物理学最伟大的成就之一。"
+    },
+    {
+      "id": "s044c10",
+      "speaker": "Graham Farmelo",
+      "start": 1051.081,
+      "end": 1052.703,
+      "text": "Well, let’s talk about it.",
+      "translation": "那咱们就来讲讲它。"
+    },
+    {
+      "id": "s044c11",
+      "speaker": "Graham Farmelo",
+      "start": 1052.703,
+      "end": 1054,
+      "text": "Yes, by all means.",
+      "translation": "请讲。"
+    },
+    {
+      "id": "s045c01",
+      "speaker": "Alok Jha",
+      "start": 1054,
+      "end": 1055.026,
+      "text": "Let’s talk about it.",
+      "translation": "咱们来讲讲。"
+    },
+    {
+      "id": "s045c02",
+      "speaker": "Alok Jha",
+      "start": 1055.026,
+      "end": 1057.846,
+      "text": "Let’s talk about it because this boundary is the interesting place.",
+      "translation": "讲讲它，因为这道边界最有意思。"
+    },
+    {
+      "id": "s045c03",
+      "speaker": "Alok Jha",
+      "start": 1057.846,
+      "end": 1060.923,
+      "text": "This boundary at the edge of a black hole, the event horizon.",
+      "translation": "黑洞边缘的这道边界，叫事件视界（event horizon）。"
+    },
+    {
+      "id": "s045c04",
+      "speaker": "Alok Jha",
+      "start": 1060.923,
+      "end": 1064.513,
+      "text": "Because once you know or acknowledge that black holes do exist, as you said,",
+      "translation": "因为一旦像您说的，大家认可黑洞确实存在，"
+    },
+    {
+      "id": "s045c05",
+      "speaker": "Alok Jha",
+      "start": 1064.513,
+      "end": 1068.359,
+      "text": "people used to laugh at it in the sixties, and you know, at some point,",
+      "translation": "六十年代还有人笑话它，可到了某个时候，"
+    },
+    {
+      "id": "s045c06",
+      "speaker": "Alok Jha",
+      "start": 1068.359,
+      "end": 1074,
+      "text": "it becomes a thing that people at the edge of physics are really studying, and Stephen Hawking is one of those people.",
+      "translation": "它成了站在物理学前沿的人认真研究的东西，斯蒂芬·霍金就是其中之一。"
+    },
+    {
+      "id": "s046c01",
+      "speaker": "Graham Farmelo",
+      "start": 1074,
+      "end": 1080.538,
+      "text": "Well, he did these calculations on his own, just to say that he was losing the ability to write equations.",
+      "translation": "这些计算他是自己做的——顺带说一句，他正渐渐失去写公式的能力。"
+    },
+    {
+      "id": "s046c02",
+      "speaker": "Graham Farmelo",
+      "start": 1080.538,
+      "end": 1086.75,
+      "text": "He hadn’t quite lost it, but if you look at the stuff he was writing out at the time,",
+      "translation": "还没完全失去，但看他当时手写的东西，"
+    },
+    {
+      "id": "s046c03",
+      "speaker": "Graham Farmelo",
+      "start": 1086.75,
+      "end": 1092.308,
+      "text": "he would be fortunate on a page of A4 if he could write two short equations down.",
+      "translation": "一页A4纸上能勉强写下两道短公式就算走运了。"
+    },
+    {
+      "id": "s046c04",
+      "speaker": "Graham Farmelo",
+      "start": 1092.308,
+      "end": 1095.904,
+      "text": "So a lot of this was going on in his head,",
+      "translation": "所以很多推演是在他脑子里完成的，"
+    },
+    {
+      "id": "s046c05",
+      "speaker": "Graham Farmelo",
+      "start": 1095.904,
+      "end": 1100.808,
+      "text": "and he did a calculation about the behaviour of particles in very strongly warped space-time,",
+      "translation": "他算的是粒子在极度弯曲的时空里的行为，"
+    },
+    {
+      "id": "s046c06",
+      "speaker": "Graham Farmelo",
+      "start": 1100.808,
+      "end": 1104.404,
+      "text": "and he was talking to some of his colleagues about how.",
+      "translation": "还跟几位同事聊起过过程中的一个情况："
+    },
+    {
+      "id": "s046c07",
+      "speaker": "Graham Farmelo",
+      "start": 1104.404,
+      "end": 1106.365,
+      "text": "When he was doing these calculations,",
+      "translation": "做这些计算的时候，"
+    },
+    {
+      "id": "s046c08",
+      "speaker": "Graham Farmelo",
+      "start": 1106.365,
+      "end": 1113.231,
+      "text": "there was something funny going on because there was a spectrum of stuff basically around this outer boundary of black holes.",
+      "translation": "有点古怪的事在发生，黑洞外边界周围出现了一整片谱（spectrum）。"
+    },
+    {
+      "id": "s046c09",
+      "speaker": "Graham Farmelo",
+      "start": 1113.231,
+      "end": 1118.135,
+      "text": "And as far as I can tell, and you can’t do it to the day,",
+      "translation": "据我了解，具体哪一天已经查不清了，"
+    },
+    {
+      "id": "s046c10",
+      "speaker": "Graham Farmelo",
+      "start": 1118.135,
+      "end": 1123.365,
+      "text": "but he gave a seminar to Roger Penrose’s group in Oxford towards the end of 1973.",
+      "translation": "但1973年年底，他在牛津给罗杰·彭罗斯的团队做过一场报告。"
+    },
+    {
+      "id": "s046c11",
+      "speaker": "Graham Farmelo",
+      "start": 1123.365,
+      "end": 1128.596,
+      "text": "He didn’t mention this probably because you wouldn’t want to give Roger Penrose your best idea.",
+      "translation": "他大概没提这件事，毕竟谁也不想把最好的点子白送给彭罗斯。"
+    },
+    {
+      "id": "s046c12",
+      "speaker": "Graham Farmelo",
+      "start": 1128.596,
+      "end": 1132.192,
+      "text": "But it’s perfectly reasonable he wanted to keep it to himself.",
+      "translation": "不过他想先留着自己琢磨，也完全说得通。"
+    },
+    {
+      "id": "s046c13",
+      "speaker": "Graham Farmelo",
+      "start": 1132.192,
+      "end": 1135.788,
+      "text": "And around Christmas, he was reaching the peak of this, right?",
+      "translation": "到圣诞节前后，他差不多摸到了最关键的地方，对吧？"
+    },
+    {
+      "id": "s046c14",
+      "speaker": "Graham Farmelo",
+      "start": 1135.788,
+      "end": 1139.058,
+      "text": "And he basically concluded those calculations in very early January,",
+      "translation": "然后在次年一月初，他基本算完了，"
+    },
+    {
+      "id": "s046c15",
+      "speaker": "Graham Farmelo",
+      "start": 1139.058,
+      "end": 1144.942,
+      "text": "and that’s when he concluded that if you apply quantum mechanics to the theory of a black hole,",
+      "translation": "正是在那时他得出结论：如果把量子力学用到黑洞理论上——"
+    },
+    {
+      "id": "s046c16",
+      "speaker": "Graham Farmelo",
+      "start": 1144.942,
+      "end": 1152.135,
+      "text": "which is incidentally extremely difficult to do, then the equations tell you that the black hole must be radiating continuously forever, right?",
+      "translation": "顺带说一句，这做起来极难——方程会告诉你，黑洞必须永远不停地辐射（radiating），对吧？"
+    },
+    {
+      "id": "s046c17",
+      "speaker": "Graham Farmelo",
+      "start": 1152.135,
+      "end": 1156.712,
+      "text": "Which is the opposite of what you think a black hole should be doing.",
+      "translation": "这跟大家以为的黑洞该干的事正好相反。"
+    },
+    {
+      "id": "s046c18",
+      "speaker": "Graham Farmelo",
+      "start": 1156.712,
+      "end": 1159,
+      "text": "We’ve people before thought black holes completely.",
+      "translation": "以前人们觉得黑洞完全……"
+    },
+    {
+      "id": "s047c01",
+      "speaker": "Alok Jha",
+      "start": 1159,
+      "end": 1164,
+      "text": "Black holes are by definition black and suck in light, and nothing escapes. Nothing escapes.",
+      "translation": "按定义，黑洞就是黑的，把光吸进去，什么都逃不出来。什么都逃不出来。"
+    },
+    {
+      "id": "s048c01",
+      "speaker": "Graham Farmelo",
+      "start": 1164,
+      "end": 1164.623,
+      "text": "This radiation.",
+      "translation": "可这种辐射……"
+    },
+    {
+      "id": "s048c02",
+      "speaker": "Graham Farmelo",
+      "start": 1164.623,
+      "end": 1169.292,
+      "text": "Well, that is an artefact of the application of quantum mechanics to the black hole.",
+      "translation": "嗯，那是把量子力学套到黑洞上算出来的效应（artefact）。"
+    },
+    {
+      "id": "s048c03",
+      "speaker": "Graham Farmelo",
+      "start": 1169.292,
+      "end": 1173.651,
+      "text": "Now, I’ve got to say that when taken through that calculation by real experts,",
+      "translation": "我得说，后来真正懂行的专家带着我把那次计算一步步过了一遍，"
+    },
+    {
+      "id": "s048c04",
+      "speaker": "Graham Farmelo",
+      "start": 1173.651,
+      "end": 1176.764,
+      "text": "two or three people who were educating me in this.",
+      "translation": "有那么两三位给我讲过这事儿的人，"
+    },
+    {
+      "id": "s048c05",
+      "speaker": "Graham Farmelo",
+      "start": 1176.764,
+      "end": 1182.991,
+      "text": "Including Bob Wald, who was one of the great experts on it, it is amazing how he finished that calculation.",
+      "translation": "其中包括这方面的顶级专家鲍勃·瓦尔德（Bob Wald），我都惊了：他居然把计算做成了。"
+    },
+    {
+      "id": "s048c06",
+      "speaker": "Graham Farmelo",
+      "start": 1182.991,
+      "end": 1190.774,
+      "text": "I mean, Bob told me I think there were three or four times when any good physicist would say, “Well, it’s hopeless. It’s hopeless,” right?",
+      "translation": "鲍勃跟我说，大概有三四次，换个好物理学家都会说「算了，没戏，根本没戏」，对吧？"
+    },
+    {
+      "id": "s048c07",
+      "speaker": "Graham Farmelo",
+      "start": 1190.774,
+      "end": 1192.642,
+      "text": "And yet he overcame those boundaries.",
+      "translation": "可他一次次闯了过去。"
+    },
+    {
+      "id": "s048c08",
+      "speaker": "Graham Farmelo",
+      "start": 1192.642,
+      "end": 1195.443,
+      "text": "I mean, it is a total tour de force.",
+      "translation": "这简直是一场漂亮的绝活（tour de force）。"
+    },
+    {
+      "id": "s048c09",
+      "speaker": "Graham Farmelo",
+      "start": 1195.443,
+      "end": 1197,
+      "text": "What we’re talking about here.",
+      "translation": "说的就是这份工作。"
+    },
+    {
+      "id": "s049c01",
+      "speaker": "Alok Jha",
+      "start": 1197,
+      "end": 1200.167,
+      "text": "Is Hawking radiation what’s become known as Hawking radiation?",
+      "translation": "这就是后来所说的「霍金辐射」（Hawking radiation）吧？"
+    },
+    {
+      "id": "s049c02",
+      "speaker": "Alok Jha",
+      "start": 1200.167,
+      "end": 1207.556,
+      "text": "The idea that black holes are radiating, which is surprising in itself, and that the black hole becomes smaller and smaller,",
+      "translation": "黑洞在往外辐射，这事本身就够让人意外，而且黑洞还会越变越小，"
+    },
+    {
+      "id": "s049c03",
+      "speaker": "Alok Jha",
+      "start": 1207.556,
+      "end": 1210.37,
+      "text": "and at some point it will disappear, explode,",
+      "translation": "到某个时候就会消失、炸掉，"
+    },
+    {
+      "id": "s049c04",
+      "speaker": "Alok Jha",
+      "start": 1210.37,
+      "end": 1216,
+      "text": "and it gives a dynamism to black holes that perhaps no one had thought existed before.",
+      "translation": "这就给黑洞添了一种以前大概没人想到过的动感。"
+    },
+    {
+      "id": "s050c01",
+      "speaker": "Graham Farmelo",
+      "start": 1216,
+      "end": 1217.05,
+      "text": "That’s exactly right.",
+      "translation": "完全正确。"
+    },
+    {
+      "id": "s050c02",
+      "speaker": "Graham Farmelo",
+      "start": 1217.05,
+      "end": 1221.6,
+      "text": "But the picture of a black hole, as you’ve just so eloquently said,",
+      "translation": "而您刚那么生动描述的黑洞形象，"
+    },
+    {
+      "id": "s050c03",
+      "speaker": "Graham Farmelo",
+      "start": 1221.6,
+      "end": 1226.85,
+      "text": "went from basically a completely dead star to something that is radiating all the time.",
+      "translation": "基本从一颗彻底死掉的星，变成了一个一直在辐射的东西。"
+    },
+    {
+      "id": "s050c04",
+      "speaker": "Graham Farmelo",
+      "start": 1226.85,
+      "end": 1230,
+      "text": "Yeah, I mean, it really was a massive change.",
+      "translation": "对，这真是天翻地覆的变化。"
+    },
+    {
+      "id": "s051c01",
+      "speaker": "Alok Jha",
+      "start": 1230,
+      "end": 1234.471,
+      "text": "So you know you’ve got the Big Bang singularity idea, you’ve got Hawking radiation.",
+      "translation": "所以您既有大爆炸奇点的想法，又有霍金辐射，"
+    },
+    {
+      "id": "s051c02",
+      "speaker": "Alok Jha",
+      "start": 1234.471,
+      "end": 1236.067,
+      "text": "There are others as well.",
+      "translation": "还有别的成果。"
+    },
+    {
+      "id": "s051c03",
+      "speaker": "Alok Jha",
+      "start": 1236.067,
+      "end": 1243.092,
+      "text": "One thing I’d like to know from your sort of benefit of hindsight now and the evidence that’s gathered since both these",
+      "translation": "我想借您现在的后见之明，还有这些年来攒下的证据问一句：刚才聊的这两个想法，"
+    },
+    {
+      "id": "s051c04",
+      "speaker": "Alok Jha",
+      "start": 1243.092,
+      "end": 1246.286,
+      "text": "ideas that we’ve talked about they’re still theoretical physics ideas.",
+      "translation": "毕竟都还只是理论物理上的想法，"
+    },
+    {
+      "id": "s051c05",
+      "speaker": "Alok Jha",
+      "start": 1246.286,
+      "end": 1249.16,
+      "text": "Yeah, you need to have some contact with reality.",
+      "translation": "对，总得跟现实对上号。"
+    },
+    {
+      "id": "s051c06",
+      "speaker": "Alok Jha",
+      "start": 1249.16,
+      "end": 1252.992,
+      "text": "Evidence is the only thing that determines whether the theories are true.",
+      "translation": "只有证据才能判定一个理论对不对。"
+    },
+    {
+      "id": "s051c07",
+      "speaker": "Alok Jha",
+      "start": 1252.992,
+      "end": 1257.782,
+      "text": "A theorist could have millions of ideas, give you lots of understanding of the universe,",
+      "translation": "理论学家能冒出成千上万个点子，帮你把宇宙理解得很透彻，"
+    },
+    {
+      "id": "s051c08",
+      "speaker": "Alok Jha",
+      "start": 1257.782,
+      "end": 1260.975,
+      "text": "but it isn’t actually scientifically true until you have evidence.",
+      "translation": "可没有证据，就不能说它在科学上成立。"
+    },
+    {
+      "id": "s051c09",
+      "speaker": "Alok Jha",
+      "start": 1260.975,
+      "end": 1262.571,
+      "text": "So in the decades since.",
+      "translation": "那么在这之后的几十年里，"
+    },
+    {
+      "id": "s051c10",
+      "speaker": "Alok Jha",
+      "start": 1262.571,
+      "end": 1268,
+      "text": "What do we know about how well Stephen Hawking’s ideas have travelled and become actually scientific fact?",
+      "translation": "霍金的这些想法走得有多远，哪些已经成了真正的科学事实？"
+    },
+    {
+      "id": "s052c01",
+      "speaker": "Graham Farmelo",
+      "start": 1268,
+      "end": 1270.483,
+      "text": "Well, I have to make an admission here.",
+      "translation": "我得先承认一点。"
+    },
+    {
+      "id": "s052c02",
+      "speaker": "Graham Farmelo",
+      "start": 1270.483,
+      "end": 1277,
+      "text": "I don’t know of any black hole theorist who would deny that black holes radiate, and that Hawking radiation is real.",
+      "translation": "我认识的理论黑洞物理学家里，没有一个否认黑洞会辐射、否认霍金辐射是真实的。"
+    },
+    {
+      "id": "s053c01",
+      "speaker": "Alok Jha",
+      "start": 1277,
+      "end": 1278,
+      "text": "Do we have evidence for it?",
+      "translation": "那有证据吗？"
+    },
+    {
+      "id": "s054c01",
+      "speaker": "Graham Farmelo",
+      "start": 1278,
+      "end": 1278.759,
+      "text": "Right, right.",
+      "translation": "对，对。"
+    },
+    {
+      "id": "s054c02",
+      "speaker": "Graham Farmelo",
+      "start": 1278.759,
+      "end": 1281.034,
+      "text": "We have a word for it.",
+      "translation": "我们给它起了名字。"
+    },
+    {
+      "id": "s054c03",
+      "speaker": "Graham Farmelo",
+      "start": 1281.034,
+      "end": 1289,
+      "text": "But where, as you rightly say, since Newton and his colleagues, what we demand is we demand observations or experimental evidence.",
+      "translation": "但正如您说的，自牛顿（Newton）和同辈以来，我们要求的是观测证据或实验证据。"
+    },
+    {
+      "id": "s055c01",
+      "speaker": "Alok Jha",
+      "start": 1289,
+      "end": 1291,
+      "text": "We need to see that black hole radiating away. We do.",
+      "translation": "得亲眼看见那个黑洞在一点点辐射掉。对，确实得看见。"
+    },
+    {
+      "id": "s056c01",
+      "speaker": "Graham Farmelo",
+      "start": 1291,
+      "end": 1294.875,
+      "text": "We do, and we need to see Stephen’s formula for these things proven.",
+      "translation": "得看见，还得验证斯蒂芬给出的公式。"
+    },
+    {
+      "id": "s056c02",
+      "speaker": "Graham Farmelo",
+      "start": 1294.875,
+      "end": 1298.452,
+      "text": "Right now, that hasn’t been done, and it was actually a sadness.",
+      "translation": "到现在还没做到，这对他来说其实挺遗憾的。"
+    },
+    {
+      "id": "s056c03",
+      "speaker": "Graham Farmelo",
+      "start": 1298.452,
+      "end": 1303.221,
+      "text": "For Stephen, you see, I’m not going to say impossible, but incredibly difficult to observe that.",
+      "translation": "您看，我不敢说绝无可能，但要观测到那个效应实在太难了。"
+    },
+    {
+      "id": "s056c04",
+      "speaker": "Graham Farmelo",
+      "start": 1303.221,
+      "end": 1308.587,
+      "text": "And as we speak here, nobody has actually said this is clear, demonstrable evidence of Hawking radiation. Yeah.",
+      "translation": "就在咱们说话这会儿，还没有谁拿出清楚、可验证的证据证明霍金辐射存在。对。"
+    },
+    {
+      "id": "s056c05",
+      "speaker": "Graham Farmelo",
+      "start": 1308.587,
+      "end": 1315.144,
+      "text": "But as I said, I don’t know anybody at the frontiers of that subject who would say that is a wrong calculation.",
+      "translation": "但如前所说，这个领域的前沿研究者里，我没见过谁说那次计算是错的。"
+    },
+    {
+      "id": "s056c06",
+      "speaker": "Graham Farmelo",
+      "start": 1315.144,
+      "end": 1319.615,
+      "text": "And they are still working, yeah, on refining the theories that Stephen published in 1974.",
+      "translation": "而且他们到现在还在完善斯蒂芬1974年发表的理论。对。"
+    },
+    {
+      "id": "s056c07",
+      "speaker": "Graham Farmelo",
+      "start": 1319.615,
+      "end": 1322,
+      "text": "Well, that’s that’s the key thing, isn’t it?",
+      "translation": "嗯，这才是关键，对吧？"
+    },
+    {
+      "id": "s057c01",
+      "speaker": "Alok Jha",
+      "start": 1322,
+      "end": 1324.286,
+      "text": "Well, that’s that’s the key thing, isn’t it?",
+      "translation": "嗯，这才是关键，对吧？"
+    },
+    {
+      "id": "s057c02",
+      "speaker": "Alok Jha",
+      "start": 1324.286,
+      "end": 1327.714,
+      "text": "With a lot of these theories, yes, you do need the evidence.",
+      "translation": "这类理论确实都需要证据。"
+    },
+    {
+      "id": "s057c03",
+      "speaker": "Alok Jha",
+      "start": 1327.714,
+      "end": 1332.857,
+      "text": "But in many cases, there’s many examples of theories of people making predictions that take maybe seventy years.",
+      "translation": "但很多情形下，不少理论从预言到被证实要等上大概七十年，"
+    },
+    {
+      "id": "s057c04",
+      "speaker": "Alok Jha",
+      "start": 1332.857,
+      "end": 1336.286,
+      "text": "I’m thinking about the Higgs boson here to be actually proven true.",
+      "translation": "我想的是希格斯玻色子（Higgs boson）。"
+    },
+    {
+      "id": "s057c05",
+      "speaker": "Alok Jha",
+      "start": 1336.286,
+      "end": 1340,
+      "text": "Everyone is nonetheless built lots of things upon them and assumes they’re right.",
+      "translation": "可大家照样在它们上面建了好多东西，默认它们是对的。"
+    },
+    {
+      "id": "s058c01",
+      "speaker": "Graham Farmelo",
+      "start": 1340,
+      "end": 1345.503,
+      "text": "Yes, but what was a big disappointment for Stephen was that his work was never rewarded with a Nobel Prize.",
+      "translation": "是啊，但让斯蒂芬很失落的是，他的成果始终没拿到诺贝尔奖。"
+    },
+    {
+      "id": "s058c02",
+      "speaker": "Graham Farmelo",
+      "start": 1345.503,
+      "end": 1351.557,
+      "text": "He was nominated for one within a year of doing that calculation, and I know because they told me off the record,",
+      "translation": "算出那个结果不到一年，他就获得了提名——这事我知道，是有人私下告诉我的，"
+    },
+    {
+      "id": "s058c03",
+      "speaker": "Graham Farmelo",
+      "start": 1351.557,
+      "end": 1355.409,
+      "text": "dozens of people nominated him because they said this has got to be right.",
+      "translation": "有几十个人提名他，都说这肯定是对的。"
+    },
+    {
+      "id": "s058c04",
+      "speaker": "Graham Farmelo",
+      "start": 1355.409,
+      "end": 1358.436,
+      "text": "But the Nobel people have a very high bar on this;",
+      "translation": "但诺贝尔奖的门槛定得极高；"
+    },
+    {
+      "id": "s058c05",
+      "speaker": "Graham Farmelo",
+      "start": 1358.436,
+      "end": 1362.564,
+      "text": "they pretty well never give a Nobel Prize away unless the experimenters are saying, “Tick,",
+      "translation": "除非实验家点头说「打勾了，"
+    },
+    {
+      "id": "s058c06",
+      "speaker": "Graham Farmelo",
+      "start": 1362.564,
+      "end": 1365.866,
+      "text": "we have observed that phenomenon.” And so it was a big disappointment.",
+      "translation": "我们观测到了这个现象」，否则基本不会颁奖。所以这让他很失望。"
+    },
+    {
+      "id": "s058c07",
+      "speaker": "Graham Farmelo",
+      "start": 1365.866,
+      "end": 1367.792,
+      "text": "Yeah, was he actually upset about it?",
+      "translation": "他真为此难受吗？"
+    },
+    {
+      "id": "s058c08",
+      "speaker": "Graham Farmelo",
+      "start": 1367.792,
+      "end": 1368.893,
+      "text": "Oh, he definitely was.",
+      "translation": "哦，肯定难受。"
+    },
+    {
+      "id": "s058c09",
+      "speaker": "Graham Farmelo",
+      "start": 1368.893,
+      "end": 1372.745,
+      "text": "I’ve got to say, I mean, you get some people that sneer at this.",
+      "translation": "得说一句，也有人嘲讽这事，"
+    },
+    {
+      "id": "s058c10",
+      "speaker": "Graham Farmelo",
+      "start": 1372.745,
+      "end": 1374.671,
+      "text": "Say, come on, it’s only a prize.",
+      "translation": "说「得了吧，不过是个奖」。"
+    },
+    {
+      "id": "s058c11",
+      "speaker": "Graham Farmelo",
+      "start": 1374.671,
+      "end": 1376.872,
+      "text": "But I mean, give the guy a break.",
+      "translation": "可我是说，给这人一点体谅吧。"
+    },
+    {
+      "id": "s058c12",
+      "speaker": "Graham Farmelo",
+      "start": 1376.872,
+      "end": 1381,
+      "text": "He had a lot to deal with in life, and he wanted that Nobel Prize.",
+      "translation": "他这辈子要扛的事已经够多了，他就是想要那个诺贝尔奖。"
+    },
+    {
+      "id": "s059c01",
+      "speaker": "Alok Jha",
+      "start": 1381,
+      "end": 1383.852,
+      "text": "I guess he didn’t get the prize, and let’s be honest.",
+      "translation": "我想他没拿到奖，而且说句实在话，"
+    },
+    {
+      "id": "s059c02",
+      "speaker": "Alok Jha",
+      "start": 1383.852,
+      "end": 1387.741,
+      "text": "Also, the Nobel Committee have their vagaries; they do things in their own particular way.",
+      "translation": "诺贝尔委员会也有自己的脾气，做事自有一套。"
+    },
+    {
+      "id": "s059c03",
+      "speaker": "Alok Jha",
+      "start": 1387.741,
+      "end": 1391.37,
+      "text": "It’s not necessarily a scientific process in the way that they give their prizes.",
+      "translation": "他们颁奖未必是个纯粹按科学来的流程。"
+    },
+    {
+      "id": "s059c04",
+      "speaker": "Alok Jha",
+      "start": 1391.37,
+      "end": 1395.519,
+      "text": "There’s lots of people out there who deserve Nobel prizes who don’t get them. Yeah, true.",
+      "translation": "够格拿诺贝尔奖却没拿到的人多了去了。对，没错。"
+    },
+    {
+      "id": "s059c05",
+      "speaker": "Alok Jha",
+      "start": 1395.519,
+      "end": 1399.407,
+      "text": "But I think also for physicists of that calibre, there is that feeling of oh,",
+      "translation": "不过我觉得，对那个级别的物理学家来说，心里总会有这么一句：哦，"
+    },
+    {
+      "id": "s059c06",
+      "speaker": "Alok Jha",
+      "start": 1399.407,
+      "end": 1402,
+      "text": "I want the prize that Albert Einstein had. Well, yeah.",
+      "translation": "我也想要爱因斯坦拿过的那个奖。嗯，是啊。"
+    },
+    {
+      "id": "s060c01",
+      "speaker": "Graham Farmelo",
+      "start": 1402,
+      "end": 1404.222,
+      "text": "Well, yeah. I mean, exactly.",
+      "translation": "嗯，对，正是这个意思。"
+    },
+    {
+      "id": "s060c02",
+      "speaker": "Graham Farmelo",
+      "start": 1404.222,
+      "end": 1406,
+      "text": "It’s the historical richness.",
+      "translation": "是那份历史分量（historical richness）。"
+    },
+    {
+      "id": "s061c01",
+      "speaker": "Alok Jha",
+      "start": 1406,
+      "end": 1409.182,
+      "text": "So you know he didn’t get the prize, but you know maybe we can agree,",
+      "translation": "所以，他没拿到奖，但也许我们可以说，"
+    },
+    {
+      "id": "s061c02",
+      "speaker": "Alok Jha",
+      "start": 1409.182,
+      "end": 1412.364,
+      "text": "or many physicists would agree that he should have done, and he’s in that category.",
+      "translation": "或者很多物理学家都会认同，他本该拿到，他属于那个档次。"
+    },
+    {
+      "id": "s061c03",
+      "speaker": "Alok Jha",
+      "start": 1412.364,
+      "end": 1413.212,
+      "text": "Yeah, I think so.",
+      "translation": "对，我也这么觉得。"
+    },
+    {
+      "id": "s061c04",
+      "speaker": "Alok Jha",
+      "start": 1413.212,
+      "end": 1415.758,
+      "text": "So so so it’s fair to say he was in that category.",
+      "translation": "所以可以公平地说，他就在那一档里。"
+    },
+    {
+      "id": "s061c05",
+      "speaker": "Alok Jha",
+      "start": 1415.758,
+      "end": 1416.606,
+      "text": "He’s in that calibre.",
+      "translation": "是那个分量的人物。"
+    },
+    {
+      "id": "s061c06",
+      "speaker": "Alok Jha",
+      "start": 1416.606,
+      "end": 1417.667,
+      "text": "And you mentioned this earlier.",
+      "translation": "您前面也提到了，"
+    },
+    {
+      "id": "s061c07",
+      "speaker": "Alok Jha",
+      "start": 1417.667,
+      "end": 1420,
+      "text": "He did all of this obviously without being able to write.",
+      "translation": "他做这所有的事，显然都是没法动笔写的情况下完成的。"
+    },
+    {
+      "id": "s062c01",
+      "speaker": "Alok Jha",
+      "start": 1420,
+      "end": 1421,
+      "text": "Unbelievable.",
+      "translation": "简直难以置信。"
+    },
+    {
+      "id": "s063c01",
+      "speaker": "Alok Jha",
+      "start": 1421,
+      "end": 1426.037,
+      "text": "So, what was going on in the way he thought about these sorts of concepts and ideas?",
+      "translation": "那么，他思考这些概念和想法时，脑子里是怎么运作的？"
+    },
+    {
+      "id": "s063c02",
+      "speaker": "Alok Jha",
+      "start": 1426.037,
+      "end": 1429,
+      "text": "Was he able to visualise things in a certain way?",
+      "translation": "他能靠某种方式在心里把东西想成画面吗？"
+    },
+    {
+      "id": "s064c01",
+      "speaker": "Graham Farmelo",
+      "start": 1429,
+      "end": 1437.826,
+      "text": "I’m sorry to disappoint you, but all I can do is to describe what he did, not how he did it. Yeah.",
+      "translation": "很抱歉要让您失望了，我只能描述他做了什么，没法说清他是怎么做到的。对。"
+    },
+    {
+      "id": "s064c02",
+      "speaker": "Graham Farmelo",
+      "start": 1437.826,
+      "end": 1445.849,
+      "text": "There is a piece of you could call it good fortune that Einstein’s theory of gravity is a geometric theory.",
+      "translation": "有一点或许算走运：爱因斯坦的引力理论本质上是个几何理论。"
+    },
+    {
+      "id": "s064c03",
+      "speaker": "Graham Farmelo",
+      "start": 1445.849,
+      "end": 1448.256,
+      "text": "Yes, there are equations in it.",
+      "translation": "里面当然有方程，"
+    },
+    {
+      "id": "s064c04",
+      "speaker": "Graham Farmelo",
+      "start": 1448.256,
+      "end": 1453.07,
+      "text": "That’s true, but much of it is about the curvature of space-time.",
+      "translation": "没错，但很大一部分讲的是时空的弯曲（curvature）。"
+    },
+    {
+      "id": "s064c05",
+      "speaker": "Graham Farmelo",
+      "start": 1453.07,
+      "end": 1459.488,
+      "text": "How the different curvatures mesh into each other when you have collisions and what have you.",
+      "translation": "比如发生碰撞时，不同的弯曲怎么彼此衔接。"
+    },
+    {
+      "id": "s064c06",
+      "speaker": "Graham Farmelo",
+      "start": 1459.488,
+      "end": 1467.512,
+      "text": "So you can do quite a lot of general relativity by thinking about the geometric configuration of those gravitational fields.",
+      "translation": "所以只要去想那些引力场的几何形状，就能把广义相对论做下去一大半。"
+    },
+    {
+      "id": "s064c07",
+      "speaker": "Graham Farmelo",
+      "start": 1467.512,
+      "end": 1470.32,
+      "text": "And Stephen was unbelievably good at that.",
+      "translation": "而斯蒂芬在这上面厉害得惊人。"
+    },
+    {
+      "id": "s064c08",
+      "speaker": "Graham Farmelo",
+      "start": 1470.32,
+      "end": 1477.942,
+      "text": "I’ve spoken to dozens of his students, and his technique very often was to give the student a calculation,",
+      "translation": "我访谈过他几十个学生，他的招数常常是给学生一道计算题，"
+    },
+    {
+      "id": "s064c09",
+      "speaker": "Graham Farmelo",
+      "start": 1477.942,
+      "end": 1486.767,
+      "text": "and sometimes he would say, “I think you’ll see this right,” or the student would bring something back, and he would say,",
+      "translation": "有时他说「我觉得你会看出这里不对」，或者学生拿结果回来，他说，"
+    },
+    {
+      "id": "s064c10",
+      "speaker": "Graham Farmelo",
+      "start": 1486.767,
+      "end": 1494.791,
+      "text": "“I don’t think that’s right.” And I was told by his students that he was almost always right. Not always.",
+      "translation": "「我觉得这不对。」学生告诉我，他几乎每次都是对的。也不是每次。"
+    },
+    {
+      "id": "s064c11",
+      "speaker": "Graham Farmelo",
+      "start": 1494.791,
+      "end": 1498,
+      "text": "No one’s perfect, but he was normally right.",
+      "translation": "人无完人，但基本上他都是对的。"
+    },
+    {
+      "id": "s065c01",
+      "speaker": "Alok Jha",
+      "start": 1498,
+      "end": 1503.73,
+      "text": "You spent a good part of your book talking about Stephen Hawking as as quite a self centred individual,",
+      "translation": "书里很大一部分篇幅，都在讲斯蒂芬·霍金是个相当以自我为中心的人，"
+    },
+    {
+      "id": "s065c02",
+      "speaker": "Alok Jha",
+      "start": 1503.73,
+      "end": 1509.159,
+      "text": "denying credit to physicists for their ideas, publishing without their names, being a bit mean to his wife,",
+      "translation": "不把点子的功劳给别的物理学家，发表时不署人家名字，对妻子也有点刻薄，"
+    },
+    {
+      "id": "s065c03",
+      "speaker": "Alok Jha",
+      "start": 1509.159,
+      "end": 1514.286,
+      "text": "being awful to his wife actually, Jane Wilde, ridiculing her religious beliefs, even though as you said,",
+      "translation": "其实可以说对妻子简·怀尔德相当过分，还嘲笑她的宗教信仰，可正如您说的，"
+    },
+    {
+      "id": "s065c04",
+      "speaker": "Alok Jha",
+      "start": 1514.286,
+      "end": 1518.206,
+      "text": "she married a man who she thought was going to die very soon,",
+      "translation": "她嫁给了一个她以为很快就会死的人，"
+    },
+    {
+      "id": "s065c05",
+      "speaker": "Alok Jha",
+      "start": 1518.206,
+      "end": 1523.937,
+      "text": "and perhaps was giving up her life to do that, giving up all expectations of a normal life anyway.",
+      "translation": "等于为此搭上了自己的人生，放弃了对正常生活的一切指望。"
+    },
+    {
+      "id": "s065c06",
+      "speaker": "Alok Jha",
+      "start": 1523.937,
+      "end": 1528.159,
+      "text": "I suppose in covering Stephen Hawking myself over the years, I know these things.",
+      "translation": "这些年我自己也报道过霍金，这些事我都知道。"
+    },
+    {
+      "id": "s065c07",
+      "speaker": "Alok Jha",
+      "start": 1528.159,
+      "end": 1531.476,
+      "text": "I know that he’s not the nicest person in many respects.",
+      "translation": "我知道在很多方面他并不算个好相处的人。"
+    },
+    {
+      "id": "s065c08",
+      "speaker": "Alok Jha",
+      "start": 1531.476,
+      "end": 1532.683,
+      "text": "But who is, right?",
+      "translation": "可又有谁是呢，对吧？"
+    },
+    {
+      "id": "s065c09",
+      "speaker": "Alok Jha",
+      "start": 1532.683,
+      "end": 1535.698,
+      "text": "Everyone, including the best scientists, have these stories about them.",
+      "translation": "连最出色的科学家，也都有这类故事。"
+    },
+    {
+      "id": "s065c10",
+      "speaker": "Alok Jha",
+      "start": 1535.698,
+      "end": 1539.619,
+      "text": "You and I can talk about other scientists who are much more nasty.",
+      "translation": "您和我都能举出比他更刻薄的其他科学家。"
+    },
+    {
+      "id": "s065c11",
+      "speaker": "Alok Jha",
+      "start": 1539.619,
+      "end": 1545.048,
+      "text": "But just going back to Stephen Hawking, why did you want to include these things in the book?",
+      "translation": "但回到斯蒂芬·霍金身上：您为什么要把这些写进书里？"
+    },
+    {
+      "id": "s065c12",
+      "speaker": "Alok Jha",
+      "start": 1545.048,
+      "end": 1549.873,
+      "text": "Especially given that this is an authorised biography, so you know it’s authorised by his family.",
+      "translation": "尤其这还是一本授权传记（authorised biography），是经过他家人授权的。"
+    },
+    {
+      "id": "s065c13",
+      "speaker": "Alok Jha",
+      "start": 1549.873,
+      "end": 1555,
+      "text": "What was it about that part of his life that you needed to get across to people?",
+      "translation": "他生活里这一部分，您觉得有什么必须让读者知道的？"
+    },
+    {
+      "id": "s066c01",
+      "speaker": "Graham Farmelo",
+      "start": 1555,
+      "end": 1558.818,
+      "text": "The key thing is, I wanted to provide a true depiction of his character.",
+      "translation": "关键在于，我想如实地写出他的性格。"
+    },
+    {
+      "id": "s066c02",
+      "speaker": "Graham Farmelo",
+      "start": 1558.818,
+      "end": 1562.636,
+      "text": "I do want to say that I had no animus towards him at all.",
+      "translation": "我得说明，我对他本人一点敌意都没有。"
+    },
+    {
+      "id": "s066c03",
+      "speaker": "Graham Farmelo",
+      "start": 1562.636,
+      "end": 1564,
+      "text": "He’s someone I I regard.",
+      "translation": "他是我挺敬重的人……"
+    },
+    {
+      "id": "s067c01",
+      "speaker": "Alok Jha",
+      "start": 1564,
+      "end": 1566,
+      "text": "I mean, we’ve spoken for most of this podcast so far about how amazing you are.",
+      "translation": "我是说，这期节目大半时间，我们都在夸您了不起啊。"
+    },
+    {
+      "id": "s068c01",
+      "speaker": "Graham Farmelo",
+      "start": 1566,
+      "end": 1566.549,
+      "text": "I know.",
+      "translation": "我知道。"
+    },
+    {
+      "id": "s068c02",
+      "speaker": "Graham Farmelo",
+      "start": 1566.549,
+      "end": 1570.389,
+      "text": "I just say that that I very much feel in terms of his work.",
+      "translation": "我只是想说，就他的工作而言，我由衷佩服。"
+    },
+    {
+      "id": "s068c03",
+      "speaker": "Graham Farmelo",
+      "start": 1570.389,
+      "end": 1573.406,
+      "text": "But when you talk to enough people, you do get these.",
+      "translation": "可当你聊过足够多的人，就会听到这些……"
+    },
+    {
+      "id": "s068c04",
+      "speaker": "Graham Farmelo",
+      "start": 1573.406,
+      "end": 1576.149,
+      "text": "How can I put it? Questionable behaviours, right? You know,",
+      "translation": "怎么说呢？一些说不过去的行为，对吧？比如，"
+    },
+    {
+      "id": "s068c05",
+      "speaker": "Graham Farmelo",
+      "start": 1576.149,
+      "end": 1580.537,
+      "text": "he will talk about M theory in one of his books and not mention the fact",
+      "translation": "他在某本书里谈M理论（M theory），却没提"
+    },
+    {
+      "id": "s068c06",
+      "speaker": "Graham Farmelo",
+      "start": 1580.537,
+      "end": 1583.829,
+      "text": "that it was actually discovered by somebody else. Right? It’s quite striking.",
+      "translation": "那其实是别人发现的。对吧？这点挺扎眼的。"
+    },
+    {
+      "id": "s068c07",
+      "speaker": "Graham Farmelo",
+      "start": 1583.829,
+      "end": 1586.571,
+      "text": "He wasn’t particularly keen on promoting the work of others.",
+      "translation": "他不太愿意替别人的工作站台。"
+    },
+    {
+      "id": "s068c08",
+      "speaker": "Graham Farmelo",
+      "start": 1586.571,
+      "end": 1590.686,
+      "text": "What one statement that a lot of people made to me was all about him.",
+      "translation": "很多人跟我说的，归结起来都是：凡事都围着他转。"
+    },
+    {
+      "id": "s068c09",
+      "speaker": "Graham Farmelo",
+      "start": 1590.686,
+      "end": 1596.446,
+      "text": "What I didn’t want to do was to continue any kind of false impression that he was some kind of saint.",
+      "translation": "我不想继续给人那种假象，好像他是个圣人。"
+    },
+    {
+      "id": "s068c10",
+      "speaker": "Graham Farmelo",
+      "start": 1596.446,
+      "end": 1599.737,
+      "text": "In fact, I would say, all things considered, he wasn’t a saint.",
+      "translation": "其实说句公道话，他不是圣人。"
+    },
+    {
+      "id": "s068c11",
+      "speaker": "Graham Farmelo",
+      "start": 1599.737,
+      "end": 1601.109,
+      "text": "He was better than that.",
+      "translation": "他比那更好。"
+    },
+    {
+      "id": "s068c12",
+      "speaker": "Graham Farmelo",
+      "start": 1601.109,
+      "end": 1602.754,
+      "text": "He was actually a human being.",
+      "translation": "他就是一个活生生的人。"
+    },
+    {
+      "id": "s068c13",
+      "speaker": "Graham Farmelo",
+      "start": 1602.754,
+      "end": 1607.691,
+      "text": "He really was a human being with the same frailties that I and you and other people have.",
+      "translation": "一个跟我、跟您、跟其他人一样，有一样弱点的人。"
+    },
+    {
+      "id": "s068c14",
+      "speaker": "Graham Farmelo",
+      "start": 1607.691,
+      "end": 1610.434,
+      "text": "And I just wanted to expose in a fair way.",
+      "translation": "我只想公平地把这些摊开。"
+    },
+    {
+      "id": "s068c15",
+      "speaker": "Graham Farmelo",
+      "start": 1610.434,
+      "end": 1614,
+      "text": "I didn’t want to exaggerate them, and I didn’t want to diminish them.",
+      "translation": "既不想夸大，也不想淡化。"
+    },
+    {
+      "id": "s069c01",
+      "speaker": "Alok Jha",
+      "start": 1614,
+      "end": 1615.748,
+      "text": "I’m sure you knew about academics.",
+      "translation": "学术圈的事您肯定清楚。"
+    },
+    {
+      "id": "s069c02",
+      "speaker": "Alok Jha",
+      "start": 1615.748,
+      "end": 1619.827,
+      "text": "Competitive, they do these sorts of things, and so yeah, he was very competitive.",
+      "translation": "竞争烈，这类事常有。所以没错，他好胜心极强。"
+    },
+    {
+      "id": "s069c03",
+      "speaker": "Alok Jha",
+      "start": 1619.827,
+      "end": 1625.654,
+      "text": "He was very competitive, and you know, I’m not justifying his behaviour, but on the academic professional side of things,",
+      "translation": "他非常要强，我这不是替他开脱，但在学术职业这一面上，"
+    },
+    {
+      "id": "s069c04",
+      "speaker": "Alok Jha",
+      "start": 1625.654,
+      "end": 1630.898,
+      "text": "that’s what competition in academia does to you—to sort of be a bit sort of dismissive and mean.",
+      "translation": "学界里的竞争就是会把人变成这样——有点看不起人、有点刻薄。"
+    },
+    {
+      "id": "s069c05",
+      "speaker": "Alok Jha",
+      "start": 1630.898,
+      "end": 1634.394,
+      "text": "And he did some very mean things to his colleagues, you know,",
+      "translation": "他对同事确实做过很过分的事，比如，"
+    },
+    {
+      "id": "s069c06",
+      "speaker": "Alok Jha",
+      "start": 1634.394,
+      "end": 1639.638,
+      "text": "trying to get a PhD student dismissed because they suggested that he might be wrong about some things.",
+      "translation": "有个博士生只是提出他某些地方可能错了，他就想让人家被劝退。"
+    },
+    {
+      "id": "s069c07",
+      "speaker": "Alok Jha",
+      "start": 1639.638,
+      "end": 1641.677,
+      "text": "But just putting that to one side,",
+      "translation": "不过先撇开这些不谈，"
+    },
+    {
+      "id": "s069c08",
+      "speaker": "Alok Jha",
+      "start": 1641.677,
+      "end": 1648.378,
+      "text": "he also seemed to be quite Can I say the word cruel in his personal life to Jane Wilde and others? I wonder.",
+      "translation": "他在私人生活里，对简·怀尔德和其他人，是不是也能用「残忍」这个词？我有点好奇。"
+    },
+    {
+      "id": "s069c09",
+      "speaker": "Alok Jha",
+      "start": 1648.378,
+      "end": 1651,
+      "text": "Did you learn anything about that that surprised you?",
+      "translation": "关于这一点，您有没有了解到什么让您意外的事？"
+    },
+    {
+      "id": "s070c01",
+      "speaker": "Graham Farmelo",
+      "start": 1651,
+      "end": 1654.977,
+      "text": "Well, to be honest, you know it’s difficult not to speak about these things without falling back on cliches.",
+      "translation": "说实话，聊这些事很难不落进套话。"
+    },
+    {
+      "id": "s070c02",
+      "speaker": "Graham Farmelo",
+      "start": 1654.977,
+      "end": 1656.442,
+      "text": "But in his words, they grew apart.",
+      "translation": "但照他自己的说法，两人是渐渐疏远了（grew apart）。"
+    },
+    {
+      "id": "s070c03",
+      "speaker": "Graham Farmelo",
+      "start": 1656.442,
+      "end": 1659.163,
+      "text": "I don’t think she would use perhaps the same phrase. I don’t know.",
+      "translation": "我想她未必会用同样的说法。我不知道。"
+    },
+    {
+      "id": "s070c04",
+      "speaker": "Graham Farmelo",
+      "start": 1659.163,
+      "end": 1660,
+      "text": "We should ask her.",
+      "translation": "这个得去问她本人。"
+    },
+    {
+      "id": "s071c01",
+      "speaker": "Alok Jha",
+      "start": 1660,
+      "end": 1662,
+      "text": "That’s Stephen Hawking and Jane Wilde.",
+      "translation": "说的是斯蒂芬·霍金和简·怀尔德。"
+    },
+    {
+      "id": "s072c01",
+      "speaker": "Graham Farmelo",
+      "start": 1662,
+      "end": 1663,
+      "text": "That’s right. That’s right.",
+      "translation": "对，没错。"
+    },
+    {
+      "id": "s073c01",
+      "speaker": "Alok Jha",
+      "start": 1663,
+      "end": 1664.167,
+      "text": "Was very mean about her religious beliefs.",
+      "translation": "还把她的宗教信仰说得很难听。"
+    },
+    {
+      "id": "s073c02",
+      "speaker": "Alok Jha",
+      "start": 1664.167,
+      "end": 1665,
+      "text": "Oh yeah, and you dismissed.",
+      "translation": "哦对，您刚把这点轻轻带过了。"
+    },
+    {
+      "id": "s074c01",
+      "speaker": "Graham Farmelo",
+      "start": 1665,
+      "end": 1667.173,
+      "text": "Oh yeah, I’ve got to say that one.",
+      "translation": "哦对，这个我得说。"
+    },
+    {
+      "id": "s074c02",
+      "speaker": "Graham Farmelo",
+      "start": 1667.173,
+      "end": 1669.89,
+      "text": "I talked to people who was at dinner with them,",
+      "translation": "我找了曾跟他们一起吃饭的人聊过，"
+    },
+    {
+      "id": "s074c03",
+      "speaker": "Graham Farmelo",
+      "start": 1669.89,
+      "end": 1675.595,
+      "text": "and I’ve got to say that I did find really quite unpleasant because to me, maybe because I’m just a softy,",
+      "translation": "得说，我确实觉得很不舒服，也许是我心太软吧，"
+    },
+    {
+      "id": "s074c04",
+      "speaker": "Graham Farmelo",
+      "start": 1675.595,
+      "end": 1680.486,
+      "text": "but I think you should be able to let other people live with their own beliefs and views.",
+      "translation": "但我觉得，人总该允许别人按自己的信仰和看法过日子。"
+    },
+    {
+      "id": "s074c05",
+      "speaker": "Graham Farmelo",
+      "start": 1680.486,
+      "end": 1682.659,
+      "text": "But he would mock those beliefs a lot.",
+      "translation": "可他偏偏爱拿那些信仰开涮。"
+    },
+    {
+      "id": "s074c06",
+      "speaker": "Graham Farmelo",
+      "start": 1682.659,
+      "end": 1684.289,
+      "text": "I personally find that quite distasteful.",
+      "translation": "我个人觉得这挺让人反感的。"
+    },
+    {
+      "id": "s074c07",
+      "speaker": "Graham Farmelo",
+      "start": 1684.289,
+      "end": 1685.376,
+      "text": "He certainly did that.",
+      "translation": "他确实这么干过。"
+    },
+    {
+      "id": "s074c08",
+      "speaker": "Graham Farmelo",
+      "start": 1685.376,
+      "end": 1686.462,
+      "text": "There were many witnesses.",
+      "translation": "不少人都亲眼见过。"
+    },
+    {
+      "id": "s074c09",
+      "speaker": "Graham Farmelo",
+      "start": 1686.462,
+      "end": 1689.451,
+      "text": "You know, writing a book as I was trying to do,",
+      "translation": "我写这本书的时候，"
+    },
+    {
+      "id": "s074c10",
+      "speaker": "Graham Farmelo",
+      "start": 1689.451,
+      "end": 1695.428,
+      "text": "I really tried hard to make sure I had at least two witnesses of behaviour before I would even consider writing it",
+      "translation": "特别努力地要求自己：一种行为至少得有两个证人，我才肯考虑"
+    },
+    {
+      "id": "s074c11",
+      "speaker": "Graham Farmelo",
+      "start": 1695.428,
+      "end": 1697.329,
+      "text": "down because things get so badly distorted.",
+      "translation": "把它写下来，因为传闻太容易走样。"
+    },
+    {
+      "id": "s074c12",
+      "speaker": "Graham Farmelo",
+      "start": 1697.329,
+      "end": 1701.676,
+      "text": "And you know, Stephen was, I can tell you, a very popular person with his students.",
+      "translation": "而且跟你们说，斯蒂芬在学生里其实很受欢迎。"
+    },
+    {
+      "id": "s074c13",
+      "speaker": "Graham Farmelo",
+      "start": 1701.676,
+      "end": 1703.85,
+      "text": "You see that at his 60th birthday thing.",
+      "translation": "他60岁生日那场活动就看出来了。"
+    },
+    {
+      "id": "s074c14",
+      "speaker": "Graham Farmelo",
+      "start": 1703.85,
+      "end": 1707.653,
+      "text": "But you will always get people right who are upset, affronted by certain things,",
+      "translation": "当然，总会有人被某些事惹恼、觉得受冒犯，"
+    },
+    {
+      "id": "s074c15",
+      "speaker": "Graham Farmelo",
+      "start": 1707.653,
+      "end": 1712,
+      "text": "and you have to keep a sense of proportion, which is what I tried to do.",
+      "translation": "你得把握好分寸，我就是这么努力拿捏的。"
+    },
+    {
+      "id": "s075c01",
+      "speaker": "Alok Jha",
+      "start": 1712,
+      "end": 1714.648,
+      "text": "How did his family feel about those parts of the book?",
+      "translation": "他家人对书里这些部分是什么感受？"
+    },
+    {
+      "id": "s075c02",
+      "speaker": "Alok Jha",
+      "start": 1714.648,
+      "end": 1718.259,
+      "text": "Again, they must be aware of these things, and they obviously grew up with him,",
+      "translation": "他们肯定也知道这些事，毕竟是一起生活、一起长大的，"
+    },
+    {
+      "id": "s075c03",
+      "speaker": "Alok Jha",
+      "start": 1718.259,
+      "end": 1721.87,
+      "text": "and they have been involved in giving access to papers and all sorts of things.",
+      "translation": "而且也参与了提供档案文件和各种协助。"
+    },
+    {
+      "id": "s075c04",
+      "speaker": "Alok Jha",
+      "start": 1721.87,
+      "end": 1725,
+      "text": "What was their sort of thoughts about his darker side, if you like?",
+      "translation": "要说他的阴暗面，他们是怎么想的？"
+    },
+    {
+      "id": "s076c01",
+      "speaker": "Graham Farmelo",
+      "start": 1725,
+      "end": 1727.675,
+      "text": "Well, they gave me the editorial control of my book.",
+      "translation": "嗯，书的编辑权他们全交给我了。"
+    },
+    {
+      "id": "s076c02",
+      "speaker": "Graham Farmelo",
+      "start": 1727.675,
+      "end": 1730.617,
+      "text": "I don’t think it was particularly pleasant for them to bring.",
+      "translation": "我想他们读着未必舒服。"
+    },
+    {
+      "id": "s076c03",
+      "speaker": "Graham Farmelo",
+      "start": 1730.617,
+      "end": 1733.025,
+      "text": "There was nothing they told you you couldn’t do.",
+      "translation": "他们没跟我说过哪块不能写。"
+    },
+    {
+      "id": "s076c04",
+      "speaker": "Graham Farmelo",
+      "start": 1733.025,
+      "end": 1735.165,
+      "text": "They did not say you cannot write that.",
+      "translation": "没有说「这个你不许写」。"
+    },
+    {
+      "id": "s076c05",
+      "speaker": "Graham Farmelo",
+      "start": 1735.165,
+      "end": 1737.572,
+      "text": "They certainly wanted the sources and what have you,",
+      "translation": "他们只是要求给出信息来源什么的，"
+    },
+    {
+      "id": "s076c06",
+      "speaker": "Graham Farmelo",
+      "start": 1737.572,
+      "end": 1743.189,
+      "text": "which I was happy to give because you know I really wanted it to be really well checked as a book,",
+      "translation": "我很乐意给，因为我真心希望这本书经得起核查，"
+    },
+    {
+      "id": "s076c07",
+      "speaker": "Graham Farmelo",
+      "start": 1743.189,
+      "end": 1745.329,
+      "text": "not something that was just full of gossip.",
+      "translation": "而不是一堆八卦堆出来的。"
+    },
+    {
+      "id": "s076c08",
+      "speaker": "Graham Farmelo",
+      "start": 1745.329,
+      "end": 1750.412,
+      "text": "And I wanted just to say something that his mother and father both said completely independently that that selfishness",
+      "translation": "我还想补一句：他母亲和父亲各自独立说过同样的话，就是您提到的那种自私，"
+    },
+    {
+      "id": "s076c09",
+      "speaker": "Graham Farmelo",
+      "start": 1750.412,
+      "end": 1751.481,
+      "text": "that you spoke about.",
+      "translation": "就是那个自私。"
+    },
+    {
+      "id": "s076c10",
+      "speaker": "Graham Farmelo",
+      "start": 1751.481,
+      "end": 1753.086,
+      "text": "That you could make an argument.",
+      "translation": "这倒是能讲出一套道理。"
+    },
+    {
+      "id": "s076c11",
+      "speaker": "Graham Farmelo",
+      "start": 1753.086,
+      "end": 1757.099,
+      "text": "I’m not saying it’s the strongest argument imaginable, but his father once said, “You know,",
+      "translation": "我不是说这道理多有力，但他父亲有次说：「你知道，"
+    },
+    {
+      "id": "s076c12",
+      "speaker": "Graham Farmelo",
+      "start": 1757.099,
+      "end": 1761.914,
+      "text": "he’s got to be selfish to stay alive.” You look at just the challenges that he was given.",
+      "translation": "他得自私才活得下去。」你看看他面对的是什么处境。"
+    },
+    {
+      "id": "s076c13",
+      "speaker": "Graham Farmelo",
+      "start": 1761.914,
+      "end": 1766.193,
+      "text": "And his father, and he did have some tense relations with his father at this time.",
+      "translation": "他那阵子跟父亲关系也确实紧张。"
+    },
+    {
+      "id": "s076c14",
+      "speaker": "Graham Farmelo",
+      "start": 1766.193,
+      "end": 1768.868,
+      "text": "And his father thought he was an incredibly selfish son.",
+      "translation": "父亲觉得他是个极其自私的儿子。"
+    },
+    {
+      "id": "s076c15",
+      "speaker": "Graham Farmelo",
+      "start": 1768.868,
+      "end": 1770.473,
+      "text": "For example, his mother less so.",
+      "translation": "母亲倒没这么强烈。"
+    },
+    {
+      "id": "s076c16",
+      "speaker": "Graham Farmelo",
+      "start": 1770.473,
+      "end": 1774.753,
+      "text": "But both of them said independently in the documents that I’ve read, yes, he is selfish.",
+      "translation": "但我看过的文件里，两人都各自独立地写了：是的，他自私。"
+    },
+    {
+      "id": "s076c17",
+      "speaker": "Graham Farmelo",
+      "start": 1774.753,
+      "end": 1780.37,
+      "text": "His mother talked about how later in life Stephen had a certain great manishness, which means you know I’m Stephen Hawking.",
+      "translation": "母亲还谈到，晚年斯蒂芬身上有种「大人物架子」（great manishness），就是那种「我是斯蒂芬·霍金，"
+    },
+    {
+      "id": "s076c18",
+      "speaker": "Graham Farmelo",
+      "start": 1780.37,
+      "end": 1781.708,
+      "text": "He’s a great man. Yeah.",
+      "translation": "我是个大人物」的意思。对。"
+    },
+    {
+      "id": "s076c19",
+      "speaker": "Graham Farmelo",
+      "start": 1781.708,
+      "end": 1784.65,
+      "text": "He knew he was a great man. Right. So he wasn’t.",
+      "translation": "他心里清楚自己是个大人物。对，所以他不是那种，"
+    },
+    {
+      "id": "s076c20",
+      "speaker": "Graham Farmelo",
+      "start": 1784.65,
+      "end": 1788.663,
+      "text": "He wasn’t sort of person would say, oh, it’s fine. I’m fine. I’m very humble.",
+      "translation": "会说「哎呀没事，我挺好的，我特别谦逊」的人。"
+    },
+    {
+      "id": "s076c21",
+      "speaker": "Graham Farmelo",
+      "start": 1788.663,
+      "end": 1790,
+      "text": "That’s not what Stephen did.",
+      "translation": "斯蒂芬不会那么说。"
+    },
+    {
+      "id": "s077c01",
+      "speaker": "Alok Jha",
+      "start": 1790,
+      "end": 1795.628,
+      "text": "I guess the indelicate part of the next question is, you know, people weren’t that critical of him when he was alive.",
+      "translation": "我想下一个问题问得有点不客气：他活着的时候，人们对他没那么挑剔。"
+    },
+    {
+      "id": "s077c02",
+      "speaker": "Alok Jha",
+      "start": 1795.628,
+      "end": 1796.907,
+      "text": "They were impressed by him.",
+      "translation": "大家佩服他。"
+    },
+    {
+      "id": "s077c03",
+      "speaker": "Alok Jha",
+      "start": 1796.907,
+      "end": 1799.465,
+      "text": "They wanted him on TV programmes and all of that.",
+      "translation": "都想请他上电视节目什么的。"
+    },
+    {
+      "id": "s077c04",
+      "speaker": "Alok Jha",
+      "start": 1799.465,
+      "end": 1803.302,
+      "text": "And the idea that he was more human, if you like, as you put it,",
+      "translation": "而照您说的，他其实也是个更真实的人，"
+    },
+    {
+      "id": "s077c05",
+      "speaker": "Alok Jha",
+      "start": 1803.302,
+      "end": 1808.674,
+      "text": "some might say the idea that he’s not only selfish but more a bit cruel, maybe even misogynistic to some extent.",
+      "translation": "有人可能进一步说，他不光自私，还有点刻薄，甚至在某种程度上厌女（misogynistic）。"
+    },
+    {
+      "id": "s077c06",
+      "speaker": "Alok Jha",
+      "start": 1808.674,
+      "end": 1814.302,
+      "text": "These negative words have come along more in the years after his death as people have written about different parts of him.",
+      "translation": "这类负面评价，是死后这些年大家写起他不同侧面时才多起来的。"
+    },
+    {
+      "id": "s077c07",
+      "speaker": "Alok Jha",
+      "start": 1814.302,
+      "end": 1819.163,
+      "text": "Why do you think it was that during his life, people were sort of less willing to be critical?",
+      "translation": "您觉得为什么他生前，大家不太愿意批评他？"
+    },
+    {
+      "id": "s077c08",
+      "speaker": "Alok Jha",
+      "start": 1819.163,
+      "end": 1823,
+      "text": "Is it indelicate to say that his disability sort of shielded him a little bit?",
+      "translation": "问这个是不是有点失礼：是不是他的残障多少替他挡了一层？"
+    },
+    {
+      "id": "s078c01",
+      "speaker": "Graham Farmelo",
+      "start": 1823,
+      "end": 1826.274,
+      "text": "Possibly, possibly, it wouldn’t be true to say that nobody mentioned those things.",
+      "translation": "有可能，有可能。说完全没人提过那些事，也不对。"
+    },
+    {
+      "id": "s078c02",
+      "speaker": "Graham Farmelo",
+      "start": 1826.274,
+      "end": 1830.052,
+      "text": "But it is fair to say that after his death, that these negative stories, right?",
+      "translation": "但公平地说，他去世后，那些负面故事确实多了，对吧？"
+    },
+    {
+      "id": "s078c03",
+      "speaker": "Graham Farmelo",
+      "start": 1830.052,
+      "end": 1833.326,
+      "text": "Some of which I think you’ve got to keep a sense of proportion.",
+      "translation": "其中有些我觉得得把握分寸。"
+    },
+    {
+      "id": "s078c04",
+      "speaker": "Graham Farmelo",
+      "start": 1833.326,
+      "end": 1835.089,
+      "text": "I really think that’s an important point.",
+      "translation": "我真心觉得这点很重要。"
+    },
+    {
+      "id": "s078c05",
+      "speaker": "Graham Farmelo",
+      "start": 1835.089,
+      "end": 1838.111,
+      "text": "You could argue reasonably: does that not give him a free pass?",
+      "translation": "也可以合理地问一句：这不等于给了他一张免罪牌（a free pass）吗？"
+    },
+    {
+      "id": "s078c06",
+      "speaker": "Graham Farmelo",
+      "start": 1838.111,
+      "end": 1840.126,
+      "text": "I think there probably is something in it.",
+      "translation": "我觉得这里面大概有点道理。"
+    },
+    {
+      "id": "s078c07",
+      "speaker": "Graham Farmelo",
+      "start": 1840.126,
+      "end": 1843.904,
+      "text": "But I think it’s also fair to say that most people would say, you know,",
+      "translation": "但我觉得也公平地说，多数人会讲，你知道，"
+    },
+    {
+      "id": "s078c08",
+      "speaker": "Graham Farmelo",
+      "start": 1843.904,
+      "end": 1849.193,
+      "text": "I don’t want to get into this stuff here, which means he did to a certain extent get an easy ride.",
+      "translation": "「我不想掺和这些」，这其实说明他在一定程度上是得了方便。"
+    },
+    {
+      "id": "s078c09",
+      "speaker": "Graham Farmelo",
+      "start": 1849.193,
+      "end": 1852.467,
+      "text": "But as I said, my conclusion, having worked on this for six years,",
+      "translation": "但正如我说的，做了六年下来，我的结论是，"
+    },
+    {
+      "id": "s078c10",
+      "speaker": "Graham Farmelo",
+      "start": 1852.467,
+      "end": 1857,
+      "text": "is that overall he comes out of it really well as a scientist and as a human being.",
+      "translation": "总体看，无论作为科学家还是作为人，他交出的答卷都相当不错。"
+    },
+    {
+      "id": "s079c01",
+      "speaker": "Alok Jha",
+      "start": 1857,
+      "end": 1862.768,
+      "text": "I think most people listening to this will probably know Stephen Hawking if they know him, mainly because of his books,",
+      "translation": "我想多数听众就算知道霍金，多半也是通过他的书、"
+    },
+    {
+      "id": "s079c02",
+      "speaker": "Alok Jha",
+      "start": 1862.768,
+      "end": 1866.888,
+      "text": "TV programmes, his communication, and that’s almost separate from the physics that he’s known for.",
+      "translation": "电视节目、他的科普表达认识的，这跟他出名的物理几乎分成两件事。"
+    },
+    {
+      "id": "s079c03",
+      "speaker": "Alok Jha",
+      "start": 1866.888,
+      "end": 1871.283,
+      "text": "But you know, he has one of the biggest-selling popular science books of all time—twenty-five million.",
+      "translation": "他有一本史上最畅销的科普书之一——卖了两千五百万册。"
+    },
+    {
+      "id": "s079c04",
+      "speaker": "Alok Jha",
+      "start": 1871.283,
+      "end": 1876.777,
+      "text": "Not sure anyone’s actually read it, but but but that’s you know that’s going a bit far. No, no, no.",
+      "translation": "不敢说真有人全读完，不过这么说就有点过啦。不不不，"
+    },
+    {
+      "id": "s079c05",
+      "speaker": "Alok Jha",
+      "start": 1876.777,
+      "end": 1878.15,
+      "text": "You know what I mean.",
+      "translation": "您懂我意思。"
+    },
+    {
+      "id": "s079c06",
+      "speaker": "Alok Jha",
+      "start": 1878.15,
+      "end": 1879.524,
+      "text": "I know what you mean.",
+      "translation": "我懂。"
+    },
+    {
+      "id": "s079c07",
+      "speaker": "Alok Jha",
+      "start": 1879.524,
+      "end": 1881.446,
+      "text": "But very few people have finished it.",
+      "translation": "但真读完的人没几个。"
+    },
+    {
+      "id": "s079c08",
+      "speaker": "Alok Jha",
+      "start": 1881.446,
+      "end": 1883.369,
+      "text": "You probably finished it. Yeah, I did.",
+      "translation": "您大概读完了吧。对，我读完了。"
+    },
+    {
+      "id": "s079c09",
+      "speaker": "Alok Jha",
+      "start": 1883.369,
+      "end": 1884.742,
+      "text": "And I think I try.",
+      "translation": "我也试过。"
+    },
+    {
+      "id": "s079c10",
+      "speaker": "Alok Jha",
+      "start": 1884.742,
+      "end": 1888.313,
+      "text": "I remember buying that one as a teenager, or borrowing it from library.",
+      "translation": "记得十几岁时买的，还是从图书馆借的。"
+    },
+    {
+      "id": "s079c11",
+      "speaker": "Alok Jha",
+      "start": 1888.313,
+      "end": 1892.708,
+      "text": "I bought it the weekend it came out, and thinking to myself that I understood it.",
+      "translation": "发行那个周末我就买回来了，当时觉得自己看懂了。"
+    },
+    {
+      "id": "s079c12",
+      "speaker": "Alok Jha",
+      "start": 1892.708,
+      "end": 1898.202,
+      "text": "But then years later, having to write a big feature for a newspaper about how no one who understood it,",
+      "translation": "可几年后，我要给报纸写一篇大稿，讲其实没几个人看得懂，"
+    },
+    {
+      "id": "s079c13",
+      "speaker": "Alok Jha",
+      "start": 1898.202,
+      "end": 1900.674,
+      "text": "and I was like, “Did I actually understand it?",
+      "translation": "我就想：「我当年真看懂了吗？"
+    },
+    {
+      "id": "s079c14",
+      "speaker": "Alok Jha",
+      "start": 1900.674,
+      "end": 1904.245,
+      "text": "This is post physics degree, by the way.” Went back and reread it.",
+      "translation": "这可都是拿到物理学位之后了。」回去重读，"
+    },
+    {
+      "id": "s079c15",
+      "speaker": "Alok Jha",
+      "start": 1904.245,
+      "end": 1905.343,
+      "text": "I couldn’t finish it.",
+      "translation": "根本读不下去。"
+    },
+    {
+      "id": "s079c16",
+      "speaker": "Alok Jha",
+      "start": 1905.343,
+      "end": 1906.991,
+      "text": "I was like, “No, no, no!",
+      "translation": "我心想：「不不不！"
+    },
+    {
+      "id": "s079c17",
+      "speaker": "Alok Jha",
+      "start": 1906.991,
+      "end": 1911.112,
+      "text": "I definitely didn’t understand this.” I don’t know what was going on in my brain.",
+      "translation": "我当初肯定没懂。」真不知道当时脑子里在想什么。"
+    },
+    {
+      "id": "s079c18",
+      "speaker": "Alok Jha",
+      "start": 1911.112,
+      "end": 1912.21,
+      "text": "Still, an amazing book.",
+      "translation": "不过这书还是了不起。"
+    },
+    {
+      "id": "s079c19",
+      "speaker": "Alok Jha",
+      "start": 1912.21,
+      "end": 1914.682,
+      "text": "Everyone was talking about it as a cultural thing.",
+      "translation": "当时人人都把它当成文化事件在聊。"
+    },
+    {
+      "id": "s079c20",
+      "speaker": "Alok Jha",
+      "start": 1914.682,
+      "end": 1916.33,
+      "text": "How did that happen? I mean.",
+      "translation": "这是怎么做到的？我是说，"
+    },
+    {
+      "id": "s079c21",
+      "speaker": "Alok Jha",
+      "start": 1916.33,
+      "end": 1921,
+      "text": "Now we’re kind of used to lots of physicists out there talking about amazing things, TV programmes.",
+      "translation": "如今我们已经习惯了满世界都有物理学家讲奇妙的东西、上电视节目、"
+    },
+    {
+      "id": "s080c01",
+      "speaker": "Alok Jha",
+      "start": 1921,
+      "end": 1922,
+      "text": "Yeah.",
+      "translation": "对。"
+    },
+    {
+      "id": "s081c01",
+      "speaker": "Alok Jha",
+      "start": 1922,
+      "end": 1922.891,
+      "text": "YouTube channels, podcasts.",
+      "translation": "开YouTube频道、做播客。"
+    },
+    {
+      "id": "s081c02",
+      "speaker": "Alok Jha",
+      "start": 1922.891,
+      "end": 1925.562,
+      "text": "Everyone’s into this sort of stuff. They want it.",
+      "translation": "大家都爱看爱听，也想要这些。"
+    },
+    {
+      "id": "s081c03",
+      "speaker": "Alok Jha",
+      "start": 1925.562,
+      "end": 1929.719,
+      "text": "He really was striking out into an area where no one else had been.",
+      "translation": "他当年真是闯进了一块还没人去过的地界。"
+    },
+    {
+      "id": "s081c04",
+      "speaker": "Alok Jha",
+      "start": 1929.719,
+      "end": 1935.062,
+      "text": "Talking about some of the hardest things in the world, without the ability to really talk or write,",
+      "translation": "讲的全是世界上最难的东西，自己却几乎说不了话、写不了字，"
+    },
+    {
+      "id": "s081c05",
+      "speaker": "Alok Jha",
+      "start": 1935.062,
+      "end": 1937.141,
+      "text": "and yet he became famous for that.",
+      "translation": "偏偏就凭这个成了名。"
+    },
+    {
+      "id": "s081c06",
+      "speaker": "Alok Jha",
+      "start": 1937.141,
+      "end": 1939.516,
+      "text": "That would have been a career in itself.",
+      "translation": "光这一样就够撑起一份事业了。"
+    },
+    {
+      "id": "s081c07",
+      "speaker": "Alok Jha",
+      "start": 1939.516,
+      "end": 1941,
+      "text": "If I agree, I agree.",
+      "translation": "我同意，我完全同意。"
+    },
+    {
+      "id": "s082c01",
+      "speaker": "Graham Farmelo",
+      "start": 1941,
+      "end": 1945.264,
+      "text": "You could say that in a way, it’s as impressive as the physics.",
+      "translation": "可以说，某种程度上，这跟他的物理一样了不起。"
+    },
+    {
+      "id": "s082c02",
+      "speaker": "Graham Farmelo",
+      "start": 1945.264,
+      "end": 1947.887,
+      "text": "I would say it’s impressive at equal level.",
+      "translation": "要我说，分量完全相当。"
+    },
+    {
+      "id": "s082c03",
+      "speaker": "Graham Farmelo",
+      "start": 1947.887,
+      "end": 1949.855,
+      "text": "What made him go into that?",
+      "translation": "他怎么会走上这条路？"
+    },
+    {
+      "id": "s082c04",
+      "speaker": "Graham Farmelo",
+      "start": 1949.855,
+      "end": 1953.135,
+      "text": "Let’s just go back, just briefly, to as a child.",
+      "translation": "简单回到他小时候。"
+    },
+    {
+      "id": "s082c05",
+      "speaker": "Graham Farmelo",
+      "start": 1953.135,
+      "end": 1956.742,
+      "text": "Right, he was a performer, and he liked to entertain people.",
+      "translation": "他本来就爱表演，喜欢逗人开心。"
+    },
+    {
+      "id": "s082c06",
+      "speaker": "Graham Farmelo",
+      "start": 1956.742,
+      "end": 1958.71,
+      "text": "Ready tongue, quick witted, all that.",
+      "translation": "嘴快、机灵，那一套。"
+    },
+    {
+      "id": "s082c07",
+      "speaker": "Graham Farmelo",
+      "start": 1958.71,
+      "end": 1965.926,
+      "text": "And it was in 1982 when he went to give the Lurie lectures at Harvard, where he got a really good reception.",
+      "translation": "1982年，他去哈佛做Lurie讲座（Lurie lectures），反响特别好。"
+    },
+    {
+      "id": "s082c08",
+      "speaker": "Graham Farmelo",
+      "start": 1965.926,
+      "end": 1971.829,
+      "text": "I think of three, might be four lectures, and I spoke to people that were in that audience.",
+      "translation": "大概三场，也可能四场，我聊过当时在台下的人。"
+    },
+    {
+      "id": "s082c09",
+      "speaker": "Graham Farmelo",
+      "start": 1971.829,
+      "end": 1975.437,
+      "text": "And of course, part of it was how amazed people were.",
+      "translation": "当然，一部分是大家惊讶于"
+    },
+    {
+      "id": "s082c10",
+      "speaker": "Graham Farmelo",
+      "start": 1975.437,
+      "end": 1980.684,
+      "text": "That he could actually give a lecture at all, but also the content was very illuminating.",
+      "translation": "他居然真能站在那儿讲，同时内容也特别有启发。"
+    },
+    {
+      "id": "s082c11",
+      "speaker": "Graham Farmelo",
+      "start": 1980.684,
+      "end": 1984.292,
+      "text": "He had people there interpreting his speech and what have you.",
+      "translation": "现场还有人帮着转述他的话什么的。"
+    },
+    {
+      "id": "s082c12",
+      "speaker": "Graham Farmelo",
+      "start": 1984.292,
+      "end": 1991.179,
+      "text": "But this guy obviously had got this ability to communicate these basic things in science, which remember were not experimentally checked.",
+      "translation": "但显然，这人有本事把科学的基本道理讲明白——记住，那些都还没经过实验验证，"
+    },
+    {
+      "id": "s082c13",
+      "speaker": "Graham Farmelo",
+      "start": 1991.179,
+      "end": 1995.771,
+      "text": "They were all theoretical ideas, and keep an audience compelled, entertained in some way.",
+      "translation": "全是理论想法——还能把听众牢牢抓住，让人听得有意思。"
+    },
+    {
+      "id": "s082c14",
+      "speaker": "Graham Farmelo",
+      "start": 1995.771,
+      "end": 1999.378,
+      "text": "And he came back from that trip, and he said, right.",
+      "translation": "那趟回来以后，他说：好，定了。"
+    },
+    {
+      "id": "s082c15",
+      "speaker": "Graham Farmelo",
+      "start": 1999.378,
+      "end": 2002.33,
+      "text": "He originally had plans for writing a popular book.",
+      "translation": "他原本打算写一本科普书，"
+    },
+    {
+      "id": "s082c16",
+      "speaker": "Graham Farmelo",
+      "start": 2002.33,
+      "end": 2008.233,
+      "text": "So with a really dull title like the physics of the universe or something, and he said, “No,",
+      "translation": "书名起得特无聊，像《宇宙物理学》之类的，结果他说：「不，"
+    },
+    {
+      "id": "s082c17",
+      "speaker": "Graham Farmelo",
+      "start": 2008.233,
+      "end": 2012.169,
+      "text": "I’m going to go for it.” That’s exactly this is classic Stephen.",
+      "translation": "我要来大的。」这就是典型的斯蒂芬。"
+    },
+    {
+      "id": "s082c18",
+      "speaker": "Graham Farmelo",
+      "start": 2012.169,
+      "end": 2016.105,
+      "text": "Not, I want to write a book that will sell 1500 copies.",
+      "translation": "不是「我想写本卖1500册的书」，"
+    },
+    {
+      "id": "s082c19",
+      "speaker": "Graham Farmelo",
+      "start": 2016.105,
+      "end": 2018.072,
+      "text": "I want this book in airports.",
+      "translation": "而是「我要让这本书摆在机场」，"
+    },
+    {
+      "id": "s082c20",
+      "speaker": "Graham Farmelo",
+      "start": 2018.072,
+      "end": 2021.024,
+      "text": "I want this book in the front of bookstores.",
+      "translation": "「我要让它摆在书店最显眼的地方」，"
+    },
+    {
+      "id": "s082c21",
+      "speaker": "Graham Farmelo",
+      "start": 2021.024,
+      "end": 2023.648,
+      "text": "I want to go on a book tour.",
+      "translation": "「我还要去巡回签售」。"
+    },
+    {
+      "id": "s082c22",
+      "speaker": "Graham Farmelo",
+      "start": 2023.648,
+      "end": 2025.944,
+      "text": "And he needed assistance to do that.",
+      "translation": "做这些他确实需要人帮忙，"
+    },
+    {
+      "id": "s082c23",
+      "speaker": "Graham Farmelo",
+      "start": 2025.944,
+      "end": 2029.879,
+      "text": "It is true, but he was the driving force behind it, right?",
+      "translation": "这点没错，但真正推着这事往前走的是他本人，对吧？"
+    },
+    {
+      "id": "s082c24",
+      "speaker": "Graham Farmelo",
+      "start": 2029.879,
+      "end": 2032.831,
+      "text": "And that book became A Brief History of Time.",
+      "translation": "那本书后来就是《时间简史》（A Brief History of Time）。"
+    },
+    {
+      "id": "s082c25",
+      "speaker": "Graham Farmelo",
+      "start": 2032.831,
+      "end": 2038.078,
+      "text": "And you might be amused to know that initially it was a short history of time,",
+      "translation": "有意思的是，它起初叫《时间短史》（A Short History of Time），"
+    },
+    {
+      "id": "s082c26",
+      "speaker": "Graham Farmelo",
+      "start": 2038.078,
+      "end": 2040.702,
+      "text": "and he really didn’t like that brief thing.",
+      "translation": "他其实不太满意「简短」这个说法。"
+    },
+    {
+      "id": "s082c27",
+      "speaker": "Graham Farmelo",
+      "start": 2040.702,
+      "end": 2042.014,
+      "text": "But to his credit.",
+      "translation": "不过得夸他一句，"
+    },
+    {
+      "id": "s082c28",
+      "speaker": "Graham Farmelo",
+      "start": 2042.014,
+      "end": 2046.278,
+      "text": "The publishers insisted, and he then described that as a work of genius.",
+      "translation": "出版方坚持用「简短」这个词，他后来反倒称这是个天才的主意。"
+    },
+    {
+      "id": "s082c29",
+      "speaker": "Graham Farmelo",
+      "start": 2046.278,
+      "end": 2047.918,
+      "text": "It is a clever title.",
+      "translation": "这书名确实起得巧。"
+    },
+    {
+      "id": "s082c30",
+      "speaker": "Graham Farmelo",
+      "start": 2047.918,
+      "end": 2050.541,
+      "text": "I’ve never quite know what it means, right?",
+      "translation": "我始终没太琢磨明白它到底什么意思，对吧？"
+    },
+    {
+      "id": "s082c31",
+      "speaker": "Graham Farmelo",
+      "start": 2050.541,
+      "end": 2053.165,
+      "text": "But there’s something poetic about it, you know.",
+      "translation": "但里面有点诗意，你懂吧。"
+    },
+    {
+      "id": "s082c32",
+      "speaker": "Graham Farmelo",
+      "start": 2053.165,
+      "end": 2054.477,
+      "text": "And it’s not intimidating.",
+      "translation": "而且不唬人。"
+    },
+    {
+      "id": "s082c33",
+      "speaker": "Graham Farmelo",
+      "start": 2054.477,
+      "end": 2056.773,
+      "text": "And he really worked hard at that.",
+      "translation": "这事儿他下了真功夫。"
+    },
+    {
+      "id": "s082c34",
+      "speaker": "Graham Farmelo",
+      "start": 2056.773,
+      "end": 2062.02,
+      "text": "At the same time as he was doing his research, and that was a true phenomenon.",
+      "translation": "一边做研究一边弄的，真成了现象级的事。"
+    },
+    {
+      "id": "s082c35",
+      "speaker": "Graham Farmelo",
+      "start": 2062.02,
+      "end": 2068.907,
+      "text": "That book, as you’ve said, you can take what I think is a little bit of a cynical line saying, “Well,",
+      "translation": "那本书，就像您说的，有人可能带点刻薄地说：「咳，"
+    },
+    {
+      "id": "s082c36",
+      "speaker": "Graham Farmelo",
+      "start": 2068.907,
+      "end": 2074.483,
+      "text": "you know, nobody reads it and what have you.” But I wasn’t being cynical. Okay, all right.",
+      "translation": "根本没人真读它」什么的。但我不是这个意思。行，行，"
+    },
+    {
+      "id": "s082c37",
+      "speaker": "Graham Farmelo",
+      "start": 2074.483,
+      "end": 2076.451,
+      "text": "I just think it’s hard stuff.",
+      "translation": "我只是觉得它内容太难了。"
+    },
+    {
+      "id": "s082c38",
+      "speaker": "Graham Farmelo",
+      "start": 2076.451,
+      "end": 2077.763,
+      "text": "It is hard, right?",
+      "translation": "确实难，对吧？"
+    },
+    {
+      "id": "s082c39",
+      "speaker": "Graham Farmelo",
+      "start": 2077.763,
+      "end": 2079.73,
+      "text": "And it’s not his best. Right?",
+      "translation": "而且也不是他写得最好的一本。对吧？"
+    },
+    {
+      "id": "s082c40",
+      "speaker": "Graham Farmelo",
+      "start": 2079.73,
+      "end": 2083.01,
+      "text": "He did write other books that were better later on.",
+      "translation": "他后来还写过几本更好的。"
+    },
+    {
+      "id": "s082c41",
+      "speaker": "Graham Farmelo",
+      "start": 2083.01,
+      "end": 2084.978,
+      "text": "But for me, the key thing.",
+      "translation": "但对我来说，关键在于，"
+    },
+    {
+      "id": "s082c42",
+      "speaker": "Graham Farmelo",
+      "start": 2084.978,
+      "end": 2090.225,
+      "text": "That I think he did so successfully is he made science that is potentially useless interesting.",
+      "translation": "他做成了一件很难的事：把看起来没什么用的科学讲得有意思。"
+    },
+    {
+      "id": "s082c43",
+      "speaker": "Graham Farmelo",
+      "start": 2090.225,
+      "end": 2092.521,
+      "text": "No, I’m a fan. I think books.",
+      "translation": "不，我是真心喜欢这些书。"
+    },
+    {
+      "id": "s082c44",
+      "speaker": "Graham Farmelo",
+      "start": 2092.521,
+      "end": 2094.161,
+      "text": "You see what I’m saying.",
+      "translation": "您明白我的意思吧。"
+    },
+    {
+      "id": "s082c45",
+      "speaker": "Graham Farmelo",
+      "start": 2094.161,
+      "end": 2095.801,
+      "text": "I see what you’re saying.",
+      "translation": "我明白。"
+    },
+    {
+      "id": "s082c46",
+      "speaker": "Graham Farmelo",
+      "start": 2095.801,
+      "end": 2097.441,
+      "text": "I’m talking about black holes.",
+      "translation": "我说的是黑洞。"
+    },
+    {
+      "id": "s082c47",
+      "speaker": "Graham Farmelo",
+      "start": 2097.441,
+      "end": 2104,
+      "text": "Who gives a monkey’s about black holes and what it’s going to improve in material life? Nobody does. Books like",
+      "translation": "谁会在乎（Who gives a monkey's）黑洞、在乎它能给物质生活带来什么改善？没人在乎。像这样的书……"
+    },
+    {
+      "id": "s083c01",
+      "speaker": "Alok Jha",
+      "start": 2104,
+      "end": 2105.429,
+      "text": "I mean, books like that.",
+      "translation": "我是说，就是这类书。"
+    },
+    {
+      "id": "s083c02",
+      "speaker": "Alok Jha",
+      "start": 2105.429,
+      "end": 2108.857,
+      "text": "We’re talking about infinity and what’s at the edge of the universe.",
+      "translation": "聊的是无穷大、聊的是宇宙边缘有什么。"
+    },
+    {
+      "id": "s083c03",
+      "speaker": "Alok Jha",
+      "start": 2108.857,
+      "end": 2110.857,
+      "text": "Yeah, you know, these are useless topics.",
+      "translation": "对，这些题目从实用角度看全都没用。"
+    },
+    {
+      "id": "s083c04",
+      "speaker": "Alok Jha",
+      "start": 2110.857,
+      "end": 2112.571,
+      "text": "Yeah, they are in every sense.",
+      "translation": "是，怎么算都没用。"
+    },
+    {
+      "id": "s083c05",
+      "speaker": "Alok Jha",
+      "start": 2112.571,
+      "end": 2118.857,
+      "text": "I know what you mean, but for an entire generation or many generations of wanna-be scientists and physicists, me and myself included,",
+      "translation": "我懂您的意思，可对整整一代、甚至好几代想当科学家、物理学家的人来说，包括我自己，"
+    },
+    {
+      "id": "s083c06",
+      "speaker": "Alok Jha",
+      "start": 2118.857,
+      "end": 2121.429,
+      "text": "you would never have seen those things anywhere else.",
+      "translation": "别的地方根本看不到这些东西。"
+    },
+    {
+      "id": "s083c07",
+      "speaker": "Alok Jha",
+      "start": 2121.429,
+      "end": 2122.857,
+      "text": "Yes, they are everywhere now.",
+      "translation": "对，现在到处都是了。"
+    },
+    {
+      "id": "s083c08",
+      "speaker": "Alok Jha",
+      "start": 2122.857,
+      "end": 2124,
+      "text": "They are everywhere now.",
+      "translation": "现在到处都是。"
+    },
+    {
+      "id": "s084c01",
+      "speaker": "Graham Farmelo",
+      "start": 2124,
+      "end": 2126.034,
+      "text": "Or everywhere now. That’s true. That’s right.",
+      "translation": "嗯，现在到处都是。这倒是真的。没错。"
+    },
+    {
+      "id": "s084c02",
+      "speaker": "Graham Farmelo",
+      "start": 2126.034,
+      "end": 2127.777,
+      "text": "But back in the eighties, no.",
+      "translation": "但放回八十年代，可没有。"
+    },
+    {
+      "id": "s084c03",
+      "speaker": "Graham Farmelo",
+      "start": 2127.777,
+      "end": 2134.169,
+      "text": "But the main thing is this way that he could show that why people like him are prepared to devote their life,",
+      "translation": "但最要紧的是，他能让人明白，像他这样的人为什么愿意把一辈子、"
+    },
+    {
+      "id": "s084c04",
+      "speaker": "Graham Farmelo",
+      "start": 2134.169,
+      "end": 2136.784,
+      "text": "their working life, to looking at these huge questions.",
+      "translation": "把整个职业生涯都投进去，去追这些大问题。"
+    },
+    {
+      "id": "s084c05",
+      "speaker": "Graham Farmelo",
+      "start": 2136.784,
+      "end": 2138.527,
+      "text": "That’s something I don’t think we’ve.",
+      "translation": "我觉得我们……"
+    },
+    {
+      "id": "s084c06",
+      "speaker": "Graham Farmelo",
+      "start": 2138.527,
+      "end": 2142.014,
+      "text": "I said it enough here that he was interested in big questions.",
+      "translation": "我在这里说得已经够多了：他关心的就是大问题。"
+    },
+    {
+      "id": "s084c07",
+      "speaker": "Graham Farmelo",
+      "start": 2142.014,
+      "end": 2148.405,
+      "text": "He wasn’t interested in what was the spectrum of some chemical element or how can you model the behaviour of a piece",
+      "translation": "他不关心某种化学元素的光谱是什么，也不关心怎么给一块塑料的行为建模，"
+    },
+    {
+      "id": "s084c08",
+      "speaker": "Graham Farmelo",
+      "start": 2148.405,
+      "end": 2150.149,
+      "text": "of plastic or something like that.",
+      "translation": "诸如此类。"
+    },
+    {
+      "id": "s084c09",
+      "speaker": "Graham Farmelo",
+      "start": 2150.149,
+      "end": 2152.764,
+      "text": "He wanted to know how did the universe begin.",
+      "translation": "他想知道的是宇宙怎么开始的。"
+    },
+    {
+      "id": "s084c10",
+      "speaker": "Graham Farmelo",
+      "start": 2152.764,
+      "end": 2154.797,
+      "text": "Is information conserved in a black hole?",
+      "translation": "信息在黑洞里会不会守恒（conserved）？"
+    },
+    {
+      "id": "s084c11",
+      "speaker": "Graham Farmelo",
+      "start": 2154.797,
+      "end": 2156.25,
+      "text": "I mean, massive questions, right?",
+      "translation": "我说的都是天大的问题，对吧？"
+    },
+    {
+      "id": "s084c12",
+      "speaker": "Graham Farmelo",
+      "start": 2156.25,
+      "end": 2160.027,
+      "text": "And that is the ability to actually persuade people that this is important,",
+      "translation": "而他厉害就厉害在，能真把人说服：这些事很重要，"
+    },
+    {
+      "id": "s084c13",
+      "speaker": "Graham Farmelo",
+      "start": 2160.027,
+      "end": 2164.095,
+      "text": "a valuable part of humanity to try and understand its place in the universe.",
+      "translation": "人类试着弄清自己在宇宙里的位置，是件有价值的事。"
+    },
+    {
+      "id": "s084c14",
+      "speaker": "Graham Farmelo",
+      "start": 2164.095,
+      "end": 2167,
+      "text": "I think he did a really good job of that.",
+      "translation": "这一点他做得特别好。"
+    },
+    {
+      "id": "s085c01",
+      "speaker": "Alok Jha",
+      "start": 2167,
+      "end": 2169.483,
+      "text": "I mean, this is how you inspire people.",
+      "translation": "就是这样才能激励人。"
+    },
+    {
+      "id": "s085c02",
+      "speaker": "Alok Jha",
+      "start": 2169.483,
+      "end": 2175.69,
+      "text": "This is how you make people have ambitions and desires in the future to do certain things. Just finally, Graham.",
+      "translation": "就是这样，才让人心里生出志向，想以后去做点什么。最后问一句，格雷厄姆。"
+    },
+    {
+      "id": "s085c03",
+      "speaker": "Alok Jha",
+      "start": 2175.69,
+      "end": 2179.724,
+      "text": "So you started this conversation by saying you wanted to understand Stephen Hawking.",
+      "translation": "您开头说，想弄明白斯蒂芬·霍金，"
+    },
+    {
+      "id": "s085c04",
+      "speaker": "Alok Jha",
+      "start": 2179.724,
+      "end": 2180.966,
+      "text": "How he did it?",
+      "translation": "他是怎么做到的？"
+    },
+    {
+      "id": "s085c05",
+      "speaker": "Alok Jha",
+      "start": 2180.966,
+      "end": 2184.069,
+      "text": "How he did all these things that we talked about?",
+      "translation": "怎么把咱们聊的这些全都做出来的？"
+    },
+    {
+      "id": "s085c06",
+      "speaker": "Alok Jha",
+      "start": 2184.069,
+      "end": 2187.483,
+      "text": "We touched on just a few of the things he did.",
+      "translation": "我们只碰到了他成就里的一小部分。"
+    },
+    {
+      "id": "s085c07",
+      "speaker": "Alok Jha",
+      "start": 2187.483,
+      "end": 2194.31,
+      "text": "What changed about your view of him in this multi-year project of yours to go through however many thousands of pages of",
+      "translation": "在这个耗时好几年的项目里，您翻了成千上万页"
+    },
+    {
+      "id": "s085c08",
+      "speaker": "Alok Jha",
+      "start": 2194.31,
+      "end": 2195.862,
+      "text": "notes and videos and papers?",
+      "translation": "笔记、影像和论文，"
+    },
+    {
+      "id": "s085c09",
+      "speaker": "Alok Jha",
+      "start": 2195.862,
+      "end": 2198.655,
+      "text": "You knew about him before you met him regularly.",
+      "translation": "在经常见到他之前，您就已经知道他了。"
+    },
+    {
+      "id": "s085c10",
+      "speaker": "Alok Jha",
+      "start": 2198.655,
+      "end": 2201.138,
+      "text": "Then you were dumped loads of more information.",
+      "translation": "后来又一下子灌进来海量资料。"
+    },
+    {
+      "id": "s085c11",
+      "speaker": "Alok Jha",
+      "start": 2201.138,
+      "end": 2203,
+      "text": "What did you come away thinking?",
+      "translation": "最后您带走的想法是什么？"
+    },
+    {
+      "id": "s086c01",
+      "speaker": "Graham Farmelo",
+      "start": 2203,
+      "end": 2209.129,
+      "text": "I would say that the key to understanding Stephen is the richness of his childhood.",
+      "translation": "要我说，理解斯蒂芬的钥匙，是他童年有多丰富。"
+    },
+    {
+      "id": "s086c02",
+      "speaker": "Graham Farmelo",
+      "start": 2209.129,
+      "end": 2217.301,
+      "text": "He had a tremendously stimulating youth, courtesy of his parents and his other close relatives and cousins, what have you,",
+      "translation": "多亏父母和别的近亲、表亲们，他年少时受到的刺激特别足，"
+    },
+    {
+      "id": "s086c03",
+      "speaker": "Graham Farmelo",
+      "start": 2217.301,
+      "end": 2219.753,
+      "text": "and he was in a position.",
+      "translation": "而且时机刚好，"
+    },
+    {
+      "id": "s086c04",
+      "speaker": "Graham Farmelo",
+      "start": 2219.753,
+      "end": 2223.839,
+      "text": "Just in time, really, to start to get a degree.",
+      "translation": "正好赶在开始读学位之前。"
+    },
+    {
+      "id": "s086c05",
+      "speaker": "Graham Farmelo",
+      "start": 2223.839,
+      "end": 2232.011,
+      "text": "One of the examiners said, “We all knew he was smarter than we were.” But this is the key thing:",
+      "translation": "一位考官说过：「我们都知道他比我们聪明。」但关键是这个："
+    },
+    {
+      "id": "s086c06",
+      "speaker": "Graham Farmelo",
+      "start": 2232.011,
+      "end": 2234.871,
+      "text": "he had that diagnosis. What is it?",
+      "translation": "接着他拿到了那个诊断。多久之后呢？"
+    },
+    {
+      "id": "s086c07",
+      "speaker": "Graham Farmelo",
+      "start": 2234.871,
+      "end": 2241.817,
+      "text": "Four or five months after getting that degree, and he said in a document that struck me,",
+      "translation": "拿学位后四五个月。有份文件里的一句话让我很有感触，"
+    },
+    {
+      "id": "s086c08",
+      "speaker": "Graham Farmelo",
+      "start": 2241.817,
+      "end": 2246.72,
+      "text": "and I kept going back to it, that he was lucky. Why?",
+      "translation": "我反复回去看：他说自己很走运。为什么？"
+    },
+    {
+      "id": "s086c09",
+      "speaker": "Graham Farmelo",
+      "start": 2246.72,
+      "end": 2254.484,
+      "text": "Because his basic education had been complete, so that when he came to this terrible tragedy of that diagnosis,",
+      "translation": "因为基础教育已经完成了，所以等这场可怕的悲剧、这个诊断砸下来时，"
+    },
+    {
+      "id": "s086c10",
+      "speaker": "Graham Farmelo",
+      "start": 2254.484,
+      "end": 2260.204,
+      "text": "he was ready to do something with his brain, which was working just fine.",
+      "translation": "他已经可以拿脑子做点什么了，而那脑子好得很。"
+    },
+    {
+      "id": "s086c11",
+      "speaker": "Graham Farmelo",
+      "start": 2260.204,
+      "end": 2268.376,
+      "text": "So I still feel there is a lot of insight into just looking at him as a chatty, very friendly,",
+      "translation": "所以我仍觉得，只要看看他当年那个爱聊天、特别友善、"
+    },
+    {
+      "id": "s086c12",
+      "speaker": "Graham Farmelo",
+      "start": 2268.376,
+      "end": 2276.548,
+      "text": "very talented but unfocused boy who became, because he had to, very focused to actually make his mark on physics,",
+      "translation": "很有天赋却不用心的男孩，后来因为不得不变得极其专注，在物理上留下了自己的印记，"
+    },
+    {
+      "id": "s086c13",
+      "speaker": "Graham Farmelo",
+      "start": 2276.548,
+      "end": 2279,
+      "text": "and he did that supremely well.",
+      "translation": "而这一点他做得漂亮极了。"
+    },
+    {
+      "id": "s087c01",
+      "speaker": "Alok Jha",
+      "start": 2279,
+      "end": 2281.087,
+      "text": "And thank you for listening.",
+      "translation": "感谢收听。"
+    },
+    {
+      "id": "s087c02",
+      "speaker": "Alok Jha",
+      "start": 2281.087,
+      "end": 2288.182,
+      "text": "Remember that as a subscriber, you can send any of our episodes to your friends for free.",
+      "translation": "别忘了，作为订阅用户，你可以把任意一期免费发给朋友。"
+    },
+    {
+      "id": "s087c03",
+      "speaker": "Alok Jha",
+      "start": 2288.182,
+      "end": 2294.86,
+      "text": "Just open Babbage up on the podcast tab of the Economist app, tap the share button,",
+      "translation": "只要在《经济学人》App的播客页打开巴贝奇，点分享按钮，"
+    },
+    {
+      "id": "s087c04",
+      "speaker": "Alok Jha",
+      "start": 2294.86,
+      "end": 2297.782,
+      "text": "and then select Give as a gift.",
+      "translation": "再选「赠予」（Give as a gift）就行。"
+    },
+    {
+      "id": "s087c05",
+      "speaker": "Alok Jha",
+      "start": 2297.782,
+      "end": 2300.286,
+      "text": "That’s all from us this week.",
+      "translation": "本周就到这里。"
+    },
+    {
+      "id": "s087c06",
+      "speaker": "Alok Jha",
+      "start": 2300.286,
+      "end": 2302.373,
+      "text": "Our editor is Jason Hosken.",
+      "translation": "本期编辑是杰森·霍斯肯（Jason Hosken）。"
+    },
+    {
+      "id": "s087c07",
+      "speaker": "Alok Jha",
+      "start": 2302.373,
+      "end": 2305.294,
+      "text": "He produced this episode with Hannah Fisher.",
+      "translation": "他和汉娜·费舍尔（Hannah Fisher）共同制作了这期节目。"
+    },
+    {
+      "id": "s087c08",
+      "speaker": "Alok Jha",
+      "start": 2305.294,
+      "end": 2311.555,
+      "text": "Mixing and sound design is by Nico Raufast, and the executive producer is Hannah Marinho.",
+      "translation": "混音和声音设计由尼科·劳法斯特（Nico Raufast）完成，执行制片人是汉娜·马里尼奥（Hannah Marinho）。"
+    },
+    {
+      "id": "s087c09",
+      "speaker": "Alok Jha",
+      "start": 2311.555,
+      "end": 2315.729,
+      "text": "I’m Alok Jha, and in London, this is The Economist.",
+      "translation": "我是阿洛克·杰哈，在伦敦，这里是《经济学人》。"
+    }
+  ]
+}
