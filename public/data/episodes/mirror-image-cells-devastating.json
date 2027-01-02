@@ -19,8 +19,8 @@
     {
       "id": "s001c03",
       "speaker": "Alok Jha",
-      "start": 20.44,
-      "end": 26.98,
+      "start": 21.24,
+      "end": 25.4,
       "text": "Think a left-handed and right-handed version of the same set of atoms.",
       "translation": "想象同一组原子有左手和右手两个版本。"
     },
@@ -91,8 +91,8 @@
     {
       "id": "s001c12",
       "speaker": "Alok Jha",
-      "start": 70.39,
-      "end": 79.65,
+      "start": 70.81,
+      "end": 78.85,
       "text": "it’s becoming plausible to make new forms of life entirely from the mirror-image versions of the molecules that make up traditional life.",
       "translation": "用构成传统生命的那些分子的镜像版本，从头造出新形态的生命，正变得有可能。"
     },
@@ -100,23 +100,23 @@
       "id": "s001c13",
       "speaker": "Alok Jha",
       "start": 79.65,
-      "end": 84.35,
+      "end": 83.93,
       "text": "This might sound like an exciting frontier of research, and to be honest, it is.",
       "translation": "这听起来像是令人兴奋的研究前沿，说实话，也确实是。"
     },
     {
       "id": "s001c14",
       "speaker": "Alok Jha",
-      "start": 84.35,
-      "end": 93.04714285714284,
+      "start": 83.93,
+      "end": 91.86,
       "text": "But you should also know that mirror organisms could pose some enormous risks to humanity—in fact,",
       "translation": "但你也要知道，镜像生物可能给人类带来巨大风险——事实上，"
     },
     {
       "id": "s001c15",
       "speaker": "Alok Jha",
-      "start": 93.04714285714284,
-      "end": 99.57,
+      "start": 91.86,
+      "end": 96.56,
       "text": "to all life on the planet—and scientists are now raising the alarm.",
       "translation": "给地球上所有生命——科学家现在正在拉响警报。"
     },
@@ -171,8 +171,8 @@
     {
       "id": "s005c02",
       "speaker": "Alok Jha",
-      "start": 121.37,
-      "end": 124.07,
+      "start": 121.57,
+      "end": 123.71,
       "text": "We’re going to be talking about mirror life forms,",
       "translation": "我们要聊的是镜像生命体，"
     },
@@ -260,7 +260,7 @@
       "id": "s006c08",
       "speaker": "Geoff Carr",
       "start": 172.35,
-      "end": 176.21,
+      "end": 177.25,
       "text": "it is possible to flip two of them around and create what is known as two-carbon versions,",
       "translation": "就有可能把其中两个翻转过来，形成所谓的两种手性版本，"
     },
@@ -284,14 +284,14 @@
       "id": "s007c01",
       "speaker": "Alok Jha",
       "start": 185.93,
-      "end": 188.55,
+      "end": 189.29,
       "text": "But then there is a purpose for these left and right-handed molecules.",
       "translation": "那么，区分左手和右手分子有什么用呢？"
     },
     {
       "id": "s008c01",
       "speaker": "Geoff Carr",
-      "start": 188.55,
+      "start": 189.29,
       "end": 190.65,
       "text": "Yes, absolutely.",
       "translation": "对，绝对有用。"
@@ -316,7 +316,7 @@
       "id": "s008c04",
       "speaker": "Geoff Carr",
       "start": 203.33,
-      "end": 205.41,
+      "end": 206.25,
       "text": "if they might have components which are sometimes left-handed and sometimes right-handed.",
       "translation": "一会儿是左手性、一会儿是右手性，就很难正常工作。"
     },
@@ -331,7 +331,7 @@
     {
       "id": "s008c06",
       "speaker": "Geoff Carr",
-      "start": 212.87,
+      "start": 213.05,
       "end": 221.85,
       "text": "if you like, and The two main sorts of subcomponents of molecules, which are amino acids, that are the components of proteins,",
       "translation": "可以这么说。分子最重要的两类组件，氨基酸（amino acid）是蛋白质的构件，"
@@ -355,8 +355,8 @@
     {
       "id": "s008c09",
       "speaker": "Geoff Carr",
-      "start": 229.95,
-      "end": 235.39,
+      "start": 230.45,
+      "end": 234.45,
       "text": "The amino acids in proteins are left-handed, and the sugar molecules are right-handed,",
       "translation": "蛋白质里的氨基酸是左旋的（left-handed），糖分子是右旋的（right-handed），"
     },
@@ -387,16 +387,16 @@
     {
       "id": "s009c03",
       "speaker": "Alok Jha",
-      "start": 245.19,
-      "end": 251.21747353224254,
+      "start": 245.59,
+      "end": 251.61,
       "text": "These are really complicated long chains, and it’s a three-dimensional structure we’re talking about, isn’t it?",
       "translation": "这些都是很长的复杂链条，而且是三维结构，对吧？"
     },
     {
       "id": "s009c04",
       "speaker": "Alok Jha",
-      "start": 251.21747353224254,
-      "end": 259.13,
+      "start": 251.73,
+      "end": 258.79,
       "text": "That you can arrange these molecules in three dimensions in mirror-image forms, and only one of the hands, if you like,",
       "translation": "这些分子可以在三维空间里排成镜像形态，而其中只有一只“手”，"
     },
@@ -460,15 +460,15 @@
       "id": "s010c03",
       "speaker": "Geoff Carr",
       "start": 278.17,
-      "end": 284.11,
+      "end": 283.77,
       "text": "Why it evolved is because if you had a protein, for example, there are different sorts of amino acids.",
       "translation": "至于为什么会进化，举个例子，蛋白质由不同种类的氨基酸组成。"
     },
     {
       "id": "s010c04",
       "speaker": "Geoff Carr",
-      "start": 284.11,
-      "end": 291.51,
+      "start": 283.77,
+      "end": 291.07,
       "text": "So if you imagine linking them up one to another through the side chains, as they’re called, on the amino acid,",
       "translation": "想象把它们通过所谓的侧链（side chain）一个接一个连起来，氨基酸上的侧链，"
     },
@@ -484,7 +484,7 @@
       "id": "s011c01",
       "speaker": "Alok Jha",
       "start": 294.45,
-      "end": 294.75,
+      "end": 294.49,
       "text": "Yeah, that makes no sense.",
       "translation": "对，那就完全乱套了。"
     },
@@ -500,23 +500,23 @@
       "id": "s013c01",
       "speaker": "Alok Jha",
       "start": 299.85,
-      "end": 305.01,
+      "end": 304.11,
       "text": "Yeah, so it evolved like that because of necessity, and then you can build more complex structures.",
       "translation": "对，所以这是出于必要性才进化成这样的，然后才能搭出更复杂的结构。"
     },
     {
       "id": "s013c02",
       "speaker": "Alok Jha",
-      "start": 305.01,
-      "end": 308.2649733507047,
+      "start": 304.11,
+      "end": 306.99,
       "text": "And you know, we see life all around us like that.",
       "translation": "你看，我们周围的生命都是这样。"
     },
     {
       "id": "s013c03",
       "speaker": "Alok Jha",
-      "start": 308.2649733507047,
-      "end": 313.59,
+      "start": 307.57,
+      "end": 313.21,
       "text": "But it’s unclear why it’s the left-handed version in one case and the right-handed version in the other.",
       "translation": "但不清楚为什么一种用左手性、另一种用右手性。"
     },
@@ -532,15 +532,15 @@
       "id": "s013c05",
       "speaker": "Alok Jha",
       "start": 316.83,
-      "end": 321.19,
+      "end": 321.99,
       "text": "you would expect that in the laboratory you would get equal numbers of left and right-handed molecules.",
       "translation": "在实验室里应该会得到数量相等的左手性和右手性分子。"
     },
     {
       "id": "s014c01",
       "speaker": "Geoff Carr",
-      "start": 321.19,
-      "end": 326.27,
+      "start": 322.19,
+      "end": 326.21,
       "text": "Well, if you were making something like an amino acid, which is much simpler than a protein, yes, you would expect that.",
       "translation": "如果你合成的是氨基酸这种比蛋白质简单得多的东西，那确实会这样。"
     },
@@ -564,7 +564,7 @@
       "id": "s014c04",
       "speaker": "Geoff Carr",
       "start": 332.03,
-      "end": 335.57,
+      "end": 337.57,
       "text": "then you can drive the reaction in one direction or another, so you get mostly left-handed or mostly right-handed molecules.",
       "translation": "就能让反应朝某个方向走，结果大多是左手性或大多是右手性分子。"
     },
@@ -643,8 +643,8 @@
     {
       "id": "s017c01",
       "speaker": "Alok Jha",
-      "start": 376.43,
-      "end": 380.91,
+      "start": 376.63,
+      "end": 380.61,
       "text": "Okay, so there is a purpose for these in drug discovery and other places,",
       "translation": "所以这些分子在药物研发之类的地方是有用的，"
     },
@@ -652,15 +652,15 @@
       "id": "s017c02",
       "speaker": "Alok Jha",
       "start": 380.91,
-      "end": 389.51,
+      "end": 389.25,
       "text": "but then the larger question of mirror life is all about having the opposite handedness or opposite chirality of molecule",
       "translation": "但镜像生命这个更大的问题，说的是分子的手性跟现在生命里的"
     },
     {
       "id": "s017c03",
       "speaker": "Alok Jha",
-      "start": 389.51,
-      "end": 393.77,
+      "start": 389.25,
+      "end": 392.81,
       "text": "to the one that exists in life now.",
       "translation": "正好相反。"
     },
@@ -675,8 +675,8 @@
     {
       "id": "s017c05",
       "speaker": "Alok Jha",
-      "start": 394.87,
-      "end": 400.23,
+      "start": 395.79,
+      "end": 399.81,
       "text": "Those incorrect-handed molecules don’t exist in versions of life that we don’t recognise.",
       "translation": "那些“方向错了”的分子，在我们不认识的生命形态里也不存在。"
     },
@@ -684,15 +684,15 @@
       "id": "s017c06",
       "speaker": "Alok Jha",
       "start": 400.23,
-      "end": 402.31,
+      "end": 401.83,
       "text": "Why is it something that we are talking about now?",
       "translation": "那为什么现在要谈这件事？"
     },
     {
       "id": "s017c07",
       "speaker": "Alok Jha",
-      "start": 402.31,
-      "end": 404.55,
+      "start": 401.83,
+      "end": 404.09,
       "text": "Why is something that you want to cover now?",
       "translation": "为什么你现在想聊这个话题？"
     },
@@ -716,14 +716,14 @@
       "id": "s018c03",
       "speaker": "Geoff Carr",
       "start": 417.01,
-      "end": 419.01,
+      "end": 418.45,
       "text": "the organisms would be equally viable.",
       "translation": "生物是不是一样能活。"
     },
     {
       "id": "s018c04",
       "speaker": "Geoff Carr",
-      "start": 419.01,
+      "start": 418.45,
       "end": 425.49,
       "text": "And you know, the assumption would be that yes, they would be, because there’s nothing different in the chemistry except the chirality. So,",
       "translation": "你大概会觉得是，因为除了手性，化学上没什么不同。所以，"
@@ -764,15 +764,15 @@
       "id": "s019c01",
       "speaker": "Alok Jha",
       "start": 444.19,
-      "end": 445.51,
+      "end": 445.43,
       "text": "And it was just a curiosity at that point.",
       "translation": "在那时它还只是个好奇心驱动的想法。"
     },
     {
       "id": "s020c01",
       "speaker": "Geoff Carr",
-      "start": 445.51,
-      "end": 452.15,
+      "start": 445.43,
+      "end": 451.39,
       "text": "It’s curiosity, absolutely curiosity, and people thought about that, and then somebody thought actually that could be really dangerous,",
       "translation": "就是好奇，纯粹是好奇。大家想着想着，有人就意识到这其实可能非常危险，"
     },
@@ -780,7 +780,7 @@
       "id": "s020c02",
       "speaker": "Geoff Carr",
       "start": 452.15,
-      "end": 457.13,
+      "end": 457.81,
       "text": "because if these organisms were viable and they escaped, and they would probably be single-celled ones,",
       "translation": "因为如果这些生物真能活，而且跑出去了——一开始做出来的多半是单细胞，"
     },
@@ -803,8 +803,8 @@
     {
       "id": "s020c05",
       "speaker": "Geoff Carr",
-      "start": 462.31,
-      "end": 466.73,
+      "start": 462.59,
+      "end": 466.27,
       "text": "Even if they weren’t opposite-handedness versions of things which are currently pathogenic,",
       "translation": "就算它们不是现有致病菌（pathogen）的镜像版本，"
     },
@@ -836,15 +836,15 @@
       "id": "s021c01",
       "speaker": "Alok Jha",
       "start": 478.91,
-      "end": 487.37,
+      "end": 486.01,
       "text": "So the mirror life in this scenario you’re painting the mirror bacterium wouldn’t be able to feed on the sugars inside you because.",
       "translation": "照你描述的场景，镜像细菌没法吃我们体内的糖，因为……"
     },
     {
       "id": "s022c01",
       "speaker": "Geoff Carr",
-      "start": 487.37,
-      "end": 490.47,
+      "start": 486.01,
+      "end": 489.85,
       "text": "Because because it wouldn’t have the enzymes to process it, they’re the wrong way around.",
       "translation": "因为它没有相应的酶（enzyme）来处理这些糖，方向是反的。"
     },
@@ -908,14 +908,14 @@
       "id": "s022c09",
       "speaker": "Geoff Carr",
       "start": 513.71,
-      "end": 515.87,
+      "end": 515.45,
       "text": "So this thing could breed inside you quite possibly.",
       "translation": "所以这东西很可能能在你体内繁殖。"
     },
     {
       "id": "s022c10",
       "speaker": "Geoff Carr",
-      "start": 515.87,
+      "start": 515.45,
       "end": 517.45,
       "text": "There would be no way of stopping it.",
       "translation": "而且根本没办法阻止它。"
@@ -972,23 +972,23 @@
       "id": "s023c06",
       "speaker": "Alok Jha",
       "start": 541.25,
-      "end": 545.67,
+      "end": 545.11,
       "text": "So you’d basically be eaten from the inside by this bacterium potentially.",
       "translation": "所以你基本上可能会从内部被这种细菌吃掉。"
     },
     {
       "id": "s024c01",
       "speaker": "Geoff Carr",
-      "start": 545.67,
-      "end": 547.21,
+      "start": 545.11,
+      "end": 547.23,
       "text": "Yeah, basically, it’s a threat.",
       "translation": "对，基本上就是一种威胁。"
     },
     {
       "id": "s024c02",
       "speaker": "Geoff Carr",
-      "start": 547.21,
-      "end": 548.75,
+      "start": 547.35,
+      "end": 548.43,
       "text": "It’s a real possibility. Yeah.",
       "translation": "这是真有可能的事。是的。"
     },
@@ -996,14 +996,14 @@
       "id": "s025c01",
       "speaker": "Alok Jha",
       "start": 548.75,
-      "end": 552.07,
+      "end": 551.81,
       "text": "Well, we’re going to hear from two experts on the risks on today’s show.",
       "translation": "今天节目稍后会请两位专家来讲这些风险。"
     },
     {
       "id": "s025c02",
       "speaker": "Alok Jha",
-      "start": 552.07,
+      "start": 551.81,
       "end": 557.75,
       "text": "But as we get into this, can you just give us some background on what the discussions are about,",
       "translation": "不过在深入之前，你能先给我们讲讲背景，大家都在讨论些什么，"
@@ -1027,8 +1027,8 @@
     {
       "id": "s026c02",
       "speaker": "Geoff Carr",
-      "start": 566.81,
-      "end": 572.09,
+      "start": 567.37,
+      "end": 571.69,
       "text": "It’s not just this; there are thoughts that you could deliberately create pathogens, not accidentally like this.",
       "translation": "不只是这件事，还有人担心你可以故意制造病原体，而不是像这种意外。"
     },
@@ -1052,7 +1052,7 @@
       "id": "s026c05",
       "speaker": "Geoff Carr",
       "start": 583.17,
-      "end": 585.49,
+      "end": 588.67,
       "text": "and in several countries they are taking it seriously that as part of your biotech regulations,",
       "translation": "好几个国家确实当回事了，把相关内容写进生物技术的法规里，"
     },
@@ -1115,8 +1115,8 @@
     {
       "id": "s029c02",
       "speaker": "Alok Jha",
-      "start": 618.15,
-      "end": 627.11,
+      "start": 618.51,
+      "end": 625.67,
       "text": "a living cell built entirely from mirror-image parts that much of life on Earth would struggle to recognise.",
       "translation": "一个完全由镜像部件搭起来的活细胞，地球上大部分生命都很难认出它。"
     },
@@ -1147,8 +1147,8 @@
     {
       "id": "s029c06",
       "speaker": "Alok Jha",
-      "start": 641.35,
-      "end": 648.93,
+      "start": 642.85,
+      "end": 648.65,
       "text": "Chemists have been making mirror-image molecules for decades for use in places like pharmaceuticals.",
       "translation": "化学家几十年来一直在造镜像分子，用在制药之类的地方。"
     },
@@ -1188,7 +1188,7 @@
       "id": "s029c11",
       "speaker": "Alok Jha",
       "start": 669.05,
-      "end": 670.37,
+      "end": 671.59,
       "text": "Those examples use mirror-image molecules.",
       "translation": "这些例子用的都是镜像分子。"
     },
@@ -1211,8 +1211,8 @@
     {
       "id": "s029c14",
       "speaker": "Alok Jha",
-      "start": 680.03,
-      "end": 688.45,
+      "start": 681.09,
+      "end": 686.11,
       "text": "A mirror-image cell would be one in which every one of its molecules’ handedness is flipped.",
       "translation": "镜像细胞，就是每一个分子的手性都翻转过来的细胞。"
     },
@@ -1228,15 +1228,15 @@
       "id": "s030c01",
       "speaker": "Deepa Agashe",
       "start": 691.83,
-      "end": 695.43,
+      "end": 694.51,
       "text": "The very first sort of motivation is just curiosity.",
       "translation": "最开始的动机就是好奇心。"
     },
     {
       "id": "s030c02",
       "speaker": "Deepa Agashe",
-      "start": 695.43,
-      "end": 701.29,
+      "start": 694.51,
+      "end": 700.77,
       "text": "You know, scientists have always wondered, what if life were slightly different than what we have on the planet now?",
       "translation": "你知道，科学家一直好奇，如果生命和现在地球上的稍微不一样，会怎样？"
     },
@@ -1260,7 +1260,7 @@
       "id": "s032c02",
       "speaker": "Deepa Agashe",
       "start": 715.11,
-      "end": 719.45,
+      "end": 720.85,
       "text": "And if it did, hopefully, you could learn a lot more about how life could originate, and so on.",
       "translation": "如果能，那也许还能多了解很多关于生命如何起源之类的问题。"
     },
@@ -1315,7 +1315,7 @@
     {
       "id": "s034c03",
       "speaker": "Deepa Agashe",
-      "start": 748.09,
+      "start": 748.77,
       "end": 752.95,
       "text": "and some people think now that we are inching closer and it’s going to go faster,",
       "translation": "不过现在有些人觉得我们正在一点点逼近，而且可能更快，"
@@ -1332,22 +1332,22 @@
       "id": "s034c05",
       "speaker": "Deepa Agashe",
       "start": 757.25,
-      "end": 760.33,
+      "end": 759.89,
       "text": "So it’s a little bit hard to predict exactly how far away we are,",
       "translation": "所以很难精确预测到底还有多远，"
     },
     {
       "id": "s034c06",
       "speaker": "Deepa Agashe",
-      "start": 760.33,
-      "end": 765.7287681694999,
+      "start": 759.89,
+      "end": 765.51,
       "text": "but you know we’re probably a decade or two or so away from it. Is the estimate.",
       "translation": "但大概还有一二十年吧，这是估计。"
     },
     {
       "id": "s035c01",
       "speaker": "Alok Jha",
-      "start": 765.7287681694999,
+      "start": 766.01,
       "end": 773.17,
       "text": "I guess one reason we’re talking about mirror life now is because scientists have raised the possibility that it might be something",
       "translation": "我想，我们现在谈镜像生命，一方面是因为科学家提出了它可能"
@@ -1380,15 +1380,15 @@
       "id": "s035c05",
       "speaker": "Alok Jha",
       "start": 779.17,
-      "end": 781.91,
+      "end": 781.67,
       "text": "Could they be dangerous to life as we know it?",
       "translation": "它们会威胁到我们所知的生命吗？"
     },
     {
       "id": "s036c01",
       "speaker": "Deepa Agashe",
-      "start": 781.91,
-      "end": 786.81,
+      "start": 781.67,
+      "end": 786.33,
       "text": "Yes, and that is exactly why those of us who’ve been thinking about this are worried.",
       "translation": "会，这正是我们这些一直在想这件事的人担心的原因。"
     },
@@ -1420,7 +1420,7 @@
       "id": "s036c05",
       "speaker": "Deepa Agashe",
       "start": 794.65,
-      "end": 800.17,
+      "end": 801.17,
       "text": "But we know a lot about how a lot of the basic processes in lives and interactions among life forms work.",
       "translation": "但我们对生命活动的基本过程、生物之间的相互作用，已经了解很多。"
     },
@@ -1500,14 +1500,14 @@
       "id": "s036c15",
       "speaker": "Deepa Agashe",
       "start": 845.87,
-      "end": 847.93,
+      "end": 848.69,
       "text": "So if you’re very specified, very high-end key,",
       "translation": "如果你这把钥匙非常精密、非常高端，"
     },
     {
       "id": "s036c16",
       "speaker": "Deepa Agashe",
-      "start": 847.93,
+      "start": 848.69,
       "end": 853.97,
       "text": "it’s not going to be able to be duplicated even because it’s got all these micro structures that are going to define",
       "translation": "它就没法被复制，因为上面有无数微小的结构，决定了"
@@ -1547,8 +1547,8 @@
     {
       "id": "s036c21",
       "speaker": "Deepa Agashe",
-      "start": 873.47,
-      "end": 881.85,
+      "start": 873.53,
+      "end": 881.31,
       "text": "It’s as good as invisible because nothing in my body recognises this mirror molecule because in nature those mirror molecules don’t exist.",
       "translation": "它几乎等于隐形，因为我体内没有任何东西认得这种镜像分子，自然界里本来就没有。"
     },
@@ -1564,15 +1564,15 @@
       "id": "s036c23",
       "speaker": "Deepa Agashe",
       "start": 889.95,
-      "end": 897.31,
+      "end": 898.79,
       "text": "if these things escape outside or are released deliberately, then We are defenceless against these things—animals, plants,",
       "translation": "如果它们逃到外面或被故意放出去，我们对它就毫无防御——动物、植物，"
     },
     {
       "id": "s036c24",
       "speaker": "Deepa Agashe",
-      "start": 897.31,
-      "end": 906.35,
+      "start": 899.09,
+      "end": 905.99,
       "text": "all life on the planet—because we’ve all evolved to be able to deal with each other using the molecules that we make.",
       "translation": "地球上所有生命都是——因为我们都是用自己造的分子来彼此打交道的。"
     },
@@ -1644,7 +1644,7 @@
       "id": "s038c07",
       "speaker": "Deepa Agashe",
       "start": 944.17,
-      "end": 948.77,
+      "end": 950.37,
       "text": "So we estimated using known literature, and turns out, you know, substantial amounts actually.",
       "translation": "我们查了已知文献做估算，结果发现数量其实相当可观。"
     },
@@ -1668,7 +1668,7 @@
       "id": "s038c10",
       "speaker": "Deepa Agashe",
       "start": 962.35,
-      "end": 968.73,
+      "end": 970.61,
       "text": "And then because these risks will multiply across ecosystem levels, so because you know nothing eats it, it keeps growing.",
       "translation": "而且这些风险会在生态系统层面放大，因为没东西吃它，它就一直长。"
     },
@@ -1684,15 +1684,15 @@
       "id": "s038c12",
       "speaker": "Deepa Agashe",
       "start": 980.89,
-      "end": 984.25,
+      "end": 983.29,
       "text": "I often give the example of invasive species.",
       "translation": "我常举外来入侵物种（invasive species）的例子。"
     },
     {
       "id": "s038c13",
       "speaker": "Deepa Agashe",
-      "start": 984.25,
-      "end": 991.77,
+      "start": 983.29,
+      "end": 991.07,
       "text": "You know, something that is not native to the region has not evolved in that region, comes in from outside,",
       "translation": "你知道，某个不是本地原生、没在这片区域演化过的东西，从外面进来，"
     },
@@ -1763,8 +1763,8 @@
     {
       "id": "s040c01",
       "speaker": "Deepa Agashe",
-      "start": 1029.93,
-      "end": 1032.71,
+      "start": 1030,
+      "end": 1032,
       "text": "Sorry.",
       "translation": "抱歉。"
     },
@@ -1932,7 +1932,7 @@
       "id": "s043c01",
       "speaker": "Alok Jha",
       "start": 1122.69,
-      "end": 1127.49,
+      "end": 1129.13,
       "text": "And to make it easier for less capable laboratories or actors to sort of make these things. Right. Right.",
       "translation": "也让能力较弱的实验室或行为者更容易造出这些东西。对，对。"
     },
@@ -2059,8 +2059,8 @@
     {
       "id": "s046c06",
       "speaker": "Deepa Agashe",
-      "start": 1185.57,
-      "end": 1189.27,
+      "start": 1185.95,
+      "end": 1189.07,
       "text": "I want to specify that it’s mirror life—that’s what it’s talking about.",
       "translation": "我想明确一下，说的是镜像生命——谈的是这个。"
     },
@@ -2196,7 +2196,7 @@
       "id": "s049c01",
       "speaker": "Alok Jha",
       "start": 1263.01,
-      "end": 1265.73,
+      "end": 1266.23,
       "text": "That’s been fascinating, if a bit terrifying, and also also promising.",
       "translation": "很有意思，虽然有点吓人，同时也让人看到希望。"
     },
@@ -2204,15 +2204,15 @@
       "id": "s049c02",
       "speaker": "Alok Jha",
       "start": 1266.39,
-      "end": 1268.55,
+      "end": 1267.93,
       "text": "I’m confused what to think about it, to be honest.",
       "translation": "说实话，我都不知道该怎么想了。"
     },
     {
       "id": "s049c03",
       "speaker": "Alok Jha",
-      "start": 1268.55,
-      "end": 1271.89,
+      "start": 1267.93,
+      "end": 1271.53,
       "text": "But you know, I’m glad that we’ve got a handle on it to some extent.",
       "translation": "但你知道吗，我很高兴我们至少对它有了一定把握。"
     },
@@ -2236,14 +2236,14 @@
       "id": "s051c01",
       "speaker": "Alok Jha",
       "start": 1284.77,
-      "end": 1290.99,
+      "end": 1290.37,
       "text": "Thankfully, engineers don’t need mirror image cells to efficiently generate new mirror image molecules.",
       "translation": "好在工程师不需要镜像细胞，也能高效造出新的镜像分子。"
     },
     {
       "id": "s051c02",
       "speaker": "Alok Jha",
-      "start": 1290.99,
+      "start": 1290.37,
       "end": 1299.41,
       "text": "Scientists haven’t even come up with a credible reason as to why mirror organisms’ invisibility to viruses, predators,",
       "translation": "科学家甚至还没想出一个像样的理由，说明镜像生物对病毒、捕食者"
@@ -2268,7 +2268,7 @@
       "id": "s051c05",
       "speaker": "Alok Jha",
       "start": 1312.67,
-      "end": 1316.51,
+      "end": 1317.79,
       "text": "In reality, the line between molecules and life isn’t as clear-cut as it seems.",
       "translation": "实际上，分子和生命之间的界线并没有看上去那么清楚。"
     },
@@ -2276,7 +2276,7 @@
       "id": "s051c06",
       "speaker": "Alok Jha",
       "start": 1318.81,
-      "end": 1320.83,
+      "end": 1321.27,
       "text": "No one is known to be building a mirror cell.",
       "translation": "据我们所知，没有人在造镜像细胞。"
     },
@@ -2308,7 +2308,7 @@
       "id": "s051c10",
       "speaker": "Alok Jha",
       "start": 1337.56,
-      "end": 1346.9,
+      "end": 1348.34,
       "text": "Earlier in 2026, for example, researchers at the University of Minnesota announced that they’d created a synthetic cell assembled from non-living ingredients.",
       "translation": "比如2026年初，明尼苏达大学（University of Minnesota）的研究者宣布，他们用无生命成分组装出了一个合成细胞。"
     },
@@ -2387,8 +2387,8 @@
     {
       "id": "s054c04",
       "speaker": "George Church",
-      "start": 1412.34,
-      "end": 1419.26,
+      "start": 1413.38,
+      "end": 1418.36,
       "text": "These include D-amino acids and mirror image protein and RNA components.",
       "translation": "这些技术包括D-氨基酸（D-amino acid），以及镜像版本的蛋白质和RNA组件。"
     },
@@ -2436,7 +2436,7 @@
       "id": "s055c03",
       "speaker": "Alok Jha",
       "start": 1445.88,
-      "end": 1451.78,
+      "end": 1453.72,
       "text": "he declared that a Chinese team had passed a terrific milestone after creating a mirror-image version of a protein",
       "translation": "他宣称一个中国团队取得了了不起的里程碑，造出了一个镜像版本的蛋白质，"
     },
@@ -2452,7 +2452,7 @@
       "id": "s055c05",
       "speaker": "Alok Jha",
       "start": 1458.64,
-      "end": 1462.66,
+      "end": 1463.8,
       "text": "It was then reported that George hoped to one day make an entire mirror-image cell.",
       "translation": "随后有报道说，George希望有朝一日造出一个完整的镜像细胞。"
     },
@@ -2476,23 +2476,23 @@
       "id": "s056c03",
       "speaker": "George Church",
       "start": 1474.26,
-      "end": 1476.62,
+      "end": 1478.34,
       "text": "and they fit together when you solve the three-dimensional structure of molecules.",
       "translation": "在解析分子三维结构时，正是靠手性让它们拼合到一起。"
     },
     {
       "id": "s056c04",
       "speaker": "George Church",
-      "start": 1476.62,
-      "end": 1482.4502353651176,
+      "start": 1478.96,
+      "end": 1482.94,
       "text": "Origin of life is another thing that I’ve been interested from the 1970s.",
       "translation": "生命起源是我从1970年代起就感兴趣的另一个问题。"
     },
     {
       "id": "s056c05",
       "speaker": "George Church",
-      "start": 1482.4502353651176,
-      "end": 1491.42,
+      "start": 1483.32,
+      "end": 1490.88,
       "text": "How did it originate out of non-living material, and how did it choose which hand that dominated in today’s world?",
       "translation": "它是怎么从无生命物质中产生的，又怎么选出了当今世界占主导的那只“手”？"
     },
@@ -2516,23 +2516,23 @@
       "id": "s056c08",
       "speaker": "George Church",
       "start": 1505.9,
-      "end": 1511.64,
+      "end": 1511.26,
       "text": "They resist degradation by standard enzymes, for example, and they resist predators and parasites.",
       "translation": "比如它们能抵抗普通酶的降解，也能抵抗捕食者和寄生虫。"
     },
     {
       "id": "s057c01",
       "speaker": "Alok Jha",
-      "start": 1511.64,
-      "end": 1516.37749,
+      "start": 1511.26,
+      "end": 1515.76,
       "text": "So that that sounds really interesting as a potential, as you say,",
       "translation": "如你所说，这听起来真的很有潜力，"
     },
     {
       "id": "s057c02",
       "speaker": "Alok Jha",
-      "start": 1516.37749,
-      "end": 1520.72,
+      "start": 1515.88,
+      "end": 1520.36,
       "text": "for pharmaceuticals or things where you want the molecule to survive.",
       "translation": "比如在制药上，或者任何你希望分子能存活久一点的场景。"
     },
@@ -2563,8 +2563,8 @@
     {
       "id": "s058c01",
       "speaker": "George Church",
-      "start": 1535.84,
-      "end": 1537.14,
+      "start": 1536,
+      "end": 1536.344,
       "text": "Right.",
       "translation": "是这样的。"
     },
@@ -2588,14 +2588,14 @@
       "id": "s058c04",
       "speaker": "George Church",
       "start": 1548.34,
-      "end": 1549.62,
+      "end": 1549.48,
       "text": "and we all agreed that it wasn’t.",
       "translation": "我们一致认为不算。"
     },
     {
       "id": "s058c05",
       "speaker": "George Church",
-      "start": 1549.92,
+      "start": 1549.48,
       "end": 1550.82,
       "text": "It was much easier.",
       "translation": "那要容易得多。"
@@ -2604,30 +2604,30 @@
       "id": "s058c06",
       "speaker": "George Church",
       "start": 1551.3,
-      "end": 1555.24,
+      "end": 1554.76,
       "text": "And so we asked, well, what would be evidence that you actually had synthesised a cell?",
       "translation": "于是我们问，那什么才算真正合成了一个细胞？"
     },
     {
       "id": "s058c07",
       "speaker": "George Church",
-      "start": 1555.24,
-      "end": 1560.4765998003086,
+      "start": 1554.76,
+      "end": 1560.62,
       "text": "You know, if you synthesise genome, you can write parts of it in code that doesn’t exist in nature,",
       "translation": "你知道，如果合成基因组，你可以在里面写入自然界不存在编码的部分，"
     },
     {
       "id": "s058c08",
       "speaker": "George Church",
-      "start": 1560.4765998003086,
-      "end": 1562.6822002359988,
+      "start": 1560.62,
+      "end": 1562.737,
       "text": "and then prove that you’ve synthesised the genome.",
       "translation": "然后证明你确实合成了这个基因组。"
     },
     {
       "id": "s058c09",
       "speaker": "George Church",
-      "start": 1562.6822002359988,
+      "start": 1562.737,
       "end": 1564.06,
       "text": "But to synthesise a cell.",
       "translation": "但要合成一个细胞，"
@@ -2636,15 +2636,15 @@
       "id": "s058c10",
       "speaker": "George Church",
       "start": 1564.06,
-      "end": 1566.66,
+      "end": 1566.46,
       "text": "One way to do that would be to make a mirror cell, and then,",
       "translation": "一种办法就是造一个镜像细胞，然后，"
     },
     {
       "id": "s058c11",
       "speaker": "George Church",
-      "start": 1566.66,
-      "end": 1578.93,
+      "start": 1566.46,
+      "end": 1576.02,
       "text": "and we started thinking about all the advantages of having an abundance of mirror enzymes and regulatory molecules, and so forth.",
       "translation": "我们就开始设想，拥有大量镜像酶和调控分子（regulatory molecule）之类的东西，会有哪些好处。"
     },
@@ -2700,7 +2700,7 @@
       "id": "s060c03",
       "speaker": "George Church",
       "start": 1611.85,
-      "end": 1614.93,
+      "end": 1618.93,
       "text": "I was a co-author on a science paper where we were thinking about the specific scenario where you have some evil genius",
       "translation": "我参与合著了一篇科学论文，思考的是一个具体情境：某个邪恶天才"
     },
@@ -2780,7 +2780,7 @@
       "id": "s062c01",
       "speaker": "George Church",
       "start": 1663.09,
-      "end": 1668.09,
+      "end": 1670.41,
       "text": "So most organisms engineered in the lab are disabled accidentally; that they wouldn’t compete in the wild,",
       "translation": "多数在实验室里改造过的生物都是无意中被削弱的，在野外竞争不过别人，"
     },
@@ -2788,22 +2788,22 @@
       "id": "s062c02",
       "speaker": "George Church",
       "start": 1670.71,
-      "end": 1673.33,
+      "end": 1674.85,
       "text": "and some of them are disabled intentionally, the so-called biocontainment.",
       "translation": "有些则是故意削弱的，也就是所谓的生物防护（biocontainment）。"
     },
     {
       "id": "s062c03",
       "speaker": "George Church",
-      "start": 1673.33,
-      "end": 1679.7417201855726,
+      "start": 1675.23,
+      "end": 1678.95,
       "text": "And it’s easy to use them in the lab because you know you design them for use in the lab.",
       "translation": "在实验室里用它们很方便，因为你就是按实验室用途设计的。"
     },
     {
       "id": "s062c04",
       "speaker": "George Church",
-      "start": 1679.7417201855726,
+      "start": 1679.29,
       "end": 1684.55,
       "text": "It’s kind of like your typical farm chicken would not last long in the wild",
       "translation": "有点像普通农场鸡在野外活不长，"
@@ -2899,7 +2899,7 @@
     {
       "id": "s062c16",
       "speaker": "George Church",
-      "start": 1722.95,
+      "start": 1722.97,
       "end": 1726.05,
       "text": "It’s just because it’s really, really hard to do that.",
       "translation": "只是因为做到那一步真的非常、非常难。"
@@ -2908,15 +2908,15 @@
       "id": "s062c17",
       "speaker": "George Church",
       "start": 1726.05,
-      "end": 1728.23,
+      "end": 1728.85,
       "text": "So I think the hard part here is not making mere life;",
       "translation": "所以我认为，难点不在于造出生命本身，"
     },
     {
       "id": "s062c18",
       "speaker": "George Church",
-      "start": 1728.23,
-      "end": 1733.41,
+      "start": 1729.63,
+      "end": 1732.93,
       "text": "it’s making it so that would be able to compete with regular life.",
       "translation": "而在于让它能与普通生命竞争。"
     },
@@ -2940,14 +2940,14 @@
       "id": "s062c21",
       "speaker": "George Church",
       "start": 1740.39,
-      "end": 1743.19,
+      "end": 1742.73,
       "text": "and we can’t really resupply all the niches of the world.",
       "translation": "而我们没法给世界上每一个生态位都补货。"
     },
     {
       "id": "s062c22",
       "speaker": "George Church",
-      "start": 1743.19,
+      "start": 1742.73,
       "end": 1747.91,
       "text": "We could, you know, if somebody made a killer virus, we might be able to make a vaccine to it.",
       "translation": "比如有人造出一种致命病毒，我们也许能做出疫苗，"
@@ -2963,8 +2963,8 @@
     {
       "id": "s062c24",
       "speaker": "George Church",
-      "start": 1750.63,
-      "end": 1755.63,
+      "start": 1750.93,
+      "end": 1754.83,
       "text": "but getting all the plants and all the animals and all that stuff is considered daunting.",
       "translation": "但要把所有植物、所有动物这些都覆盖到，被认为极其艰巨。"
     },
@@ -3012,7 +3012,7 @@
       "id": "s064c02",
       "speaker": "George Church",
       "start": 1779.59,
-      "end": 1782.35,
+      "end": 1783.43,
       "text": "I mean, we can tell the difference between mirror molecules and non-mirror molecules.",
       "translation": "我是说，我们能区分镜像分子和非镜像分子。"
     },
@@ -3027,8 +3027,8 @@
     {
       "id": "s064c04",
       "speaker": "George Church",
-      "start": 1786.21,
-      "end": 1788.63,
+      "start": 1786.27,
+      "end": 1788.27,
       "text": "It’s just a matter of its replication rate.",
       "translation": "只是个繁殖速度的问题。"
     },
@@ -3084,14 +3084,14 @@
       "id": "s064c11",
       "speaker": "George Church",
       "start": 1814.29,
-      "end": 1816.37,
+      "end": 1816.01,
       "text": "I think it’s the same thing that we need for mirror.",
       "translation": "我认为镜像生命也需要同样的东西。"
     },
     {
       "id": "s064c12",
       "speaker": "George Church",
-      "start": 1816.37,
+      "start": 1816.01,
       "end": 1821.79,
       "text": "It’s just it’s just the scenario of people being willing to do something that’s suicidal.",
       "translation": "无非就是有人愿意做自杀式行为的场景。"
@@ -3100,7 +3100,7 @@
       "id": "s064c13",
       "speaker": "George Church",
       "start": 1821.79,
-      "end": 1823.61,
+      "end": 1825.01,
       "text": "I think rose after 9/11. Basically,",
       "translation": "我觉得这种意愿在9·11之后上升了。基本上，"
     },
@@ -3115,7 +3115,7 @@
     {
       "id": "s064c15",
       "speaker": "George Church",
-      "start": 1832.41,
+      "start": 1832.47,
       "end": 1835.23,
       "text": "It’s just that we reassessed people’s willingness.",
       "translation": "而是我们重新评估了人们的意愿。"
@@ -3156,15 +3156,15 @@
       "id": "s066c01",
       "speaker": "George Church",
       "start": 1855.91,
-      "end": 1856.99,
+      "end": 1856.25,
       "text": "Well, I think it’s overdue.",
       "translation": "我觉得早就该做了。"
     },
     {
       "id": "s066c02",
       "speaker": "George Church",
-      "start": 1856.99,
-      "end": 1864.89,
+      "start": 1856.25,
+      "end": 1864.31,
       "text": "Frankly, you know, the warning went out in 2004 that nefarious people could do all kinds of things with synthetic biology,",
       "translation": "坦白说，2004年就有人警告过，心怀不轨的人能用合成生物学干各种坏事，"
     },
@@ -3180,22 +3180,22 @@
       "id": "s066c04",
       "speaker": "George Church",
       "start": 1871.49,
-      "end": 1876.03,
+      "end": 1875.59,
       "text": "that are untrustworthy should not be put in these positions.",
       "translation": "不该被放到这些位置上。"
     },
     {
       "id": "s066c05",
       "speaker": "George Church",
-      "start": 1876.03,
-      "end": 1880.6713962199897,
+      "start": 1875.59,
+      "end": 1880.73,
       "text": "So, for example, people working in the defence departments of various countries, firemen,",
       "translation": "比如各国国防部门的人、消防员，"
     },
     {
       "id": "s066c06",
       "speaker": "George Church",
-      "start": 1880.6713962199897,
+      "start": 1880.73,
       "end": 1887.81,
       "text": "even they are required to take Psychological exams on a regular basis to see if something has happened to them",
       "translation": "甚至他们都被要求定期做心理测评，看看是不是发生了什么"
@@ -3204,15 +3204,15 @@
       "id": "s066c07",
       "speaker": "George Church",
       "start": 1887.81,
-      "end": 1890.99,
+      "end": 1890.49,
       "text": "that would compromise their ability to make rational decisions.",
       "translation": "会损害他们理性决策能力的事。"
     },
     {
       "id": "s066c08",
       "speaker": "George Church",
-      "start": 1890.99,
-      "end": 1895.49,
+      "start": 1890.49,
+      "end": 1895.09,
       "text": "Because I think it would take a quite an irrational person, at least by most standards,",
       "translation": "因为我认为，至少按大多数标准，得是相当不理性的人，"
     },
@@ -3220,15 +3220,15 @@
       "id": "s066c09",
       "speaker": "George Church",
       "start": 1895.49,
-      "end": 1897.53,
+      "end": 1896.97,
       "text": "to even toy with this sort of technology.",
       "translation": "才会去摆弄这类技术。"
     },
     {
       "id": "s067c01",
       "speaker": "Alok Jha",
-      "start": 1897.53,
-      "end": 1902.69,
+      "start": 1896.97,
+      "end": 1902.25,
       "text": "Clearly, there is lots of things that need safeguarding here, but also,",
       "translation": "显然，这里有很多东西需要防护，但同时，"
     },
@@ -3260,7 +3260,7 @@
       "id": "s068c02",
       "speaker": "George Church",
       "start": 1922.99,
-      "end": 1929.01,
+      "end": 1929.69,
       "text": "I think there’s good arguments for why we need mirror molecules, including complex molecules like DNA, RNA, proteins.",
       "translation": "我认为有充分理由说明我们为什么需要镜像分子，包括DNA、RNA、蛋白质这样的复杂分子。"
     },
@@ -3283,16 +3283,16 @@
     {
       "id": "s068c05",
       "speaker": "George Church",
-      "start": 1943.07,
-      "end": 1948.1018686196182,
+      "start": 1943.77,
+      "end": 1947.47,
       "text": "It’s problem of getting the outliers, the people that aren’t in the room, agreeing to this thing.",
       "translation": "难点在于让那些圈外的极端分子（outlier），也就是不在房间里的人，同意这件事。"
     },
     {
       "id": "s068c06",
       "speaker": "George Church",
-      "start": 1948.1018686196182,
-      "end": 1950.47,
+      "start": 1947.47,
+      "end": 1950.29,
       "text": "You know, how do you Do the surveillance?",
       "translation": "你知道，怎么做监控？"
     },
@@ -3300,7 +3300,7 @@
       "id": "s068c07",
       "speaker": "George Church",
       "start": 1950.47,
-      "end": 1954.89,
+      "end": 1956.69,
       "text": "How do you make sure that only people of sound mind are allowed to do this kind of high-level synthetic biology?",
       "translation": "怎么确保只有心智健全的人才被允许做这种高水平的合成生物学研究？"
     },
@@ -3315,7 +3315,7 @@
     {
       "id": "s068c09",
       "speaker": "George Church",
-      "start": 1959.95,
+      "start": 1961.15,
       "end": 1966.59,
       "text": "Also, we should be preventing governments from doing this unilaterally for some reason.",
       "translation": "另外，我们也应该防止政府出于某种理由单方面做这件事。"
@@ -3340,23 +3340,23 @@
       "id": "s069c01",
       "speaker": "Alok Jha",
       "start": 1980.19,
-      "end": 1982.15,
+      "end": 1981.95,
       "text": "You’ve outlined quite a difficult challenge, I guess,",
       "translation": "我想你勾勒的是一个相当棘手的挑战，"
     },
     {
       "id": "s069c02",
       "speaker": "Alok Jha",
-      "start": 1982.15,
-      "end": 1989.0652023721275,
+      "start": 1981.95,
+      "end": 1989.55,
       "text": "which is that to try and find those outliers who may be wanting to use this technology in some negative way.",
       "translation": "就是设法找出那些可能想以某种负面方式使用这项技术的极端分子。"
     },
     {
       "id": "s069c03",
       "speaker": "Alok Jha",
-      "start": 1989.0652023721275,
-      "end": 1996.31,
+      "start": 1989.55,
+      "end": 1995.83,
       "text": "And I just wonder, can any of the suggestions you’ve outlined to protect the world from mirror life can they be enforced?",
       "translation": "我就在想，你提出的这些保护世界免受镜像生命危害的建议，真能执行得了吗？"
     },
@@ -3412,7 +3412,7 @@
       "id": "s070c07",
       "speaker": "George Church",
       "start": 2031.21,
-      "end": 2037.71,
+      "end": 2039.47,
       "text": "I think there’s no inherent reason why everybody should have access to the top-level synthetic biology.",
       "translation": "我认为没有内在理由要求人人都能接触最高水平的合成生物学。"
     },
@@ -3435,8 +3435,8 @@
     {
       "id": "s070c10",
       "speaker": "George Church",
-      "start": 2048.59,
-      "end": 2051.49,
+      "start": 2048.95,
+      "end": 2051.11,
       "text": "Some of them human-caused, some of them not.",
       "translation": "有些是人造成的，有些不是。"
     },
@@ -3483,15 +3483,15 @@
     {
       "id": "s070c16",
       "speaker": "George Church",
-      "start": 2071.21,
-      "end": 2072.853058458063,
+      "start": 2071.69,
+      "end": 2073.37,
       "text": "It’s not something to panic about necessarily.",
       "translation": "这不一定是需要恐慌的事。"
     },
     {
       "id": "s070c17",
       "speaker": "George Church",
-      "start": 2072.853058458063,
+      "start": 2073.51,
       "end": 2075.67,
       "text": "It’s just there are a lot of things that we can do.",
       "translation": "只是我们能做的事有很多，"
@@ -3611,7 +3611,7 @@
     {
       "id": "s073c09",
       "speaker": "Alok Jha",
-      "start": 2130.31,
+      "start": 2131.71,
       "end": 2137.47,
       "text": "It’s something that scientists and regulators all over the world are still trying to figure out.",
       "translation": "全世界的科学家和监管者仍在设法弄明白这件事。"
@@ -3644,15 +3644,15 @@
       "id": "s074c03",
       "speaker": "Alok Jha",
       "start": 2155.93,
-      "end": 2160.65,
+      "end": 2160.15,
       "text": "Just open up this episode on the podcast tab of The Economist’s app, tap the share button,",
       "translation": "只要在《经济学人》App的播客标签里打开这一期，点分享按钮，"
     },
     {
       "id": "s074c04",
       "speaker": "Alok Jha",
-      "start": 2160.65,
-      "end": 2163.51,
+      "start": 2160.15,
+      "end": 2162.57,
       "text": "and then select Give as a gift.",
       "translation": "然后选择“赠送”（Give as a gift）。"
     },

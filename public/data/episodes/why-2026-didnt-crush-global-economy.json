@@ -11,8 +11,8 @@
     {
       "id": "s001c02",
       "speaker": "Alice Fulwood",
-      "start": 20.373,
-      "end": 24.104,
+      "start": 22.02,
+      "end": 24.38,
       "text": "We’re bringing you something a little bit different this week.",
       "translation": "这周我们给大家带来点不一样的。"
     },
@@ -27,8 +27,8 @@
     {
       "id": "s001c04",
       "speaker": "Alice Fulwood",
-      "start": 32.68,
-      "end": 38.24,
+      "start": 33.58,
+      "end": 37.98,
       "text": "It’s a surprisingly cheerful chat, and we really wanted to share it with you.",
       "translation": "聊得出乎意料地轻松愉快，我们特别想分享给你们。"
     },
@@ -116,7 +116,7 @@
       "id": "s002c10",
       "speaker": "Henry Curr",
       "start": 85.01,
-      "end": 90.37,
+      "end": 91.59,
       "text": "America, especially, is growing at a healthy clip, and most major stock markets, including the S&P 500 index,",
       "translation": "尤其是美国，增长势头健康；包括标普500指数（S&P 500）在内的多数主要股市"
     },
@@ -227,8 +227,8 @@
     {
       "id": "s004c04",
       "speaker": "Henry Curr",
-      "start": 150.4,
-      "end": 153.56,
+      "start": 150.68,
+      "end": 152.94,
       "text": "it’s done better than you might have expected.",
       "translation": "它的表现比你预想的要好。"
     },
@@ -267,7 +267,7 @@
     {
       "id": "s004c09",
       "speaker": "Henry Curr",
-      "start": 172.48,
+      "start": 172.64,
       "end": 180.22,
       "text": "we’re going to look at what’s happened in 2026 and why the world economy has done better than people feared in the",
       "translation": "我们看看2026年发生了什么，以及为什么世界经济在面对"
@@ -324,7 +324,7 @@
       "id": "s004c16",
       "speaker": "Henry Curr",
       "start": 200.14,
-      "end": 208.92,
+      "end": 208.2,
       "text": "It’s been a chaotic year, but somehow the economy, the world economy, has defied the doomsayers. What’s happened?",
       "translation": "这一年乱糟糟的，但世界经济不知怎么就白了唱衰者的预言。发生了什么？"
     },
@@ -355,8 +355,8 @@
     {
       "id": "s005c04",
       "speaker": "Alice Fulwood",
-      "start": 226.52,
-      "end": 230.44,
+      "start": 227.11,
+      "end": 230.36,
       "text": "I don’t think if you’d asked me where the S and P 500 was trading,",
       "translation": "我想如果你问我标普500指数会涨到哪，"
     },
@@ -364,7 +364,7 @@
       "id": "s005c05",
       "speaker": "Alice Fulwood",
       "start": 230.44,
-      "end": 232.8,
+      "end": 233.54,
       "text": "I would have said that it was up for the year or even sort of like flat.",
       "translation": "我不会说它全年上涨，甚至都不会说它基本持平。"
     },
@@ -395,7 +395,7 @@
     {
       "id": "s005c09",
       "speaker": "Alice Fulwood",
-      "start": 248.72,
+      "start": 248.96,
       "end": 253.98,
       "text": "and growth appears sort of like unperturbed by these events occurring.",
       "translation": "增长看起来也几乎没被这些事件打扰到。"
@@ -460,7 +460,7 @@
       "id": "s006c07",
       "speaker": "Henry Curr",
       "start": 290.6,
-      "end": 292.48,
+      "end": 292.84,
       "text": "That meant actually the impact wasn’t that great.",
       "translation": "也就是说，实际影响没那么大。"
     },
@@ -516,15 +516,15 @@
       "id": "s007c07",
       "speaker": "Ethan Wu",
       "start": 315.54,
-      "end": 321.9,
+      "end": 321.3,
       "text": "which is a theme that we’ve seen again and again in recent years as these sort of supply shocks feel like they’ve become more common.",
       "translation": "近几年这种供给冲击似乎越来越常见，我们一次又一次看到这个主题。"
     },
     {
       "id": "s007c08",
       "speaker": "Ethan Wu",
-      "start": 321.9,
-      "end": 325.96,
+      "start": 321.3,
+      "end": 325.92,
       "text": "And so, you know, it’s a longer discussion to go through every single source of flexibility.",
       "translation": "要逐一梳理每一种弹性的来源，说来话长。"
     },
@@ -556,7 +556,7 @@
       "id": "s007c12",
       "speaker": "Ethan Wu",
       "start": 342.44,
-      "end": 347.94,
+      "end": 351.48,
       "text": "It tapped these massive, massive stockpiles that China has accumulated over the decades, and the long-term push in China for electrification, whether it’s solar.",
       "translation": "它动用了中国几十年积累下来的巨量储备，还有中国长期推进的电气化——无论是太阳能、"
     },
@@ -644,14 +644,14 @@
       "id": "s007c23",
       "speaker": "Ethan Wu",
       "start": 399.76,
-      "end": 404.64,
+      "end": 404.02,
       "text": "If we were talking about a 10% decline in petrol demand in America, that would be a real catastrophe.",
       "translation": "如果我们说的是美国汽油需求下降10%，那可真是一场灾难。"
     },
     {
       "id": "s007c24",
       "speaker": "Ethan Wu",
-      "start": 404.64,
+      "start": 404.02,
       "end": 411.2,
       "text": "But in China, this is really, you know, it’s both a long-term strategic play and a reflexion of the government’s control.",
       "translation": "但在中国，这既是长期的战略布局，也反映了政府的控制力。"
@@ -660,7 +660,7 @@
       "id": "s007c25",
       "speaker": "Ethan Wu",
       "start": 411.2,
-      "end": 415.7,
+      "end": 418.08,
       "text": "Over things like the oil refineries, and that had really big implications for you know moderating how high the oil price went,",
       "translation": "比如对炼油厂的控制；这对压住油价上涨幅度意义重大，"
     },
@@ -691,8 +691,8 @@
     {
       "id": "s009c01",
       "speaker": "Ethan Wu",
-      "start": 432.0,
-      "end": 433.06,
+      "start": 432,
+      "end": 432.887,
       "text": "Yeah, that’s right.",
       "translation": "是的，没错。"
     },
@@ -715,7 +715,7 @@
     {
       "id": "s009c04",
       "speaker": "Ethan Wu",
-      "start": 442.36,
+      "start": 442.84,
       "end": 446.94,
       "text": "particularly that there is a central decision-making body that can react in terms of shocks.",
       "translation": "尤其是两边都有一个中央决策机构，能对冲击做出反应。"
@@ -731,8 +731,8 @@
     {
       "id": "s009c06",
       "speaker": "Ethan Wu",
-      "start": 449.96,
-      "end": 456.48,
+      "start": 450.28,
+      "end": 456.04,
       "text": "where some of the biggest port snarl-ups were in places like Ningbo in China due to the zero COVID policy.",
       "translation": "当时一些最严重的港口拥堵就出现在中国宁波这样的地方，原因是清零政策。"
     },
@@ -748,7 +748,7 @@
       "id": "s009c08",
       "speaker": "Ethan Wu",
       "start": 462.0,
-      "end": 465.14,
+      "end": 466.42,
       "text": "Whether it’s with their ports or it’s with their demand for petrol, can have you know massive global implications.",
       "translation": "不管是港口方面的，还是石油需求方面的，都可能产生巨大的全球影响。"
     },
@@ -796,7 +796,7 @@
       "id": "s011c03",
       "speaker": "Alice Fulwood",
       "start": 491.28,
-      "end": 494.04,
+      "end": 495.9,
       "text": "This year, you know, as recently as February, inflation was around 2.4%, so a little bit high,",
       "translation": "今年呢，就在不久前的2月，通胀还在2.4%左右，是有点高，"
     },
@@ -819,8 +819,8 @@
     {
       "id": "s011c06",
       "speaker": "Alice Fulwood",
-      "start": 500.68,
-      "end": 507.32,
+      "start": 501.04,
+      "end": 506.54,
       "text": "At the latest reading, it was down to 3.7, which is a bit lower, but still uncomfortably high for the Fed.",
       "translation": "最新读数回落到3.7%，低了一些，但对美联储来说仍然高得让人不安。"
     },
@@ -971,8 +971,8 @@
     {
       "id": "s012c01",
       "speaker": "Henry Curr",
-      "start": 572.46,
-      "end": 579.5,
+      "start": 574.06,
+      "end": 579.36,
       "text": "Okay, so we’ve had the Iran war, we’ve had the consequences for inflation and the Fed,",
       "translation": "好，所以我们经历了伊朗战争，看到了它对通胀和美联储的影响，"
     },
@@ -987,8 +987,8 @@
     {
       "id": "s013c01",
       "speaker": "Ethan Wu",
-      "start": 588.0,
-      "end": 589.0,
+      "start": 588,
+      "end": 588.923,
       "text": "Yeah, that’s right.",
       "translation": "是的，没错。"
     },
@@ -1043,8 +1043,8 @@
     {
       "id": "s013c08",
       "speaker": "Ethan Wu",
-      "start": 617.5,
-      "end": 623.3,
+      "start": 617.58,
+      "end": 623.02,
       "text": "meaning it falls twenty percent for the peak, the sell-offs have been relatively orderly, in my view,",
       "translation": "也就是从高点下跌20%，在我看来抛售还是相对有序的，"
     },
@@ -1052,7 +1052,7 @@
       "id": "s013c09",
       "speaker": "Ethan Wu",
       "start": 623.3,
-      "end": 625.74,
+      "end": 626.32,
       "text": "because there’s been a lot of fundamental strength in the U.S. Economy.",
       "translation": "因为美国经济有很强的基本面支撑。"
     },
@@ -1060,7 +1060,7 @@
       "id": "s013c10",
       "speaker": "Ethan Wu",
       "start": 626.48,
-      "end": 628.46,
+      "end": 632.96,
       "text": "If you were to take a look at this chart, this is the S and P 500’s performance this year in 2026,",
       "translation": "你如果看这张图，这是2026年标普500指数今年的表现，"
     },
@@ -1084,23 +1084,23 @@
       "id": "s013c13",
       "speaker": "Ethan Wu",
       "start": 640.46,
-      "end": 646.68,
+      "end": 646.5,
       "text": "Something like three percent, maybe four percent, and I think another way of looking at this is, you know,",
       "translation": "大概3%、也许4%；我想换个角度看，你知道，"
     },
     {
       "id": "s013c14",
       "speaker": "Ethan Wu",
-      "start": 646.68,
-      "end": 652.6650770712909,
+      "start": 646.5,
+      "end": 651.36,
       "text": "the S and P five hundred here is really dominated by a small number of large tech companies, you know,",
       "translation": "这里的标普500指数其实被少数几家大型科技公司主导，也就是"
     },
     {
       "id": "s013c15",
       "speaker": "Ethan Wu",
-      "start": 652.6650770712909,
-      "end": 654.76,
+      "start": 651.56,
+      "end": 654.08,
       "text": "the so-called hyperscalers or the Magnificent Seven.",
       "translation": "所谓的大型云服务商（hyperscalers），或者叫科技七巨头（Magnificent Seven）。"
     },
@@ -1108,7 +1108,7 @@
       "id": "s013c16",
       "speaker": "Ethan Wu",
       "start": 654.76,
-      "end": 657.8,
+      "end": 659.06,
       "text": "But if you look at other indices such as the S and P five hundred equal weight,",
       "translation": "但如果你看别的指数，比如标普500等权重指数（equal weight），"
     },
@@ -1124,15 +1124,15 @@
       "id": "s013c18",
       "speaker": "Ethan Wu",
       "start": 666.36,
-      "end": 668.468088350712,
+      "end": 669.08,
       "text": "the S and P five hundred equal weight.",
       "translation": "这个标普500等权重指数"
     },
     {
       "id": "s013c19",
       "speaker": "Ethan Wu",
-      "start": 668.468088350712,
-      "end": 674.0,
+      "start": 669.08,
+      "end": 673.62,
       "text": "Is up 10% on the year, which would I think in any world be a reasonably good year for the U.S.",
       "translation": "今年上涨了10%，我认为这在任何情况下对美国股市来说都算相当不错的一年，"
     },
@@ -1180,7 +1180,7 @@
       "id": "s013c25",
       "speaker": "Ethan Wu",
       "start": 691.94,
-      "end": 693.48,
+      "end": 694.68,
       "text": "This, in my view, is a growthflationary environment.",
       "translation": "在我看来，这是一种增长型通胀（growthflation）的环境。"
     },
@@ -1204,7 +1204,7 @@
       "id": "s013c28",
       "speaker": "Ethan Wu",
       "start": 704.72,
-      "end": 709.0,
+      "end": 709.58,
       "text": "And this isn’t just happening at the biggest large cap companies like those in the S and P 500.",
       "translation": "而这不只发生在标普500里那些最大的大盘股公司身上。"
     },
@@ -1227,8 +1227,8 @@
     {
       "id": "s013c31",
       "speaker": "Ethan Wu",
-      "start": 719.06,
-      "end": 721.94,
+      "start": 719.22,
+      "end": 721.38,
       "text": "but also you know midsize and small cap companies too.",
       "translation": "也包括中型和小型公司。"
     },
@@ -1244,7 +1244,7 @@
       "id": "s013c33",
       "speaker": "Ethan Wu",
       "start": 726.56,
-      "end": 731.28,
+      "end": 730.76,
       "text": "And high single-digit revenue growth, which again, pretty healthy.",
       "translation": "营收增长也有高个位数，这同样相当健康。"
     },
@@ -1252,7 +1252,7 @@
       "id": "s013c34",
       "speaker": "Ethan Wu",
       "start": 731.28,
-      "end": 733.5,
+      "end": 734.68,
       "text": "So, as much as we are having AI jitters, U.S. Economy is okay.",
       "translation": "所以，尽管我们对AI焦虑不安，美国经济其实还好。"
     },
@@ -1492,15 +1492,15 @@
       "id": "s015c10",
       "speaker": "Ethan Wu",
       "start": 871.64,
-      "end": 872.62,
+      "end": 872.06,
       "text": "And there’s been some learning,",
       "translation": "这里面确实有学习效应，"
     },
     {
       "id": "s015c11",
       "speaker": "Ethan Wu",
-      "start": 872.62,
-      "end": 879.82,
+      "start": 872.06,
+      "end": 878.98,
       "text": "but I also wanted to zoom out and you know note some other deeper structural reasons the global economy has seen more resilience.",
       "translation": "但我也想退一步，指出世界经济韧性的另一些更深层结构性原因。"
     },
@@ -1524,7 +1524,7 @@
       "id": "s015c14",
       "speaker": "Ethan Wu",
       "start": 886.88,
-      "end": 889.02,
+      "end": 891.0,
       "text": "Where there are plenty of political issues, but the management of the central bank generally is pretty competent.",
       "translation": "那里政治问题一大堆，但央行的管理通常相当称职。"
     },
@@ -1636,7 +1636,7 @@
       "id": "s015c28",
       "speaker": "Ethan Wu",
       "start": 946.0,
-      "end": 952.44,
+      "end": 954.72,
       "text": "You know, between 2008 and 2026, America’s real goods consumption growth was 28% more volatile than that for services,",
       "translation": "你知道，2008年到2026年间，美国实际商品消费增长的波动性，比服务消费高出28%，"
     },
@@ -1660,7 +1660,7 @@
       "id": "s015c31",
       "speaker": "Ethan Wu",
       "start": 963.96,
-      "end": 968.54,
+      "end": 969.7,
       "text": "And then just lastly, to add on to that, I mean, we’ve seen relatively unprecedented U.S. Fiscal expansion.",
       "translation": "最后再补一点，我们看到了相对前所未有的美国财政扩张。"
     },
@@ -1692,15 +1692,15 @@
       "id": "s015c35",
       "speaker": "Ethan Wu",
       "start": 977.0,
-      "end": 983.98,
+      "end": 983.06,
       "text": "Even Germany is now doing deficit spending, and that then provides an offset for demand that again is insensitive to these,",
       "translation": "连德国现在也在搞赤字支出，这为需求提供了一种抵消，而这种需求对"
     },
     {
       "id": "s015c36",
       "speaker": "Ethan Wu",
-      "start": 983.98,
-      "end": 986.36,
+      "start": 983.06,
+      "end": 985.68,
       "text": "you know, global conditions like an oil shock.",
       "translation": "你知道的、像石油冲击这样的全球形势并不敏感。"
     },
@@ -1763,8 +1763,8 @@
     {
       "id": "s017c01",
       "speaker": "Alice Fulwood",
-      "start": 1015.9,
-      "end": 1016.86,
+      "start": 1016,
+      "end": 1016.29,
       "text": "Yeah,",
       "translation": "是啊，"
     },
@@ -1787,8 +1787,8 @@
     {
       "id": "s017c04",
       "speaker": "Alice Fulwood",
-      "start": 1022.56,
-      "end": 1026.06,
+      "start": 1023.0,
+      "end": 1025.74,
       "text": "It’s easy to think that it wasn’t as big a deal as it was,",
       "translation": "人们很容易觉得它没当时看上去那么严重，"
     },
@@ -1884,15 +1884,15 @@
       "id": "s017c16",
       "speaker": "Alice Fulwood",
       "start": 1064.36,
-      "end": 1068.8,
+      "end": 1068.1,
       "text": "And all of these institutions were troubled in some way by the shocked interest rates.",
       "translation": "而这些机构都在某种程度上被利率的骤升拖累了。"
     },
     {
       "id": "s017c17",
       "speaker": "Alice Fulwood",
-      "start": 1068.8,
-      "end": 1071.7,
+      "start": 1068.1,
+      "end": 1071.04,
       "text": "That was what had really sort of messed up their balance sheets.",
       "translation": "正是这一点把它们的资产负债表搞得一团糟。"
     },
@@ -1940,15 +1940,15 @@
       "id": "s017c23",
       "speaker": "Alice Fulwood",
       "start": 1098.74,
-      "end": 1103.98,
+      "end": 1103.56,
       "text": "To the sort of crisis getting any worse, so it was partly a sort of policymaker thing,",
       "translation": "让危机不再恶化；所以这一部分是决策者的功劳，"
     },
     {
       "id": "s017c24",
       "speaker": "Alice Fulwood",
-      "start": 1103.98,
-      "end": 1108.62,
+      "start": 1103.56,
+      "end": 1108.5,
       "text": "but I do also think that in the background there were some of the dynamics that sort of Ethan was talking about,",
       "translation": "但我确实也觉得，背后还有Ethan刚才谈到的那些动态因素，"
     },
@@ -2067,15 +2067,15 @@
     {
       "id": "s019c04",
       "speaker": "Ethan Wu",
-      "start": 1175.46,
-      "end": 1181.4596867784358,
+      "start": 1175.56,
+      "end": 1179.72,
       "text": "I don’t know if that could have happened if it weren’t for the practise that you know the Fed and the FDIC and other U.S.",
       "translation": "但我想问，如果没有美联储、联邦存款保险公司（FDIC）和其他美国"
     },
     {
       "id": "s019c05",
       "speaker": "Ethan Wu",
-      "start": 1181.4596867784358,
+      "start": 1180.02,
       "end": 1184.1,
       "text": "Financial regulators had, you know, both in 2008 and after COVID,",
       "translation": "金融监管机构在2008年和新冠之后的那些历练，这事能做到吗，"
@@ -2092,7 +2092,7 @@
       "id": "s019c07",
       "speaker": "Ethan Wu",
       "start": 1188.42,
-      "end": 1192.36,
+      "end": 1196.22,
       "text": "I would draw parallel there to what’s happened in global supply chains over the past ten years—that we’ve seen repeated supply shocks disrupting supply chains,",
       "translation": "我会把它和过去十年全球供应链的遭遇相类比——我们反复看到供给冲击扰乱供应链，"
     },
@@ -2100,23 +2100,23 @@
       "id": "s019c08",
       "speaker": "Ethan Wu",
       "start": 1196.22,
-      "end": 1199.4,
+      "end": 1198.58,
       "text": "such that people in the industry are kind of used to it.",
       "translation": "以至于业内的人都差不多习惯了。"
     },
     {
       "id": "s019c09",
       "speaker": "Ethan Wu",
-      "start": 1199.4,
-      "end": 1204.7649527806925,
+      "start": 1198.58,
+      "end": 1203.92,
       "text": "It’s their sort of you know normal background noise that you know every two or three years there’s a gigantic shock",
       "translation": "对他们来说，这算是正常的背景噪音：每隔两三年就有一次巨大冲击，"
     },
     {
       "id": "s019c10",
       "speaker": "Ethan Wu",
-      "start": 1204.7649527806925,
-      "end": 1207.32,
+      "start": 1203.92,
+      "end": 1206.96,
       "text": "and they need to you know reconfigure their supplier relationships.",
       "translation": "然后他们就得重新调整供应商关系。"
     },
@@ -2196,7 +2196,7 @@
       "id": "s020c08",
       "speaker": "Henry Curr",
       "start": 1245.64,
-      "end": 1250.64,
+      "end": 1251.8,
       "text": "But even hearing myself say that, I get very worried because, of course, implying the show,",
       "translation": "但即便听我自己这么说，我都非常担心，因为当然，做这档节目"
     },
@@ -2235,7 +2235,7 @@
     {
       "id": "s020c13",
       "speaker": "Henry Curr",
-      "start": 1265.94,
+      "start": 1266.84,
       "end": 1272.18,
       "text": "Economists sort of thought they’d abolished economic downturns because inflation-targeting central banks were so great,",
       "translation": "那时经济学家觉得他们已经消灭了经济衰退，因为盯住通胀的央行（inflation targeting）太厉害了，"
@@ -2356,23 +2356,23 @@
       "id": "s020c28",
       "speaker": "Henry Curr",
       "start": 1335.84,
-      "end": 1344.2,
+      "end": 1342.38,
       "text": "or some great disaster is going to strike as a result of rogue AIs or rogue people using powerful AIs.",
       "translation": "或者会不会因为失控的AI、或滥用强大AI的人，而降临某场大灾难。"
     },
     {
       "id": "s020c29",
       "speaker": "Henry Curr",
-      "start": 1344.2,
-      "end": 1346.3537755972695,
+      "start": 1342.38,
+      "end": 1346.06,
       "text": "And just you know, listing it out like that,",
       "translation": "而且你知道，光是这样列出来，"
     },
     {
       "id": "s020c30",
       "speaker": "Henry Curr",
-      "start": 1346.3537755972695,
-      "end": 1350.9,
+      "start": 1346.06,
+      "end": 1350.82,
       "text": "it’s easy for me to get myself worked up about the immense dangers that are coming around the corner.",
       "translation": "我就很容易把自己搞得对眼前迫近的巨大危险紧张起来。"
     },
@@ -2436,7 +2436,7 @@
       "id": "s021c06",
       "speaker": "Alice Fulwood",
       "start": 1378.84,
-      "end": 1380.64,
+      "end": 1383.64,
       "text": "because there was this sort of enormous once-in-a-generational repricing in interest rates.",
       "translation": "因为出现了那种一代人一遇的利率大幅重新定价（repricing）。"
     },
@@ -2499,8 +2499,8 @@
     {
       "id": "s021c14",
       "speaker": "Alice Fulwood",
-      "start": 1416.1,
-      "end": 1419.08,
+      "start": 1417.02,
+      "end": 1418.72,
       "text": "profligacy with budget there.",
       "translation": "挥霍之后，债市崩盘能有多混乱、多灾难性。"
     },
@@ -2532,7 +2532,7 @@
       "id": "s021c18",
       "speaker": "Alice Fulwood",
       "start": 1429.22,
-      "end": 1433.54,
+      "end": 1434.5,
       "text": "Machinations a few years out seem like a more plausible catalyst to me, but that is like a sort of perennial worry.",
       "translation": "那些博弈，在几年之后，在我看来才更像是可能的导火索，不过那一直是个老生常谈的担忧。"
     },
@@ -2556,15 +2556,15 @@
       "id": "s021c21",
       "speaker": "Alice Fulwood",
       "start": 1443.7,
-      "end": 1447.06,
+      "end": 1446.3,
       "text": "This is a very real threat, not only to things like crypto,",
       "translation": "这是个非常真实的威胁，不只是对加密货币这类东西，"
     },
     {
       "id": "s021c22",
       "speaker": "Alice Fulwood",
-      "start": 1447.06,
-      "end": 1449.18,
+      "start": 1446.3,
+      "end": 1449.16,
       "text": "which is sort of one of the things I wrote about recently,",
       "translation": "那是我最近写过的题目之一，"
     },
@@ -2580,7 +2580,7 @@
       "id": "s021c24",
       "speaker": "Alice Fulwood",
       "start": 1453.18,
-      "end": 1455.08,
+      "end": 1456.6,
       "text": "It sort of raises this nightmare sci-fi scenario that.",
       "translation": "它引出一种噩梦般的科幻场景："
     },
@@ -2659,8 +2659,8 @@
     {
       "id": "s023c01",
       "speaker": "Ethan Wu",
-      "start": 1489.96,
-      "end": 1493.02,
+      "start": 1490.48,
+      "end": 1492.88,
       "text": "Yeah, I gotta say, Henry, your list earlier gave me a lot of anxiety.",
       "translation": "是啊，我得说，Henry，你刚才列的那份清单让我很焦虑。"
     },
@@ -2684,7 +2684,7 @@
       "id": "s023c04",
       "speaker": "Ethan Wu",
       "start": 1499.52,
-      "end": 1503.5,
+      "end": 1504.56,
       "text": "and it’s really hard to know how the confluence of forces in motion is going to resolve.",
       "translation": "真的很难知道这股股交织的力量最终会怎么收场。"
     },
@@ -2732,7 +2732,7 @@
       "id": "s023c10",
       "speaker": "Ethan Wu",
       "start": 1529.26,
-      "end": 1532.84,
+      "end": 1533.78,
       "text": "but that the most important AI players, like the Anthropics and OpenAI’s of the world,",
       "translation": "而是指那些最重要的AI玩家，比如Anthropic（一家AI公司）和OpenAI这样的公司，"
     },
@@ -2740,15 +2740,15 @@
       "id": "s023c11",
       "speaker": "Ethan Wu",
       "start": 1534.14,
-      "end": 1541.72,
+      "end": 1540.7,
       "text": "find a way to take in chips and data centres as their inputs and sell intelligence as their outputs in a way that generates value,",
       "translation": "能找到办法，把芯片和数据中心作为投入，把智能作为产出卖出去，并以此创造价值，"
     },
     {
       "id": "s023c12",
       "speaker": "Ethan Wu",
-      "start": 1541.72,
-      "end": 1543.28,
+      "start": 1540.7,
+      "end": 1542.74,
       "text": "you know, across the economy.",
       "translation": "你知道，在整个经济里创造价值。"
     },
@@ -2772,15 +2772,15 @@
       "id": "s023c15",
       "speaker": "Ethan Wu",
       "start": 1549.74,
-      "end": 1551.28,
+      "end": 1550.22,
       "text": "who have made optimistic investments,",
       "translation": "做了过于乐观的投资，"
     },
     {
       "id": "s023c16",
       "speaker": "Ethan Wu",
-      "start": 1551.28,
-      "end": 1556.6,
+      "start": 1550.22,
+      "end": 1556.26,
       "text": "you know, particularly in the venture capital and neo cloud part of the AI sector.",
       "translation": "你知道，尤其是在AI领域的风险投资和新型云（neo cloud）这块。"
     },
@@ -2811,8 +2811,8 @@
     {
       "id": "s023c20",
       "speaker": "Ethan Wu",
-      "start": 1566.18,
-      "end": 1570.48,
+      "start": 1566.24,
+      "end": 1570.46,
       "text": "Maybe something like the shale bust in the mid twenty tens, where we didn’t even have a recession;",
       "translation": "也许有点像2010年代中期的页岩油泡沫（shale bust）破裂，那次我们甚至都没经历衰退；"
     },
@@ -2852,15 +2852,15 @@
       "id": "s023c25",
       "speaker": "Ethan Wu",
       "start": 1586.02,
-      "end": 1593.1,
+      "end": 1591.58,
       "text": "but actually that we’ve ploughed a tremendous amount of productive capital into something that looks like, again, on a medium term horizon, malinvestment.",
       "translation": "而是我们把大量生产性资本投进了一个看起来、从中期看又像是错误配置（malinvestment）的东西里。"
     },
     {
       "id": "s023c26",
       "speaker": "Ethan Wu",
-      "start": 1593.1,
-      "end": 1600.3,
+      "start": 1591.58,
+      "end": 1599.4,
       "text": "That could have pretty significant growth implications, and you know there would be a risk of bigger financial instability. I think.",
       "translation": "那可能会对增长产生相当重大的影响，我想，还会有更大金融不稳定的风险。"
     },
@@ -2868,30 +2868,30 @@
       "id": "s023c27",
       "speaker": "Ethan Wu",
       "start": 1600.3,
-      "end": 1603.6,
+      "end": 1603.46,
       "text": "But given the negativity bias, Henry, that you talked about at the very beginning of the show,",
       "translation": "但考虑到你节目一开始提到的那种负面偏好（negativity bias），Henry，"
     },
     {
       "id": "s023c28",
       "speaker": "Ethan Wu",
-      "start": 1603.6,
-      "end": 1606.9217565013948,
+      "start": 1603.46,
+      "end": 1605.94,
       "text": "I do want to like add a few optimistic points in there.",
       "translation": "我确实想在这里加上几个乐观的点。"
     },
     {
       "id": "s023c29",
       "speaker": "Ethan Wu",
-      "start": 1606.9217565013948,
-      "end": 1611.3510807162781,
+      "start": 1605.94,
+      "end": 1610.14,
       "text": "I mean, you know, like if I zoom out, unemployment in the U.S. Is four percent.",
       "translation": "我是说，你知道，如果我把视野拉远，美国失业率是4%。"
     },
     {
       "id": "s023c30",
       "speaker": "Ethan Wu",
-      "start": 1611.3510807162781,
+      "start": 1610.14,
       "end": 1614.12,
       "text": "The S and P is up for the year. U.S.",
       "translation": "标普指数今年是上涨的。美国"
@@ -2900,15 +2900,15 @@
       "id": "s023c31",
       "speaker": "Ethan Wu",
       "start": 1614.12,
-      "end": 1617.22,
+      "end": 1616.04,
       "text": "China seems to be stabilising a little bit.",
       "translation": "与中国的关系似乎在略微企稳。"
     },
     {
       "id": "s023c32",
       "speaker": "Ethan Wu",
-      "start": 1617.22,
-      "end": 1619.24,
+      "start": 1616.04,
+      "end": 1619.06,
       "text": "You know, as much as there has been AI anxiety,",
       "translation": "你知道，尽管一直有AI焦虑，"
     },
@@ -3011,8 +3011,8 @@
     {
       "id": "s024c06",
       "speaker": "Henry Curr",
-      "start": 1665.42,
-      "end": 1669.68,
+      "start": 1665.82,
+      "end": 1669.0,
       "text": "It’s very hard to tell precisely when,",
       "translation": "很难精确说出会在什么时候，"
     },
@@ -3115,8 +3115,8 @@
     {
       "id": "s024c19",
       "speaker": "Henry Curr",
-      "start": 1735.12,
-      "end": 1744.32,
+      "start": 1735.66,
+      "end": 1743.96,
       "text": "It’s sort of more easy, I think, to see plausible catastrophes than it was at the start of my career,",
       "translation": "我觉得，相比我职业生涯刚开始时，现在更容易看到貌似合理的灾难，"
     },
@@ -3171,8 +3171,8 @@
     {
       "id": "s024c26",
       "speaker": "Henry Curr",
-      "start": 1769.44,
-      "end": 1772.64,
+      "start": 1770.42,
+      "end": 1772.38,
       "text": "Okay, we’re oh we’re pretty split here.",
       "translation": "好，我们这边哦，分歧挺大的。"
     },
@@ -3260,22 +3260,22 @@
       "id": "s026c04",
       "speaker": "Ethan Wu",
       "start": 1812.72,
-      "end": 1814.3608422725467,
+      "end": 1814.517,
       "text": "I don’t know what ten, fifteen percent.",
       "translation": "我不知道具体是百分之十几，"
     },
     {
       "id": "s026c05",
       "speaker": "Ethan Wu",
-      "start": 1814.3608422725467,
-      "end": 1815.532872467223,
+      "start": 1814.517,
+      "end": 1815.8,
       "text": "The markets up three percent.",
       "translation": "市场涨了3%。"
     },
     {
       "id": "s026c06",
       "speaker": "Ethan Wu",
-      "start": 1815.532872467223,
+      "start": 1815.8,
       "end": 1820.22,
       "text": "I mean, that suggests to me like you know there’s a you know quite a bit of negative sentiment around,",
       "translation": "我的意思是，这让我觉得，周围有相当多的负面情绪，"
@@ -3284,15 +3284,15 @@
       "id": "s026c07",
       "speaker": "Ethan Wu",
       "start": 1820.22,
-      "end": 1822.76,
+      "end": 1823.88,
       "text": "but it’s not a two thirds negative sentiment or eighty percent negative sentiment.",
       "translation": "但还没到三分之二的人悲观、或者80%的人悲观的程度。"
     },
     {
       "id": "s026c08",
       "speaker": "Ethan Wu",
-      "start": 1822.76,
-      "end": 1826.4,
+      "start": 1824.0,
+      "end": 1825.1,
       "text": "It’s you know something like fifty fifty.",
       "translation": "大概是一半对一半。"
     },
@@ -3396,15 +3396,15 @@
       "id": "s030c03",
       "speaker": "Alice Fulwood",
       "start": 1867.44,
-      "end": 1869.9,
+      "end": 1869.26,
       "text": "But yeah, for our sins, we are united.",
       "translation": "但也好，为了我们犯下的罪，我们站到了一起。"
     },
     {
       "id": "s031c01",
       "speaker": "Henry Curr",
-      "start": 1869.9,
-      "end": 1874.8,
+      "start": 1869.26,
+      "end": 1873.98,
       "text": "We have we have really set ourselves up there, but we’re sort of holding hands on the way down, I suppose.",
       "translation": "我们这下可真是把自己架到高处了，不过我想，就当是手拉手一起往下掉吧。"
     },
@@ -3436,7 +3436,7 @@
       "id": "s031c05",
       "speaker": "Henry Curr",
       "start": 1886.9,
-      "end": 1891.02,
+      "end": 1891.82,
       "text": "Do send us your feedback to insider at economist. Dot com.",
       "translation": "欢迎把你们的反馈发到 insider at economist.com。"
     },
@@ -3460,15 +3460,15 @@
       "id": "s032c02",
       "speaker": "Alice Fulwood",
       "start": 1901.86,
-      "end": 1905.26,
+      "end": 1905.84,
       "text": "Please let us know by writing to podcasts at economist. Dot com.",
       "translation": "请写信到 podcasts at economist.com 告诉我们。"
     },
     {
       "id": "s032c03",
       "speaker": "Alice Fulwood",
-      "start": 1907.1,
-      "end": 1910.987,
+      "start": 1906.46,
+      "end": 1909.26,
       "text": "We’ll see you again next week for the Money Talks Christmas Quiz.",
       "translation": "下周《Money Talks》圣诞问答见。"
     }

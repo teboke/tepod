@@ -1,0 +1,4540 @@
+{
+  "captions": [
+    {
+      "id": "s001c01",
+      "speaker": "John Prideaux",
+      "start": 5.17,
+      "end": 7.27,
+      "text": "Hi everyone, it’s John here.",
+      "translation": "大家好，我是约翰。"
+    },
+    {
+      "id": "s001c02",
+      "speaker": "John Prideaux",
+      "start": 7.47,
+      "end": 14.57,
+      "text": "This episode of Checks and Balance was recorded before the Christmas holidays and therefore before America launched an attack on Cuba,",
+      "translation": "这期《制衡》（Checks and Balance，《经济学人》美国政治每周播客）是在圣诞假期前录的，因此也是在美国对古巴发动袭击之前录的，"
+    },
+    {
+      "id": "s001c03",
+      "speaker": "John Prideaux",
+      "start": 15.07,
+      "end": 17.93,
+      "text": "so there won’t be any references to that in what you’re about to hear.",
+      "translation": "所以接下来你们听到的内容里不会提到这件事。"
+    },
+    {
+      "id": "s001c04",
+      "speaker": "John Prideaux",
+      "start": 18.53,
+      "end": 25.49,
+      "text": "For more on Donald Trump’s brief bombing raid, I recommend our daily news podcast, The Intelligence, or The Economist’s website.",
+      "translation": "想了解特朗普那次短暂轰炸的更多情况，推荐我们的每日新闻播客《The Intelligence》，或者《经济学人》网站。"
+    },
+    {
+      "id": "s001c05",
+      "speaker": "John Prideaux",
+      "start": 26.17,
+      "end": 30.29,
+      "text": "I hope you’ll still listen to this episode of Checks, though, as Charlotte, James, Shashank,",
+      "translation": "不过还是希望大家继续听这期节目，因为夏洛特、詹姆斯、沙尚克"
+    },
+    {
+      "id": "s001c06",
+      "speaker": "John Prideaux",
+      "start": 30.29,
+      "end": 33.77,
+      "text": "and I really enjoyed answering questions from you, our brilliant listeners.",
+      "translation": "和我都非常享受回答你们这些聪明听众的提问。"
+    },
+    {
+      "id": "s001c07",
+      "speaker": "John Prideaux",
+      "start": 34.29,
+      "end": 35.59,
+      "text": "Now on with the show.",
+      "translation": "好，正式开始。"
+    },
+    {
+      "id": "s001c08",
+      "speaker": "John Prideaux",
+      "start": 40.24,
+      "end": 43.06,
+      "text": "I’m John Prideaux, and this is Checks and Balance from The Economist.",
+      "translation": "我是约翰·普赖多，这里是《经济学人》的《制衡》（Checks and Balance，美国政治每周播客）。"
+    },
+    {
+      "id": "s001c09",
+      "speaker": "John Prideaux",
+      "start": 43.36,
+      "end": 49.64,
+      "text": "Each week, we take one big theme shaping American politics and explore it in depth—or at least that’s what we usually do.",
+      "translation": "每周我们挑一个塑造美国政治的大话题深入聊——至少平常是这样。"
+    },
+    {
+      "id": "s001c10",
+      "speaker": "John Prideaux",
+      "start": 49.98,
+      "end": 51.62,
+      "text": "This week’s episode is different.",
+      "translation": "这周不一样。"
+    },
+    {
+      "id": "s001c11",
+      "speaker": "John Prideaux",
+      "start": 52.72,
+      "end": 55.48,
+      "text": "Today, we’re going to be answering some of your questions.",
+      "translation": "今天我们要回答你们的一些提问。"
+    },
+    {
+      "id": "s001c12",
+      "speaker": "John Prideaux",
+      "start": 55.68,
+      "end": 61.9,
+      "text": "We asked listeners to send us in some questions, and this is our chance to answer them.",
+      "translation": "我们请听众寄来问题，现在就是回应它们的机会。"
+    },
+    {
+      "id": "s001c13",
+      "speaker": "John Prideaux",
+      "start": 61.9,
+      "end": 66.06,
+      "text": "Thank you to everyone who sent questions in, and sorry we won’t get time to answer them all.",
+      "translation": "谢谢所有提问的人，也抱歉没法一一答完。"
+    },
+    {
+      "id": "s001c14",
+      "speaker": "John Prideaux",
+      "start": 66.06,
+      "end": 69.62,
+      "text": "We did read them all, enjoy them all a lot. So let’s start.",
+      "translation": "每一条我们都读了，都很喜欢。那就开始吧。"
+    },
+    {
+      "id": "s001c15",
+      "speaker": "John Prideaux",
+      "start": 70.16,
+      "end": 76.1,
+      "text": "Charlotte, the first question goes to you, and this comes from Miguel in Portugal, who asks:",
+      "translation": "夏洛特，第一个问题给你，来自葡萄牙的米格尔，他问："
+    },
+    {
+      "id": "s001c16",
+      "speaker": "John Prideaux",
+      "start": 76.56,
+      "end": 81.28,
+      "text": "When I look at America’s technological progress, I’m increasingly optimistic about the future.",
+      "translation": "看美国的技术进步，我对未来越来越乐观；"
+    },
+    {
+      "id": "s001c17",
+      "speaker": "John Prideaux",
+      "start": 81.8,
+      "end": 87.04,
+      "text": "When I look at its politics and the wider geopolitical landscape, I’m increasingly pessimistic.",
+      "translation": "看它的政治和更大的地缘格局，我却越来越悲观。"
+    },
+    {
+      "id": "s001c18",
+      "speaker": "John Prideaux",
+      "start": 87.42,
+      "end": 94.54,
+      "text": "Can technological progress outrun political dysfunction and deliver global prosperity over the next fifteen years?",
+      "translation": "未来十五年，技术进步能跑赢政治失灵，给全世界带来繁荣吗？"
+    },
+    {
+      "id": "s002c01",
+      "speaker": "Charlotte Howard",
+      "start": 95.68,
+      "end": 102.44,
+      "text": "Well, I would say that I don’t see these two phenomena as being in a race, transparently,",
+      "translation": "坦白说，我不觉得这两件事是在赛跑，"
+    },
+    {
+      "id": "s002c02",
+      "speaker": "Charlotte Howard",
+      "start": 102.54,
+      "end": 109.68,
+      "text": "because I don’t think that you get the benefits of technological progress without some political progress.",
+      "translation": "因为我认为，没有一定的政治进步，就享受不到技术进步的好处。"
+    },
+    {
+      "id": "s002c03",
+      "speaker": "Charlotte Howard",
+      "start": 109.68,
+      "end": 116.1,
+      "text": "That in order to have stable prosperity from any innovation, particularly the ones that we’re seeing advance now,",
+      "translation": "想从任何创新里获得稳定的繁荣，尤其是眼下这些正在突飞猛进的技术，"
+    },
+    {
+      "id": "s002c04",
+      "speaker": "Charlotte Howard",
+      "start": 116.22,
+      "end": 119.34,
+      "text": "you need to have the political system kick into gear.",
+      "translation": "都得让政治体系先运转起来。"
+    },
+    {
+      "id": "s002c05",
+      "speaker": "Charlotte Howard",
+      "start": 119.38,
+      "end": 120.58,
+      "text": "So, to give a few examples,",
+      "translation": "举几个例子吧。"
+    },
+    {
+      "id": "s002c06",
+      "speaker": "Charlotte Howard",
+      "start": 120.92,
+      "end": 132.26,
+      "text": "one of the things that people who are advocates of Accelerating AI often cite is the effect on health, on eliminating cancer, for instance.",
+      "translation": "主张加速发展人工智能（accelerating AI，主张尽快推进 AI 能力）的人常提的一点，是它对健康的影响，比如攻克癌症。"
+    },
+    {
+      "id": "s002c07",
+      "speaker": "Charlotte Howard",
+      "start": 132.56,
+      "end": 138.9,
+      "text": "You can’t actually deploy these medicines without fixing the system for clinical trials, right?",
+      "translation": "可要是不把临床试验（新药上市前的人体测试）体系修好，这些药根本没法用上，对吧？"
+    },
+    {
+      "id": "s002c08",
+      "speaker": "Charlotte Howard",
+      "start": 138.9,
+      "end": 140.62,
+      "text": "So it’s not just about medical innovation.",
+      "translation": "所以问题不只是医学创新本身。"
+    },
+    {
+      "id": "s002c09",
+      "speaker": "Charlotte Howard",
+      "start": 140.62,
+      "end": 145.68,
+      "text": "You have to get the other stuff to work as well, or to have access to these new medicines,",
+      "translation": "其他环节也得跟上；想用上这些新药，"
+    },
+    {
+      "id": "s002c10",
+      "speaker": "Charlotte Howard",
+      "start": 145.74,
+      "end": 147.28,
+      "text": "you have to have a way to pay for them.",
+      "translation": "还得有办法付钱。"
+    },
+    {
+      "id": "s002c11",
+      "speaker": "Charlotte Howard",
+      "start": 147.3,
+      "end": 154.0,
+      "text": "And there are all kinds of debates over how Americans should pay for drugs, including the most innovative ones. So.",
+      "translation": "美国人该怎么为新药买单，包括最有创新性的那些，一直吵个不停。所以呢。"
+    },
+    {
+      "id": "s002c12",
+      "speaker": "Charlotte Howard",
+      "start": 154.0,
+      "end": 157.82,
+      "text": "I think that you don’t get the benefits of the tech progress without political progress,",
+      "translation": "我觉得没有政治进步，就拿不到技术进步的红利，"
+    },
+    {
+      "id": "s002c13",
+      "speaker": "Charlotte Howard",
+      "start": 158.02,
+      "end": 165.3,
+      "text": "and that the political system to date has not shown itself to be up to the job.",
+      "translation": "而政治体系到目前为止还没证明自己能挑起这副担子。"
+    },
+    {
+      "id": "s002c14",
+      "speaker": "Charlotte Howard",
+      "start": 165.3,
+      "end": 169.4,
+      "text": "But I do think, I don’t know, I I’m kind of a downer usually,",
+      "translation": "不过我确实觉得，我也不知道，我平常算比较丧的，"
+    },
+    {
+      "id": "s002c15",
+      "speaker": "Charlotte Howard",
+      "start": 169.4,
+      "end": 173.8,
+      "text": "but I I am kind of optimistic that we’re seeing a little bit of progress.",
+      "translation": "但我多少有点乐观，因为看到了一点点进展。"
+    },
+    {
+      "id": "s002c16",
+      "speaker": "Charlotte Howard",
+      "start": 173.88,
+      "end": 178.36,
+      "text": "You know, at the end of the year, we saw some examples of bipartisanship in Congress.",
+      "translation": "年底国会里出现了一些两党合作的例子。"
+    },
+    {
+      "id": "s002c17",
+      "speaker": "Charlotte Howard",
+      "start": 178.48,
+      "end": 184.42,
+      "text": "I think you have politicians who are angling for 2028 who kind of Gotten the message that you can’t just posture;",
+      "translation": "有些盯着2028年大选的政客，大概终于明白了：光摆姿态不行，"
+    },
+    {
+      "id": "s002c18",
+      "speaker": "Charlotte Howard",
+      "start": 184.42,
+      "end": 185.72,
+      "text": "that you actually have to deliver.",
+      "translation": "得真拿出成果来。"
+    },
+    {
+      "id": "s002c19",
+      "speaker": "Charlotte Howard",
+      "start": 186.36,
+      "end": 192.7,
+      "text": "So, I’m cautiously optimistic that in 2027 we may continue in that vein.",
+      "translation": "所以我谨慎乐观，2027年也许能延续这股势头。"
+    },
+    {
+      "id": "s003c01",
+      "speaker": "John Prideaux",
+      "start": 193.48,
+      "end": 194.88,
+      "text": "Shashank and James, how about you?",
+      "translation": "沙尚克和詹姆斯，你们怎么看？"
+    },
+    {
+      "id": "s003c02",
+      "speaker": "John Prideaux",
+      "start": 194.88,
+      "end": 195.74,
+      "text": "Do you want to come in on this?",
+      "translation": "要不要接一句？"
+    },
+    {
+      "id": "s003c03",
+      "speaker": "John Prideaux",
+      "start": 195.88,
+      "end": 200.66,
+      "text": "I mean, for my part, I’ve been struck for a long time by how the U.S.",
+      "translation": "就我而言，长期以来让我感触很深的是，美国经济"
+    },
+    {
+      "id": "s003c04",
+      "speaker": "John Prideaux",
+      "start": 200.66,
+      "end": 208.06,
+      "text": "Economy can invent the future and power ahead compared with the rest of the rich world, while American politics is so dysfunctional,",
+      "translation": "能发明未来、一路领先其他富裕国家，可美国政治却这么失灵，"
+    },
+    {
+      "id": "s003c05",
+      "speaker": "John Prideaux",
+      "start": 208.1,
+      "end": 210.22,
+      "text": "and it doesn’t seem like there’s a clear relationship there.",
+      "translation": "而且两者之间似乎没有清楚的因果关系。"
+    },
+    {
+      "id": "s004c01",
+      "speaker": "Shashank Joshi",
+      "start": 210.84,
+      "end": 214.1,
+      "text": "John, I think the other interesting part of Miguel’s question is global prosperity.",
+      "translation": "约翰，我觉得米格尔这个问题里还有个有意思的点：全球繁荣。"
+    },
+    {
+      "id": "s004c02",
+      "speaker": "Shashank Joshi",
+      "start": 214.2,
+      "end": 216.48,
+      "text": "In other words, not just about American prosperity.",
+      "translation": "换句话说，不只是美国自己繁荣。"
+    },
+    {
+      "id": "s004c03",
+      "speaker": "Shashank Joshi",
+      "start": 216.72,
+      "end": 221.02,
+      "text": "And actually, I was struck by comments in recent weeks by Emmanuel Macron, France’s president,",
+      "translation": "最近法国总统马克龙的话让我印象很深，"
+    },
+    {
+      "id": "s004c04",
+      "speaker": "Shashank Joshi",
+      "start": 221.34,
+      "end": 228.04,
+      "text": "who was talking in much darker terms about concentration of power, which is a topic that concerns many Americans as well.",
+      "translation": "他把权力集中说得很不客气，而这件事也让很多美国人担心。"
+    },
+    {
+      "id": "s004c05",
+      "speaker": "Shashank Joshi",
+      "start": 228.34,
+      "end": 232.88,
+      "text": "And he said you might need a sort of Standard Oil type breakup of the big AI companies.",
+      "translation": "他说也许需要像当年拆分标准石油（Standard Oil）那样，把大型人工智能公司拆开。"
+    },
+    {
+      "id": "s004c06",
+      "speaker": "Shashank Joshi",
+      "start": 233.36,
+      "end": 237.5,
+      "text": "And so I’m also kind of interested in a world in which you know you fulfill Charlotte’s ambition,",
+      "translation": "所以我也在想另一种世界：就算夏洛特期待的局面实现了，繁荣有了，政治也改善了，"
+    },
+    {
+      "id": "s004c07",
+      "speaker": "Shashank Joshi",
+      "start": 237.88,
+      "end": 241.74,
+      "text": "you get to the prosperity, you get to the political improvements,",
+      "translation": "你也确实得到了繁荣和政治改进，"
+    },
+    {
+      "id": "s004c08",
+      "speaker": "Shashank Joshi",
+      "start": 242.02,
+      "end": 247.62,
+      "text": "but globally the technology is locked down in the United States in a very small number of powerful companies.",
+      "translation": "可技术上却锁死在美国，攥在极少数巨头手里。"
+    },
+    {
+      "id": "s004c09",
+      "speaker": "Shashank Joshi",
+      "start": 247.98,
+      "end": 248.88,
+      "text": "How does that feel to the rest of the world?",
+      "translation": "世界其他国家会是什么感受？"
+    },
+    {
+      "id": "s004c10",
+      "speaker": "Shashank Joshi",
+      "start": 248.88,
+      "end": 251.8,
+      "text": "You know, we’ve also had debates in recent weeks around.",
+      "translation": "最近几周我们还在讨论加密（encryption）问题，"
+    },
+    {
+      "id": "s004c11",
+      "speaker": "Shashank Joshi",
+      "start": 251.8,
+      "end": 259.6,
+      "text": "Encryption and the incredible impact that these AI models might have on undermining the encryption that digital security depends upon,",
+      "translation": "还有这些人工智能模型可能对数字安全所依赖的加密造成的巨大冲击，"
+    },
+    {
+      "id": "s004c12",
+      "speaker": "Shashank Joshi",
+      "start": 259.9,
+      "end": 263.54,
+      "text": "and I can see a world in which they become more and more nationalistic.",
+      "translation": "我能想象一个越来越民族主义的局面："
+    },
+    {
+      "id": "s004c13",
+      "speaker": "Shashank Joshi",
+      "start": 263.6,
+      "end": 265.52,
+      "text": "The models are kept by America’s government;",
+      "translation": "模型由美国政府把着，"
+    },
+    {
+      "id": "s004c14",
+      "speaker": "Shashank Joshi",
+      "start": 265.78,
+      "end": 270.64,
+      "text": "they’re not made available to other countries because of their incredible potency on all of these topics.",
+      "translation": "因为在这些方面太厉害，干脆不对别国开放。"
+    },
+    {
+      "id": "s004c15",
+      "speaker": "Shashank Joshi",
+      "start": 270.86,
+      "end": 277.3,
+      "text": "And I think it’s worth thinking about the situation of American tech domination and global resentment.",
+      "translation": "我觉得值得想想美国技术独占和全球不满并存会怎样。"
+    },
+    {
+      "id": "s004c16",
+      "speaker": "Shashank Joshi",
+      "start": 277.3,
+      "end": 279.44,
+      "text": "And I think you’re beginning to see the beginnings of that.",
+      "translation": "而这种苗头，其实已经开始冒出来了。"
+    },
+    {
+      "id": "s005c01",
+      "speaker": "James Bennet",
+      "start": 279.44,
+      "end": 283.06,
+      "text": "First of all, Charlotte, I disagree that you’re a downer.",
+      "translation": "首先夏洛特，我不同意你说自己丧。"
+    },
+    {
+      "id": "s005c02",
+      "speaker": "James Bennet",
+      "start": 283.06,
+      "end": 285.08,
+      "text": "I think you’re being a little too hard on yourself there.",
+      "translation": "你这是对自己太苛刻了。"
+    },
+    {
+      "id": "s005c03",
+      "speaker": "James Bennet",
+      "start": 285.08,
+      "end": 289.16,
+      "text": "Yeah, I think to sort of flip Miguel’s question on its head.",
+      "translation": "我想把米格尔的问题反过来看。"
+    },
+    {
+      "id": "s005c04",
+      "speaker": "James Bennet",
+      "start": 290.26,
+      "end": 296.62,
+      "text": "I mean, hopefully, you know that if the technology does outrun the dysfunction, it will deliver global prosperity.",
+      "translation": "当然，但愿技术真跑赢了政治失灵，带来的是全球繁荣。"
+    },
+    {
+      "id": "s005c05",
+      "speaker": "James Bennet",
+      "start": 297.46,
+      "end": 303.56,
+      "text": "I am a little concerned that there’s a non-negligible risk that it could outrun the dysfunction and deliver global calamity.",
+      "translation": "但我有点担心，这风险并不小：技术跑赢政治失灵，带来的可能是全球灾难。"
+    },
+    {
+      "id": "s005c06",
+      "speaker": "James Bennet",
+      "start": 303.56,
+      "end": 313.94,
+      "text": "That the fact that we’ve had AI researchers warning that there’s a 10% risk of you know human extinction",
+      "translation": "有人工智能研究者警告，这项技术导致人类灭绝的风险大约有10%，"
+    },
+    {
+      "id": "s005c07",
+      "speaker": "James Bennet",
+      "start": 313.94,
+      "end": 317.4,
+      "text": "as a consequence of this technology is something that I find hard to ignore.",
+      "translation": "这件事我很难当没听见。"
+    },
+    {
+      "id": "s005c08",
+      "speaker": "James Bennet",
+      "start": 317.8,
+      "end": 319.46,
+      "text": "So I remain cautiously optimistic,",
+      "translation": "所以我还是谨慎乐观，"
+    },
+    {
+      "id": "s005c09",
+      "speaker": "James Bennet",
+      "start": 319.46,
+      "end": 326.02,
+      "text": "but I I think it is going to be a real test of our political system as",
+      "translation": "但我觉得，我们的政治体系会经受一次真正的考验，"
+    },
+    {
+      "id": "s005c10",
+      "speaker": "James Bennet",
+      "start": 326.02,
+      "end": 332.12,
+      "text": "to whether it can harness the benefits of this technology while mitigating some of the risks.",
+      "translation": "看它能不能既用好这项技术的好处，又把风险压下去。"
+    },
+    {
+      "id": "s006c01",
+      "speaker": "John Prideaux",
+      "start": 333.34,
+      "end": 336.26,
+      "text": "Shashank, next one is for you, and it’s also AI themed.",
+      "translation": "沙尚克，下一个问题给你，也跟人工智能有关。"
+    },
+    {
+      "id": "s006c02",
+      "speaker": "John Prideaux",
+      "start": 336.36,
+      "end": 338.52,
+      "text": "It comes from Alberto, who’s in Chile.",
+      "translation": "来自智利的阿尔贝托。"
+    },
+    {
+      "id": "s006c03",
+      "speaker": "John Prideaux",
+      "start": 339.2,
+      "end": 344.12,
+      "text": "He asks: Is an AI agent going to run for an elected post in 2028?",
+      "translation": "他问：2028年会有人工智能代理人（AI agent）去竞选公职吗？"
+    },
+    {
+      "id": "s007c01",
+      "speaker": "Shashank Joshi",
+      "start": 345.06,
+      "end": 347.82,
+      "text": "I think this is a fantastic question, and I looked some of this up.",
+      "translation": "我觉得这问题特别好，我还专门查了一下。"
+    },
+    {
+      "id": "s007c02",
+      "speaker": "Shashank Joshi",
+      "start": 347.96,
+      "end": 350.08,
+      "text": "Apparently, AI agents have tried to run before.",
+      "translation": "看来以前真有人试过让人工智能代理人参选。"
+    },
+    {
+      "id": "s007c03",
+      "speaker": "Shashank Joshi",
+      "start": 350.12,
+      "end": 356.58,
+      "text": "There was a case a couple of years ago when a businessman called Steve in Brighton in the UK ran AI Steve",
+      "translation": "大概两年前，英国布莱顿有个叫史蒂夫的商人，推了一个叫「AI Steve」的候选人，"
+    },
+    {
+      "id": "s007c04",
+      "speaker": "Shashank Joshi",
+      "start": 356.58,
+      "end": 358.42,
+      "text": "in the UK general election.",
+      "translation": "参加英国大选。"
+    },
+    {
+      "id": "s007c05",
+      "speaker": "Shashank Joshi",
+      "start": 358.44,
+      "end": 360.56,
+      "text": "And he obviously, you know, finished eighth out of eight.",
+      "translation": "他当然啦，八个人里排第八。"
+    },
+    {
+      "id": "s007c06",
+      "speaker": "Shashank Joshi",
+      "start": 360.62,
+      "end": 362.0,
+      "text": "But he managed to run successfully.",
+      "translation": "但好歹真把参选跑成了。"
+    },
+    {
+      "id": "s007c07",
+      "speaker": "Shashank Joshi",
+      "start": 362.38,
+      "end": 367.7,
+      "text": "There’s another case in Wyoming in the same year when a librarian wrote in an AI agent’s name,",
+      "translation": "同年怀俄明州还有个图书管理员，把某个人工智能代理人的名字写进了选票，"
+    },
+    {
+      "id": "s007c08",
+      "speaker": "Shashank Joshi",
+      "start": 367.9,
+      "end": 369.56,
+      "text": "and I think that was overruled.",
+      "translation": "我记得这被判无效了（overruled，被选举官驳回）。"
+    },
+    {
+      "id": "s007c09",
+      "speaker": "Shashank Joshi",
+      "start": 369.56,
+      "end": 372.88,
+      "text": "He had to run under his own name, and OpenAI canceled the bot.",
+      "translation": "他只能用自己的名字参选，OpenAI 也把那个机器人关掉了。"
+    },
+    {
+      "id": "s007c10",
+      "speaker": "Shashank Joshi",
+      "start": 373.28,
+      "end": 376.3,
+      "text": "But what is interesting is that we are having to confront this.",
+      "translation": "有意思的是，我们居然不得不认真面对这种事。"
+    },
+    {
+      "id": "s007c11",
+      "speaker": "Shashank Joshi",
+      "start": 376.6,
+      "end": 377.52,
+      "text": "And if you look at Tennessee,",
+      "translation": "再看田纳西州，"
+    },
+    {
+      "id": "s007c12",
+      "speaker": "Shashank Joshi",
+      "start": 377.64,
+      "end": 385.02,
+      "text": "I think they had to clarify last year that an AI agent did not meet the concept of personhood in U.S. Election law. Right?",
+      "translation": "我记得去年他们得专门澄清：按照美国选举法，人工智能代理人不算「人」（personhood，法律上的人格资格）。对吧？"
+    },
+    {
+      "id": "s007c13",
+      "speaker": "Shashank Joshi",
+      "start": 385.02,
+      "end": 386.03,
+      "text": "It couldn’t be born.",
+      "translation": "它不可能出生，"
+    },
+    {
+      "id": "s007c14",
+      "speaker": "Shashank Joshi",
+      "start": 386.03,
+      "end": 387.04,
+      "text": "It couldn’t be naturalized.",
+      "translation": "也不可能归化入籍（后天取得国籍）。"
+    },
+    {
+      "id": "s007c15",
+      "speaker": "Shashank Joshi",
+      "start": 387.04,
+      "end": 390.98,
+      "text": "But they had to formally clarify this because you know such are the questions we’re facing.",
+      "translation": "可他们必须正式说明这一点，因为我们要面对的就是这类问题。"
+    },
+    {
+      "id": "s007c16",
+      "speaker": "Shashank Joshi",
+      "start": 391.46,
+      "end": 397.44,
+      "text": "I think more interesting than an AI agent running themselves is the idea of a human promising to run",
+      "translation": "我觉得比人工智能自己参选更有意思的，是有人承诺参选，"
+    },
+    {
+      "id": "s007c17",
+      "speaker": "Shashank Joshi",
+      "start": 397.44,
+      "end": 399.94,
+      "text": "and hand off control to an AI agent,",
+      "translation": "然后把控制权交给人工智能代理人。"
+    },
+    {
+      "id": "s007c18",
+      "speaker": "Shashank Joshi",
+      "start": 399.94,
+      "end": 402.48,
+      "text": "and I think the interesting question becomes at some point.",
+      "translation": "而且我想，到了某个节点，问题就变成了："
+    },
+    {
+      "id": "s007c19",
+      "speaker": "Shashank Joshi",
+      "start": 402.86,
+      "end": 408.3,
+      "text": "If humans offloading all of this stuff to AI agents as the AI gets more sophisticated,",
+      "translation": "当人工智能越来越聪明，人类把这些事统统交给它去办，"
+    },
+    {
+      "id": "s007c20",
+      "speaker": "Shashank Joshi",
+      "start": 408.8,
+      "end": 413.42,
+      "text": "is there a real risk of AI manipulation, control, domination?",
+      "translation": "会不会真的有被操控、被支配、被接管的风险？"
+    },
+    {
+      "id": "s007c21",
+      "speaker": "Shashank Joshi",
+      "start": 413.78,
+      "end": 420.8,
+      "text": "Not through baroque scenarios of the machines taking over our computers and hacking into everything, but just through kind of psychological,",
+      "translation": "不是那种机器占领电脑、黑进一切的花哨剧情，而是心理上的、"
+    },
+    {
+      "id": "s007c22",
+      "speaker": "Shashank Joshi",
+      "start": 420.8,
+      "end": 425.98,
+      "text": "cognitive surrender, and that’s a concern for students, for academia, for all the tasks we do.",
+      "translation": "认知上的拱手让人（cognitive surrender，把判断权慢慢交给机器）——对学生、对学界、对我们干的每件事都是隐患，"
+    },
+    {
+      "id": "s007c23",
+      "speaker": "Shashank Joshi",
+      "start": 426.0,
+      "end": 427.56,
+      "text": "But I think it’s also a concern for politics.",
+      "translation": "我觉得对政治也一样。"
+    },
+    {
+      "id": "s008c01",
+      "speaker": "John Prideaux",
+      "start": 428.58,
+      "end": 433.1,
+      "text": "I guess the obvious gag in response to Alberto’s question about whether an AI agent will run",
+      "translation": "要回应阿尔贝托「人工智能代理人会不会在2028年竞选国会议员或公职」这个问题，"
+    },
+    {
+      "id": "s008c02",
+      "speaker": "John Prideaux",
+      "start": 433.1,
+      "end": 436.22,
+      "text": "for Congress in 2028 or an elected post is how would we know?",
+      "translation": "最直接的玩笑大概是：我们又怎么知道呢？"
+    },
+    {
+      "id": "s008c03",
+      "speaker": "John Prideaux",
+      "start": 436.78,
+      "end": 437.66,
+      "text": "How would you know?",
+      "translation": "你怎么分辨得出来？"
+    },
+    {
+      "id": "s009c01",
+      "speaker": "Shashank Joshi",
+      "start": 439.08,
+      "end": 440.02,
+      "text": "Mitch McConnell joke in there somewhere.",
+      "translation": "这里面大概能套个米奇·麦康奈尔的笑话。"
+    },
+    {
+      "id": "s009c02",
+      "speaker": "Shashank Joshi",
+      "start": 440.02,
+      "end": 442.6,
+      "text": "Maybe probably probably in bad taste.",
+      "translation": "可能、大概、八成有点不太合适吧。"
+    },
+    {
+      "id": "s010c01",
+      "speaker": "James Bennet",
+      "start": 442.62,
+      "end": 448.16,
+      "text": "I mean, our Supreme Court has said that corporations are people, but I think it also explicitly said that they couldn’t,",
+      "translation": "我是说，最高法院说过公司也是「人」（corporate personhood，公司享有部分法律权利），但我记得它也明确说了，公司不能——"
+    },
+    {
+      "id": "s010c02",
+      "speaker": "James Bennet",
+      "start": 448.68,
+      "end": 451.46,
+      "text": "in addition, not be able to be sent to prison or to vote.",
+      "translation": "不能被送进监狱，也不能投票。"
+    },
+    {
+      "id": "s010c03",
+      "speaker": "James Bennet",
+      "start": 451.5,
+      "end": 456.48,
+      "text": "They can’t hold public office, so maybe that’ll be extended to AI as well.",
+      "translation": "它们不能担任公职，所以也许这套说法以后会延伸到人工智能上。"
+    },
+    {
+      "id": "s010c04",
+      "speaker": "James Bennet",
+      "start": 456.68,
+      "end": 459.82,
+      "text": "Look again, then I guess I’m being the downer, Charlotte, on this too.",
+      "translation": "这么看，夏洛特，这回轮到我当那个扫兴的人了。"
+    },
+    {
+      "id": "s010c05",
+      "speaker": "James Bennet",
+      "start": 459.82,
+      "end": 463.74,
+      "text": "I mean, there’s been some really interesting stuff written.",
+      "translation": "已经有人写了不少挺有意思的分析。"
+    },
+    {
+      "id": "s010c06",
+      "speaker": "James Bennet",
+      "start": 463.74,
+      "end": 470.84,
+      "text": "Speculating on what the combination of the Supreme Court’s embrace of the unitary executive—you know, the very,",
+      "translation": "在琢磨最高法院认可「单一行政权」（总统独揽行政权）这件事，也就是那个权力极大的行政分支，"
+    },
+    {
+      "id": "s010c07",
+      "speaker": "James Bennet",
+      "start": 471.12,
+      "end": 481.06,
+      "text": "very powerful executive—the combination of that with AI will mean for future presidents’ ability to just utterly command the executive branch",
+      "translation": "再叠加上人工智能，对未来的总统意味着什么：他们能不能彻底指挥整个行政部门，"
+    },
+    {
+      "id": "s010c08",
+      "speaker": "James Bennet",
+      "start": 481.06,
+      "end": 485.08,
+      "text": "and run their priorities through the entire federal government,",
+      "translation": "把自己的优先事项推遍整个联邦政府，"
+    },
+    {
+      "id": "s010c09",
+      "speaker": "James Bennet",
+      "start": 485.08,
+      "end": 488.22,
+      "text": "and then also control the information space.",
+      "translation": "还能顺带控制信息空间（information space，舆论与媒体环境）。"
+    },
+    {
+      "id": "s010c10",
+      "speaker": "James Bennet",
+      "start": 488.22,
+      "end": 493.48,
+      "text": "To use a bit of jargon there, I think that is something to be very concerned about.",
+      "translation": "用点行话来说，我觉得这事儿真得高度警惕。"
+    },
+    {
+      "id": "s011c01",
+      "speaker": "John Prideaux",
+      "start": 494.86,
+      "end": 497.36,
+      "text": "Next question comes from Deborah in Texas.",
+      "translation": "下一个问题来自得州的黛博拉。"
+    },
+    {
+      "id": "s011c02",
+      "speaker": "John Prideaux",
+      "start": 497.92,
+      "end": 503.58,
+      "text": "She asks: Presidents, especially Trump, seem to be completely abusing the presidential pardon.",
+      "translation": "她问：总统，尤其是特朗普，简直把总统特赦权（presidential pardon，免除刑责的权力）用滥了。"
+    },
+    {
+      "id": "s011c03",
+      "speaker": "John Prideaux",
+      "start": 504.1,
+      "end": 506.28,
+      "text": "It flies in the face of American justice.",
+      "translation": "这跟美国的司法公正完全背道而驰。"
+    },
+    {
+      "id": "s011c04",
+      "speaker": "John Prideaux",
+      "start": 506.66,
+      "end": 511.68,
+      "text": "What could be done to get rid of it or blunt it significantly? Is this feasible?",
+      "translation": "能不能废掉它，或者至少大幅收一收？这事可行吗？"
+    },
+    {
+      "id": "s011c05",
+      "speaker": "John Prideaux",
+      "start": 512.4,
+      "end": 515.42,
+      "text": "I’m going to jump in and assert my privilege and try and answer this one.",
+      "translation": "我得抢先行使一下主持人特权，这题我来答。"
+    },
+    {
+      "id": "s011c06",
+      "speaker": "John Prideaux",
+      "start": 515.74,
+      "end": 517.0,
+      "text": "I mean, I completely agree.",
+      "translation": "我完全同意。"
+    },
+    {
+      "id": "s011c07",
+      "speaker": "John Prideaux",
+      "start": 517.0,
+      "end": 520.42,
+      "text": "It has been abused by successive presidents.",
+      "translation": "历任总统都在滥用它。"
+    },
+    {
+      "id": "s011c08",
+      "speaker": "John Prideaux",
+      "start": 520.64,
+      "end": 522.7,
+      "text": "You know, Clinton pardoning Marc Rich.",
+      "translation": "比如克林顿特赦马克·里奇（Marc Rich，克林顿任内争议特赦对象），"
+    },
+    {
+      "id": "s011c09",
+      "speaker": "John Prideaux",
+      "start": 523.16,
+      "end": 529.18,
+      "text": "Joe Biden pardoning Hunter Biden, then Donald Trump really running with this power in his second term.",
+      "translation": "乔·拜登特赦亨特·拜登，接着特朗普在第二任期里把这项权力玩得淋漓尽致。"
+    },
+    {
+      "id": "s011c10",
+      "speaker": "John Prideaux",
+      "start": 529.68,
+      "end": 532.56,
+      "text": "I have a real sneaky fondness for the pardon power.",
+      "translation": "说起来，我对特赦权其实有点偷偷的喜欢。"
+    },
+    {
+      "id": "s011c11",
+      "speaker": "John Prideaux",
+      "start": 532.66,
+      "end": 537.94,
+      "text": "I mean, it’s an absurd thing to give to presidents, and I think that’s part of what’s so wonderful about it.",
+      "translation": "把这种权力交给总统本来就很荒唐，可我觉得这恰恰是它妙的地方。"
+    },
+    {
+      "id": "s011c12",
+      "speaker": "John Prideaux",
+      "start": 537.94,
+      "end": 539.5,
+      "text": "And I think the founders were quite aware of that.",
+      "translation": "我想开国元勋们心里也清楚这一点。"
+    },
+    {
+      "id": "s011c13",
+      "speaker": "John Prideaux",
+      "start": 540.1,
+      "end": 545.52,
+      "text": "It dates back in English common law to a king of Wessex in the year 694,",
+      "translation": "它能追到英国普通法（English common law，靠判例累积的法律体系）里，公元694年威塞克斯王国（Wessex，中世纪英格兰古国）一位国王的典故，"
+    },
+    {
+      "id": "s011c14",
+      "speaker": "John Prideaux",
+      "start": 545.52,
+      "end": 547.96,
+      "text": "but that’s just the first documented use of it.",
+      "translation": "不过那只是有记载的第一次。"
+    },
+    {
+      "id": "s011c15",
+      "speaker": "John Prideaux",
+      "start": 547.98,
+      "end": 550.56,
+      "text": "So it’s a, you know, it’s a power that medieval kings had.",
+      "translation": "说白了，这是中世纪国王就有的权力。"
+    },
+    {
+      "id": "s011c16",
+      "speaker": "John Prideaux",
+      "start": 550.94,
+      "end": 553.88,
+      "text": "And if you go back and look at the debates over.",
+      "translation": "要是回头翻翻当年关于……"
+    },
+    {
+      "id": "s012c01",
+      "speaker": "Charlotte Howard",
+      "start": 553.88,
+      "end": 555.14,
+      "text": "Is that a benefit, John?",
+      "translation": "这算好处吗，约翰？"
+    },
+    {
+      "id": "s012c02",
+      "speaker": "Charlotte Howard",
+      "start": 555.36,
+      "end": 558.34,
+      "text": "You see that as a perk, a feature, not a bug? Yeah, I think.",
+      "translation": "你把它当成特色、当成亮点，而不是漏洞？我觉得……"
+    },
+    {
+      "id": "s013c01",
+      "speaker": "John Prideaux",
+      "start": 559.86,
+      "end": 561.08,
+      "text": "I think it’s a feature.",
+      "translation": "我觉得它是个特色。"
+    },
+    {
+      "id": "s013c02",
+      "speaker": "John Prideaux",
+      "start": 561.54,
+      "end": 569.02,
+      "text": "I think it’s a charming, sort of weird, anachronistic feature of America’s supposedly rational constitution.",
+      "translation": "在美国那部号称理性的宪法里，它像个可爱又古怪、不合时宜的摆设（anachronistic，像从旧时代搬来的）。"
+    },
+    {
+      "id": "s013c03",
+      "speaker": "John Prideaux",
+      "start": 569.42,
+      "end": 573.02,
+      "text": "You know, no sane country would hand this power to an elected leader,",
+      "translation": "哪个脑子清醒的国家会把这权力交给选出来的领导人啊，"
+    },
+    {
+      "id": "s013c04",
+      "speaker": "John Prideaux",
+      "start": 573.02,
+      "end": 579.06,
+      "text": "but now because it’s in the constitution and because the constitution is impossible to amend, you can’t get rid of it. I think it’s.",
+      "translation": "可它写进了宪法，而宪法又几乎改不动，所以根本拿不掉。我觉得它……"
+    },
+    {
+      "id": "s013c05",
+      "speaker": "John Prideaux",
+      "start": 579.46,
+      "end": 582.14,
+      "text": "I think it’s abused, and I find it kind of funny.",
+      "translation": "确实被滥用了，但我又觉得挺好笑的。"
+    },
+    {
+      "id": "s014c01",
+      "speaker": "Charlotte Howard",
+      "start": 582.14,
+      "end": 588.2,
+      "text": "The light in your voice is reflective of someone who is not required to live within the borders of the place where this rule applies.",
+      "translation": "你说话语气里那点亮堂劲儿，一听就是不用生活在这条规矩适用的人。"
+    },
+    {
+      "id": "s015c01",
+      "speaker": "John Prideaux",
+      "start": 588.66,
+      "end": 590.12,
+      "text": "Well, so one of the funny things:",
+      "translation": "说个有意思的："
+    },
+    {
+      "id": "s015c02",
+      "speaker": "John Prideaux",
+      "start": 590.48,
+      "end": 597.54,
+      "text": "the King of England no longer has this power because government ministers advise the King on when to use pardon power.",
+      "translation": "英国国王现在没这权力了，因为什么时候用特赦权得由政府大臣给国王出主意。"
+    },
+    {
+      "id": "s015c03",
+      "speaker": "John Prideaux",
+      "start": 597.62,
+      "end": 599.58,
+      "text": "So it’s been handed essentially to Congress.",
+      "translation": "等于实质上交给了议会。"
+    },
+    {
+      "id": "s015c04",
+      "speaker": "John Prideaux",
+      "start": 599.58,
+      "end": 603.08,
+      "text": "So that that would be an ideal solution, but I don’t think we’re going to get there in the U.S.",
+      "translation": "那倒是个理想的办法，只是我觉得美国走不到那一步。"
+    },
+    {
+      "id": "s015c05",
+      "speaker": "John Prideaux",
+      "start": 603.92,
+      "end": 605.5,
+      "text": "Does anyone else want to come in on pardon power?",
+      "translation": "还有谁想聊聊特赦权？"
+    },
+    {
+      "id": "s016c01",
+      "speaker": "Shashank Joshi",
+      "start": 606.06,
+      "end": 607.32,
+      "text": "Well, the only other thing is, I mean,",
+      "translation": "我补充一点。"
+    },
+    {
+      "id": "s016c02",
+      "speaker": "Shashank Joshi",
+      "start": 607.42,
+      "end": 613.74,
+      "text": "one of the most grubby aspects of this saga in the last two years has been not just the abuse of the pardon power,",
+      "translation": "过去这两年这件事里最不体面的，不只是特赦权被滥用，"
+    },
+    {
+      "id": "s016c03",
+      "speaker": "Shashank Joshi",
+      "start": 613.74,
+      "end": 614.82,
+      "text": "but also.",
+      "translation": "还有——"
+    },
+    {
+      "id": "s016c04",
+      "speaker": "Shashank Joshi",
+      "start": 614.82,
+      "end": 618.24,
+      "text": "The growth of this entire rent-seeking economy around it,",
+      "translation": "围绕它长出了一整套寻租（靠关系捞钱）的生意，"
+    },
+    {
+      "id": "s016c05",
+      "speaker": "Shashank Joshi",
+      "start": 618.24,
+      "end": 625.82,
+      "text": "through pardon brokers who advertise their services as being able to get you a pardon for five, ten, fifteen million dollars,",
+      "translation": "有些「特赦掮客」（pardon brokers，靠人脉帮人买特赦的中间人）公开兜售服务，说花五百万、一千万、一千五百万就能帮你拿到特赦，"
+    },
+    {
+      "id": "s016c06",
+      "speaker": "Shashank Joshi",
+      "start": 626.18,
+      "end": 629.18,
+      "text": "really just trading off their connections with the president, with the White House.",
+      "translation": "靠的无非是跟总统、跟白宫的关系。"
+    },
+    {
+      "id": "s016c07",
+      "speaker": "Shashank Joshi",
+      "start": 629.58,
+      "end": 632.6,
+      "text": "It’s just rent-seeking, corruption, clientelism.",
+      "translation": "就是寻租、腐败、任人唯亲（clientelism）。"
+    },
+    {
+      "id": "s016c08",
+      "speaker": "Shashank Joshi",
+      "start": 632.68,
+      "end": 636.58,
+      "text": "It’s terrible for democracy, terrible for equal access to the law.",
+      "translation": "这对民主很糟，对法律面前人人平等也很糟。"
+    },
+    {
+      "id": "s016c09",
+      "speaker": "Shashank Joshi",
+      "start": 636.84,
+      "end": 639.86,
+      "text": "And so, even if you can’t change the fundamentals of the pardon power,",
+      "translation": "所以就算特赦权的根本制度改不了，"
+    },
+    {
+      "id": "s016c10",
+      "speaker": "Shashank Joshi",
+      "start": 640.14,
+      "end": 644.38,
+      "text": "I wonder if there’s some legislative means to try to clamp down on these.",
+      "translation": "我在想，能不能靠立法管一管这些"
+    },
+    {
+      "id": "s016c11",
+      "speaker": "Shashank Joshi",
+      "start": 644.38,
+      "end": 650.02,
+      "text": "Parasitic creatures who have done so much to befoul American democracy in recent years.",
+      "translation": "这些年把美国民主弄得乌烟瘴气的寄生虫。"
+    },
+    {
+      "id": "s017c01",
+      "speaker": "John Prideaux",
+      "start": 650.3,
+      "end": 651.6,
+      "text": "Yes, Shashank has the right answer.",
+      "translation": "对，沙尚克说得对。"
+    },
+    {
+      "id": "s017c02",
+      "speaker": "John Prideaux",
+      "start": 651.76,
+      "end": 652.86,
+      "text": "I would co-sign on that.",
+      "translation": "我完全附议。"
+    },
+    {
+      "id": "s017c03",
+      "speaker": "John Prideaux",
+      "start": 653.46,
+      "end": 655.78,
+      "text": "Okay, James, the next one is for you.",
+      "translation": "好，詹姆斯，下一个给你。"
+    },
+    {
+      "id": "s017c04",
+      "speaker": "John Prideaux",
+      "start": 656.2,
+      "end": 662.96,
+      "text": "Rob in Canada would like to know how can the world trust America again when President Trump and his administration has",
+      "translation": "加拿大的罗柏想问：特朗普总统和他的政府已经把"
+    },
+    {
+      "id": "s017c05",
+      "speaker": "John Prideaux",
+      "start": 662.96,
+      "end": 665.38,
+      "text": "so thoroughly proven the country is not reliable.",
+      "translation": "这个国家有多不靠谱证明得这么彻底，"
+    },
+    {
+      "id": "s017c06",
+      "speaker": "John Prideaux",
+      "start": 665.78,
+      "end": 668.36,
+      "text": "Its signature means nothing, and a future U.S.",
+      "translation": "签个字一文不值，未来任何一届美国政府"
+    },
+    {
+      "id": "s017c07",
+      "speaker": "John Prideaux",
+      "start": 668.36,
+      "end": 670.28,
+      "text": "Government can walk away from any agreement.",
+      "translation": "都可能随时撕毁协议，世界还怎么再信任美国？"
+    },
+    {
+      "id": "s017c08",
+      "speaker": "John Prideaux",
+      "start": 670.94,
+      "end": 673.08,
+      "text": "Yeah, I mean this is.",
+      "translation": "是啊，这题……"
+    },
+    {
+      "id": "s018c01",
+      "speaker": "James Bennet",
+      "start": 673.08,
+      "end": 673.5,
+      "text": "A tough one, right?",
+      "translation": "挺难答的，对吧？"
+    },
+    {
+      "id": "s018c02",
+      "speaker": "James Bennet",
+      "start": 673.5,
+      "end": 678.44,
+      "text": "I I hate to say it, but I I think the answer is, I mean,",
+      "translation": "我不太想这么说，但我想答案大概是，"
+    },
+    {
+      "id": "s018c03",
+      "speaker": "James Bennet",
+      "start": 678.5,
+      "end": 683.6,
+      "text": "the world’s not going to be able to trust America again for a long time, if if ever.",
+      "translation": "世界很长一段时间里都没法再信任美国了，甚至可能永远都做不到。"
+    },
+    {
+      "id": "s018c04",
+      "speaker": "James Bennet",
+      "start": 683.86,
+      "end": 688.94,
+      "text": "I mean, we should say the world rightly didn’t trust America fully for a long time,",
+      "translation": "其实说句公道话，世界本来长期就没有完全信任过美国，"
+    },
+    {
+      "id": "s018c05",
+      "speaker": "James Bennet",
+      "start": 689.68,
+      "end": 693.14,
+      "text": "and America’s foreign policy has become more and more unstable.",
+      "translation": "而美国的外交政策正变得越来越不稳。"
+    },
+    {
+      "id": "s018c06",
+      "speaker": "James Bennet",
+      "start": 693.14,
+      "end": 700.72,
+      "text": "I think ever since the end of the Cold War, the old Arthur Vandenberg principle that politics stopped at the water’s edge.",
+      "translation": "我觉得自冷战结束以来，阿瑟·范登堡（Arthur Vandenberg）那条「党争止于水边」（politics stopped at the water's edge，对外政策不搞党争）的老原则，"
+    },
+    {
+      "id": "s018c07",
+      "speaker": "James Bennet",
+      "start": 700.72,
+      "end": 704.08,
+      "text": "Has been fraying for a long time.",
+      "translation": "已经被磨了很久了。"
+    },
+    {
+      "id": "s018c08",
+      "speaker": "James Bennet",
+      "start": 704.08,
+      "end": 709.58,
+      "text": "It’s gotten harder and harder to get a treaty ratified in the Senate, where a two-thirds vote is required.",
+      "translation": "参议院（Senate）批准条约要三分之二多数票，现在越来越难通过。"
+    },
+    {
+      "id": "s018c09",
+      "speaker": "James Bennet",
+      "start": 709.74,
+      "end": 711.58,
+      "text": "I think there are dozens of treaties pending now,",
+      "translation": "我记得眼下积压着几十个条约，"
+    },
+    {
+      "id": "s018c10",
+      "speaker": "James Bennet",
+      "start": 711.58,
+      "end": 721.6,
+      "text": "and that you know increasingly led to presidents signing agreements that weren’t ratified and that were, as a result, inherently less reliable.",
+      "translation": "结果越来越常见的就是总统签了没经批准的协议，天生就没那么靠谱。"
+    },
+    {
+      "id": "s018c11",
+      "speaker": "James Bennet",
+      "start": 722.02,
+      "end": 727.64,
+      "text": "Now, in his way, Donald Trump has put all of that on steroids and.",
+      "translation": "如今特朗普用他自己的方式，把这一套推到了极致，"
+    },
+    {
+      "id": "s018c12",
+      "speaker": "James Bennet",
+      "start": 728.3,
+      "end": 734.86,
+      "text": "Burn through all of the capital, the real goodwill that America had built up with many allies.",
+      "translation": "把美国和许多盟友积攒下来的家底、那份真金白银的善意，一口气烧光。"
+    },
+    {
+      "id": "s018c13",
+      "speaker": "James Bennet",
+      "start": 735.24,
+      "end": 739.4,
+      "text": "One might cite the Canadians first among equals.",
+      "translation": "加拿大人大概算头一个。"
+    },
+    {
+      "id": "s018c14",
+      "speaker": "James Bennet",
+      "start": 739.4,
+      "end": 743.82,
+      "text": "There, he’s done that without building anything new. I don’t know. I mean,",
+      "translation": "在那儿他光顾着拆，什么新的都没建起来。我也不清楚。我是说，"
+    },
+    {
+      "id": "s018c15",
+      "speaker": "James Bennet",
+      "start": 743.92,
+      "end": 753.22,
+      "text": "and bequeathing to his successor a completely incoherent foreign policy that’s only defined by what Donald Trump thinks is the right thing",
+      "translation": "他还留给继任者一套完全自相矛盾的外交政策，唯一的标准就是特朗普此刻觉得该怎么做，"
+    },
+    {
+      "id": "s018c16",
+      "speaker": "James Bennet",
+      "start": 753.22,
+      "end": 754.62,
+      "text": "to do at any moment.",
+      "translation": "随时都能变。"
+    },
+    {
+      "id": "s018c17",
+      "speaker": "James Bennet",
+      "start": 755.0,
+      "end": 757.86,
+      "text": "Obviously, a sort of highly extractive.",
+      "translation": "说白了是一种高度索取性的、"
+    },
+    {
+      "id": "s018c18",
+      "speaker": "James Bennet",
+      "start": 757.86,
+      "end": 763.96,
+      "text": "America First policy that includes the use of force globally whenever we see fit.",
+      "translation": "「美国优先」（America First）政策，只要觉得合适，随时能在全球动武。"
+    },
+    {
+      "id": "s018c19",
+      "speaker": "James Bennet",
+      "start": 764.4,
+      "end": 770.02,
+      "text": "Whether America is going to try to help build some new system of international rules,",
+      "translation": "美国会不会帮忙搭起一套新的国际规则，"
+    },
+    {
+      "id": "s018c20",
+      "speaker": "James Bennet",
+      "start": 770.44,
+      "end": 777.14,
+      "text": "like existed during the post-war era and has been so important to keeping the world relatively stable again,",
+      "translation": "像战后那套曾经对维持世界相对稳定极重要的体系一样，"
+    },
+    {
+      "id": "s018c21",
+      "speaker": "James Bennet",
+      "start": 777.62,
+      "end": 783.86,
+      "text": "whether it will abide to some extent, even with the degree of hypocrisy we’ve been guilty of for a long time,",
+      "translation": "会不会在一定程度上继续守规矩——哪怕我们一向没少虚伪——"
+    },
+    {
+      "id": "s018c22",
+      "speaker": "James Bennet",
+      "start": 784.1,
+      "end": 785.14,
+      "text": "I think is really",
+      "translation": "我觉得这件事其实"
+    },
+    {
+      "id": "s019c01",
+      "speaker": "John Prideaux",
+      "start": 785.14,
+      "end": 786.14,
+      "text": "An open question.",
+      "translation": "还是个未知数。"
+    },
+    {
+      "id": "s019c02",
+      "speaker": "John Prideaux",
+      "start": 787.22,
+      "end": 787.98,
+      "text": "I’d agree with you, James.",
+      "translation": "我同意你，詹姆斯。"
+    },
+    {
+      "id": "s019c03",
+      "speaker": "John Prideaux",
+      "start": 788.04,
+      "end": 790.06,
+      "text": "I think there’s been some real long-term damage there,",
+      "translation": "我觉得确实造成了实实在在的长期损害，"
+    },
+    {
+      "id": "s019c04",
+      "speaker": "John Prideaux",
+      "start": 790.06,
+      "end": 794.78,
+      "text": "but I also think that America’s allies would love to trust the country again.",
+      "translation": "但我也觉得美国的盟友其实很愿意重新信任它。"
+    },
+    {
+      "id": "s019c05",
+      "speaker": "John Prideaux",
+      "start": 794.8,
+      "end": 796.88,
+      "text": "I do think there’s a lot of goodwill there.",
+      "translation": "那份善意还在，我确实这么认为。"
+    },
+    {
+      "id": "s019c06",
+      "speaker": "John Prideaux",
+      "start": 796.96,
+      "end": 800.44,
+      "text": "I don’t think it’s been completely squandered by Donald Trump, but we’ll see.",
+      "translation": "我不觉得已经被特朗普彻底败光了，不过走着瞧吧。"
+    },
+    {
+      "id": "s019c07",
+      "speaker": "John Prideaux",
+      "start": 800.44,
+      "end": 802.52,
+      "text": "Shashank, next one is for you.",
+      "translation": "沙尚克，下一个给你。"
+    },
+    {
+      "id": "s019c08",
+      "speaker": "John Prideaux",
+      "start": 802.52,
+      "end": 804.64,
+      "text": "This comes from Dan in San Francisco.",
+      "translation": "来自旧金山的丹。"
+    },
+    {
+      "id": "s019c09",
+      "speaker": "John Prideaux",
+      "start": 805.14,
+      "end": 806.38,
+      "text": "Dan served as a U.S.",
+      "translation": "丹当过美国陆军情报官，他问："
+    },
+    {
+      "id": "s019c10",
+      "speaker": "John Prideaux",
+      "start": 806.84,
+      "end": 814.4,
+      "text": "Army intelligence officer, and he asks: Between the war with Iran, Pete Hegseth’s cultural and institutional reforms,",
+      "translation": "伊朗战争、赫格塞斯的文化与机构改革、"
+    },
+    {
+      "id": "s019c11",
+      "speaker": "John Prideaux",
+      "start": 814.9,
+      "end": 818.86,
+      "text": "the removal of senior military leaders, and our increasingly strained alliances,",
+      "translation": "高级将领被撤换，加上盟友关系越来越紧绷，"
+    },
+    {
+      "id": "s019c12",
+      "speaker": "John Prideaux",
+      "start": 819.42,
+      "end": 824.08,
+      "text": "I find myself questioning what the American military will look like a decade from now.",
+      "translation": "我忍不住琢磨，十年后的美军会是什么样。"
+    },
+    {
+      "id": "s019c13",
+      "speaker": "John Prideaux",
+      "start": 824.34,
+      "end": 830.4,
+      "text": "How might this period of upheaval reshape the American military’s identity, competence, and relationship with the public?",
+      "translation": "这轮动荡会怎么重塑美军的特殊身份、作战能力和与公众的关系？"
+    },
+    {
+      "id": "s019c14",
+      "speaker": "John Prideaux",
+      "start": 830.7,
+      "end": 834.1,
+      "text": "And what would a successful transformation actually look like?",
+      "translation": "而一次成功的转型，具体又该是什么样子？"
+    },
+    {
+      "id": "s020c01",
+      "speaker": "Shashank Joshi",
+      "start": 835.02,
+      "end": 835.98,
+      "text": "I think this is a great question.",
+      "translation": "我觉得这问题问得太好了。"
+    },
+    {
+      "id": "s020c02",
+      "speaker": "Shashank Joshi",
+      "start": 836.26,
+      "end": 840.42,
+      "text": "I mean, Hegseth has done real and lasting damage, and some of that is cultural around, you know,",
+      "translation": "赫格塞斯确实造成了真实且持久的伤害，有的是文化上的，比如"
+    },
+    {
+      "id": "s020c03",
+      "speaker": "Shashank Joshi",
+      "start": 840.42,
+      "end": 844.74,
+      "text": "the persecution of women and trans people who have served their country.",
+      "translation": "迫害为国服役的女性和跨性别者。"
+    },
+    {
+      "id": "s020c04",
+      "speaker": "Shashank Joshi",
+      "start": 845.1,
+      "end": 850.22,
+      "text": "Some of that is ideological around the denigration of the laws of war and the Geneva Conventions.",
+      "translation": "有的是意识形态上的，比如贬低战争法和《日内瓦公约》（规定战时对待伤病员与战俘的国际法）。"
+    },
+    {
+      "id": "s020c05",
+      "speaker": "Shashank Joshi",
+      "start": 850.62,
+      "end": 851.56,
+      "text": "Some of that is legal, you know,",
+      "translation": "还有的是法律上的，比如"
+    },
+    {
+      "id": "s020c06",
+      "speaker": "Shashank Joshi",
+      "start": 851.78,
+      "end": 858.18,
+      "text": "attacks on hundreds of people in boat strikes that have no legal justification and which are effectively executions on the water.",
+      "translation": "对数百人发动毫无法律依据的海上打击（boat strikes，对船只的军事袭击），实际上等于在水上处决。"
+    },
+    {
+      "id": "s020c07",
+      "speaker": "Shashank Joshi",
+      "start": 858.18,
+      "end": 866.24,
+      "text": "But I think the the bit that will be most difficult to reverse and fix is the impact on personnel. Right?",
+      "translation": "但我觉得最难扭转、最难修复的，是对人事的冲击。对吧？"
+    },
+    {
+      "id": "s020c08",
+      "speaker": "Shashank Joshi",
+      "start": 866.24,
+      "end": 868.98,
+      "text": "He has fired or blocked promotion.",
+      "translation": "他开掉或者卡住晋升的，"
+    },
+    {
+      "id": "s020c09",
+      "speaker": "Shashank Joshi",
+      "start": 868.98,
+      "end": 873.58,
+      "text": "To more than eighty people in the general admiral flag officer ranks,",
+      "translation": "是八十多名将军、海军上将等将官（flag officer ranks，最高级军官），"
+    },
+    {
+      "id": "s020c10",
+      "speaker": "Shashank Joshi",
+      "start": 873.82,
+      "end": 877.82,
+      "text": "that’s like a tenth of the top of the officer corps.",
+      "translation": "差不多是军官队伍最顶层的十分之一。"
+    },
+    {
+      "id": "s020c11",
+      "speaker": "Shashank Joshi",
+      "start": 878.28,
+      "end": 885.78,
+      "text": "And I think depoliticizing that and giving people an opportunity to be promoted again is going to take a long, long time.",
+      "translation": "要把这件事去政治化、让人重新有机会晋升，得花很长很长时间。"
+    },
+    {
+      "id": "s020c12",
+      "speaker": "Shashank Joshi",
+      "start": 885.96,
+      "end": 890.72,
+      "text": "Because you have a lot of people at the top who will now be viewed with suspicion by the next administration,",
+      "translation": "因为高层里有不少人，下一届政府会带着怀疑的眼光看他们，"
+    },
+    {
+      "id": "s020c13",
+      "speaker": "Shashank Joshi",
+      "start": 890.98,
+      "end": 895.38,
+      "text": "and you can see that in the form of people like Christopher Laneve, who’s the acting Army Secretary,",
+      "translation": "看看代理（acting，暂代）陆军部长克里斯托弗·拉内夫这类人就能明白，"
+    },
+    {
+      "id": "s020c14",
+      "speaker": "Shashank Joshi",
+      "start": 895.56,
+      "end": 902.22,
+      "text": "and he is being effectively denied the chance to take over on a permanent basis by Congress because they see him",
+      "translation": "国会实际上不让他转正，原因就是认为他"
+    },
+    {
+      "id": "s020c15",
+      "speaker": "Shashank Joshi",
+      "start": 902.22,
+      "end": 904.96,
+      "text": "as a factional acolyte of Pete Hegseth,",
+      "translation": "是赫格塞斯这一派的死忠。"
+    },
+    {
+      "id": "s020c16",
+      "speaker": "Shashank Joshi",
+      "start": 904.96,
+      "end": 907.14,
+      "text": "and and that’s done grave damage.",
+      "translation": "这造成的伤害很重。"
+    },
+    {
+      "id": "s020c17",
+      "speaker": "Shashank Joshi",
+      "start": 907.7,
+      "end": 909.06,
+      "text": "Having said all of that.",
+      "translation": "话虽如此。"
+    },
+    {
+      "id": "s020c18",
+      "speaker": "Shashank Joshi",
+      "start": 909.42,
+      "end": 911.16,
+      "text": "And Dan will know this, but the U.S.",
+      "translation": "丹肯定知道，美国陆军、美国军队"
+    },
+    {
+      "id": "s020c19",
+      "speaker": "Shashank Joshi",
+      "start": 911.16,
+      "end": 912.18,
+      "text": "Army and the U.S.",
+      "translation": "以前也"
+    },
+    {
+      "id": "s020c20",
+      "speaker": "Shashank Joshi",
+      "start": 912.18,
+      "end": 917.32,
+      "text": "Military has been at some of these low ebb’s before, and the bit I come back to, John, is. Vietnam.",
+      "translation": "跌到过这样的低谷，而我一直回想起的，约翰，是越南战争。"
+    },
+    {
+      "id": "s020c21",
+      "speaker": "Shashank Joshi",
+      "start": 917.4,
+      "end": 925.04,
+      "text": "After Vietnam, you have a broken force. It’s demoralized. It’s really weak. It’s exhausted. And what happens?",
+      "translation": "越战之后，军队垮了，士气低落，虚弱，筋疲力尽。然后呢？"
+    },
+    {
+      "id": "s020c22",
+      "speaker": "Shashank Joshi",
+      "start": 925.66,
+      "end": 931.58,
+      "text": "Well, you shift to an all-volunteer force, and then they have an incredible capacity to learn and improve.",
+      "translation": "它改成全志愿兵役制（all-volunteer force，不靠强制征兵），接着展现出惊人的学习和改进能力。"
+    },
+    {
+      "id": "s020c23",
+      "speaker": "Shashank Joshi",
+      "start": 931.6,
+      "end": 935.98,
+      "text": "They learn from the Israeli experience in the Yom Kippur War of 1973.",
+      "translation": "他们从1973年赎罪日战争（Yom Kippur War，以色列与阿拉伯国家之战）里以色列的经验中吸取教训。"
+    },
+    {
+      "id": "s020c24",
+      "speaker": "Shashank Joshi",
+      "start": 936.66,
+      "end": 937.58,
+      "text": "They change their training.",
+      "translation": "改训练，"
+    },
+    {
+      "id": "s020c25",
+      "speaker": "Shashank Joshi",
+      "start": 937.88,
+      "end": 938.98,
+      "text": "They change their promotions.",
+      "translation": "改晋升制度，"
+    },
+    {
+      "id": "s020c26",
+      "speaker": "Shashank Joshi",
+      "start": 939.18,
+      "end": 941.44,
+      "text": "They change their weapons and their technology.",
+      "translation": "改武器和技术。"
+    },
+    {
+      "id": "s020c27",
+      "speaker": "Shashank Joshi",
+      "start": 941.76,
+      "end": 942.88,
+      "text": "And where does that take you?",
+      "translation": "这把军队带到了哪儿？"
+    },
+    {
+      "id": "s020c28",
+      "speaker": "Shashank Joshi",
+      "start": 943.18,
+      "end": 948.06,
+      "text": "In a relatively short timespan, it takes you to the first Gulf War in 1991.",
+      "translation": "没用多久，就到了1991年第一次海湾战争（Gulf War）。"
+    },
+    {
+      "id": "s020c29",
+      "speaker": "Shashank Joshi",
+      "start": 948.06,
+      "end": 951.74,
+      "text": "And this new military effectively is, you know,",
+      "translation": "这支新军队说白了就是，"
+    },
+    {
+      "id": "s020c30",
+      "speaker": "Shashank Joshi",
+      "start": 951.74,
+      "end": 958.98,
+      "text": "this incredible force that crushes Saddam Hussein’s Iraq and makes the world sit up and open their mouth in wonderment.",
+      "translation": "一支厉害得让人瞠目的力量，一举碾过萨达姆·侯赛因的伊拉克，让全世界都坐直了身子看呆了。"
+    },
+    {
+      "id": "s020c31",
+      "speaker": "Shashank Joshi",
+      "start": 959.26,
+      "end": 960.88,
+      "text": "And I think what that teaches you is the U.S.",
+      "translation": "所以我觉得这说明，美国军队"
+    },
+    {
+      "id": "s020c32",
+      "speaker": "Shashank Joshi",
+      "start": 960.88,
+      "end": 966.3,
+      "text": "Military has this incredible capacity of self-regeneration, change, transformation.",
+      "translation": "有极强的自我修复、自我改变、自我转型的能力。"
+    },
+    {
+      "id": "s020c33",
+      "speaker": "Shashank Joshi",
+      "start": 966.64,
+      "end": 970.7,
+      "text": "And I think in 10 years’ time, I’m not very bearish on the U.S.",
+      "translation": "所以十年后，我并不太看衰美军，"
+    },
+    {
+      "id": "s020c34",
+      "speaker": "Shashank Joshi",
+      "start": 970.7,
+      "end": 977.92,
+      "text": "Military because I’ve seen it before how it can change itself and bounce back from these problems in remarkable fashion. That’s really interesting.",
+      "translation": "因为我以前亲眼见过它怎么改掉毛病、漂亮地缓过来。这真的挺有意思。"
+    },
+    {
+      "id": "s021c01",
+      "speaker": "John Prideaux",
+      "start": 978.7,
+      "end": 980.32,
+      "text": "James, here’s another one for you.",
+      "translation": "詹姆斯，再给你一个。"
+    },
+    {
+      "id": "s021c02",
+      "speaker": "John Prideaux",
+      "start": 980.58,
+      "end": 984.78,
+      "text": "This one comes from another James, who actually calls himself Jim, who’s a teacher.",
+      "translation": "这位也叫詹姆斯，不过他自称吉姆，是个老师。"
+    },
+    {
+      "id": "s021c03",
+      "speaker": "John Prideaux",
+      "start": 985.38,
+      "end": 990.12,
+      "text": "He teaches international affairs in Scranton, Pennsylvania, which is a great place, as we all know.",
+      "translation": "他在宾夕法尼亚州斯克兰顿教国际关系，大家都知道那地方挺棒。"
+    },
+    {
+      "id": "s021c04",
+      "speaker": "John Prideaux",
+      "start": 990.86,
+      "end": 994.38,
+      "text": "My question relates to a discussion prompted by students in my class.",
+      "translation": "我这个问题，是从课上学生的讨论引出来的。"
+    },
+    {
+      "id": "s021c05",
+      "speaker": "John Prideaux",
+      "start": 994.78,
+      "end": 1000.38,
+      "text": "How will religious identity or faith play a role in the 2028 Democratic primaries?",
+      "translation": "宗教信仰或宗教身份，会在2028年民主党初选（primaries，党内选出总统候选人）里起什么作用？"
+    },
+    {
+      "id": "s021c06",
+      "speaker": "John Prideaux",
+      "start": 1000.62,
+      "end": 1004.12,
+      "text": "Specifically, will candidates like Josh Shapiro, J.B.",
+      "translation": "具体说，像乔什·夏皮罗、J.B."
+    },
+    {
+      "id": "s021c07",
+      "speaker": "John Prideaux",
+      "start": 1004.12,
+      "end": 1009.56,
+      "text": "Pritzker, and Jon Ossoff Been negatively impacted by their Jewish heritage as it relates to Israel.",
+      "translation": "普里茨克和乔恩·奥索夫这样的候选人，会不会因为犹太血统、牵涉以色列而吃亏？"
+    },
+    {
+      "id": "s022c01",
+      "speaker": "James Bennet",
+      "start": 1009.56,
+      "end": 1018.34,
+      "text": "Tough, tough, tough question to to to speculate on for all sorts of reasons.",
+      "translation": "这题太难猜了，各种理由都难。"
+    },
+    {
+      "id": "s022c02",
+      "speaker": "James Bennet",
+      "start": 1019.24,
+      "end": 1022.52,
+      "text": "I first stepping back a little bit, there is a debate.",
+      "translation": "先退一步说，党内确实有争论。"
+    },
+    {
+      "id": "s022c03",
+      "speaker": "James Bennet",
+      "start": 1022.52,
+      "end": 1026.34,
+      "text": "You’re hearing murmurings within the activist community and the Democratic Party.",
+      "translation": "活动人士圈子和民主党内部都能听到议论。"
+    },
+    {
+      "id": "s022c04",
+      "speaker": "James Bennet",
+      "start": 1026.34,
+      "end": 1030.78,
+      "text": "That people are so worried about 2028, so worried about losing.",
+      "translation": "大家太担心2028年，太怕输。"
+    },
+    {
+      "id": "s022c05",
+      "speaker": "James Bennet",
+      "start": 1030.78,
+      "end": 1035.64,
+      "text": "There’s some sort of an argument that oh, we need to run a very conventional candidate,",
+      "translation": "于是有人主张：得推一个特别传统的候选人，"
+    },
+    {
+      "id": "s022c06",
+      "speaker": "James Bennet",
+      "start": 1035.8,
+      "end": 1038.48,
+      "text": "read kind of you know white Christian guy.",
+      "translation": "说白了就是白人基督徒男性。"
+    },
+    {
+      "id": "s022c07",
+      "speaker": "James Bennet",
+      "start": 1038.9,
+      "end": 1040.42,
+      "text": "I don’t really buy that.",
+      "translation": "我不太信这一套。"
+    },
+    {
+      "id": "s022c08",
+      "speaker": "James Bennet",
+      "start": 1040.54,
+      "end": 1045.18,
+      "text": "I think this is going to be a change election, and I think what’s going to matter is candidate quality,",
+      "translation": "我觉得这会是一场求变的大选，关键看候选人素养，"
+    },
+    {
+      "id": "s022c09",
+      "speaker": "James Bennet",
+      "start": 1045.18,
+      "end": 1053.38,
+      "text": "like finding the right, compelling candidate, and and a different identity can be part of that package.",
+      "translation": "也就是找到对的人、有感染力的人，而不一样的身份也可以是这套组合的一部分。"
+    },
+    {
+      "id": "s022c10",
+      "speaker": "James Bennet",
+      "start": 1053.56,
+      "end": 1060.66,
+      "text": "Now, the specific question here is really about, obviously, is about about Jewish identity and and Israel,",
+      "translation": "回到具体问题，显然问的是犹太身份和以色列，"
+    },
+    {
+      "id": "s022c11",
+      "speaker": "James Bennet",
+      "start": 1060.66,
+      "end": 1062.42,
+      "text": "and here I think what’ll matter is the.",
+      "translation": "而我觉得这里起决定作用的，"
+    },
+    {
+      "id": "s022c12",
+      "speaker": "James Bennet",
+      "start": 1062.42,
+      "end": 1065.82,
+      "text": "The candidate’s position probably more than his identity.",
+      "translation": "更可能是候选人的立场，而不是他的身份。"
+    },
+    {
+      "id": "s022c13",
+      "speaker": "James Bennet",
+      "start": 1065.86,
+      "end": 1067.78,
+      "text": "I don’t want to be Pollyannish about this.",
+      "translation": "我不想盲目乐观（Pollyannish）。"
+    },
+    {
+      "id": "s022c14",
+      "speaker": "James Bennet",
+      "start": 1067.92,
+      "end": 1070.32,
+      "text": "There is rising anti-Semitism in this country.",
+      "translation": "这个国家的反犹主义（anti-Semitism）正在抬头。"
+    },
+    {
+      "id": "s022c15",
+      "speaker": "James Bennet",
+      "start": 1070.38,
+      "end": 1074.1,
+      "text": "It is an issue in both parties, certainly in the Democratic Party.",
+      "translation": "两党都有这个问题，民主党里当然也有。"
+    },
+    {
+      "id": "s022c16",
+      "speaker": "James Bennet",
+      "start": 1074.1,
+      "end": 1081.14,
+      "text": "And Jewish identity alone might be something a candidate will have to, to some degree, overcome.",
+      "translation": "光是犹太身份这一条，候选人可能多少得先跨过去。"
+    },
+    {
+      "id": "s022c17",
+      "speaker": "James Bennet",
+      "start": 1081.58,
+      "end": 1086.44,
+      "text": "But I think the real question is, what is the Democratic Party’s Position regarding Israel.",
+      "translation": "但我认为真正的问题是：民主党对以色列到底是什么立场？"
+    },
+    {
+      "id": "s022c18",
+      "speaker": "James Bennet",
+      "start": 1086.94,
+      "end": 1092.46,
+      "text": "There’s less difference in some respects between where the so-called centrists are and where the progressives are on many issues,",
+      "translation": "在很多议题上，所谓中间派和进步派的区别没那么大，"
+    },
+    {
+      "id": "s022c19",
+      "speaker": "James Bennet",
+      "start": 1092.48,
+      "end": 1098.9,
+      "text": "but one of them is Israel, and I think it’s a real question: is the Democratic Party an anti-Zionist party,",
+      "translation": "但以色列是其中一个，而且这问题很实在：民主党是要变成反锡安主义（反对以色列建国理念）的党，"
+    },
+    {
+      "id": "s022c20",
+      "speaker": "James Bennet",
+      "start": 1099.52,
+      "end": 1106.44,
+      "text": "or is it still in favor of some sort of two-state solution to the Israeli-Palestinian conflict?",
+      "translation": "还是依然支持以巴冲突的「两国方案」（two-state solution，以巴各自建国）？"
+    },
+    {
+      "id": "s022c21",
+      "speaker": "James Bennet",
+      "start": 1106.44,
+      "end": 1110.46,
+      "text": "And how does the party navigate that over the course of this primary?",
+      "translation": "初选过程中，党要怎么走这条钢丝？"
+    },
+    {
+      "id": "s022c22",
+      "speaker": "James Bennet",
+      "start": 1111.02,
+      "end": 1112.94,
+      "text": "It’s going to be one of the really important policy fights.",
+      "translation": "这会是党内最重要的政策之争之一。"
+    },
+    {
+      "id": "s023c01",
+      "speaker": "John Prideaux",
+      "start": 1113.08,
+      "end": 1114.24,
+      "text": "Think within the party.",
+      "translation": "党内怎么想，确实关键。"
+    },
+    {
+      "id": "s023c02",
+      "speaker": "John Prideaux",
+      "start": 1114.8,
+      "end": 1117.86,
+      "text": "James’ question is really interesting because it mixes together two things, right?",
+      "translation": "詹姆斯这个问题很有意思，因为它把两件事混在了一起，对吧？"
+    },
+    {
+      "id": "s023c03",
+      "speaker": "John Prideaux",
+      "start": 1117.86,
+      "end": 1120.74,
+      "text": "Faith and identity, religious identity.",
+      "translation": "信仰，和宗教身份。"
+    },
+    {
+      "id": "s023c04",
+      "speaker": "John Prideaux",
+      "start": 1121.24,
+      "end": 1126.08,
+      "text": "I suppose one of my hopes on the Democratic side for 2028 is that faith is important.",
+      "translation": "我对2028年民主党的一侧期待是：信仰可以重要，"
+    },
+    {
+      "id": "s023c05",
+      "speaker": "John Prideaux",
+      "start": 1126.24,
+      "end": 1128.92,
+      "text": "We’ve seen, as I think we’ve talked about in the podcast before,",
+      "translation": "就像我们在节目里大概聊过的，"
+    },
+    {
+      "id": "s023c06",
+      "speaker": "John Prideaux",
+      "start": 1129.1,
+      "end": 1132.78,
+      "text": "a bit of a renaissance of the religious left in America.",
+      "translation": "美国的宗教左翼（religious left）出现了一波小小的复兴。"
+    },
+    {
+      "id": "s023c07",
+      "speaker": "John Prideaux",
+      "start": 1133.12,
+      "end": 1135.38,
+      "text": "But the identity becomes less important.",
+      "translation": "但身份反倒应该没那么重要。"
+    },
+    {
+      "id": "s023c08",
+      "speaker": "John Prideaux",
+      "start": 1135.38,
+      "end": 1140.58,
+      "text": "I think the more the Democratic Party in its primaries fighting about identity, the worse it is for the party.",
+      "translation": "我看民主党初选越围着身份吵，对党越不利。"
+    },
+    {
+      "id": "s023c09",
+      "speaker": "John Prideaux",
+      "start": 1141.0,
+      "end": 1143.2,
+      "text": "And to your point, James, there’s a real possibility here.",
+      "translation": "接着你说的，詹姆斯，这里确实有一种可能。"
+    },
+    {
+      "id": "s023c10",
+      "speaker": "John Prideaux",
+      "start": 1143.28,
+      "end": 1145.22,
+      "text": "I’m not saying that it’s what I think is going to happen,",
+      "translation": "我不是说我觉得一定会发生，"
+    },
+    {
+      "id": "s023c11",
+      "speaker": "John Prideaux",
+      "start": 1145.24,
+      "end": 1151.6,
+      "text": "but it wouldn’t be crazy that Jon Ossoff becomes the nominee, becomes America’s first Jewish president,",
+      "translation": "但乔恩·奥索夫真成了提名人、成了美国第一位犹太裔总统，"
+    },
+    {
+      "id": "s023c12",
+      "speaker": "John Prideaux",
+      "start": 1151.94,
+      "end": 1156.86,
+      "text": "and becomes the least friendly towards Israel of any president in American history,",
+      "translation": "同时又是美国历史上对以色列最不友好的总统，"
+    },
+    {
+      "id": "s023c13",
+      "speaker": "John Prideaux",
+      "start": 1156.86,
+      "end": 1159.44,
+      "text": "which would kind of be a strange set of outcomes.",
+      "translation": "这一组结果想想还挺离奇的。"
+    },
+    {
+      "id": "s024c01",
+      "speaker": "Charlotte Howard",
+      "start": 1160.64,
+      "end": 1167.74,
+      "text": "What you said about wanting a change candidate made me think about Barack Obama’s candidacy in 2008, James,",
+      "translation": "你说想要一个求变的候选人，让我想起2008年奥巴马的竞选，詹姆斯，"
+    },
+    {
+      "id": "s024c02",
+      "speaker": "Charlotte Howard",
+      "start": 1167.8,
+      "end": 1171.04,
+      "text": "and the way that faith figured in that campaign,",
+      "translation": "还有信仰在那场选战里扮演的角色，"
+    },
+    {
+      "id": "s024c03",
+      "speaker": "Charlotte Howard",
+      "start": 1171.8,
+      "end": 1178.3,
+      "text": "because he talked about his faith and his experience at a church on the south side of Chicago,",
+      "translation": "因为他谈了自己的信仰，也谈了在芝加哥南区一间教堂的经历，"
+    },
+    {
+      "id": "s024c04",
+      "speaker": "Charlotte Howard",
+      "start": 1178.36,
+      "end": 1186.28,
+      "text": "which became controversial because of the opinions of that pastor, but he talked about it in a very fulsome.",
+      "translation": "那位牧师的言论后来惹出争议，但他讲得很坦荡、很充分。"
+    },
+    {
+      "id": "s024c05",
+      "speaker": "Charlotte Howard",
+      "start": 1186.28,
+      "end": 1196.22,
+      "text": "Way the speech that he gave on faith and his own faith after that scandal broke on Jeremiah Wright was one of",
+      "translation": "耶利米·赖特那场风波爆出后，他专门就信仰发表的那篇演说，是"
+    },
+    {
+      "id": "s024c06",
+      "speaker": "Charlotte Howard",
+      "start": 1196.22,
+      "end": 1197.977,
+      "text": "the defining moments of that candidacy,",
+      "translation": "那次竞选最定调的时刻之一，"
+    },
+    {
+      "id": "s024c07",
+      "speaker": "Charlotte Howard",
+      "start": 1197.977,
+      "end": 1202.66,
+      "text": "and I think if you have Pritzker or Ossoff, you know Shapiro or you know Ron,",
+      "translation": "所以如果是普里茨克或奥索夫，或者是夏皮罗，再或者罗恩、"
+    },
+    {
+      "id": "s024c08",
+      "speaker": "Charlotte Howard",
+      "start": 1202.66,
+      "end": 1209.36,
+      "text": "Manuel did some of this last summer, but if you have a Jewish candidate, you’d expect that you need,",
+      "translation": "曼努埃尔去年夏天做过类似尝试，但只要有犹太候选手，大概就需要、"
+    },
+    {
+      "id": "s024c09",
+      "speaker": "Charlotte Howard",
+      "start": 1209.4,
+      "end": 1212.88,
+      "text": "you require a really deft.",
+      "translation": "就必须来一场足够利落、"
+    },
+    {
+      "id": "s024c10",
+      "speaker": "Charlotte Howard",
+      "start": 1212.88,
+      "end": 1224.96,
+      "text": "And substantive speech explaining how their faith factors in their candidacy and the role of their faith in guiding or not their policy toward Israel.",
+      "translation": "又足够有分量的演讲，讲清信仰怎么进入他的竞选、又是否以及怎样影响他对以色列的政策。"
+    },
+    {
+      "id": "s024c11",
+      "speaker": "Charlotte Howard",
+      "start": 1225.16,
+      "end": 1227.66,
+      "text": "I mean, I think you’d have to have that kind of stake in the ground,",
+      "translation": "我是说，得把立场明确摆出来，"
+    },
+    {
+      "id": "s024c12",
+      "speaker": "Charlotte Howard",
+      "start": 1227.66,
+      "end": 1232.22,
+      "text": "the same way JFK did when he gave his speech on his Catholicism and during his presidential campaign.",
+      "translation": "就像肯尼迪（JFK）当年竞选时发表关于天主教信仰的演说那样。"
+    },
+    {
+      "id": "s024c13",
+      "speaker": "Charlotte Howard",
+      "start": 1232.76,
+      "end": 1239.3,
+      "text": "So I’d be really interested, actually, to see those candidates put forward their version of the speeches that Obama and Kennedy gave.",
+      "translation": "所以我还真挺想看这些候选人，交出自己版本的奥巴马演说和肯尼迪演说。"
+    },
+    {
+      "id": "s025c01",
+      "speaker": "Shashank Joshi",
+      "start": 1239.82,
+      "end": 1241.48,
+      "text": "Did you want to jump in as well?",
+      "translation": "你要不要也插一句？"
+    },
+    {
+      "id": "s025c02",
+      "speaker": "Shashank Joshi",
+      "start": 1241.82,
+      "end": 1246.4,
+      "text": "Yeah, can I be more facetious and give you my favorite statistic, which I I noted online,",
+      "translation": "那我索性开个玩笑，报一个我在网上看到的、自己最爱的数字："
+    },
+    {
+      "id": "s025c03",
+      "speaker": "Shashank Joshi",
+      "start": 1246.4,
+      "end": 1251.04,
+      "text": "which is that six percent of American governors are currently Jewish men called Josh.",
+      "translation": "现在美国州长里有6%是叫乔什的犹太男性。"
+    },
+    {
+      "id": "s025c04",
+      "speaker": "Shashank Joshi",
+      "start": 1251.04,
+      "end": 1255.24,
+      "text": "Whilst that is very facetious, that’s three out of fifty governors.",
+      "translation": "这话是挺调侃，但换算一下就是50个州长里有3个。"
+    },
+    {
+      "id": "s025c05",
+      "speaker": "Shashank Joshi",
+      "start": 1255.24,
+      "end": 1259.0,
+      "text": "More seriously, come January there will be seven Jewish governors.",
+      "translation": "认真说，到明年1月会有7位犹太州长。"
+    },
+    {
+      "id": "s025c06",
+      "speaker": "Shashank Joshi",
+      "start": 1259.52,
+      "end": 1266.34,
+      "text": "The new Senate will have ten Jewish members, and probably one of the most openly observant of those, Shapiro, won.",
+      "translation": "新一届参议院会有10名犹太议员，而其中信仰最公开、最恪守教规的之一夏皮罗，"
+    },
+    {
+      "id": "s025c07",
+      "speaker": "Shashank Joshi",
+      "start": 1266.34,
+      "end": 1269.24,
+      "text": "Re-election by the most stonking of all margins anywhere,",
+      "translation": "连任时赢的票数差是各地最悬殊的。"
+    },
+    {
+      "id": "s025c08",
+      "speaker": "Shashank Joshi",
+      "start": 1269.66,
+      "end": 1276.6,
+      "text": "and so I think it’s perhaps very easy for us to confuse these democratic jitters and anxieties over playing it safe",
+      "translation": "所以我觉得，我们很容易把民主党内部那种怕输、想求稳的焦虑，"
+    },
+    {
+      "id": "s025c09",
+      "speaker": "Shashank Joshi",
+      "start": 1276.6,
+      "end": 1280.72,
+      "text": "with the fact that the American public is probably more open,",
+      "translation": "误当成美国公众的态度；其实公众可能更开放、"
+    },
+    {
+      "id": "s025c10",
+      "speaker": "Shashank Joshi",
+      "start": 1281.16,
+      "end": 1284.12,
+      "text": "tolerant, and accepting than many of the base might think.",
+      "translation": "更包容，也比党内基本盘（base）想得更能接受人。"
+    },
+    {
+      "id": "s026c01",
+      "speaker": "James Bennet",
+      "start": 1284.32,
+      "end": 1289.6,
+      "text": "Yeah, it is important to note, as you did, Shashank, that while a lot of Jewish governors are named Josh,",
+      "translation": "对，就像你说的，沙尚克，虽然不少犹太州长叫乔什，"
+    },
+    {
+      "id": "s026c02",
+      "speaker": "James Bennet",
+      "start": 1289.74,
+      "end": 1291.96,
+      "text": "not all Jewish governors are named Josh.",
+      "translation": "但不是所有犹太州长都叫乔什。"
+    },
+    {
+      "id": "s026c03",
+      "speaker": "James Bennet",
+      "start": 1292.28,
+      "end": 1295.02,
+      "text": "The universe is is is is even larger.",
+      "translation": "这个圈子还更大呢。"
+    },
+    {
+      "id": "s027c01",
+      "speaker": "John Prideaux",
+      "start": 1297.08,
+      "end": 1298.36,
+      "text": "So indeed, Charlotte.",
+      "translation": "说得没错，夏洛特。"
+    },
+    {
+      "id": "s027c02",
+      "speaker": "John Prideaux",
+      "start": 1298.4,
+      "end": 1302.1,
+      "text": "This next one comes from Owen, who’s an American living in Australia.",
+      "translation": "下一个问题来自旅居澳大利亚的美国人欧文。"
+    },
+    {
+      "id": "s027c03",
+      "speaker": "John Prideaux",
+      "start": 1303.1,
+      "end": 1306.24,
+      "text": "With the Democrats having taken control of both houses of Congress,",
+      "translation": "民主党拿下了国会两院，"
+    },
+    {
+      "id": "s027c04",
+      "speaker": "John Prideaux",
+      "start": 1306.54,
+      "end": 1312.08,
+      "text": "there’s been a lot of talk about them possibly launching investigations into all manner of things related to the Trump administration.",
+      "translation": "于是外界都在议论，他们会不会针对特朗普政府的五花八门的事启动调查。"
+    },
+    {
+      "id": "s027c05",
+      "speaker": "John Prideaux",
+      "start": 1312.74,
+      "end": 1315.74,
+      "text": "How much of an appetite do you think Americans have for that?",
+      "translation": "你觉得美国公众对这类调查有多大的胃口？"
+    },
+    {
+      "id": "s027c06",
+      "speaker": "John Prideaux",
+      "start": 1316.22,
+      "end": 1322.54,
+      "text": "Should the Democrats go on the investigative offensive on numerous fronts, or would it be wiser for them to focus on legislation?",
+      "translation": "民主党该多线出击、大举调查，还是更明智的做法是专注立法？"
+    },
+    {
+      "id": "s027c07",
+      "speaker": "John Prideaux",
+      "start": 1322.54,
+      "end": 1327.08,
+      "text": "And building the foundations for a Democrat to win the presidential election in two years’ time.",
+      "translation": "顺便为两年后赢得总统选举打好底子。"
+    },
+    {
+      "id": "s028c01",
+      "speaker": "Charlotte Howard",
+      "start": 1328.64,
+      "end": 1332.58,
+      "text": "So Owen is in some way sounds like he’s conveying his opinion in the way that he asks the question.",
+      "translation": "欧文这么问，其实多少已经把观点藏在提问里了。"
+    },
+    {
+      "id": "s028c02",
+      "speaker": "Charlotte Howard",
+      "start": 1332.8,
+      "end": 1337.54,
+      "text": "I mean, I think Democrats will and should put forward ideas, legislative ideas,",
+      "translation": "我觉得民主党会、也应该拿出立法方案，"
+    },
+    {
+      "id": "s028c03",
+      "speaker": "Charlotte Howard",
+      "start": 1337.54,
+      "end": 1344.32,
+      "text": "for how to solve some of the problems that Americans shouted were so important to them in the midterm elections on affordability",
+      "translation": "去解决美国人在中期选举（midterm elections，总统任期中途的国会选举）里大声喊着最要紧的问题：生活成本（affordability，物价与开销压力），"
+    },
+    {
+      "id": "s028c04",
+      "speaker": "Charlotte Howard",
+      "start": 1344.32,
+      "end": 1345.3,
+      "text": "and the war in Iran.",
+      "translation": "还有伊朗战争。"
+    },
+    {
+      "id": "s028c05",
+      "speaker": "Charlotte Howard",
+      "start": 1345.3,
+      "end": 1348.52,
+      "text": "You know, there’s lots of stuff for them to try to do legislatively.",
+      "translation": "能立法试着做的事有不少。"
+    },
+    {
+      "id": "s028c06",
+      "speaker": "Charlotte Howard",
+      "start": 1348.6,
+      "end": 1353.16,
+      "text": "Whether they’ll be able to do that much legislatively, I don’t know, because that depends, of course,",
+      "translation": "到底能做成多少，我说不准，因为那当然得看"
+    },
+    {
+      "id": "s028c07",
+      "speaker": "Charlotte Howard",
+      "start": 1353.16,
+      "end": 1356.94,
+      "text": "on being able to convince Republicans to work with them.",
+      "translation": "能不能说服共和党合作。"
+    },
+    {
+      "id": "s028c08",
+      "speaker": "Charlotte Howard",
+      "start": 1357.32,
+      "end": 1361.92,
+      "text": "Which may in turn depend on the strategy that they advance on investigations.",
+      "translation": "而这又可能取决于他们在调查上走什么路线。"
+    },
+    {
+      "id": "s028c09",
+      "speaker": "Charlotte Howard",
+      "start": 1362.6,
+      "end": 1370.8,
+      "text": "So, if you go really, really hard on certain investigations, or you pursue investigations that seem to be vindictive or frivolous,",
+      "translation": "要是某几项调查咬得太死，或者看着像报复、像小题大做，"
+    },
+    {
+      "id": "s028c10",
+      "speaker": "Charlotte Howard",
+      "start": 1371.12,
+      "end": 1376.04,
+      "text": "then I’d reckon Republicans in general and Donald Trump in particular would be less inclined to work with Democrats.",
+      "translation": "我估计共和党整体、尤其是特朗普，就更不愿跟民主党合作。"
+    },
+    {
+      "id": "s028c11",
+      "speaker": "Charlotte Howard",
+      "start": 1376.42,
+      "end": 1381.32,
+      "text": "But I don’t really see that as the strategy emerging from Jamie Raskin,",
+      "translation": "不过我并不觉得这会是杰米·拉斯金（Jamie Raskin，众议院民主党议员）"
+    },
+    {
+      "id": "s028c12",
+      "speaker": "Charlotte Howard",
+      "start": 1381.32,
+      "end": 1384.02,
+      "text": "who’s one of the main members of Congress who will help.",
+      "translation": "这位牵头调查的主要议员之一，"
+    },
+    {
+      "id": "s028c13",
+      "speaker": "Charlotte Howard",
+      "start": 1384.02,
+      "end": 1387.54,
+      "text": "Lead these investigations, or Robert Garcia, again also in the House,",
+      "translation": "或者众议院的罗伯特·加西亚（Robert Garcia，众议院民主党议员），会走的路线。"
+    },
+    {
+      "id": "s028c14",
+      "speaker": "Charlotte Howard",
+      "start": 1388.0,
+      "end": 1397.58,
+      "text": "and I do think that there is a breadth and novelty of activity that we have seen just in the past two",
+      "translation": "而且过去两年里，我们见识到的行为的广度、花样之新，"
+    },
+    {
+      "id": "s028c15",
+      "speaker": "Charlotte Howard",
+      "start": 1397.58,
+      "end": 1400.74,
+      "text": "years that demands investigation.",
+      "translation": "确实到了非查不可的地步。"
+    },
+    {
+      "id": "s028c16",
+      "speaker": "Charlotte Howard",
+      "start": 1400.94,
+      "end": 1404.1,
+      "text": "That if you don’t investigate some of this stuff,",
+      "translation": "有些事如果不查，"
+    },
+    {
+      "id": "s028c17",
+      "speaker": "Charlotte Howard",
+      "start": 1404.5,
+      "end": 1413.0,
+      "text": "you are giving license to future presidents and future administration officials and other people in public life.",
+      "translation": "等于给未来的总统、未来的政府官员，以及政界其他人开了绿灯，"
+    },
+    {
+      "id": "s028c18",
+      "speaker": "Charlotte Howard",
+      "start": 1413.0,
+      "end": 1421.12,
+      "text": "To really continue to stretch and or break what Americans think of as legal and right",
+      "translation": "让他们继续试探、甚至突破美国人认定的合法与正当边界，"
+    },
+    {
+      "id": "s028c19",
+      "speaker": "Charlotte Howard",
+      "start": 1421.12,
+      "end": 1424.44,
+      "text": "for the type of activity coming out of their elected officials.",
+      "translation": "看看民选官员能干出什么来。"
+    },
+    {
+      "id": "s028c20",
+      "speaker": "Charlotte Howard",
+      "start": 1424.56,
+      "end": 1425.32,
+      "text": "I mean, you heard,",
+      "translation": "你们也听到了，"
+    },
+    {
+      "id": "s028c21",
+      "speaker": "Charlotte Howard",
+      "start": 1425.7,
+      "end": 1432.58,
+      "text": "and we’ve cited on the show that nine in ten Americans thought that corruption was a very important factor in their vote in November.",
+      "translation": "节目里也引过：十分之九的美国人觉得，腐败是他们11月投票时非常重要的考量。"
+    },
+    {
+      "id": "s028c22",
+      "speaker": "Charlotte Howard",
+      "start": 1432.98,
+      "end": 1443.3,
+      "text": "And so, to take two examples, the financial gains that members of the Trump family have made during this administration, I think, should be investigated.",
+      "translation": "举两个例子：特朗普家族成员在这届任内赚到的钱，我觉得就该查；"
+    },
+    {
+      "id": "s028c23",
+      "speaker": "Charlotte Howard",
+      "start": 1443.82,
+      "end": 1451.74,
+      "text": "The lack of disclosure over very basic details on the Iran War demands oversight and inquiry from Congress.",
+      "translation": "伊朗战争最基本的一些细节不公开，也需要国会监督和质询。"
+    },
+    {
+      "id": "s028c24",
+      "speaker": "Charlotte Howard",
+      "start": 1452.28,
+      "end": 1453.76,
+      "text": "So I don’t view those.",
+      "translation": "所以我不觉得这些……"
+    },
+    {
+      "id": "s028c25",
+      "speaker": "Charlotte Howard",
+      "start": 1454.02,
+      "end": 1459.5,
+      "text": "Yeah, those are going to maybe slow some other things down, but I don’t view those as frivolous endeavors.",
+      "translation": "是啊，或许会拖慢别的事，但我不认为这些是小题大做，"
+    },
+    {
+      "id": "s028c26",
+      "speaker": "Charlotte Howard",
+      "start": 1459.5,
+      "end": 1461.5,
+      "text": "I view them as necessary ones.",
+      "translation": "我认为是必要的。"
+    },
+    {
+      "id": "s028c27",
+      "speaker": "Charlotte Howard",
+      "start": 1461.5,
+      "end": 1464.5,
+      "text": "I’d love to hear the thoughts of others, though.",
+      "translation": "不过我很想听听别人怎么想。"
+    },
+    {
+      "id": "s028c28",
+      "speaker": "Charlotte Howard",
+      "start": 1464.5,
+      "end": 1465.82,
+      "text": "What do you think, James?",
+      "translation": "你怎么看，詹姆斯？"
+    },
+    {
+      "id": "s029c01",
+      "speaker": "James Bennet",
+      "start": 1466.84,
+      "end": 1468.42,
+      "text": "Yeah, I agree, Charlotte.",
+      "translation": "对，我同意夏洛特。"
+    },
+    {
+      "id": "s029c02",
+      "speaker": "James Bennet",
+      "start": 1468.88,
+      "end": 1474.58,
+      "text": "I, you know, and and our discussion earlier, I refer you back to our discussion about the pardon power,",
+      "translation": "回到我们前面聊过的特赦权，"
+    },
+    {
+      "id": "s029c03",
+      "speaker": "James Bennet",
+      "start": 1474.58,
+      "end": 1477.08,
+      "text": "and the way it’s been used by this administration.",
+      "translation": "还有这届政府是怎么用它的。"
+    },
+    {
+      "id": "s029c04",
+      "speaker": "James Bennet",
+      "start": 1477.22,
+      "end": 1483.72,
+      "text": "I think if we’re going to see future presidents waved off from this kind of behavior,",
+      "translation": "要想让以后的总统不敢再这么干，"
+    },
+    {
+      "id": "s029c05",
+      "speaker": "James Bennet",
+      "start": 1483.96,
+      "end": 1489.4,
+      "text": "it requires some accountability for how the Trump administration has used it.",
+      "translation": "就得对特朗普政府的使用方式有一定追责。"
+    },
+    {
+      "id": "s029c06",
+      "speaker": "James Bennet",
+      "start": 1489.44,
+      "end": 1495.88,
+      "text": "Now, look, we ended the year on kind of an investigative high note, right, where we saw bipartisan zeal.",
+      "translation": "再说，我们年底收尾时其实看到了两党一起较真的劲头，对吧？"
+    },
+    {
+      "id": "s029c07",
+      "speaker": "James Bennet",
+      "start": 1496.58,
+      "end": 1499.84,
+      "text": "For trying to get to the bottom of the Nvidia craziness,",
+      "translation": "都想把英伟达（Nvidia）那桩离谱的事查个水落石出，"
+    },
+    {
+      "id": "s029c08",
+      "speaker": "James Bennet",
+      "start": 1500.4,
+      "end": 1508.44,
+      "text": "and it’s probably not too much to hope because we’ve heard rumblings from the Republican side too about corruption in this administration.",
+      "translation": "而且共和党那边对这届政府的腐败也有嘀咕，所以期待"
+    },
+    {
+      "id": "s029c09",
+      "speaker": "James Bennet",
+      "start": 1508.94,
+      "end": 1514.2,
+      "text": "For some bipartisan cooperation on a few of these investigations,",
+      "translation": "几项调查能有两党合作，不算奢望。"
+    },
+    {
+      "id": "s029c10",
+      "speaker": "James Bennet",
+      "start": 1514.2,
+      "end": 1520.9,
+      "text": "I do think the Democrats will have to be judicious about choosing them and also not, you know,",
+      "translation": "但我觉得民主党挑选调查议题得审慎，而且别摆出"
+    },
+    {
+      "id": "s029c11",
+      "speaker": "James Bennet",
+      "start": 1521.0,
+      "end": 1527.56,
+      "text": "do it more in a spirit of sorrow than in retribution as discharging their Their oversight function,",
+      "translation": "「哀多于怒」的样子，把它当成履行监督职责，而不是"
+    },
+    {
+      "id": "s029c12",
+      "speaker": "James Bennet",
+      "start": 1527.56,
+      "end": 1534.66,
+      "text": "rather than rushing to impeach Donald Trump and his cabinet right off the bat, if ever.",
+      "translation": "一上来就急着弹劾（impeach，国会追究总统等官员责任的正式程序）特朗普和他的内阁，最好永远别走到那步。"
+    },
+    {
+      "id": "s030c01",
+      "speaker": "Shashank Joshi",
+      "start": 1535.32,
+      "end": 1544.52,
+      "text": "Do we think any democratic candidates will run on a platform, in part, to tear down the ballroom and other Trump?",
+      "translation": "有没有民主党候选人会把「拆掉白宫舞厅」和特朗普的其他……"
+    },
+    {
+      "id": "s031c01",
+      "speaker": "John Prideaux",
+      "start": 1544.52,
+      "end": 1544.9,
+      "text": "Fripperies.",
+      "translation": "花里胡哨的摆设（fripperies）一起写进竞选纲领？"
+    },
+    {
+      "id": "s031c02",
+      "speaker": "John Prideaux",
+      "start": 1544.9,
+      "end": 1546.42,
+      "text": "That’s a great question.",
+      "translation": "这问题真不错。"
+    },
+    {
+      "id": "s031c03",
+      "speaker": "John Prideaux",
+      "start": 1546.42,
+      "end": 1550.38,
+      "text": "It’s not one that had occurred to me before, but it would have a certain symbolic power, right?",
+      "translation": "我以前压根没想到，但确实有种象征意义，对吧？"
+    },
+    {
+      "id": "s031c04",
+      "speaker": "John Prideaux",
+      "start": 1550.48,
+      "end": 1551.76,
+      "text": "Symbols are important in politics.",
+      "translation": "象征在政治里很重要。"
+    },
+    {
+      "id": "s031c05",
+      "speaker": "John Prideaux",
+      "start": 1551.8,
+      "end": 1557.12,
+      "text": "People like tangible promises and things that presidential candidates can promise they can actually do, and that is one.",
+      "translation": "选民喜欢看得见摸得着的承诺，喜欢总统候选人许诺自己真能办到的事，这条就算一个。"
+    },
+    {
+      "id": "s031c06",
+      "speaker": "John Prideaux",
+      "start": 1557.6,
+      "end": 1561.12,
+      "text": "I’m quite am I pro ballroom? I don’t know. You’re allowed.",
+      "translation": "我到底算不算挺舞厅的？我也不知道。你尽管说，不扣你帽子。"
+    },
+    {
+      "id": "s032c01",
+      "speaker": "Shashank Joshi",
+      "start": 1561.48,
+      "end": 1563.54,
+      "text": "You’re in a safe space, John. You can be. You can be.",
+      "translation": "这儿是安全区，约翰，你怎么说都行。真的，说吧。"
+    },
+    {
+      "id": "s032c02",
+      "speaker": "Shashank Joshi",
+      "start": 1563.54,
+      "end": 1563.88,
+      "text": "Let’s hear it, John.",
+      "translation": "来吧，约翰，说说看。"
+    },
+    {
+      "id": "s032c03",
+      "speaker": "Shashank Joshi",
+      "start": 1563.88,
+      "end": 1564.82,
+      "text": "I think all the things.",
+      "translation": "我全都喜欢。"
+    },
+    {
+      "id": "s033c01",
+      "speaker": "James Bennet",
+      "start": 1564.5,
+      "end": 1566.82,
+      "text": "All the ballrooms and parties you like. That you like.",
+      "translation": "舞厅、宴会，你想办多少办多少，你爱怎么来怎么来。"
+    },
+    {
+      "id": "s032c04",
+      "speaker": "Shashank Joshi",
+      "start": 1564.82,
+      "end": 1564.821,
+      "text": "All of the things.",
+      "translation": "样样都喜欢。"
+    },
+    {
+      "id": "s033c02",
+      "speaker": "James Bennet",
+      "start": 1566.82,
+      "end": 1570.08,
+      "text": "It reminds you of a medieval king would have a ballroom like this. It does.",
+      "translation": "这让你想起中世纪国王也会盖这么个舞厅，可不是嘛。"
+    },
+    {
+      "id": "s033c03",
+      "speaker": "James Bennet",
+      "start": 1570.08,
+      "end": 1570.84,
+      "text": "It reminds me of something.",
+      "translation": "倒让我想起另一件事。"
+    },
+    {
+      "id": "s033c04",
+      "speaker": "James Bennet",
+      "start": 1570.84,
+      "end": 1574.36,
+      "text": "More dogs under the table. More torches. Yeah.",
+      "translation": "桌子底下多塞几条狗，再多插几支火把。对，就那个味儿。"
+    },
+    {
+      "id": "s034c01",
+      "speaker": "Charlotte Howard",
+      "start": 1574.36,
+      "end": 1576.3,
+      "text": "Well, John is secretly pro arch.",
+      "translation": "其实约翰是偷偷支持「拱门派」（pro-arch，支持白宫新建拱门等建筑的人）的。"
+    },
+    {
+      "id": "s034c02",
+      "speaker": "Charlotte Howard",
+      "start": 1576.3,
+      "end": 1578.36,
+      "text": "Ballroom, yes, is that is the ballroom? I’m not.",
+      "translation": "支持舞厅，对吧？我说的不是舞厅该不该存在，"
+    },
+    {
+      "id": "s034c03",
+      "speaker": "Charlotte Howard",
+      "start": 1578.38,
+      "end": 1579.94,
+      "text": "Is the fact that it will exist,",
+      "translation": "不是它会不会建起来，"
+    },
+    {
+      "id": "s034c04",
+      "speaker": "Charlotte Howard",
+      "start": 1579.94,
+      "end": 1586.48,
+      "text": "but that it’s being built and the way the money is being raised for it or funneled for it, right? It’s not a.",
+      "translation": "而是它怎么建的、钱怎么募来或者怎么流进去的，对吧？问题不在这儿。"
+    },
+    {
+      "id": "s034c05",
+      "speaker": "Charlotte Howard",
+      "start": 1586.7,
+      "end": 1591.5,
+      "text": "It is about the ballroom being ugly, but more than that, it’s about the way that it’s proceeding.",
+      "translation": "确实有舞厅丑不丑的问题，但更要紧的是这事推进的方式。"
+    },
+    {
+      "id": "s035c01",
+      "speaker": "John Prideaux",
+      "start": 1592.48,
+      "end": 1593.94,
+      "text": "I guess yeah, completely right.",
+      "translation": "我想说，你说得完全对。"
+    },
+    {
+      "id": "s035c02",
+      "speaker": "John Prideaux",
+      "start": 1594.14,
+      "end": 1599.6,
+      "text": "I’d qualify, but my slightly frivolous statement by saying of all the things that Donald Trump has done,",
+      "translation": "给我刚才那句玩笑补个限定：在特朗普做过的所有事里，"
+    },
+    {
+      "id": "s035c03",
+      "speaker": "John Prideaux",
+      "start": 1599.6,
+      "end": 1604.12,
+      "text": "probably one of the least objectionable to me is the esthetics of the ballroom.",
+      "translation": "最不让我反感的，大概就是舞厅的审美了。"
+    },
+    {
+      "id": "s035c04",
+      "speaker": "John Prideaux",
+      "start": 1605.74,
+      "end": 1609.18,
+      "text": "Though yes, architectural historians may write an incredible.",
+      "translation": "当然，建筑史学家说不定会写出一篇绝妙的吐槽。"
+    },
+    {
+      "id": "s035c05",
+      "speaker": "John Prideaux",
+      "start": 1609.18,
+      "end": 1612.44,
+      "text": "But you are right; it is a it’s a process problem.",
+      "translation": "但你是对的，这是个程序问题。"
+    },
+    {
+      "id": "s035c06",
+      "speaker": "John Prideaux",
+      "start": 1612.44,
+      "end": 1614.84,
+      "text": "Okay, final question from Nathan in Georgia.",
+      "translation": "好，最后一个问题，来自佐治亚州的内森。"
+    },
+    {
+      "id": "s035c07",
+      "speaker": "John Prideaux",
+      "start": 1614.84,
+      "end": 1621.86,
+      "text": "I am trying to understand what would truly make a competitive Democratic candidate in twenty twenty eight We saw wins in red",
+      "translation": "我想弄明白，2028年什么样才算一个有竞争力的民主党候选人。我们看到温和派（moderates）在红州（共和党占优的州）赢了，比如亚当·汉密尔顿、"
+    },
+    {
+      "id": "s035c08",
+      "speaker": "John Prideaux",
+      "start": 1621.86,
+      "end": 1623.58,
+      "text": "states by moderates like Adam Hamilton,",
+      "translation": "詹姆斯·塔拉里科，"
+    },
+    {
+      "id": "s035c09",
+      "speaker": "John Prideaux",
+      "start": 1623.8,
+      "end": 1629.14,
+      "text": "James Talarico, and Scott Collum, and closer margins for further left candidates like Abdul El Sayed,",
+      "translation": "还有斯科特·科勒姆；更偏左的候选人如阿卜杜勒·埃尔-赛义德输得没那么难看；"
+    },
+    {
+      "id": "s035c10",
+      "speaker": "John Prideaux",
+      "start": 1629.3,
+      "end": 1635.02,
+      "text": "but also near wins by radicals like Angie Nixon, and actual wipeouts by candidates like Jon Ossoff here in Georgia.",
+      "translation": "但激进派如安吉·尼克森也差点赢，而佐治亚的乔恩·奥索夫这样的人却惨败。"
+    },
+    {
+      "id": "s035c11",
+      "speaker": "John Prideaux",
+      "start": 1635.38,
+      "end": 1642.52,
+      "text": "In other words, what exactly are the midterm signs for Democrats, and what’s their winning strategy for 2028,",
+      "translation": "换句话说，中期选举到底给民主党放了什么信号，他们2028年的取胜策略是什么？"
+    },
+    {
+      "id": "s035c12",
+      "speaker": "John Prideaux",
+      "start": 1642.54,
+      "end": 1645.88,
+      "text": "which now we’re in 2027, does not seem like such a long way away.",
+      "translation": "现在都2027年了，感觉没那么遥远了。"
+    },
+    {
+      "id": "s035c13",
+      "speaker": "John Prideaux",
+      "start": 1646.26,
+      "end": 1650.24,
+      "text": "I’m going to just jump in there quickly while you three think of your answers.",
+      "translation": "趁你们三位想答案，我先抢一句。"
+    },
+    {
+      "id": "s035c14",
+      "speaker": "John Prideaux",
+      "start": 1651.04,
+      "end": 1656.6,
+      "text": "I think that it’s very hard to say at this point who’s going to be the Democratic nominee.",
+      "translation": "我觉得现在很难说谁会拿到民主党提名。"
+    },
+    {
+      "id": "s035c15",
+      "speaker": "John Prideaux",
+      "start": 1656.98,
+      "end": 1663.46,
+      "text": "Primaries just really hard to predict, and actually you shouldn’t try and predict them because the process is so grueling and appalling.",
+      "translation": "初选实在太难预测，其实也不该去猜，因为那个过程又磨人又难看。"
+    },
+    {
+      "id": "s035c16",
+      "speaker": "John Prideaux",
+      "start": 1663.84,
+      "end": 1665.96,
+      "text": "You don’t necessarily know who’s going to come out of it.",
+      "translation": "最后冒出谁，真不一定。"
+    },
+    {
+      "id": "s035c17",
+      "speaker": "John Prideaux",
+      "start": 1665.96,
+      "end": 1670.52,
+      "text": "Well, however, I would say that after the midterms,",
+      "translation": "不过话说回来，中期选举之后，"
+    },
+    {
+      "id": "s035c18",
+      "speaker": "John Prideaux",
+      "start": 1670.64,
+      "end": 1679.52,
+      "text": "the Democrats have just had an infusion of real political talent from states where Democrats aren’t always competitive. I mean.",
+      "translation": "民主党从那些本来不一定能赢的州里，补进了一批真有本事的从政人才。我是说。"
+    },
+    {
+      "id": "s035c19",
+      "speaker": "John Prideaux",
+      "start": 1679.52,
+      "end": 1684.84,
+      "text": "Nathan mentioned three of them in his question: Adam Hamilton, James Talarico, Scott Collum. All really impressive.",
+      "translation": "内森提了三位：亚当·汉密尔顿、詹姆斯·塔拉里科、斯科特·科勒姆，都很亮眼。"
+    },
+    {
+      "id": "s035c20",
+      "speaker": "John Prideaux",
+      "start": 1685.34,
+      "end": 1688.42,
+      "text": "It would be nuts of the Democratic Party, in my view,",
+      "translation": "依我看，民主党要是"
+    },
+    {
+      "id": "s035c21",
+      "speaker": "John Prideaux",
+      "start": 1688.42,
+      "end": 1695.06,
+      "text": "to nominate somebody from California or Illinois or Massachusetts or even Charlotte’s home state, New York.",
+      "translation": "提名一个来自加州、伊利诺伊、马萨诸塞，甚至夏洛特老家纽约的人，"
+    },
+    {
+      "id": "s035c22",
+      "speaker": "John Prideaux",
+      "start": 1695.24,
+      "end": 1701.08,
+      "text": "You know, somewhere that Democrats just can win with their eyes shut and ignore this infusion of talent from other places.",
+      "translation": "也就是闭着眼睛都能赢的地方，却忽视这批从别处冒出来的人才，那简直疯了。"
+    },
+    {
+      "id": "s035c23",
+      "speaker": "John Prideaux",
+      "start": 1701.54,
+      "end": 1706.6,
+      "text": "I think it’s also true that in primaries you get different lanes and you get factional fights,",
+      "translation": "初选里也确实会分赛道、打派系仗，"
+    },
+    {
+      "id": "s035c24",
+      "speaker": "John Prideaux",
+      "start": 1706.6,
+      "end": 1713.66,
+      "text": "and there’ll be a big factional fight in 2028 between the Democratic Socialist Left, the progressive side of the party, and the moderates,",
+      "translation": "2028年民主社会主义左翼（Democratic Socialists）、进步派和温和派之间会有一场大修罗场，"
+    },
+    {
+      "id": "s035c25",
+      "speaker": "John Prideaux",
+      "start": 1713.66,
+      "end": 1723.04,
+      "text": "and and successful candidates are able to either unify those different factions or to somehow straddle them in a way that’s pleasing to everyone.",
+      "translation": "而能赢的人，要么能把各派拢到一起，要么能左右逢源、让大家都觉得还行。"
+    },
+    {
+      "id": "s035c26",
+      "speaker": "John Prideaux",
+      "start": 1723.3,
+      "end": 1730.32,
+      "text": "So if you go back, even back to Jimmy Carter in the 1970s, but certainly with Bill Clinton and Barack Obama,",
+      "translation": "往回看，从70年代的吉米·卡特（Jimmy Carter，1977—1981年任总统），再到比尔·克林顿和巴拉克·奥巴马，"
+    },
+    {
+      "id": "s035c27",
+      "speaker": "John Prideaux",
+      "start": 1730.52,
+      "end": 1734.08,
+      "text": "they were all candidates that had some appeal to these different factions.",
+      "translation": "这些候选人都能在不同派系里拉到票。"
+    },
+    {
+      "id": "s035c28",
+      "speaker": "John Prideaux",
+      "start": 1734.48,
+      "end": 1739.3,
+      "text": "And so I think if you’re somebody who just appeals to Progressives or just to moderates?",
+      "translation": "所以如果你的号召力只在进步派、或者只在温和派？"
+    },
+    {
+      "id": "s035c29",
+      "speaker": "John Prideaux",
+      "start": 1739.3,
+      "end": 1740.58,
+      "text": "That probably won’t go well for you.",
+      "translation": "大概走不远。"
+    },
+    {
+      "id": "s035c30",
+      "speaker": "John Prideaux",
+      "start": 1741.04,
+      "end": 1741.84,
+      "text": "What do you guys think?",
+      "translation": "你们怎么看？"
+    },
+    {
+      "id": "s036c01",
+      "speaker": "Charlotte Howard",
+      "start": 1742.16,
+      "end": 1742.92,
+      "text": "That sounds right to me.",
+      "translation": "我觉得这话说得在理。"
+    },
+    {
+      "id": "s036c02",
+      "speaker": "Charlotte Howard",
+      "start": 1743.0,
+      "end": 1744.64,
+      "text": "I feel like there’s this always this debate.",
+      "translation": "总觉得党内一直有这么个争论。"
+    },
+    {
+      "id": "s036c03",
+      "speaker": "Charlotte Howard",
+      "start": 1744.72,
+      "end": 1753.38,
+      "text": "James alluded to this before about whether to go with bland and appealing or a bit spiky and more charismatic.",
+      "translation": "詹姆斯刚才也提到了：是推一个平淡但讨喜的人，还是有点锋芒、更有魅力的人。"
+    },
+    {
+      "id": "s036c04",
+      "speaker": "Charlotte Howard",
+      "start": 1754.14,
+      "end": 1759.4,
+      "text": "So the kind of candidate, the reason why Joe Biden got support in 2020, as an example, you know,",
+      "translation": "拿2020年乔·拜登为什么能拿到支持来说吧，"
+    },
+    {
+      "id": "s036c05",
+      "speaker": "Charlotte Howard",
+      "start": 1759.52,
+      "end": 1765.78,
+      "text": "somebody who’s seems like they appeal to a lot of the electorate is white and can appeal to working class voters and so forth.",
+      "translation": "他是那种看着能覆盖很大一批选民、白人、又能拉蓝领（working class）票的人。"
+    },
+    {
+      "id": "s036c06",
+      "speaker": "Charlotte Howard",
+      "start": 1766.16,
+      "end": 1772.18,
+      "text": "So I would bet that you want someone with a little more zing in. 2028.",
+      "translation": "所以我赌2028年得选个更有股劲儿的人。"
+    },
+    {
+      "id": "s036c07",
+      "speaker": "Charlotte Howard",
+      "start": 1772.58,
+      "end": 1774.12,
+      "text": "I mean, one of the interesting things, actually,",
+      "translation": "有意思的是，"
+    },
+    {
+      "id": "s036c08",
+      "speaker": "Charlotte Howard",
+      "start": 1774.12,
+      "end": 1782.56,
+      "text": "is that some of the people who are have the features of the old bland candidate also have a bit of electricity.",
+      "translation": "有些带老派「平淡候选人」特征的人，其实自带一点电光。"
+    },
+    {
+      "id": "s036c09",
+      "speaker": "Charlotte Howard",
+      "start": 1782.56,
+      "end": 1785.6,
+      "text": "Like an Adam Hamilton knows really knows how to command a crowd.",
+      "translation": "比如亚当·汉密尔顿，太会镇住全场了。"
+    },
+    {
+      "id": "s036c10",
+      "speaker": "Charlotte Howard",
+      "start": 1785.64,
+      "end": 1786.54,
+      "text": "That’s what you do as a pastor.",
+      "translation": "当牧师嘛，靠的就是这个。"
+    },
+    {
+      "id": "s036c11",
+      "speaker": "Charlotte Howard",
+      "start": 1786.54,
+      "end": 1789.14,
+      "text": "So I don’t know, but I’m I’m with you, John.",
+      "translation": "我也说不准，但我同意你，约翰。"
+    },
+    {
+      "id": "s036c12",
+      "speaker": "Charlotte Howard",
+      "start": 1789.18,
+      "end": 1791.86,
+      "text": "That I don’t think that New York has a monopoly on talent,",
+      "translation": "纽约不是独有人才的地方，"
+    },
+    {
+      "id": "s036c13",
+      "speaker": "Charlotte Howard",
+      "start": 1791.86,
+      "end": 1795.12,
+      "text": "and that some of these newer entrants may be really interesting.",
+      "translation": "这批新面孔里说不定真有几个很出彩。"
+    },
+    {
+      "id": "s037c01",
+      "speaker": "John Prideaux",
+      "start": 1795.12,
+      "end": 1803.94,
+      "text": "I think the thing that’s definitely over is the the generation of democratic politicians who’ve dominated the party, you know,",
+      "translation": "我觉得有一件事是确定结束了：统治这个党"
+    },
+    {
+      "id": "s037c02",
+      "speaker": "John Prideaux",
+      "start": 1803.94,
+      "end": 1805.36,
+      "text": "since the nineteen nineties.",
+      "translation": "自九十年代以来的那一代民主党政治人物。"
+    },
+    {
+      "id": "s037c03",
+      "speaker": "John Prideaux",
+      "start": 1805.36,
+      "end": 1807.28,
+      "text": "You know, the sort of Clinton era. That’s over.",
+      "translation": "也就是克林顿时代那一拨，结束了。"
+    },
+    {
+      "id": "s037c04",
+      "speaker": "John Prideaux",
+      "start": 1807.28,
+      "end": 1810.14,
+      "text": "For the you know, Barack Obama was a change,",
+      "translation": "奥巴马本来是个变化，"
+    },
+    {
+      "id": "s037c05",
+      "speaker": "John Prideaux",
+      "start": 1810.16,
+      "end": 1815.84,
+      "text": "but then the party did this weird thing of going back to the sort of previous lot with Hillary Clinton and then Joe Biden,",
+      "translation": "可后来党里又莫名退回去，抬出希拉里·克林顿、再抬出乔·拜登这批老面孔，"
+    },
+    {
+      "id": "s037c06",
+      "speaker": "John Prideaux",
+      "start": 1815.84,
+      "end": 1817.24,
+      "text": "and so that won’t happen.",
+      "translation": "这回不会再来了。"
+    },
+    {
+      "id": "s038c01",
+      "speaker": "Charlotte Howard",
+      "start": 1817.24,
+      "end": 1818.5,
+      "text": "Yeah, I was thinking about that.",
+      "translation": "对，我刚才也在想这个。"
+    },
+    {
+      "id": "s038c02",
+      "speaker": "Charlotte Howard",
+      "start": 1818.5,
+      "end": 1822.14,
+      "text": "In line, Shashank, you reminded me of the Bill Clinton quote recently,",
+      "translation": "顺着说，沙尚克，你让我想起比尔·克林顿那句老话，"
+    },
+    {
+      "id": "s038c03",
+      "speaker": "Charlotte Howard",
+      "start": 1822.18,
+      "end": 1825.48,
+      "text": "which is that Democrats fall in love and Republicans fall in line.",
+      "translation": "「民主党人坠入爱河，共和党人排队站齐」（Democrats fall in love, Republicans fall in line）。"
+    },
+    {
+      "id": "s038c04",
+      "speaker": "Charlotte Howard",
+      "start": 1825.62,
+      "end": 1831.18,
+      "text": "It’s been actually the opposite for the past ten years, more or less, where Republicans just went gaga over Donald Trump,",
+      "translation": "过去十年差不多反过来了：共和党人围着特朗普热情得不得了，"
+    },
+    {
+      "id": "s038c05",
+      "speaker": "Charlotte Howard",
+      "start": 1831.28,
+      "end": 1833.4,
+      "text": "much to the dismay of the party elders,",
+      "translation": "把党内元老们气得够呛，"
+    },
+    {
+      "id": "s038c06",
+      "speaker": "Charlotte Howard",
+      "start": 1834.52,
+      "end": 1840.14,
+      "text": "and Democrats sort of felt like they dutifully should line up behind Hillary Clinton or Joe Biden or Kamala Harris or whoever.",
+      "translation": "而民主党人反倒觉得该乖乖站到希拉里、拜登、卡玛拉·哈里斯（Kamala Harris）或者谁谁的后面。"
+    },
+    {
+      "id": "s038c07",
+      "speaker": "Charlotte Howard",
+      "start": 1840.64,
+      "end": 1841.84,
+      "text": "And I think you know, you are ready.",
+      "translation": "我觉得你懂的，时候到了。"
+    },
+    {
+      "id": "s038c08",
+      "speaker": "Charlotte Howard",
+      "start": 1842.24,
+      "end": 1846.5,
+      "text": "The inverse of wanting to fall in love is that you are extremely dissatisfied with your current.",
+      "translation": "不想再「坠入爱河」的反面，就是对眼下这批人"
+    },
+    {
+      "id": "s038c09",
+      "speaker": "Charlotte Howard",
+      "start": 1846.5,
+      "end": 1853.3,
+      "text": "Leaders, which is what all the polls show about Democratic leaders, so I think that you may have a more impulsive electorate.",
+      "translation": "领导层极其不满——所有民调都这么显示，所以这回选民可能更冲动。"
+    },
+    {
+      "id": "s039c01",
+      "speaker": "Shashank Joshi",
+      "start": 1853.74,
+      "end": 1859.58,
+      "text": "How much if this is also contingent on where it looks like the Republican nomination is headed,",
+      "translation": "这在多大程度上还得看共和党提名看起来会往哪走？"
+    },
+    {
+      "id": "s039c02",
+      "speaker": "Shashank Joshi",
+      "start": 1859.96,
+      "end": 1868.58,
+      "text": "and if you have momentum behind Vance, who’s more closely associated with the Trump administration in the last decade, in a way,",
+      "translation": "比如万斯（J.D. Vance）势头正盛，而他跟过去十年那届特朗普政府绑得更紧，"
+    },
+    {
+      "id": "s039c03",
+      "speaker": "Shashank Joshi",
+      "start": 1868.62,
+      "end": 1873.36,
+      "text": "does that favor someone who can bring a degree of radicalism and fire to the fight?",
+      "translation": "这会不会更有利于一个能带点激进劲儿和火气上场的人？"
+    },
+    {
+      "id": "s039c04",
+      "speaker": "Shashank Joshi",
+      "start": 1873.78,
+      "end": 1877.8,
+      "text": "Whereas if you have a Republican nomination that seems to be headed to a more traditional figure",
+      "translation": "反过来，如果共和党提名看样子会落到一个更传统的人物身上，"
+    },
+    {
+      "id": "s039c05",
+      "speaker": "Shashank Joshi",
+      "start": 1877.8,
+      "end": 1885.36,
+      "text": "who is more of a moderate in in along different economic and Ideological dimensions does that favor a different kind of democrat",
+      "translation": "在经济和意识形态上更偏温和，那是不是又有利于另一类民主党人，"
+    },
+    {
+      "id": "s039c06",
+      "speaker": "Shashank Joshi",
+      "start": 1885.36,
+      "end": 1888.06,
+      "text": "who competes with them on their ground more effectively? Right?",
+      "translation": "能到对方的地盘上跟他们抢票？对吧？"
+    },
+    {
+      "id": "s039c07",
+      "speaker": "Shashank Joshi",
+      "start": 1888.06,
+      "end": 1893.16,
+      "text": "These these things feel like they’re kind of in parallel, but will be connected processes.",
+      "translation": "这两件事看着像各走各的，其实是连在一起的。"
+    },
+    {
+      "id": "s040c01",
+      "speaker": "John Prideaux",
+      "start": 1894.18,
+      "end": 1894.92,
+      "text": "I think that’s a really good point.",
+      "translation": "我觉得这点说得很到位。"
+    },
+    {
+      "id": "s040c02",
+      "speaker": "John Prideaux",
+      "start": 1894.92,
+      "end": 1899.06,
+      "text": "I mean, generally, you don’t want to be the business as usual candidate in American politics.",
+      "translation": "一般来说，在美国政治里你不想当「照旧那一套」的候选人。"
+    },
+    {
+      "id": "s040c03",
+      "speaker": "John Prideaux",
+      "start": 1899.08,
+      "end": 1903.94,
+      "text": "We keep having these change elections, and so there is clearly a relationship between those two things.",
+      "translation": "我们一次次迎来求变的大选，所以这两件事之间显然有关系。"
+    },
+    {
+      "id": "s040c04",
+      "speaker": "John Prideaux",
+      "start": 1904.44,
+      "end": 1907.74,
+      "text": "I think it’s going to be very hard for whoever the Republican candidate is to run",
+      "translation": "我看不管共和党最后推谁，"
+    },
+    {
+      "id": "s040c05",
+      "speaker": "John Prideaux",
+      "start": 1907.74,
+      "end": 1909.04,
+      "text": "as the change candidate in twenty twenty eight.",
+      "translation": "想在2028年打出「求变候选人」的旗号，都很难。"
+    },
+    {
+      "id": "s040c06",
+      "speaker": "John Prideaux",
+      "start": 1910.12,
+      "end": 1911.16,
+      "text": "I mean, look, I think.",
+      "translation": "我是说，瞧，我觉得……"
+    },
+    {
+      "id": "s041c01",
+      "speaker": "James Bennet",
+      "start": 1911.16,
+      "end": 1916.38,
+      "text": "It is certainly for people in our business one of the exciting things about this cycle is",
+      "translation": "对我们这行的人来说，这一轮最让人兴奋的，"
+    },
+    {
+      "id": "s041c02",
+      "speaker": "James Bennet",
+      "start": 1916.38,
+      "end": 1919.76,
+      "text": "that we have a wide open contest really on both sides.",
+      "translation": "是两边都彻底开放、谁都有可能出线。"
+    },
+    {
+      "id": "s041c03",
+      "speaker": "James Bennet",
+      "start": 1920.56,
+      "end": 1923.56,
+      "text": "You know, Vance maybe was in the pole position going into the fall.",
+      "translation": "秋天刚开局时，万斯大概还占着领先位置。"
+    },
+    {
+      "id": "s041c04",
+      "speaker": "James Bennet",
+      "start": 1923.64,
+      "end": 1925.5,
+      "text": "I don’t think he could say that anymore.",
+      "translation": "我看他现在不能这么说了。"
+    },
+    {
+      "id": "s041c05",
+      "speaker": "James Bennet",
+      "start": 1926.0,
+      "end": 1929.9,
+      "text": "And the question of what each party really stands for is, I think,",
+      "translation": "至于两党到底各自代表什么，我觉得"
+    },
+    {
+      "id": "s041c06",
+      "speaker": "James Bennet",
+      "start": 1929.9,
+      "end": 1935.54,
+      "text": "open and is going to be to some extent as worked out over the course of this contest.",
+      "translation": "现在都还悬着，多少得在这一轮争夺里慢慢打出来。"
+    },
+    {
+      "id": "s041c07",
+      "speaker": "James Bennet",
+      "start": 1935.58,
+      "end": 1937.14,
+      "text": "Now, the slightly alarming fact, guys.",
+      "translation": "不过有件事实在让人有点心慌，各位。"
+    },
+    {
+      "id": "s041c08",
+      "speaker": "James Bennet",
+      "start": 1937.14,
+      "end": 1942.54,
+      "text": "Is that you know we are six months away from the first Democratic presidential debate?",
+      "translation": "离民主党第一场总统初选辩论只剩六个月了，你们知道吗？"
+    },
+    {
+      "id": "s041c09",
+      "speaker": "James Bennet",
+      "start": 1942.54,
+      "end": 1944.053,
+      "text": "It’s scheduled for June.",
+      "translation": "定在六月。"
+    },
+    {
+      "id": "s042c01",
+      "speaker": "Charlotte Howard",
+      "start": 1944.053,
+      "end": 1945.295,
+      "text": "That’s bananas. That is.",
+      "translation": "太疯了吧。真是。"
+    },
+    {
+      "id": "s043c01",
+      "speaker": "James Bennet",
+      "start": 1945.295,
+      "end": 1947.66,
+      "text": "And it’s bananas, right?",
+      "translation": "是挺疯的，对吧？"
+    },
+    {
+      "id": "s043c02",
+      "speaker": "James Bennet",
+      "start": 1947.66,
+      "end": 1949.18,
+      "text": "So here we go again.",
+      "translation": "得，又来一轮。"
+    },
+    {
+      "id": "s043c03",
+      "speaker": "James Bennet",
+      "start": 1950.54,
+      "end": 1958.78,
+      "text": "These big questions we’re asking that our listeners are so wisely asking are really live questions that we’re going",
+      "translation": "我们抛出的这些大问题，听众问得又那么在点上，其实都是眼下活生生的议题，"
+    },
+    {
+      "id": "s043c04",
+      "speaker": "James Bennet",
+      "start": 1958.78,
+      "end": 1963.86,
+      "text": "to see the resolution to them beginning to come into focus in six months.",
+      "translation": "再过六个月，答案就会一点点清晰起来。"
+    },
+    {
+      "id": "s044c01",
+      "speaker": "John Prideaux",
+      "start": 1964.74,
+      "end": 1966.78,
+      "text": "You’ve been answering some big questions.",
+      "translation": "你们答完了一堆大问题。"
+    },
+    {
+      "id": "s044c02",
+      "speaker": "John Prideaux",
+      "start": 1966.88,
+      "end": 1969.72,
+      "text": "I’ve now got some little questions for you because it’s quiz time,",
+      "translation": "现在我给各位来点小问题，因为答题时间到了，"
+    },
+    {
+      "id": "s044c03",
+      "speaker": "John Prideaux",
+      "start": 1970.0,
+      "end": 1973.2,
+      "text": "and this is a quiz to mark the start of 2027.",
+      "translation": "这场小测验是为迎接2027年准备的。"
+    },
+    {
+      "id": "s044c04",
+      "speaker": "John Prideaux",
+      "start": 1973.58,
+      "end": 1975.98,
+      "text": "We’re going to begin 50 years ago.",
+      "translation": "我们从50年前开始。"
+    },
+    {
+      "id": "s044c05",
+      "speaker": "John Prideaux",
+      "start": 1976.84,
+      "end": 1985.9,
+      "text": "Question one: Which group did Jimmy Carter pardon on his first full day in office in January 1977? Which group?",
+      "translation": "第一题：1977年1月，吉米·卡特上任第一个完整日特赦了哪一群人？哪群人？"
+    },
+    {
+      "id": "s044c06",
+      "speaker": "John Prideaux",
+      "start": 1988.3,
+      "end": 1989.14,
+      "text": "Was it the Weathermen?",
+      "translation": "是「气象员」组织（Weathermen）吗？"
+    },
+    {
+      "id": "s044c07",
+      "speaker": "John Prideaux",
+      "start": 1990.1,
+      "end": 1992.18,
+      "text": "That’s a good shout. Any others?",
+      "translation": "猜得不错。还有人答吗？"
+    },
+    {
+      "id": "s045c01",
+      "speaker": "Charlotte Howard",
+      "start": 1992.18,
+      "end": 1997.94,
+      "text": "Yeah, it sounds like some sort of Vietnam protest era.",
+      "translation": "嗯，听着像是越战抗议那阵子的事。"
+    },
+    {
+      "id": "s046c01",
+      "speaker": "James Bennet",
+      "start": 1998,
+      "end": 1998.706,
+      "text": "Oh, oh!",
+      "translation": "哦哦！"
+    },
+    {
+      "id": "s046c02",
+      "speaker": "James Bennet",
+      "start": 1999.14,
+      "end": 2001.2,
+      "text": "It was the people who went to Canada.",
+      "translation": "是跑去加拿大那批人（逃避越战征兵者）吧。"
+    },
+    {
+      "id": "s046c03",
+      "speaker": "James Bennet",
+      "start": 2001.54,
+      "end": 2004.24,
+      "text": "It was the, wasn’t it the draft?",
+      "translation": "是……不是征兵（draft）那事儿吗？"
+    },
+    {
+      "id": "s047c01",
+      "speaker": "John Prideaux",
+      "start": 2005.3,
+      "end": 2008.66,
+      "text": "It was the people who evaded the draft, the Vietnam draft.",
+      "translation": "是逃避征兵的人，逃避越南战争征兵的人。"
+    },
+    {
+      "id": "s047c02",
+      "speaker": "John Prideaux",
+      "start": 2008.68,
+      "end": 2012.96,
+      "text": "So this is a great example of a good use of the group pardon power.",
+      "translation": "所以这是集体特赦权用得好的一个经典例子。"
+    },
+    {
+      "id": "s048c01",
+      "speaker": "Charlotte Howard",
+      "start": 2013.08,
+      "end": 2014.24,
+      "text": "I gave you the assist.",
+      "translation": "我可是给你递了助攻的。"
+    },
+    {
+      "id": "s048c02",
+      "speaker": "Charlotte Howard",
+      "start": 2014.82,
+      "end": 2015.7,
+      "text": "I am the OG.",
+      "translation": "我才是原版大佬（OG）。"
+    },
+    {
+      "id": "s049c01",
+      "speaker": "John Prideaux",
+      "start": 2015.9,
+      "end": 2025.28,
+      "text": "Yes, you did. No, you’re right. You.",
+      "translation": "对，是你递的。不对，你说得对，是你。"
+    },
+    {
+      "id": "s050c01",
+      "speaker": "James Bennet",
+      "start": 2025.28,
+      "end": 2025.29,
+      "text": "What’s the next Ogi Ananobi?",
+      "translation": "那下一题呢？到底谁才是 OG？"
+    },
+    {
+      "id": "s052c01",
+      "speaker": "James Bennet",
+      "start": 2025.28,
+      "end": 2026.54,
+      "text": "No, he put. He put.",
+      "translation": "不对，是他投的，是他……"
+    },
+    {
+      "id": "s051c01",
+      "speaker": "Charlotte Howard",
+      "start": 2025.29,
+      "end": 2025.291,
+      "text": "Yes, I am the OG. What adobe.",
+      "translation": "对，我才是 OG。什么啊。"
+    },
+    {
+      "id": "s053c01",
+      "speaker": "John Prideaux",
+      "start": 2026.54,
+      "end": 2026.551,
+      "text": "It in the basket.",
+      "translation": "把球投进篮筐的。"
+    },
+    {
+      "id": "s054c02",
+      "speaker": "Charlotte Howard",
+      "start": 2026.54,
+      "end": 2027.44,
+      "text": "He had the assist.",
+      "translation": "他只是送了助攻。"
+    },
+    {
+      "id": "s054c01",
+      "speaker": "Charlotte Howard",
+      "start": 2026.551,
+      "end": 2026.552,
+      "text": "No, he didn’t.",
+      "translation": "不，不是他。"
+    },
+    {
+      "id": "s055c01",
+      "speaker": "John Prideaux",
+      "start": 2027.44,
+      "end": 2027.66,
+      "text": "Well, that’s true.",
+      "translation": "嗯，这倒是真的。"
+    },
+    {
+      "id": "s055c02",
+      "speaker": "John Prideaux",
+      "start": 2027.66,
+      "end": 2028.82,
+      "text": "You’re more the Jalen Brunson.",
+      "translation": "你更像是贾伦·布朗森（Jalen Brunson，NBA 球星）。"
+    },
+    {
+      "id": "s055c03",
+      "speaker": "John Prideaux",
+      "start": 2028.94,
+      "end": 2031.02,
+      "text": "I’m not sure you can claim to be the Jalen Brunson.",
+      "translation": "我可不敢说你就是那个贾伦·布朗森。"
+    },
+    {
+      "id": "s056c01",
+      "speaker": "Charlotte Howard",
+      "start": 2031.64,
+      "end": 2032.4,
+      "text": "Am I getting this wrong?",
+      "translation": "我是不是搞错了？"
+    },
+    {
+      "id": "s057c01",
+      "speaker": "John Prideaux",
+      "start": 2032.84,
+      "end": 2034.12,
+      "text": "No, he was the one who tipped it in.",
+      "translation": "不，把球补进篮筐的是他。"
+    },
+    {
+      "id": "s058c01",
+      "speaker": "Charlotte Howard",
+      "start": 2034.12,
+      "end": 2039.1,
+      "text": "I’m the other guy. You’re that guy. I’m so embarrassed. I’ve forgotten.",
+      "translation": "我是另一个人，他是那个投篮的人。太丢人了，我给忘了。"
+    },
+    {
+      "id": "s058c02",
+      "speaker": "Charlotte Howard",
+      "start": 2039.1,
+      "end": 2046.18,
+      "text": "I’ve not been paying attention to the news for six months, but yes, the substantive contribution is I’m that guy.",
+      "translation": "我半年没看新闻了，不过没错，论实质贡献，我就是那个只递助攻的人。"
+    },
+    {
+      "id": "s059c01",
+      "speaker": "John Prideaux",
+      "start": 2047.18,
+      "end": 2052.64,
+      "text": "Jimmy Carter issued these full unconditional pardons aimed at helping to end the deep divisions still left by the war.",
+      "translation": "卡特签的是完全无条件特赦，想借此抚平战争留下的深刻裂痕。"
+    },
+    {
+      "id": "s059c02",
+      "speaker": "John Prideaux",
+      "start": 2052.64,
+      "end": 2055.36,
+      "text": "It’s a really good example of the use of the pardon power.",
+      "translation": "这是特赦权用得漂亮的一个好例子。"
+    },
+    {
+      "id": "s059c03",
+      "speaker": "John Prideaux",
+      "start": 2055.44,
+      "end": 2065.34,
+      "text": "I think the biggest group pardon was Andrew Johnson after the Civil War, who pardoned something like thirteen thousand Confederates. Wow. Question two.",
+      "translation": "我记得规模最大的集体特赦是内战后安德鲁·约翰逊（Andrew Johnson，林肯遇刺后继任总统）签的，赦了大约一万三千名南方邦联（Confederates）人员。哇。第二题。"
+    },
+    {
+      "id": "s059c04",
+      "speaker": "John Prideaux",
+      "start": 2065.34,
+      "end": 2069.78,
+      "text": "Did you use the auto pen? Exactly. Question two.",
+      "translation": "用的是自动签字笔（autopen）吗？正是。第二题。"
+    },
+    {
+      "id": "s059c05",
+      "speaker": "John Prideaux",
+      "start": 2069.78,
+      "end": 2072.58,
+      "text": "Calvin Coolidge was president in 1927.",
+      "translation": "1927年，卡尔文·柯立芝当总统。"
+    },
+    {
+      "id": "s059c06",
+      "speaker": "John Prideaux",
+      "start": 2073.0,
+      "end": 2076.28,
+      "text": "What did he announce while vacationing in South Dakota that summer?",
+      "translation": "那年夏天他在南达科他州（South Dakota）度假时宣布了什么？"
+    },
+    {
+      "id": "s060c01",
+      "speaker": "Charlotte Howard",
+      "start": 2077.84,
+      "end": 2080.72,
+      "text": "Calvin Coolidge—he announced the beginning of the Mount Rushmore project.",
+      "translation": "卡尔文·柯立芝——他宣布启动拉什莫尔山（总统山）工程。"
+    },
+    {
+      "id": "s061c01",
+      "speaker": "James Bennet",
+      "start": 2081,
+      "end": 2088,
+      "text": "Any more?",
+      "translation": "还有别的答案吗？"
+    },
+    {
+      "id": "s062c01",
+      "speaker": "Charlotte Howard",
+      "start": 2088,
+      "end": 2088.5,
+      "text": "That sounds.",
+      "translation": "听着……"
+    },
+    {
+      "id": "s062c02",
+      "speaker": "Charlotte Howard",
+      "start": 2088.5,
+      "end": 2089.08,
+      "text": "It sounds like not right.",
+      "translation": "听着不太对。"
+    },
+    {
+      "id": "s062c03",
+      "speaker": "Charlotte Howard",
+      "start": 2089.08,
+      "end": 2091.96,
+      "text": "I don’t know if you’re looking for other answers.",
+      "translation": "也不知道你是不是在等别的答案。"
+    },
+    {
+      "id": "s063c01",
+      "speaker": "John Prideaux",
+      "start": 2093.0,
+      "end": 2096.8,
+      "text": "He announced that he would not seek re-election the following year.",
+      "translation": "他宣布自己第二年不再竞选连任。"
+    },
+    {
+      "id": "s063c02",
+      "speaker": "John Prideaux",
+      "start": 2097.4,
+      "end": 2103.06,
+      "text": "He issued, in typical Coolidge style, a terse one-line statement on slips of paper handed out to the press.",
+      "translation": "照柯立芝（Calvin Coolidge，1923—1929年任总统）一贯的作风，他只发了一句极短的话，印在小纸条上递给记者。"
+    },
+    {
+      "id": "s063c03",
+      "speaker": "John Prideaux",
+      "start": 2103.18,
+      "end": 2110.48,
+      "text": "It read, “I do not choose to run for president in 1928.” I’m very fond of Coolidge and his terse statements,",
+      "translation": "上面写着：「我不选择参加1928年总统竞选。」我特别喜欢柯立芝和他那些惜字如金的话，"
+    },
+    {
+      "id": "s063c04",
+      "speaker": "John Prideaux",
+      "start": 2110.48,
+      "end": 2114.36,
+      "text": "and also for his fondness for animals.",
+      "translation": "也喜欢他对动物的偏爱。"
+    },
+    {
+      "id": "s063c05",
+      "speaker": "John Prideaux",
+      "start": 2114.92,
+      "end": 2118.06,
+      "text": "He let it be known that he was keen on all sorts of critters.",
+      "translation": "他放出话来，说各种小动物他都欢喜。"
+    },
+    {
+      "id": "s063c06",
+      "speaker": "John Prideaux",
+      "start": 2118.38,
+      "end": 2121.7,
+      "text": "And so the great American public would send him animals. He wound up.",
+      "translation": "于是广大美国民众就给他往白宫送动物。到后来，"
+    },
+    {
+      "id": "s063c07",
+      "speaker": "John Prideaux",
+      "start": 2121.7,
+      "end": 2124.86,
+      "text": "He had a pygmy hippo, I think, sent him at the White House.",
+      "translation": "我记得有人送了头侏儒河马到白宫。"
+    },
+    {
+      "id": "s063c08",
+      "speaker": "John Prideaux",
+      "start": 2124.86,
+      "end": 2131.58,
+      "text": "Two lion cubs and a wallaby, and there was a raccoon called Rebecca, which somebody sent in,",
+      "translation": "还有两只小狮子、一只沼袋鼠（wallaby，小型袋鼠），以及一只叫丽贝卡的浣熊，有人送来时"
+    },
+    {
+      "id": "s063c09",
+      "speaker": "John Prideaux",
+      "start": 2131.58,
+      "end": 2133.64,
+      "text": "proposing that he butcher it for Thanksgiving.",
+      "translation": "还建议他拿去当感恩节大餐宰了吃。"
+    },
+    {
+      "id": "s063c10",
+      "speaker": "John Prideaux",
+      "start": 2133.64,
+      "end": 2137.34,
+      "text": "And Rebecca the raccoon became a pet in Coolidge’s White House.",
+      "translation": "结果浣熊丽贝卡成了柯立芝白宫里的宠物。"
+    },
+    {
+      "id": "s063c11",
+      "speaker": "John Prideaux",
+      "start": 2137.36,
+      "end": 2143.06,
+      "text": "And apparently he would often wear Rebecca draped around his shoulders like a scarf while he went about his business.",
+      "translation": "据说他办正事的时候，常把丽贝卡像围巾一样搭在肩上带着走。"
+    },
+    {
+      "id": "s063c12",
+      "speaker": "John Prideaux",
+      "start": 2145.02,
+      "end": 2146.406,
+      "text": "He’s a great man.",
+      "translation": "这人真了不起。"
+    },
+    {
+      "id": "s063c13",
+      "speaker": "John Prideaux",
+      "start": 2146.406,
+      "end": 2148.139,
+      "text": "Yeah, he does some. Right.",
+      "translation": "是啊，他真有几下子。对。"
+    },
+    {
+      "id": "s063c14",
+      "speaker": "John Prideaux",
+      "start": 2148.28,
+      "end": 2150.8,
+      "text": "For question three, we’re going to go back 150 years.",
+      "translation": "第三题，我们往回退150年。"
+    },
+    {
+      "id": "s063c15",
+      "speaker": "John Prideaux",
+      "start": 2151.24,
+      "end": 2157.74,
+      "text": "In 1877, an infamous political deal was made to settle the outcome of the previous year’s presidential election.",
+      "translation": "1877年，为摆平前一年总统大选的结果，有人达成了一桩臭名昭著的政治交易。"
+    },
+    {
+      "id": "s063c16",
+      "speaker": "John Prideaux",
+      "start": 2158.18,
+      "end": 2160.1,
+      "text": "What was the name of that deal?",
+      "translation": "这桩交易叫什么名字？"
+    },
+    {
+      "id": "s063c17",
+      "speaker": "John Prideaux",
+      "start": 2161.22,
+      "end": 2162.58,
+      "text": "Oh God, I don’t know.",
+      "translation": "天哪，我完全不知道。"
+    },
+    {
+      "id": "s064c01",
+      "speaker": "Charlotte Howard",
+      "start": 2162.6,
+      "end": 2165.0,
+      "text": "We’re supposed to know the name of a deal.",
+      "translation": "居然要我们说出一项交易的名字。"
+    },
+    {
+      "id": "s064c02",
+      "speaker": "Charlotte Howard",
+      "start": 2165.0,
+      "end": 2168.06,
+      "text": "To I have no idea.",
+      "translation": "我一点头绪都没有。"
+    },
+    {
+      "id": "s064c03",
+      "speaker": "Charlotte Howard",
+      "start": 2168.22,
+      "end": 2169.46,
+      "text": "What was the deal supposed to do?",
+      "translation": "这交易到底是干嘛的？"
+    },
+    {
+      "id": "s065c01",
+      "speaker": "John Prideaux",
+      "start": 2170.22,
+      "end": 2171.08,
+      "text": "This was this one.",
+      "translation": "就是这一桩。"
+    },
+    {
+      "id": "s065c02",
+      "speaker": "John Prideaux",
+      "start": 2171.38,
+      "end": 2174.58,
+      "text": "This contested election, and it effectively ended Reconstruction.",
+      "translation": "那场有争议的选举，实际上终结了重建时期（Reconstruction）。"
+    },
+    {
+      "id": "s065c03",
+      "speaker": "John Prideaux",
+      "start": 2174.8,
+      "end": 2176.26,
+      "text": "I’m just going to jump in here.",
+      "translation": "我直接插一句吧。"
+    },
+    {
+      "id": "s065c04",
+      "speaker": "John Prideaux",
+      "start": 2176.275,
+      "end": 2179.248,
+      "text": "It was the Hayes-Tilden compromise. Right. The Hayes-Tilden compromise.",
+      "translation": "叫「海斯—蒂尔登妥协」（Hayes-Tilden compromise）。对，海斯—蒂尔登妥协。"
+    },
+    {
+      "id": "s065c05",
+      "speaker": "John Prideaux",
+      "start": 2180.96,
+      "end": 2183.86,
+      "text": "Democrats accepted Republican Rutherford B.",
+      "translation": "民主党接受了共和党人拉瑟福德·B."
+    },
+    {
+      "id": "s065c06",
+      "speaker": "John Prideaux",
+      "start": 2183.96,
+      "end": 2187.34,
+      "text": "Hayes as president, even though Samuel Tilden had won the popular vote.",
+      "translation": "海斯当总统，尽管塞缪尔·蒂尔登（Samuel Tilden）的普选票更多。"
+    },
+    {
+      "id": "s065c07",
+      "speaker": "John Prideaux",
+      "start": 2187.82,
+      "end": 2191.36,
+      "text": "In exchange, Hayes agreed to withdraw federal troops from the South,",
+      "translation": "作为交换，海斯同意把联邦军队撤出南方，"
+    },
+    {
+      "id": "s065c08",
+      "speaker": "John Prideaux",
+      "start": 2191.64,
+      "end": 2195.94,
+      "text": "ending Reconstruction and leaving Southern Democrats in control of their state governments.",
+      "translation": "结束重建，让南方民主党人继续掌控各州政府。"
+    },
+    {
+      "id": "s065c09",
+      "speaker": "John Prideaux",
+      "start": 2196.12,
+      "end": 2198.74,
+      "text": "I feel like one of our listeners who.",
+      "translation": "我觉得咱们听众里大概有人"
+    },
+    {
+      "id": "s065c10",
+      "speaker": "John Prideaux",
+      "start": 2198.74,
+      "end": 2204.64,
+      "text": "Has access to the quiz archive, we’ll be able to establish what proportion of quiz answers are made up of Rutherford B. Hayes.",
+      "translation": "翻得出小测验题库，能算算答案里拉瑟福德·B·海斯占了多少比例。"
+    },
+    {
+      "id": "s065c11",
+      "speaker": "John Prideaux",
+      "start": 2204.74,
+      "end": 2206.28,
+      "text": "Because I feel like if you’re in a tight spot.",
+      "translation": "因为我感觉，一旦卡壳了，"
+    },
+    {
+      "id": "s066c01",
+      "speaker": "Charlotte Howard",
+      "start": 2206.56,
+      "end": 2208.62,
+      "text": "He’s quite. He features, yeah.",
+      "translation": "他出场率还挺高的。可不是嘛。"
+    },
+    {
+      "id": "s067c01",
+      "speaker": "John Prideaux",
+      "start": 2208.8,
+      "end": 2213.26,
+      "text": "He features if you’re in a tight spot and you think it’s late 19th century, give Rutherford B Hayes a go.",
+      "translation": "卡壳的时候，只要觉得是19世纪后期，报拉瑟福德·B·海斯准没错。"
+    },
+    {
+      "id": "s067c02",
+      "speaker": "John Prideaux",
+      "start": 2214.04,
+      "end": 2219.32,
+      "text": "Okay, question four: Going back 200 years, who was president in 1827?",
+      "translation": "好，第四题：往回200年，1827年的总统是谁？"
+    },
+    {
+      "id": "s068c01",
+      "speaker": "Charlotte Howard",
+      "start": 2220,
+      "end": 2222,
+      "text": "I can’t remember.",
+      "translation": "我记不起来了。"
+    },
+    {
+      "id": "s069c01",
+      "speaker": "John Prideaux",
+      "start": 2222.26,
+      "end": 2223.02,
+      "text": "Oh my God!",
+      "translation": "我的天！"
+    },
+    {
+      "id": "s069c02",
+      "speaker": "John Prideaux",
+      "start": 2224.22,
+      "end": 2226.68,
+      "text": "Can we have initials or a clue?",
+      "translation": "能给个首字母或者提示吗？"
+    },
+    {
+      "id": "s069c03",
+      "speaker": "John Prideaux",
+      "start": 2227.38,
+      "end": 2231.08,
+      "text": "Oh, here’s a clue: His dad had already been president at the Jackson era.",
+      "translation": "哦，提示一个：他老爸在杰克逊时代之前就当过总统。"
+    },
+    {
+      "id": "s070c01",
+      "speaker": "Charlotte Howard",
+      "start": 2231.08,
+      "end": 2234.36,
+      "text": "Adams, Quincy Adams, John Quincy Adams.",
+      "translation": "亚当斯，昆西·亚当斯，约翰·昆西·亚当斯。"
+    },
+    {
+      "id": "s071c01",
+      "speaker": "John Prideaux",
+      "start": 2234.76,
+      "end": 2240.64,
+      "text": "Is the correct answer John Quincy Adams, the sixth president, who was in the middle of his single term in office? Come on.",
+      "translation": "正确答案是约翰·昆西·亚当斯（John Quincy Adams），第六任总统，当时正处在他唯一一届任期中间。快点呀。"
+    },
+    {
+      "id": "s071c02",
+      "speaker": "John Prideaux",
+      "start": 2241.42,
+      "end": 2246.66,
+      "text": "Question five: In June of 1777, this is the last one, I promise.",
+      "translation": "第五题：1777年6月，我保证这是最后一题。"
+    },
+    {
+      "id": "s071c03",
+      "speaker": "John Prideaux",
+      "start": 2246.9,
+      "end": 2257.45,
+      "text": "So going back 250 years ago, the Continental Congress adopted a resolution regarding the design of what? The U.S. Capital.",
+      "translation": "也就是250年前，大陆会议（Continental Congress，美国独立战争时期的代议机构）就某个东西的设计通过了一项决议。是什么？美国国会大厦吗？"
+    },
+    {
+      "id": "s072c01",
+      "speaker": "Charlotte Howard",
+      "start": 2258.43,
+      "end": 2259.01,
+      "text": "Sorry, this is what you’re.",
+      "translation": "不好意思，你这说的是……"
+    },
+    {
+      "id": "s073c01",
+      "speaker": "John Prideaux",
+      "start": 2259.01,
+      "end": 2263.4,
+      "text": "Seventeen seventy-seven.",
+      "translation": "一七七七年。"
+    },
+    {
+      "id": "s074c01",
+      "speaker": "Charlotte Howard",
+      "start": 2263.4,
+      "end": 2264.5,
+      "text": "During the design of what.",
+      "translation": "是关于什么的设计来着。"
+    },
+    {
+      "id": "s075c01",
+      "speaker": "John Prideaux",
+      "start": 2266,
+      "end": 2267,
+      "text": "Oh, seventeen seventy-seven, right?",
+      "translation": "哦，一七七七年，对吧？"
+    },
+    {
+      "id": "s076c01",
+      "speaker": "Charlotte Howard",
+      "start": 2267,
+      "end": 2269.667,
+      "text": "They were. It’s interesting.",
+      "translation": "他们……挺有意思的。"
+    },
+    {
+      "id": "s076c02",
+      "speaker": "Charlotte Howard",
+      "start": 2271.98,
+      "end": 2273.1,
+      "text": "Was it something in Philadelphia?",
+      "translation": "是费城里的什么东西吗？"
+    },
+    {
+      "id": "s077c01",
+      "speaker": "John Prideaux",
+      "start": 2273.48,
+      "end": 2275.28,
+      "text": "Shall I read you an extract of it? Yeah.",
+      "translation": "要不要我念一段决议给你听？好。"
+    },
+    {
+      "id": "s077c02",
+      "speaker": "John Prideaux",
+      "start": 2275.98,
+      "end": 2281.04,
+      "text": "The resolution was this thing had to be made of thirteen stripes, alternate red and white.",
+      "translation": "决议说，这东西得由十三道条纹组成，红白相间。"
+    },
+    {
+      "id": "s078c01",
+      "speaker": "Charlotte Howard",
+      "start": 2281.24,
+      "end": 2282.02,
+      "text": "Okay. There we go.",
+      "translation": "哦，懂了。原来如此。"
+    },
+    {
+      "id": "s079c01",
+      "speaker": "John Prideaux",
+      "start": 2282.02,
+      "end": 2287.06,
+      "text": "That the Union be thirteen stars, white in a blue field, representing a new constellation.",
+      "translation": "「联邦之旗上应有十三颗星，白星衬蓝底，象征一个崭新的星座。」"
+    },
+    {
+      "id": "s080c01",
+      "speaker": "Charlotte Howard",
+      "start": 2288.22,
+      "end": 2296.18,
+      "text": "You know what’s nice is that James Bennet did a lovely column on the Smithsonian that people should read,",
+      "translation": "有个挺妙的地方：詹姆斯·班内特写了一篇关于史密森尼学会（Smithsonian）的好专栏，大家真该读读，"
+    },
+    {
+      "id": "s080c02",
+      "speaker": "Charlotte Howard",
+      "start": 2296.8,
+      "end": 2306.7,
+      "text": "and I hadn’t been to the Smithsonian in years, but he did describe the reverence with which its visitors examined various objects,",
+      "translation": "我好几年没去史密森尼了，可他把参观者看每件展品时那份肃然起敬描绘得活灵活现，"
+    },
+    {
+      "id": "s080c03",
+      "speaker": "Charlotte Howard",
+      "start": 2306.98,
+      "end": 2308.48,
+      "text": "including an early flag from that era.",
+      "translation": "其中就包括那个年代的一面早期旗帜。"
+    },
+    {
+      "id": "s081c01",
+      "speaker": "Shashank Joshi",
+      "start": 2309.16,
+      "end": 2310.2,
+      "text": "That was a very nice column.",
+      "translation": "那专栏写得真好。"
+    },
+    {
+      "id": "s081c02",
+      "speaker": "Shashank Joshi",
+      "start": 2310.72,
+      "end": 2311.98,
+      "text": "Can I just, on that note,",
+      "translation": "顺着这个，我还想"
+    },
+    {
+      "id": "s081c03",
+      "speaker": "Shashank Joshi",
+      "start": 2311.98,
+      "end": 2317.14,
+      "text": "also recommend a piece of music that’s been stuck in my head ever since I heard it in a Democratic ad,",
+      "translation": "推荐一首歌，自从在一条民主党广告里听到，就一直在我脑子里打转，"
+    },
+    {
+      "id": "s081c04",
+      "speaker": "Shashank Joshi",
+      "start": 2317.7,
+      "end": 2320.58,
+      "text": "which is courtesy of the Red, White, and Blue by Toby Keith.",
+      "translation": "是托比·基思（Toby Keith）的《红、白、蓝之礼》（Courtesy of the Red, White, and Blue）。"
+    },
+    {
+      "id": "s081c05",
+      "speaker": "Shashank Joshi",
+      "start": 2321.36,
+      "end": 2323.9,
+      "text": "If people feel they need to get the blood pumping in the New Year.",
+      "translation": "新年里想让人热血沸腾的话，听它正合适。"
+    },
+    {
+      "id": "s082c01",
+      "speaker": "Charlotte Howard",
+      "start": 2323.9,
+      "end": 2325.292,
+      "text": "It’s John Prideaux’s ringtone.",
+      "translation": "那是约翰·普赖多的手机铃声。"
+    },
+    {
+      "id": "s083c01",
+      "speaker": "John Prideaux",
+      "start": 2325.292,
+      "end": 2326.32,
+      "text": "That’s a great tune,",
+      "translation": "这歌太带劲了，"
+    },
+    {
+      "id": "s083c02",
+      "speaker": "John Prideaux",
+      "start": 2326.32,
+      "end": 2333.3,
+      "text": "and also the fact that that’s a democratic advert rather than a Republican advert is kind of interesting as well.",
+      "translation": "而且它出现在民主党广告、而不是共和党广告里，也挺有意思。"
+    },
+    {
+      "id": "s083c03",
+      "speaker": "John Prideaux",
+      "start": 2333.38,
+      "end": 2336.82,
+      "text": "Because I feel like we went back, you know, five or ten years,",
+      "translation": "因为我觉得往回倒个五年十年，"
+    },
+    {
+      "id": "s083c04",
+      "speaker": "John Prideaux",
+      "start": 2337.0,
+      "end": 2339.7,
+      "text": "if you played that song and told me it was in a political advert,",
+      "translation": "你放这首歌，再告诉我是政治广告里用的，"
+    },
+    {
+      "id": "s083c05",
+      "speaker": "John Prideaux",
+      "start": 2339.94,
+      "end": 2341.72,
+      "text": "I could almost guarantee it was a Republican one.",
+      "translation": "我几乎敢打包票那一定是共和党的。"
+    },
+    {
+      "id": "s083c06",
+      "speaker": "John Prideaux",
+      "start": 2341.72,
+      "end": 2344.36,
+      "text": "So it’s you know part of the vibe shift on the Democratic side.",
+      "translation": "所以这也算是民主党这边风气转向（vibe shift）的一个缩影吧。"
+    },
+    {
+      "id": "s083c07",
+      "speaker": "John Prideaux",
+      "start": 2344.36,
+      "end": 2345.5,
+      "text": "They’ll put a boot in your ass.",
+      "translation": "「他们会一脚踹在你屁股上，」"
+    },
+    {
+      "id": "s083c08",
+      "speaker": "John Prideaux",
+      "start": 2345.5,
+      "end": 2346.98,
+      "text": "It’s the American way.",
+      "translation": "「这就是美国做派。」"
+    },
+    {
+      "id": "s083c09",
+      "speaker": "John Prideaux",
+      "start": 2346.98,
+      "end": 2352.74,
+      "text": "Well, that’s it for this week. Thank you, Charlotte. Thank you, James. Thank you, Shashank. Thank you. Thank you. Thanks, John.",
+      "translation": "好，这周就到这里。谢谢夏洛特，谢谢詹姆斯，谢谢沙尚克。也谢谢约翰。"
+    },
+    {
+      "id": "s083c10",
+      "speaker": "John Prideaux",
+      "start": 2357.5,
+      "end": 2361.46,
+      "text": "And thank you to everyone who sent in questions, whether we’ve had a chance to answer them or not.",
+      "translation": "也谢谢所有寄来问题的听众，不管我们有没有机会答到。"
+    },
+    {
+      "id": "s083c11",
+      "speaker": "John Prideaux",
+      "start": 2362.04,
+      "end": 2366.68,
+      "text": "This episode was produced by our editor, Harriet Noble.",
+      "translation": "本期由我们的编辑哈丽雅特·诺布尔（Harriet Noble）制作。"
+    },
+    {
+      "id": "s083c12",
+      "speaker": "John Prideaux",
+      "start": 2366.68,
+      "end": 2367.04,
+      "text": "Sound design and mixing by Timo Seiler.",
+      "translation": "音效设计与混音：蒂莫·赛勒（Timo Seiler）。"
+    },
+    {
+      "id": "s083c13",
+      "speaker": "John Prideaux",
+      "start": 2367.04,
+      "end": 2369.42,
+      "text": "Thanks to Milton Vargas for his help as well.",
+      "translation": "也感谢米尔顿·瓦尔加斯的协助。"
+    },
+    {
+      "id": "s083c14",
+      "speaker": "John Prideaux",
+      "start": 2369.62,
+      "end": 2373.62,
+      "text": "If you like the podcast, then please let people know and leave us a rating and a review,",
+      "translation": "如果喜欢这档播客，请推荐给朋友，并留个评分和评论，"
+    },
+    {
+      "id": "s083c15",
+      "speaker": "John Prideaux",
+      "start": 2373.62,
+      "end": 2377.58,
+      "text": "and sign up for our Checks and Balance newsletter if you don’t get that already.",
+      "translation": "还没订阅《制衡》（Checks and Balance）电子报的话，也欢迎订阅。"
+    },
+    {
+      "id": "s083c16",
+      "speaker": "John Prideaux",
+      "start": 2378.34,
+      "end": 2384.38,
+      "text": "You can sign up for that at economist.com/newsletters, and you can get in touch with the four of us via email.",
+      "translation": "网址是《经济学人》官网（economist.com/newsletters），也可以发邮件联系我们四位。"
+    },
+    {
+      "id": "s083c17",
+      "speaker": "John Prideaux",
+      "start": 2384.38,
+      "end": 2388.52,
+      "text": "The address is podcasts@economist.com.",
+      "translation": "邮箱是 podcasts@economist.com。"
+    },
+    {
+      "id": "s083c18",
+      "speaker": "John Prideaux",
+      "start": 2388.52,
+      "end": 2389.6,
+      "text": "Thanks very much for listening.",
+      "translation": "非常感谢收听。"
+    },
+    {
+      "id": "s083c19",
+      "speaker": "John Prideaux",
+      "start": 2390.02,
+      "end": 2391.82,
+      "text": "We’ll have more checks and balance next week.",
+      "translation": "下周《制衡》（Checks and Balance）再见。"
+    }
+  ]
+}

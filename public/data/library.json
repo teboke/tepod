@@ -1,6 +1,110 @@
 {
   "episodes": [
     {
+      "id": "checks-balance-mailbag",
+      "meta": {
+        "id": "checks-balance-mailbag",
+        "title": "The “Checks and Balance” mailbag",
+        "show": "Checks and Balance · The Economist",
+        "audioSrc": "./audio/checks-balance-mailbag.mp3",
+        "date": "2027-01-01",
+        "summary": "AI能参选、总统特赦能废吗？四位主播聊透听众十问",
+        "duration": 2406.19,
+        "speakers": [
+          {
+            "name": "John Prideaux",
+            "color": "#fed370"
+          },
+          {
+            "name": "Charlotte Howard",
+            "color": "#7fb2d9"
+          },
+          {
+            "name": "Shashank Joshi",
+            "color": "#b9a7d8"
+          },
+          {
+            "name": "James Bennet",
+            "color": "#d99a8f"
+          }
+        ]
+      },
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "科技与政治的赛跑之问",
+          "start": 0,
+          "end": 95.68
+        },
+        {
+          "id": "ch02",
+          "title": "技术红利要靠政治兑现",
+          "start": 95.68,
+          "end": 333.34
+        },
+        {
+          "id": "ch03",
+          "title": "AI 代理人参选之问",
+          "start": 333.34,
+          "end": 494.86
+        },
+        {
+          "id": "ch04",
+          "title": "总统特赦权遭到滥用",
+          "start": 494.86,
+          "end": 650.3
+        },
+        {
+          "id": "ch05",
+          "title": "世界还能信任美国吗",
+          "start": 650.3,
+          "end": 800.44
+        },
+        {
+          "id": "ch06",
+          "title": "动荡中的美军十年前景",
+          "start": 800.44,
+          "end": 978.7
+        },
+        {
+          "id": "ch07",
+          "title": "犹太身份与 2028 初选",
+          "start": 978.7,
+          "end": 1297.08
+        },
+        {
+          "id": "ch08",
+          "title": "民主党查案还是立法",
+          "start": 1297.08,
+          "end": 1535.32
+        },
+        {
+          "id": "ch09",
+          "title": "拆掉白宫舞厅的口号",
+          "start": 1535.32,
+          "end": 1612.44
+        },
+        {
+          "id": "ch10",
+          "title": "民主党 2028 怎么赢",
+          "start": 1612.44,
+          "end": 1964.74
+        },
+        {
+          "id": "ch11",
+          "title": "2027 开场历史小测验",
+          "start": 1964.74,
+          "end": 2309.16
+        },
+        {
+          "id": "ch12",
+          "title": "音乐推荐与节目致谢",
+          "start": 2309.16,
+          "end": 2406.19
+        }
+      ]
+    },
+    {
       "id": "reinventing-a-trillion-dollar-drugmaker",
       "meta": {
         "id": "reinventing-a-trillion-dollar-drugmaker",
