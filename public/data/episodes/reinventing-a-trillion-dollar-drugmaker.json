@@ -1,0 +1,4292 @@
+{
+  "captions": [
+    {
+      "id": "s001c01",
+      "speaker": "Alice Fulwood",
+      "start": 19.66,
+      "end": 27.44,
+      "text": "Hello, we are off this week, but in this period of overindulgence, we wanted to bring you a festive,",
+      "translation": "大家好，这周我们停更，不过趁着这段放开吃喝的日子，想给大家送上一份节日特供，"
+    },
+    {
+      "id": "s001c02",
+      "speaker": "Alice Fulwood",
+      "start": 27.44,
+      "end": 30.66,
+      "text": "or at least topical, treat from our back catalogue.",
+      "translation": "至少也是应景的，从往期节目里挑出来的一道好菜。"
+    },
+    {
+      "id": "s001c03",
+      "speaker": "Alice Fulwood",
+      "start": 30.66,
+      "end": 37.2,
+      "text": "It’s an interview with the boss of Eli Lilly, the maker of Mounjaro, among other drugs.",
+      "translation": "访谈对象是礼来（Eli Lilly）的老板，这家公司造出了蒙扎罗（Mounjaro）等药。"
+    },
+    {
+      "id": "s001c04",
+      "speaker": "Alice Fulwood",
+      "start": 37.2,
+      "end": 40.16,
+      "text": "A staggering 15% of Americans have now tried GLP-1s.",
+      "translation": "高达15%的美国人已经试过GLP-1类减肥药（模拟肠道激素、抑制食欲的药），比例吓人。"
+    },
+    {
+      "id": "s001c05",
+      "speaker": "Alice Fulwood",
+      "start": 41.6,
+      "end": 49.74,
+      "text": "That’s more than double the figure from 2024, and global sales are expected to double to $190 billion by 2035.",
+      "translation": "这比2024年翻了一倍多，全球销售额预计到2035年还会再翻一番，达到1900亿美元。"
+    },
+    {
+      "id": "s001c06",
+      "speaker": "Alice Fulwood",
+      "start": 50.38,
+      "end": 54.0,
+      "text": "So we are going to be talking about weight loss drugs a lot in the years to come.",
+      "translation": "所以未来几年，我们肯定还会反复聊减肥药。"
+    },
+    {
+      "id": "s001c07",
+      "speaker": "Alice Fulwood",
+      "start": 54.58,
+      "end": 56.32,
+      "text": "Plus, it’s a really great interview.",
+      "translation": "再说，这期访谈本身也特别棒。"
+    },
+    {
+      "id": "s001c08",
+      "speaker": "Alice Fulwood",
+      "start": 57.26,
+      "end": 61.48,
+      "text": "Thank you so much for listening this year, and we’re looking forward to seeing you again in 2027.",
+      "translation": "非常感谢大家今年一路收听，也期待2027年再与大家相见。"
+    },
+    {
+      "id": "s001c09",
+      "speaker": "Alice Fulwood",
+      "start": 62.14,
+      "end": 64.14,
+      "text": "But until then, enjoy the show.",
+      "translation": "在那之前，先好好听这期节目吧。"
+    },
+    {
+      "id": "s001c10",
+      "speaker": "Alice Fulwood",
+      "start": 67.96,
+      "end": 75.14,
+      "text": "Established 150 years ago, the pharma giant Eli Lilly has seen wonder drugs come and go.",
+      "translation": "创立150年来，这家制药巨头见过一代又一代“神药”来来去去。"
+    },
+    {
+      "id": "s002c01",
+      "speaker": "Newsreel",
+      "start": 75.72,
+      "end": 85.56,
+      "text": "Indispensable to every position are the remarkable new medicines recently developed, the sulphur drugs, and such other antibiotics as penicillin and streptomycin.",
+      "translation": "当时新研发出的这些了不起的药不可或缺：磺胺药（一类抗菌药），以及青霉素、链霉素等抗生素。"
+    },
+    {
+      "id": "s003c01",
+      "speaker": "Alice Fulwood",
+      "start": 86.22,
+      "end": 88.76,
+      "text": "Today’s miracle cures are the obesity busters.",
+      "translation": "而今天所谓的“神药”，是专治肥胖的。"
+    },
+    {
+      "id": "s004c01",
+      "speaker": "Newsreel",
+      "start": 88.76,
+      "end": 90.88,
+      "text": "GLP-1s.",
+      "translation": "GLP-1类药物。"
+    },
+    {
+      "id": "s004c02",
+      "speaker": "Newsreel",
+      "start": 90.88,
+      "end": 93.24,
+      "text": "In the span of just a few short years,",
+      "translation": "短短几年之间，"
+    },
+    {
+      "id": "s004c03",
+      "speaker": "Newsreel",
+      "start": 93.52,
+      "end": 101.92,
+      "text": "weight loss jabs like Wegovy and Mounjaro have become so prevalent in our culture, transforming the way we live, move, and eat.",
+      "translation": "像维格威（Wegovy）和蒙扎罗这样的减肥针，就已风靡到改变了我们生活、活动和吃饭的方式。"
+    },
+    {
+      "id": "s005c01",
+      "speaker": "Alice Fulwood",
+      "start": 102.56,
+      "end": 110.7,
+      "text": "With Wegovy and Ozempic, Novo Nordisk had an early lead in this field, but Eli Lilly’s drugs, Mounjaro and Zepbound,",
+      "translation": "凭维格威和奥泽匹克（Ozempic），诺和诺德（Novo Nordisk）在这一领域抢先了一步；但礼来的蒙扎罗和泽普邦（Zepbound）"
+    },
+    {
+      "id": "s005c02",
+      "speaker": "Alice Fulwood",
+      "start": 111.9,
+      "end": 117.18,
+      "text": "have recently surged in popularity, helping the company to eclipse its old rival.",
+      "translation": "最近人气猛涨，帮礼来把这个老对手彻底压了下去。"
+    },
+    {
+      "id": "s006c01",
+      "speaker": "Newsreel",
+      "start": 117.18,
+      "end": 122.6,
+      "text": "Eli Lilly hit one trillion dollars in market value on Friday,",
+      "translation": "上周五，礼来的市值冲到了一万亿美元，"
+    },
+    {
+      "id": "s006c02",
+      "speaker": "Newsreel",
+      "start": 122.6,
+      "end": 127.64,
+      "text": "making it the first drug maker to enter an exclusive club dominated by tech giants,",
+      "translation": "成为第一家挤进这个俱乐部的制药公司——此前那里几乎全是科技巨头，"
+    },
+    {
+      "id": "s006c03",
+      "speaker": "Newsreel",
+      "start": 127.64,
+      "end": 131.5,
+      "text": "and underscoring its rise as a weight loss powerhouse.",
+      "translation": "也坐实了它作为减肥药霸主的崛起。"
+    },
+    {
+      "id": "s007c01",
+      "speaker": "Alice Fulwood",
+      "start": 133.82,
+      "end": 137.02,
+      "text": "How did Eli Lilly become the world’s most valuable healthcare company?",
+      "translation": "礼来到底是怎么成为全球市值最高的医疗公司的？"
+    },
+    {
+      "id": "s007c02",
+      "speaker": "Alice Fulwood",
+      "start": 145.7,
+      "end": 151.66,
+      "text": "You’re listening to Money Talks from The Economist, our weekly podcast on the markets, the economy, and the world of business.",
+      "translation": "您收听的是《经济学人》的《Money Talks》，我们每周聊市场、经济和商业世界。"
+    },
+    {
+      "id": "s007c03",
+      "speaker": "Alice Fulwood",
+      "start": 151.66,
+      "end": 153.22,
+      "text": "In London, I’m Alice Fulwood.",
+      "translation": "我在伦敦，是 Alice Fulwood。"
+    },
+    {
+      "id": "s008c01",
+      "speaker": "Mike Bird",
+      "start": 154.58,
+      "end": 155.96,
+      "text": "In New York, I’m Mike Bird.",
+      "translation": "我在纽约，是 Mike Bird。"
+    },
+    {
+      "id": "s009c01",
+      "speaker": "Alice Fulwood",
+      "start": 155.96,
+      "end": 172.29,
+      "text": "And in today’s show, we speak to the boss of the one-trillion-dollar pharma giant that’s shaking up healthcare. Mike, hello. Hey, Alice.",
+      "translation": "今天这期，我们要聊这家撼动医疗行业的万亿制药巨头的一把手。Mike，你好。嗨，Alice。"
+    },
+    {
+      "id": "s009c02",
+      "speaker": "Alice Fulwood",
+      "start": 172.29,
+      "end": 177.61,
+      "text": "This week we are talking about Big Pharma, and in particular one company, Eli Lilly,",
+      "translation": "这周我们聊大型制药业（Big Pharma），尤其是礼来这一家公司，"
+    },
+    {
+      "id": "s009c03",
+      "speaker": "Alice Fulwood",
+      "start": 177.77,
+      "end": 180.61,
+      "text": "which at the end of last year became the world’s first trillion-dollar healthcare company.",
+      "translation": "它在去年年底成了全球第一家市值破万亿的医疗公司。"
+    },
+    {
+      "id": "s009c04",
+      "speaker": "Alice Fulwood",
+      "start": 182.37,
+      "end": 184.69,
+      "text": "And we’re going to look into how it pulled this off.",
+      "translation": "我们来看看它是怎么做到的。"
+    },
+    {
+      "id": "s009c05",
+      "speaker": "Alice Fulwood",
+      "start": 184.69,
+      "end": 188.59,
+      "text": "To do that, I’d like to extend a very warm welcome to our colleague Shailesh Chitnis.",
+      "translation": "为此，我们特别欢迎同事 Shailesh Chitnis 来到节目。"
+    },
+    {
+      "id": "s009c06",
+      "speaker": "Alice Fulwood",
+      "start": 189.25,
+      "end": 192.55,
+      "text": "He has been to the home of Eli Lilly in Indianapolis to meet its CEO,",
+      "translation": "他去过礼来的大本营印第安纳波利斯（Indianapolis），见到了公司CEO，"
+    },
+    {
+      "id": "s009c07",
+      "speaker": "Alice Fulwood",
+      "start": 192.67,
+      "end": 196.85,
+      "text": "and he’s now back in London and is here with me in the studio. Shailesh, hello.",
+      "translation": "现在回到伦敦，和我一起在演播室里。Shailesh，你好。"
+    },
+    {
+      "id": "s010c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 197.15,
+      "end": 198.09,
+      "text": "Great to be here. Thanks.",
+      "translation": "很高兴来，谢谢。"
+    },
+    {
+      "id": "s011c01",
+      "speaker": "Alice Fulwood",
+      "start": 198.55,
+      "end": 200.83,
+      "text": "So as we mentioned at the top of the show, GLP-1s have completely transformed Eli Lilly.",
+      "translation": "就像开场说的，GLP-1类药物把礼来彻底变了样。"
+    },
+    {
+      "id": "s011c02",
+      "speaker": "Alice Fulwood",
+      "start": 203.31,
+      "end": 205.39,
+      "text": "They’ve turned into this sort of enormous company.",
+      "translation": "它一下子长成了这么大一家公司。"
+    },
+    {
+      "id": "s011c03",
+      "speaker": "Alice Fulwood",
+      "start": 205.79,
+      "end": 211.15,
+      "text": "But it sounds from your reporting that it’s also changing the way that pharma companies",
+      "translation": "不过听你的报道，它还在改变制药公司、"
+    },
+    {
+      "id": "s011c04",
+      "speaker": "Alice Fulwood",
+      "start": 211.15,
+      "end": 214.39,
+      "text": "and the pharma industry is thinking about what their role is.",
+      "translation": "乃至整个制药业对自己角色的理解。"
+    },
+    {
+      "id": "s011c05",
+      "speaker": "Alice Fulwood",
+      "start": 214.39,
+      "end": 216.69,
+      "text": "So why don’t you give me the big picture?",
+      "translation": "那你先给我们讲讲大局吧，"
+    },
+    {
+      "id": "s011c06",
+      "speaker": "Alice Fulwood",
+      "start": 216.69,
+      "end": 221.97,
+      "text": "How have GLP-1s changed the way the pharma business thinks about what they should be doing?",
+      "translation": "GLP-1到底怎么改了制药业对“自己该干什么”的想法？"
+    },
+    {
+      "id": "s012c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 221.97,
+      "end": 226.93,
+      "text": "Yeah, so I think traditionally, if you think about pharma, they create medicines to treat disease. Pretty simple.",
+      "translation": "嗯，传统上，制药公司就是造药治病，很简单。"
+    },
+    {
+      "id": "s012c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 227.55,
+      "end": 231.83,
+      "text": "But with GLPs, what you have now is they help people reduce weight.",
+      "translation": "但GLP-1不一样，它是帮人减重。"
+    },
+    {
+      "id": "s012c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 232.35,
+      "end": 237.17,
+      "text": "But in the process, what you’ve realised is it has a lot of side effects, good side effects as well.",
+      "translation": "而在减重的过程中，人们发现它还有不少“副作用”，而且都是好的。"
+    },
+    {
+      "id": "s012c04",
+      "speaker": "Shailesh Chitnis",
+      "start": 237.19,
+      "end": 244.61,
+      "text": "So if you’re suffering from heart diseases, kidney conditions, sleep apnea, all these related diseases to weight or obesity,",
+      "translation": "比如心脏病、肾病、睡眠呼吸暂停（sleep apnea），这些和体重、肥胖相关的毛病，"
+    },
+    {
+      "id": "s012c05",
+      "speaker": "Shailesh Chitnis",
+      "start": 245.19,
+      "end": 246.31,
+      "text": "these medicines help with that.",
+      "translation": "这类药都能帮上忙。"
+    },
+    {
+      "id": "s012c06",
+      "speaker": "Shailesh Chitnis",
+      "start": 246.49,
+      "end": 250.83,
+      "text": "So I think the next leap for the sector, and definitely Lilly, as we’ll see.",
+      "translation": "所以我觉得，这个行业、当然还有礼来，下一步要跨的坎是："
+    },
+    {
+      "id": "s012c07",
+      "speaker": "Shailesh Chitnis",
+      "start": 251.25,
+      "end": 256.39,
+      "text": "Is actually seeing if you can create drugs that help people prevent getting the disease in the first place.",
+      "translation": "能不能造出药，让人压根不得病？"
+    },
+    {
+      "id": "s012c08",
+      "speaker": "Shailesh Chitnis",
+      "start": 256.41,
+      "end": 259.01,
+      "text": "So rather than treating diseases, can you keep people healthy?",
+      "translation": "与其等病了再治，能不能让人一直健康？"
+    },
+    {
+      "id": "s012c09",
+      "speaker": "Shailesh Chitnis",
+      "start": 259.25,
+      "end": 261.11,
+      "text": "So that I think is the first big shift.",
+      "translation": "我觉得这是第一个大转变。"
+    },
+    {
+      "id": "s012c10",
+      "speaker": "Shailesh Chitnis",
+      "start": 261.57,
+      "end": 266.27,
+      "text": "The second thing I found interesting about Eli Lilly’s pipeline of drugs is with GLP’s,",
+      "translation": "第二件让我觉得有意思的，是礼来在研新药这条线：围绕GLP，"
+    },
+    {
+      "id": "s012c11",
+      "speaker": "Shailesh Chitnis",
+      "start": 266.29,
+      "end": 269.69,
+      "text": "they’re not thinking of this as just a single drug to treat a single disease.",
+      "translation": "他们没把它当成“一味药治一种病”，"
+    },
+    {
+      "id": "s012c12",
+      "speaker": "Shailesh Chitnis",
+      "start": 269.69,
+      "end": 277.05,
+      "text": "It’s essentially going to be a suite of different medications targeted at different diseases, all built on the GLP platform.",
+      "translation": "而是当成一整套针对不同疾病的新药，全都建在GLP平台（可反复复用的药物研发底座）上。"
+    },
+    {
+      "id": "s012c13",
+      "speaker": "Shailesh Chitnis",
+      "start": 277.05,
+      "end": 281.13,
+      "text": "So in a sense, you could think about. Creating drugs faster.",
+      "translation": "这么看的话，也许能更快造出新药。"
+    },
+    {
+      "id": "s012c14",
+      "speaker": "Shailesh Chitnis",
+      "start": 281.13,
+      "end": 282.21,
+      "text": "If that were the case.",
+      "translation": "如果真能做到的话。"
+    },
+    {
+      "id": "s013c01",
+      "speaker": "Mike Bird",
+      "start": 282.77,
+      "end": 285.73,
+      "text": "So, Shailesh, you’re focusing particularly on Eli Lilly.",
+      "translation": "所以，Shailesh，你这次专门盯的是礼来。"
+    },
+    {
+      "id": "s013c02",
+      "speaker": "Mike Bird",
+      "start": 286.03,
+      "end": 288.49,
+      "text": "I think really, really interesting company.",
+      "translation": "我觉得这家公司特别有意思。"
+    },
+    {
+      "id": "s013c03",
+      "speaker": "Mike Bird",
+      "start": 288.81,
+      "end": 293.37,
+      "text": "And you don’t even need to be particularly preoccupied by pharmaceuticals.",
+      "translation": "其实你都不用特别懂制药，"
+    },
+    {
+      "id": "s013c04",
+      "speaker": "Mike Bird",
+      "start": 293.37,
+      "end": 297.85,
+      "text": "You just need to be interested in American business, in that this company is now so large.",
+      "translation": "只要关心美国商业就行——这家公司现在已经大到那个份上了。"
+    },
+    {
+      "id": "s013c05",
+      "speaker": "Mike Bird",
+      "start": 297.85,
+      "end": 301.43,
+      "text": "You’ve spoken to CEO David Ricks.",
+      "translation": "你采访了CEO David Ricks（大卫·里克斯）。"
+    },
+    {
+      "id": "s013c06",
+      "speaker": "Mike Bird",
+      "start": 301.59,
+      "end": 305.09,
+      "text": "I was looking down a list of the most valuable American companies.",
+      "translation": "我翻了翻美国市值最高的公司名单，"
+    },
+    {
+      "id": "s013c07",
+      "speaker": "Mike Bird",
+      "start": 305.63,
+      "end": 309.11,
+      "text": "And I’d say that David Ricks is probably one of the least well-known CEOs of these really big firms.",
+      "translation": "论知名度，David Ricks 大概是这些巨头里最低调的CEO之一。"
+    },
+    {
+      "id": "s013c08",
+      "speaker": "Mike Bird",
+      "start": 313.55,
+      "end": 315.53,
+      "text": "Why did you want to talk to him now?",
+      "translation": "你为什么偏偏现在想访他？"
+    },
+    {
+      "id": "s014c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 315.81,
+      "end": 319.97,
+      "text": "So I think the reason I find Eli Lilly interesting is because, like you mentioned,",
+      "translation": "我觉得礼来有意思，是因为就像你说的，"
+    },
+    {
+      "id": "s014c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 320.51,
+      "end": 325.23,
+      "text": "most of the valuable companies today are tech firms, pretty much riding the AI wave,",
+      "translation": "如今值钱的公司大多是科技公司，基本都搭着AI这波浪，"
+    },
+    {
+      "id": "s014c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 325.23,
+      "end": 327.95,
+      "text": "whether it is semiconductor companies or software companies.",
+      "translation": "不管是芯片公司还是软件公司。"
+    },
+    {
+      "id": "s014c04",
+      "speaker": "Shailesh Chitnis",
+      "start": 328.49,
+      "end": 331.59,
+      "text": "In that sense, Eli Lilly is almost like an outlier in that club.",
+      "translation": "这么一比，礼来在这个圈子里简直像个异类。"
+    },
+    {
+      "id": "s014c05",
+      "speaker": "Shailesh Chitnis",
+      "start": 332.29,
+      "end": 336.35,
+      "text": "Now, a huge part of Eli Lilly’s growth was driven by the GLP drugs.",
+      "translation": "礼来增长的一大部分，来自GLP类药物。"
+    },
+    {
+      "id": "s014c06",
+      "speaker": "Shailesh Chitnis",
+      "start": 336.75,
+      "end": 338.81,
+      "text": "Specifically, it’s a compound called Tirzepatide.",
+      "translation": "具体说是一种叫替尔泊肽（Tirzepatide）的化合物。"
+    },
+    {
+      "id": "s014c07",
+      "speaker": "Shailesh Chitnis",
+      "start": 338.81,
+      "end": 343.9618971464409,
+      "text": "In the US, this is sold as Mounjaro for treating diabetes.",
+      "translation": "在美国，它以蒙扎罗（Mounjaro）的名字卖，用来治糖尿病；"
+    },
+    {
+      "id": "s014c08",
+      "speaker": "Shailesh Chitnis",
+      "start": 343.9618971464409,
+      "end": 347.71,
+      "text": "And Zepbound for treating overweight and obese conditions.",
+      "translation": "以泽普邦（Zepbound）的名字卖，用来治超重和肥胖。"
+    },
+    {
+      "id": "s014c09",
+      "speaker": "Shailesh Chitnis",
+      "start": 347.71,
+      "end": 353.51,
+      "text": "And even though Eli Lilly came late to the market, Novo’s drug, which is called semaglutide and sold as Wegovy,",
+      "translation": "礼来虽然入市晚，诺和诺德那款叫司美格鲁肽（semaglutide）、以维格威出售的药，"
+    },
+    {
+      "id": "s014c10",
+      "speaker": "Shailesh Chitnis",
+      "start": 354.55,
+      "end": 356.37,
+      "text": "it launched almost two and a half years earlier.",
+      "translation": "早了差不多两年半就上市了。"
+    },
+    {
+      "id": "s014c11",
+      "speaker": "Shailesh Chitnis",
+      "start": 356.67,
+      "end": 358.03,
+      "text": "But through a series of moves,",
+      "translation": "但靠着一连串动作，"
+    },
+    {
+      "id": "s014c12",
+      "speaker": "Shailesh Chitnis",
+      "start": 358.35,
+      "end": 363.81,
+      "text": "Eli Lilly is actually able to close the gap and then really surpass Novo in the past year.",
+      "translation": "礼来把差距追了回来，过去一年更是真真正正超过了诺和诺德。"
+    },
+    {
+      "id": "s015c01",
+      "speaker": "Alice Fulwood",
+      "start": 363.81,
+      "end": 365.31,
+      "text": "Okay, and Shailesh.",
+      "translation": "好，Shailesh。"
+    },
+    {
+      "id": "s015c02",
+      "speaker": "Alice Fulwood",
+      "start": 365.31,
+      "end": 366.53,
+      "text": "Last time we had you on the show,",
+      "translation": "上次你上节目的时候，"
+    },
+    {
+      "id": "s015c03",
+      "speaker": "Alice Fulwood",
+      "start": 366.57,
+      "end": 374.17,
+      "text": "we were talking a little bit about how the exciting discussion in pharma was about how a lot of new healthcare companies",
+      "translation": "我们聊到制药业最热闹的话题：一批新医疗公司"
+    },
+    {
+      "id": "s015c04",
+      "speaker": "Alice Fulwood",
+      "start": 374.17,
+      "end": 379.03,
+      "text": "were trying to use technology to do all kinds of things to improve people’s health.",
+      "translation": "正试着用技术做各种事，来改善人们的健康。"
+    },
+    {
+      "id": "s015c05",
+      "speaker": "Alice Fulwood",
+      "start": 379.45,
+      "end": 381.25,
+      "text": "Is that true with the big pharma companies as well?",
+      "translation": "老牌大药厂也是这样吗？"
+    },
+    {
+      "id": "s016c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 381.71,
+      "end": 382.69,
+      "text": "Yeah, absolutely right.",
+      "translation": "对，完全没错。"
+    },
+    {
+      "id": "s016c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 382.69,
+      "end": 387.77,
+      "text": "This is a good time where the confluence of AI as well as drug making is coming together.",
+      "translation": "现在正是AI和造药这两件事撞到一起的好时候。"
+    },
+    {
+      "id": "s016c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 388.21,
+      "end": 391.85,
+      "text": "That promise had been held for a long time, but this seems to be the moment where the two are colliding.",
+      "translation": "这个前景喊了很多年，这一回似乎真到了交汇点。"
+    },
+    {
+      "id": "s016c04",
+      "speaker": "Shailesh Chitnis",
+      "start": 392.29,
+      "end": 397.61,
+      "text": "And I think it’s quite interesting in the sense that you mentioned both tech and pharma are quite innovative industries.",
+      "translation": "有意思的是，你提到科技和制药都属于创新很强的行业。"
+    },
+    {
+      "id": "s016c05",
+      "speaker": "Shailesh Chitnis",
+      "start": 397.61,
+      "end": 402.01,
+      "text": "If you look at the share of R&D as a percentage of revenue, both of them are quite high.",
+      "translation": "看研发（R&D）占收入的比例，两边都挺高。"
+    },
+    {
+      "id": "s016c06",
+      "speaker": "Shailesh Chitnis",
+      "start": 402.01,
+      "end": 405.17,
+      "text": "However, the benefits that accrue to both sectors are very different.",
+      "translation": "但两个行业拿到的好处，差别太大了。"
+    },
+    {
+      "id": "s016c07",
+      "speaker": "Shailesh Chitnis",
+      "start": 405.57,
+      "end": 409.05,
+      "text": "So in tech, once you come up with a new software, once you come up with new code,",
+      "translation": "在科技业，你写出一个新软件、一段新代码，"
+    },
+    {
+      "id": "s016c08",
+      "speaker": "Shailesh Chitnis",
+      "start": 409.51,
+      "end": 411.15,
+      "text": "immediately you get the benefits of scale.",
+      "translation": "立刻就能享受规模效应。"
+    },
+    {
+      "id": "s016c09",
+      "speaker": "Shailesh Chitnis",
+      "start": 411.15,
+      "end": 416.93,
+      "text": "In pharma, like you mentioned, you create a drug, but the next time you create a drug, you’re starting essentially from scratch,",
+      "translation": "制药业呢，就像你说的，造出一款药，下一款药几乎又得从零开始，"
+    },
+    {
+      "id": "s016c10",
+      "speaker": "Shailesh Chitnis",
+      "start": 417.35,
+      "end": 419.61,
+      "text": "and so you don’t get those same benefits of scale.",
+      "translation": "所以拿不到那种规模效应。"
+    },
+    {
+      "id": "s016c11",
+      "speaker": "Shailesh Chitnis",
+      "start": 420.05,
+      "end": 421.03,
+      "text": "And that, I think,",
+      "translation": "我觉得这正是关键差别，"
+    },
+    {
+      "id": "s016c12",
+      "speaker": "Shailesh Chitnis",
+      "start": 421.03,
+      "end": 425.73,
+      "text": "is a key difference that a lot in the pharma world would like to see from the tech side of things,",
+      "translation": "制药圈很多人都想从科技业那边学来这一点："
+    },
+    {
+      "id": "s016c13",
+      "speaker": "Shailesh Chitnis",
+      "start": 425.81,
+      "end": 430.77,
+      "text": "where you can start to get some of those benefits of drug development, where you’re not starting from scratch every time,",
+      "translation": "让做药也能有点规模效应，不必每次都从零起步，"
+    },
+    {
+      "id": "s016c14",
+      "speaker": "Shailesh Chitnis",
+      "start": 430.87,
+      "end": 435.33,
+      "text": "but you can actually discover drugs a lot more quicker, create a platform, so on and so forth.",
+      "translation": "能更快发现新药、搭出平台，诸如此类。"
+    },
+    {
+      "id": "s016c15",
+      "speaker": "Shailesh Chitnis",
+      "start": 435.53,
+      "end": 437.81,
+      "text": "That’s obviously the holy grail, and we’re nowhere close to that.",
+      "translation": "这当然是行业梦寐以求的“圣杯”（终极目标），可我们还差得远。"
+    },
+    {
+      "id": "s016c16",
+      "speaker": "Shailesh Chitnis",
+      "start": 438.23,
+      "end": 441.73,
+      "text": "But I think the idea is to move closer and closer towards that.",
+      "translation": "但方向是离它越来越近。"
+    },
+    {
+      "id": "s016c17",
+      "speaker": "Shailesh Chitnis",
+      "start": 442.07,
+      "end": 443.93,
+      "text": "And in relation to Lilly, when I was there,",
+      "translation": "说到礼来，我在那儿的时候，"
+    },
+    {
+      "id": "s016c18",
+      "speaker": "Shailesh Chitnis",
+      "start": 443.93,
+      "end": 447.47,
+      "text": "I was quite interested in the way that David Ricks was speaking about a lot of terms.",
+      "translation": "特别留意 David Ricks 说话用的那一套词。"
+    },
+    {
+      "id": "s016c19",
+      "speaker": "Shailesh Chitnis",
+      "start": 447.99,
+      "end": 450.17,
+      "text": "He seemed to borrow a lot of terms from the tech industry,",
+      "translation": "他好像从科技行业借了不少说法，"
+    },
+    {
+      "id": "s016c20",
+      "speaker": "Shailesh Chitnis",
+      "start": 450.57,
+      "end": 456.63,
+      "text": "particularly when talking about customer engagement and just kind of the horrible experience that most people have when dealing with healthcare,",
+      "translation": "尤其是讲用户互动，还有普通人跟医疗系统打交道时那种糟糕体验，"
+    },
+    {
+      "id": "s016c21",
+      "speaker": "Shailesh Chitnis",
+      "start": 457.37,
+      "end": 459.83,
+      "text": "as opposed to when dealing with a tech product and how they are different.",
+      "translation": "跟用科技产品比起来，差别有多明显。"
+    },
+    {
+      "id": "s016c22",
+      "speaker": "Shailesh Chitnis",
+      "start": 459.99,
+      "end": 461.25,
+      "text": "And so, what can you learn from that?",
+      "translation": "所以我就想，这能学些什么？"
+    },
+    {
+      "id": "s016c23",
+      "speaker": "Shailesh Chitnis",
+      "start": 461.69,
+      "end": 463.69,
+      "text": "The second part was this idea of platforms.",
+      "translation": "第二点就是“平台”这个概念。"
+    },
+    {
+      "id": "s016c24",
+      "speaker": "Shailesh Chitnis",
+      "start": 463.69,
+      "end": 465.91,
+      "text": "The tech world loves the term platform,",
+      "translation": "科技圈爱说平台，"
+    },
+    {
+      "id": "s016c25",
+      "speaker": "Shailesh Chitnis",
+      "start": 465.91,
+      "end": 469.41,
+      "text": "and now I’m starting to see a lot of that coming into the pharma side of things as well.",
+      "translation": "现在制药这一边也开始越来越多地这么讲了。"
+    },
+    {
+      "id": "s017c01",
+      "speaker": "Alice Fulwood",
+      "start": 469.89,
+      "end": 470.69,
+      "text": "Okay, great, Shailesh.",
+      "translation": "好，太棒了，Shailesh。"
+    },
+    {
+      "id": "s017c02",
+      "speaker": "Alice Fulwood",
+      "start": 470.77,
+      "end": 471.61,
+      "text": "Why don’t you stick with us?",
+      "translation": "先别走，留下来陪我们。"
+    },
+    {
+      "id": "s017c03",
+      "speaker": "Alice Fulwood",
+      "start": 471.73,
+      "end": 475.11,
+      "text": "We are now going to hear your interview with Lilly CEO David Ricks,",
+      "translation": "下面来听你采访礼来CEO David Ricks，"
+    },
+    {
+      "id": "s017c04",
+      "speaker": "Alice Fulwood",
+      "start": 475.15,
+      "end": 477.35,
+      "text": "and we will catch up with you about it all afterwards.",
+      "translation": "之后我们再一起聊这访谈。"
+    },
+    {
+      "id": "s018c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 477.77,
+      "end": 479.03,
+      "text": "Sure, happy to do so.",
+      "translation": "没问题，很乐意。"
+    },
+    {
+      "id": "s018c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 483.62,
+      "end": 484.94,
+      "text": "Dave, welcome to Money Talks.",
+      "translation": "Dave，欢迎来到《Money Talks》。"
+    },
+    {
+      "id": "s018c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 485.08,
+      "end": 485.74,
+      "text": "Great to be with you.",
+      "translation": "很高兴来。"
+    },
+    {
+      "id": "s018c04",
+      "speaker": "Shailesh Chitnis",
+      "start": 486.08,
+      "end": 490.32,
+      "text": "So I wanted to start out our conversation in November 2023 when Zepbound, which is your company’s weight loss drug,",
+      "translation": "我想先从2023年11月说起，当时你们公司的减肥药泽普邦"
+    },
+    {
+      "id": "s018c05",
+      "speaker": "Shailesh Chitnis",
+      "start": 490.32,
+      "end": 493.2970185601135,
+      "text": "was approved in the U.S. By the FDA.",
+      "translation": "在美国拿到了FDA（美国食品药品监督管理局）的批准。"
+    },
+    {
+      "id": "s018c06",
+      "speaker": "Shailesh Chitnis",
+      "start": 493.2970185601135,
+      "end": 500.73850928005675,
+      "text": "That happened almost more than two years after Wegovy, which was the drug by Novo, was approved by the regulator.",
+      "translation": "而诺和诺德的维格威拿到批准，比这早了两年多。"
+    },
+    {
+      "id": "s018c07",
+      "speaker": "Shailesh Chitnis",
+      "start": 500.73850928005675,
+      "end": 508.18,
+      "text": "Now, usually in in pharma, I think being first to market is really important, particularly in a new therapy area.",
+      "translation": "在制药业，抢先上市通常特别重要，在一个全新治疗领域更是如此。"
+    },
+    {
+      "id": "s018c08",
+      "speaker": "Shailesh Chitnis",
+      "start": 508.18,
+      "end": 515.3,
+      "text": "How do you explain how you managed to Negate that gap, and really, in the time since then, you’ve actually overtaken Novo.",
+      "translation": "你怎么解释你们抹平了这段差距，而且后来还反超了诺和诺德？"
+    },
+    {
+      "id": "s018c09",
+      "speaker": "Shailesh Chitnis",
+      "start": 515.66,
+      "end": 516.56,
+      "text": "How did that come about?",
+      "translation": "这到底是怎么做到的？"
+    },
+    {
+      "id": "s018c10",
+      "speaker": "Shailesh Chitnis",
+      "start": 516.58,
+      "end": 519.76,
+      "text": "Because that is not a usual trajectory when launching a new drug.",
+      "translation": "推开一款新药，这可不是常见的走势。"
+    },
+    {
+      "id": "s019c01",
+      "speaker": "David Ricks",
+      "start": 519.76,
+      "end": 520.52,
+      "text": "You’re right.",
+      "translation": "你说得对。"
+    },
+    {
+      "id": "s019c02",
+      "speaker": "David Ricks",
+      "start": 520.52,
+      "end": 523.74,
+      "text": "Typically, in pharma, the first mover advantage can be significant.",
+      "translation": "在制药业，先发优势通常很可观。"
+    },
+    {
+      "id": "s019c03",
+      "speaker": "David Ricks",
+      "start": 523.74,
+      "end": 530.16,
+      "text": "Now, this is predicated on assumption that the medicines are closely similar in their effects.",
+      "translation": "不过这有个前提：两款药的效果差不多。"
+    },
+    {
+      "id": "s019c04",
+      "speaker": "David Ricks",
+      "start": 530.82,
+      "end": 534.7,
+      "text": "So that’s the first thing I point out is actually the medicines aren’t that similar.",
+      "translation": "所以我要先说清楚，这两款药其实没那么像。"
+    },
+    {
+      "id": "s019c05",
+      "speaker": "David Ricks",
+      "start": 535.22,
+      "end": 537.36,
+      "text": "You could argue they’re not even in the same class.",
+      "translation": "甚至可以说，它们压根不算同一类。"
+    },
+    {
+      "id": "s019c06",
+      "speaker": "David Ricks",
+      "start": 537.36,
+      "end": 542.6,
+      "text": "Semaglutide was developed and launched in a different form called Ozempic.",
+      "translation": "司美格鲁肽最初是以奥泽匹克这个剂型研发上市的。"
+    },
+    {
+      "id": "s019c07",
+      "speaker": "David Ricks",
+      "start": 542.6,
+      "end": 544.0,
+      "text": "Tirzepatide is a different molecule.",
+      "translation": "替尔泊肽则是另一种分子。"
+    },
+    {
+      "id": "s019c08",
+      "speaker": "David Ricks",
+      "start": 544.14,
+      "end": 545.94,
+      "text": "It has two modes of action.",
+      "translation": "它有两个作用靶点。"
+    },
+    {
+      "id": "s019c09",
+      "speaker": "David Ricks",
+      "start": 546.1,
+      "end": 548.2,
+      "text": "It agonises a pathway called GLP-1.",
+      "translation": "它激活（agonises）一条叫GLP-1的通路，"
+    },
+    {
+      "id": "s019c10",
+      "speaker": "David Ricks",
+      "start": 548.76,
+      "end": 549.76,
+      "text": "We all know that one.",
+      "translation": "这个大家都熟。"
+    },
+    {
+      "id": "s019c11",
+      "speaker": "David Ricks",
+      "start": 550.0,
+      "end": 553.76,
+      "text": "But another one, fewer people know, but is as important, was GIP.",
+      "translation": "另一条知道的人少些，但同样重要，叫GIP（另一种肠道激素）。"
+    },
+    {
+      "id": "s019c12",
+      "speaker": "David Ricks",
+      "start": 553.76,
+      "end": 561.5,
+      "text": "It’s another hormone your GI tract secretes when you eat, meant to regulate hunger, appetite, and nutrient absorption.",
+      "translation": "你吃东西时胃肠道（GI tract）会分泌它，用来调节饥饿感、食欲和营养吸收。"
+    },
+    {
+      "id": "s019c13",
+      "speaker": "David Ricks",
+      "start": 561.5,
+      "end": 566.54,
+      "text": "GIP it actually is a tolerizing effect on GI symptoms.",
+      "translation": "GIP还能减轻肠胃不适。"
+    },
+    {
+      "id": "s019c14",
+      "speaker": "David Ricks",
+      "start": 566.54,
+      "end": 572.76,
+      "text": "When people first take GLP-1 agonists, you tend to have some GI distress.",
+      "translation": "刚吃GLP-1类药物时，人往往会有一些肠胃反应。"
+    },
+    {
+      "id": "s019c15",
+      "speaker": "David Ricks",
+      "start": 572.76,
+      "end": 575.66,
+      "text": "But GIP actually was studied earlier as a antiemetic for cancer patients.",
+      "translation": "而GIP早先曾被当作癌症患者的止吐药（antiemetic）研究过。"
+    },
+    {
+      "id": "s019c16",
+      "speaker": "David Ricks",
+      "start": 577.74,
+      "end": 584.98,
+      "text": "So I think it allowed us to have both a stronger acting molecule and a more tolerable molecule.",
+      "translation": "所以这让我们的分子既更强效，又更容易耐受。"
+    },
+    {
+      "id": "s019c17",
+      "speaker": "David Ricks",
+      "start": 585.32,
+      "end": 587.46,
+      "text": "Then on top of that, we launched at a thirty percent discount to Wegovy.",
+      "translation": "再加上我们上市时，定价比维格威低三成。"
+    },
+    {
+      "id": "s019c18",
+      "speaker": "David Ricks",
+      "start": 589.98,
+      "end": 595.36,
+      "text": "And at the time we launched, the competitor was in the midst of a pretty significant supply gap.",
+      "translation": "我们推出产品那会儿，对手正赶上相当严重的供货缺口。"
+    },
+    {
+      "id": "s019c19",
+      "speaker": "David Ricks",
+      "start": 595.36,
+      "end": 600.02,
+      "text": "We executed better to bring more supply online.",
+      "translation": "我们执行力更好，把更多产能供上了市。"
+    },
+    {
+      "id": "s019c20",
+      "speaker": "David Ricks",
+      "start": 600.02,
+      "end": 603.46,
+      "text": "So I think all those things combined, along with commercial efforts, et cetera,",
+      "translation": "这些因素凑在一起，再加上商业推广等等，"
+    },
+    {
+      "id": "s019c21",
+      "speaker": "David Ricks",
+      "start": 603.46,
+      "end": 606.8,
+      "text": "to give us a dominant share here in the U.S. And then.",
+      "translation": "让我们在美国拿到了压倒性的份额。然后，"
+    },
+    {
+      "id": "s019c22",
+      "speaker": "David Ricks",
+      "start": 606.8,
+      "end": 608.64,
+      "text": "Globally, that sort of repeated itself.",
+      "translation": "全球市场也差不多重演了一遍。"
+    },
+    {
+      "id": "s020c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 609.02,
+      "end": 610.06,
+      "text": "And so here we are today.",
+      "translation": "所以才有了今天。"
+    },
+    {
+      "id": "s020c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 610.1,
+      "end": 612.5,
+      "text": "You’ve got a really good market share in terms of GLP.",
+      "translation": "你们在GLP这一块的份额很漂亮。"
+    },
+    {
+      "id": "s020c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 612.66,
+      "end": 614.82,
+      "text": "You have a lot of drugs in the pipeline as well.",
+      "translation": "在研新药管线（pipeline，指研发中的产品队列）里也攒了不少药。"
+    },
+    {
+      "id": "s020c04",
+      "speaker": "Shailesh Chitnis",
+      "start": 615.32,
+      "end": 618.74,
+      "text": "I wanted to ask you about the competitive landscape because when you look at the number of drugs",
+      "translation": "我想问问竞争格局，因为看各家公司在研的药，"
+    },
+    {
+      "id": "s020c05",
+      "speaker": "Shailesh Chitnis",
+      "start": 618.74,
+      "end": 620.6,
+      "text": "that are being developed by various companies,",
+      "translation": "数量真不少，"
+    },
+    {
+      "id": "s020c06",
+      "speaker": "Shailesh Chitnis",
+      "start": 620.6,
+      "end": 625.54,
+      "text": "there are probably hundred or hundred twenty plus different candidates in the pipeline and various stages.",
+      "translation": "不同阶段大概有一百到一百二十多个候选药。"
+    },
+    {
+      "id": "s020c07",
+      "speaker": "Shailesh Chitnis",
+      "start": 625.54,
+      "end": 628.44,
+      "text": "How do you view your GLP portfolio going forward?",
+      "translation": "你怎么看你们未来的GLP产品组合？"
+    },
+    {
+      "id": "s021c01",
+      "speaker": "David Ricks",
+      "start": 628.78,
+      "end": 631.06,
+      "text": "Yeah, I mean, more choice is good for consumers.",
+      "translation": "嗯，我觉得消费者多选总是好事。"
+    },
+    {
+      "id": "s021c02",
+      "speaker": "David Ricks",
+      "start": 631.06,
+      "end": 638.5476821192053,
+      "text": "And even before new competitors come with their own single-acting GLP-1, or in the case of maybe one,",
+      "translation": "就算新对手带着单靶点GLP-1来，或者其中某家也做出像替尔泊肽那样的双靶点药，"
+    },
+    {
+      "id": "s021c03",
+      "speaker": "David Ricks",
+      "start": 638.5476821192053,
+      "end": 645.62,
+      "text": "will have a dual-acting like tirzepatide, we should have already introduced several other new medicines beyond tirzepatide.",
+      "translation": "在那之前，我们大概就已经推出好几种替尔泊肽之外的新药了。"
+    },
+    {
+      "id": "s021c04",
+      "speaker": "David Ricks",
+      "start": 645.62,
+      "end": 650.76,
+      "text": "So I think we’re in a unique position because we saw the wave pretty far ahead.",
+      "translation": "我觉得我们处在一个挺独特的位置，因为很早就看到了这波浪潮。"
+    },
+    {
+      "id": "s021c05",
+      "speaker": "David Ricks",
+      "start": 651.18,
+      "end": 656.18,
+      "text": "It really wasn’t until several years later that probably competitors started working on this, and they.",
+      "translation": "对手们差不多过了好几年才动手，而且他们"
+    },
+    {
+      "id": "s021c06",
+      "speaker": "David Ricks",
+      "start": 656.18,
+      "end": 662.52,
+      "text": "Most of them didn’t develop their own assets; they bought them from Chinese companies and other small biotechs.",
+      "translation": "大多没自己研发，是从中国公司和其他小型生物科技公司（biotechs）手里买的。"
+    },
+    {
+      "id": "s021c07",
+      "speaker": "David Ricks",
+      "start": 663.04,
+      "end": 666.62,
+      "text": "The second thing we did that I think was important was on the capacity side.",
+      "translation": "第二件我觉得很关键的事，是产能。"
+    },
+    {
+      "id": "s021c08",
+      "speaker": "David Ricks",
+      "start": 667.16,
+      "end": 671.2,
+      "text": "So here we can imagine a market with maybe hundreds of millions of people globally.",
+      "translation": "可以想见，这是个全球可能涉及数亿人的市场。"
+    },
+    {
+      "id": "s021c09",
+      "speaker": "David Ricks",
+      "start": 671.56,
+      "end": 674.74,
+      "text": "There really aren’t other medicines taken chronically like that.",
+      "translation": "别的药很少需要这样长期连续服用。"
+    },
+    {
+      "id": "s021c10",
+      "speaker": "David Ricks",
+      "start": 674.92,
+      "end": 675.84,
+      "text": "Scaling that is difficult,",
+      "translation": "要把规模做大很难，"
+    },
+    {
+      "id": "s021c11",
+      "speaker": "David Ricks",
+      "start": 676.06,
+      "end": 682.68,
+      "text": "and yet we began that in earnest more than four years ago and have undertaken the largest capital expansion,",
+      "translation": "可我们四年前就认真动手，投下了"
+    },
+    {
+      "id": "s021c12",
+      "speaker": "David Ricks",
+      "start": 682.8,
+      "end": 685.6,
+      "text": "certainly in our history, probably in the industry’s history.",
+      "translation": "公司史上、大概也是整个行业史上最大规模的资本扩张。"
+    },
+    {
+      "id": "s021c13",
+      "speaker": "David Ricks",
+      "start": 685.6,
+      "end": 688.56,
+      "text": "So we can see a future with not just Zepbound and Wegovy for sure.",
+      "translation": "所以我们看到的未来，肯定不只泽普邦和维格威。"
+    },
+    {
+      "id": "s021c14",
+      "speaker": "David Ricks",
+      "start": 689.92,
+      "end": 694.14,
+      "text": "Other competitors will come, but we’ll also see a future with many new molecules from Lilly,",
+      "translation": "别的对手会进来，但礼来也会推出很多新分子，"
+    },
+    {
+      "id": "s021c15",
+      "speaker": "David Ricks",
+      "start": 694.14,
+      "end": 699.64,
+      "text": "and of course a platform in the company that can make these medicines at massive scale.",
+      "translation": "当然还有公司里这套能大规模造药的平台。"
+    },
+    {
+      "id": "s022c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 699.98,
+      "end": 705.14,
+      "text": "So before treating a disease, you’re trying to prevent the disease from forming itself, and in doing so,",
+      "translation": "所以你们想赶在治病之前，先防住病，为此"
+    },
+    {
+      "id": "s022c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 705.14,
+      "end": 707.6,
+      "text": "now you’re going to go after much larger patient populations.",
+      "translation": "要面向大得多的患者人群。"
+    },
+    {
+      "id": "s022c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 708.38,
+      "end": 711.44,
+      "text": "This has been very different from maybe what has happened in the recent past in pharma,",
+      "translation": "这跟前些年制药业的做法很不一样，"
+    },
+    {
+      "id": "s022c04",
+      "speaker": "Shailesh Chitnis",
+      "start": 711.44,
+      "end": 714.58,
+      "text": "where it has been specialised medicines targeted towards specific groups.",
+      "translation": "过去多是面向特定人群的专科药。"
+    },
+    {
+      "id": "s022c05",
+      "speaker": "Shailesh Chitnis",
+      "start": 715.04,
+      "end": 720.32,
+      "text": "Is this a deliberate choice that is an outcome from what you’ve seen with obesity that this is the path you’re following?",
+      "translation": "这是不是从肥胖症上看到机会后，有意做出的选择？"
+    },
+    {
+      "id": "s022c06",
+      "speaker": "Shailesh Chitnis",
+      "start": 720.38,
+      "end": 724.18,
+      "text": "Because again, it’s very different from what the rest of the industry has been doing for a while.",
+      "translation": "毕竟这跟行业里近年来一直在做的事，实在差得太远。"
+    },
+    {
+      "id": "s023c01",
+      "speaker": "David Ricks",
+      "start": 724.46,
+      "end": 725.26,
+      "text": "Yes, it is.",
+      "translation": "对，是有意的。"
+    },
+    {
+      "id": "s023c02",
+      "speaker": "David Ricks",
+      "start": 725.56,
+      "end": 729.94,
+      "text": "When we think about what Zepbound and the future ones have taught us, I think there’s three key things.",
+      "translation": "回看泽普邦和后续这些药教会我们的东西，我觉得有三点。"
+    },
+    {
+      "id": "s023c03",
+      "speaker": "David Ricks",
+      "start": 729.94,
+      "end": 740.78,
+      "text": "First is that the healthcare system itself does a good job at treating sickness and not a very good job of preventing it.",
+      "translation": "第一，医疗系统擅长治病，却不擅长防病。"
+    },
+    {
+      "id": "s023c04",
+      "speaker": "David Ricks",
+      "start": 740.78,
+      "end": 743.86,
+      "text": "And yet, people are very interested in this topic.",
+      "translation": "可人们对这件事其实很有兴趣。"
+    },
+    {
+      "id": "s023c05",
+      "speaker": "David Ricks",
+      "start": 743.86,
+      "end": 748.76,
+      "text": "People are seeking improvements in their long-term health before they get a disease.",
+      "translation": "在真正得病之前，大家就想把长期健康搞好。"
+    },
+    {
+      "id": "s023c06",
+      "speaker": "David Ricks",
+      "start": 748.76,
+      "end": 750.9,
+      "text": "That’s kind of a natural human emotion. Healthcare systems.",
+      "translation": "这算是人很自然的念头。第二，医疗系统"
+    },
+    {
+      "id": "s023c07",
+      "speaker": "David Ricks",
+      "start": 752.68,
+      "end": 761.84,
+      "text": "Are also second thing very complicated because they were built to sort of treat sickness, and once you become sick,",
+      "translation": "本身也太复杂：它本来就是为治病搭的，一旦病了，"
+    },
+    {
+      "id": "s023c08",
+      "speaker": "David Ricks",
+      "start": 762.3,
+      "end": 763.86,
+      "text": "unwinding that problem is quite complicated.",
+      "translation": "想把问题扳回来就非常麻烦。"
+    },
+    {
+      "id": "s023c09",
+      "speaker": "David Ricks",
+      "start": 763.98,
+      "end": 767.62,
+      "text": "Requires expert doctors, sophisticated facilities and equipment.",
+      "translation": "得靠专科医生、精密的设施和设备。"
+    },
+    {
+      "id": "s023c10",
+      "speaker": "David Ricks",
+      "start": 768.64,
+      "end": 771.9,
+      "text": "So it’s in some ways sort of this insight into what could be the future,",
+      "translation": "所以在某种意义上，我们看到了未来大概长什么样："
+    },
+    {
+      "id": "s023c11",
+      "speaker": "David Ricks",
+      "start": 772.02,
+      "end": 778.14,
+      "text": "which are medicines that are broadly accessible to consumers that may use very little of the healthcare system and could be.",
+      "translation": "消费者能方便买到的药，几乎不用动用医疗系统，"
+    },
+    {
+      "id": "s023c12",
+      "speaker": "David Ricks",
+      "start": 781.56,
+      "end": 784.36,
+      "text": "Safely prescribed at scale, and that patients can self-monitor progress.",
+      "translation": "可以安全地大规模开方，病人自己就能监测效果。"
+    },
+    {
+      "id": "s023c13",
+      "speaker": "David Ricks",
+      "start": 786.72,
+      "end": 789.64,
+      "text": "So, yeah, we’re interested in that as a future medicine.",
+      "translation": "对，我们很想把这种药做成未来的方向。"
+    },
+    {
+      "id": "s023c14",
+      "speaker": "David Ricks",
+      "start": 790.12,
+      "end": 797.8,
+      "text": "And as a happy coincidence, a lot of drug technology is advancing pretty rapidly to do this kind of thing at scale.",
+      "translation": "凑巧的是，制药技术也在飞快进步，正好能把这类事大规模做起来。"
+    },
+    {
+      "id": "s023c15",
+      "speaker": "David Ricks",
+      "start": 798.24,
+      "end": 803.46,
+      "text": "That’s an interesting future for healthcare, which, let’s be honest, around the world is kind of a broken thing.",
+      "translation": "对医疗来说，这是个有意思的未来——说实话，全世界的医疗现在都有点失灵。"
+    },
+    {
+      "id": "s024c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 803.46,
+      "end": 809.7,
+      "text": "And do you worry about maybe overdiagnosis if patients are taking a lot of the decisions into their own hands?",
+      "translation": "如果病人自己拿主意多了，你会担心过度诊断（overdiagnosis）吗？"
+    },
+    {
+      "id": "s025c01",
+      "speaker": "David Ricks",
+      "start": 809.7,
+      "end": 811.64,
+      "text": "Yeah, that’s a flaw that could happen.",
+      "translation": "对，这确实是个可能出的漏洞。"
+    },
+    {
+      "id": "s025c02",
+      "speaker": "David Ricks",
+      "start": 811.66,
+      "end": 814.38,
+      "text": "I’m sure it is happening, and we work to prevent that.",
+      "translation": "我相信已经有人在这么干了，我们也在想办法防。"
+    },
+    {
+      "id": "s025c03",
+      "speaker": "David Ricks",
+      "start": 814.68,
+      "end": 816.4,
+      "text": "In our platforms, we have screeners, et cetera.",
+      "translation": "我们的平台上有筛查（screeners）之类的把关。"
+    },
+    {
+      "id": "s025c04",
+      "speaker": "David Ricks",
+      "start": 816.84,
+      "end": 820.42,
+      "text": "You have to have a live synchronous consultation with a doctor.",
+      "translation": "必须跟医生做一次实时、同步的问诊。"
+    },
+    {
+      "id": "s025c05",
+      "speaker": "David Ricks",
+      "start": 820.82,
+      "end": 828.2,
+      "text": "But these rules are loosely defined and even more loosely followed out in the wild, and that could be improved for sure.",
+      "translation": "可这些规定定得松，到了外面执行得更松，这块肯定还能改进。"
+    },
+    {
+      "id": "s025c06",
+      "speaker": "David Ricks",
+      "start": 828.62,
+      "end": 829.94,
+      "text": "There’s lots of people who are eligible.",
+      "translation": "符合用药条件的人其实很多。"
+    },
+    {
+      "id": "s025c07",
+      "speaker": "David Ricks",
+      "start": 829.94,
+      "end": 832.4,
+      "text": "I think 110 million Americans should be eligible.",
+      "translation": "我估计有1.1亿美国人符合条件。"
+    },
+    {
+      "id": "s025c08",
+      "speaker": "David Ricks",
+      "start": 832.52,
+      "end": 836.12,
+      "text": "Yet we have maybe 12 or 13 million Americans using these drugs.",
+      "translation": "可现在用上这类药的，大概只有1200万到1300万人。"
+    },
+    {
+      "id": "s025c09",
+      "speaker": "David Ricks",
+      "start": 836.56,
+      "end": 838.96,
+      "text": "So it’s not that there are too many people using these drugs.",
+      "translation": "所以问题不是用的人太多。"
+    },
+    {
+      "id": "s025c10",
+      "speaker": "David Ricks",
+      "start": 839.36,
+      "end": 841.04,
+      "text": "You’re raising the question of, are they the right people?",
+      "translation": "你问的其实是：用的人对不对？"
+    },
+    {
+      "id": "s025c11",
+      "speaker": "David Ricks",
+      "start": 841.18,
+      "end": 842.64,
+      "text": "Yeah, that should always be looked at.",
+      "translation": "嗯，这个确实该一直盯着。"
+    },
+    {
+      "id": "s026c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 843.08,
+      "end": 844.16,
+      "text": "We’ve talked a lot about GLPs.",
+      "translation": "GLP我们聊得够多了。"
+    },
+    {
+      "id": "s026c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 844.3,
+      "end": 848.38,
+      "text": "I wanted to talk about the second big topic in pharma, which is tech. Okay.",
+      "translation": "我想聊聊制药业的第二大话题：科技。"
+    },
+    {
+      "id": "s026c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 849.24,
+      "end": 853.3,
+      "text": "So a lot of the terms that you’re describing when you’re talking about GLP medications as a platform through",
+      "translation": "你说把GLP药物当成一个平台，靠它"
+    },
+    {
+      "id": "s026c04",
+      "speaker": "Shailesh Chitnis",
+      "start": 853.3,
+      "end": 855.68,
+      "text": "which you’ll start developing a lot of other drugs,",
+      "translation": "再往后研发出一大堆别的药，"
+    },
+    {
+      "id": "s026c05",
+      "speaker": "Shailesh Chitnis",
+      "start": 855.68,
+      "end": 860.28,
+      "text": "subscribers going direct, that has echoes in the tech side of things as well.",
+      "translation": "还让订阅用户直接下单，这些说法在科技圈也能听到回响。"
+    },
+    {
+      "id": "s026c06",
+      "speaker": "Shailesh Chitnis",
+      "start": 860.96,
+      "end": 864.28,
+      "text": "Do you see any kind of intermingling between pharma and tech?",
+      "translation": "你觉得制药和科技之间有没有互相渗透？"
+    },
+    {
+      "id": "s026c07",
+      "speaker": "Shailesh Chitnis",
+      "start": 864.72,
+      "end": 867.34,
+      "text": "There just seem to be a lot of similarities in how you’re talking about it.",
+      "translation": "听你描述的方式，好像两边挺像的。"
+    },
+    {
+      "id": "s027c01",
+      "speaker": "David Ricks",
+      "start": 867.54,
+      "end": 869.2,
+      "text": "Yeah, I think that’s true, and you know,",
+      "translation": "对，我觉得是这样。而且"
+    },
+    {
+      "id": "s027c02",
+      "speaker": "David Ricks",
+      "start": 869.2,
+      "end": 874.98,
+      "text": "I serve on a tech company board and observed lots of things the way that industry works and ours, and their similarities.",
+      "translation": "我在一家科技公司当董事，看过那个行业怎么运转，也对比过我们这行，确实有不少相似处。"
+    },
+    {
+      "id": "s027c03",
+      "speaker": "David Ricks",
+      "start": 874.98,
+      "end": 877.22,
+      "text": "First, is they’re IP driven industries, right?",
+      "translation": "第一，两行都是靠知识产权（IP）驱动的，对吧？"
+    },
+    {
+      "id": "s027c04",
+      "speaker": "David Ricks",
+      "start": 877.42,
+      "end": 882.92,
+      "text": "So, in technology, fundamentally, it’s about human creativity and human invention.",
+      "translation": "科技业归根到底靠的是人的创造力和发明。"
+    },
+    {
+      "id": "s027c05",
+      "speaker": "David Ricks",
+      "start": 882.92,
+      "end": 885.0,
+      "text": "That is also true for us.",
+      "translation": "我们这行也一样。"
+    },
+    {
+      "id": "s027c06",
+      "speaker": "David Ricks",
+      "start": 885.0,
+      "end": 886.7866666666667,
+      "text": "It’s a tech business.",
+      "translation": "这本来就是门技术生意，"
+    },
+    {
+      "id": "s027c07",
+      "speaker": "David Ricks",
+      "start": 886.7866666666667,
+      "end": 889.02,
+      "text": "It’s just biotech, not tech.",
+      "translation": "只不过做的是生物技术，不是电子科技。"
+    },
+    {
+      "id": "s027c08",
+      "speaker": "David Ricks",
+      "start": 889.02,
+      "end": 891.96,
+      "text": "The second thing you mentioned there is like the business model.",
+      "translation": "你提到的第二点，是商业模式。"
+    },
+    {
+      "id": "s027c09",
+      "speaker": "David Ricks",
+      "start": 892.56,
+      "end": 898.54,
+      "text": "And I do think we have a lot to learn as a pharma industry, and certainly as a healthcare sector.",
+      "translation": "我觉得整个制药业、乃至整个医疗行业，确实有不少要学的。"
+    },
+    {
+      "id": "s027c10",
+      "speaker": "David Ricks",
+      "start": 899.92,
+      "end": 907.68,
+      "text": "Healthcare transactions, a service you receive and payment you make or reimbursement you seek, are some of the most miserable,",
+      "translation": "在美国，看病结账、付钱或者申请报销（reimbursement），"
+    },
+    {
+      "id": "s027c11",
+      "speaker": "David Ricks",
+      "start": 907.68,
+      "end": 911.34,
+      "text": "difficult things that we face every day in the U.S.",
+      "translation": "是每天最让人难受、最折腾的事之一。"
+    },
+    {
+      "id": "s027c12",
+      "speaker": "David Ricks",
+      "start": 911.34,
+      "end": 915.68,
+      "text": "Like it’s as if someone made a system to be as difficult as it could be.",
+      "translation": "简直像是有人专门把这套系统设计得越难越好。"
+    },
+    {
+      "id": "s027c13",
+      "speaker": "David Ricks",
+      "start": 915.68,
+      "end": 919.58,
+      "text": "Actually, I mean, what other industry do you go to a place and say,",
+      "translation": "你说说，还有哪个行业，你去了以后问一句："
+    },
+    {
+      "id": "s027c14",
+      "speaker": "David Ricks",
+      "start": 919.58,
+      "end": 921.52,
+      "text": "“What will this cost?” and they can’t tell you?",
+      "translation": "“这要花多少钱？”对方居然答不上来？"
+    },
+    {
+      "id": "s027c15",
+      "speaker": "David Ricks",
+      "start": 922.12,
+      "end": 927.36,
+      "text": "Or what other industry do they send you 30 days later after a service a document with a bunch of prices",
+      "translation": "还有哪个行业，服务完30天后给你寄来一叠价格明细，"
+    },
+    {
+      "id": "s027c16",
+      "speaker": "David Ricks",
+      "start": 927.36,
+      "end": 932.08,
+      "text": "and it says at the top this is not a bill this is literally what happens in our healthcare system",
+      "translation": "抬头还写着“这不是账单”？我们医疗系统里真就这么干。"
+    },
+    {
+      "id": "s027c17",
+      "speaker": "David Ricks",
+      "start": 932.46,
+      "end": 938.44,
+      "text": "so it’s a bizarre setup and you know I think the tech sector and other retail sectors in particular look at the",
+      "translation": "这设定太离谱了。科技业，还有零售业，尤其是沃尔玛（Walmart）的改变，"
+    },
+    {
+      "id": "s027c18",
+      "speaker": "David Ricks",
+      "start": 938.84,
+      "end": 946.04,
+      "text": "transformation of Walmart have really changed how easy it can be to get what you want and do it simply and",
+      "translation": "已经把“想买什么就能多容易买到、多省事”拉到了新高度，"
+    },
+    {
+      "id": "s027c19",
+      "speaker": "David Ricks",
+      "start": 946.04,
+      "end": 950.06,
+      "text": "so we can learn from that and adopt that and those are the positive attributes.",
+      "translation": "这些我们可以学、可以用，都是好的地方。"
+    },
+    {
+      "id": "s027c20",
+      "speaker": "David Ricks",
+      "start": 950.06,
+      "end": 953.6,
+      "text": "Of the tech sector, we want to emulate and be cautious about.",
+      "translation": "科技公司身上有些特质值得模仿，但也得留个心眼。"
+    },
+    {
+      "id": "s027c21",
+      "speaker": "David Ricks",
+      "start": 954.1,
+      "end": 957.5,
+      "text": "If you are all the gravity, you have some power, and you also have a responsibility.",
+      "translation": "一旦有了分量，就有了权力，也就有了责任。"
+    },
+    {
+      "id": "s027c22",
+      "speaker": "David Ricks",
+      "start": 957.62,
+      "end": 960.58,
+      "text": "And I think in health, it’s not the same as selling a phone.",
+      "translation": "而且做医疗，跟卖手机不是一回事。"
+    },
+    {
+      "id": "s028c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 961.06,
+      "end": 963.62,
+      "text": "That brings us, I guess, nicely into AI, which I’m surprised we’ve talked.",
+      "translation": "那正好聊到AI了，我还挺意外咱们到现在才提。"
+    },
+    {
+      "id": "s029c01",
+      "speaker": "David Ricks",
+      "start": 963.62,
+      "end": 967.68,
+      "text": "Up until this point, yeah, but.",
+      "translation": "是啊，一直憋着呢，不过……"
+    },
+    {
+      "id": "s030c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 967.68,
+      "end": 970.1,
+      "text": "Demis Hassabis was the founder of DeepMind.",
+      "translation": "Demis Hassabis（德米斯·哈萨比斯）是DeepMind（谷歌旗下AI公司）的创始人。"
+    },
+    {
+      "id": "s030c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 970.1,
+      "end": 974.04,
+      "text": "Last year, he had talked about the end of disease in a decade because of AI.",
+      "translation": "去年他说过，因为AI，十年内人类就能终结疾病。"
+    },
+    {
+      "id": "s030c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 974.26,
+      "end": 975.44,
+      "text": "That was his prediction.",
+      "translation": "这是他的预测。"
+    },
+    {
+      "id": "s030c04",
+      "speaker": "Shailesh Chitnis",
+      "start": 975.86,
+      "end": 978.08,
+      "text": "As somebody who’s been in this industry for so long,",
+      "translation": "你在这个行业待了这么久，"
+    },
+    {
+      "id": "s030c05",
+      "speaker": "Shailesh Chitnis",
+      "start": 978.6,
+      "end": 981.74,
+      "text": "what is your assessment of where we are with AI and what is possible?",
+      "translation": "怎么评估AI现在到了哪一步、又可能做到什么？"
+    },
+    {
+      "id": "s031c01",
+      "speaker": "David Ricks",
+      "start": 982.22,
+      "end": 984.74,
+      "text": "I’ve been a tech nerd for a long, long time.",
+      "translation": "我当技术迷已经好多年了。"
+    },
+    {
+      "id": "s031c02",
+      "speaker": "David Ricks",
+      "start": 985.02,
+      "end": 991.6,
+      "text": "When I first saw the possibilities of AI, even the earlier machine learning things, you know, it’s fascinating and interesting.",
+      "translation": "最早看到AI的可能性，哪怕只是早年的机器学习，就觉得特别迷人、特别有意思。"
+    },
+    {
+      "id": "s031c03",
+      "speaker": "David Ricks",
+      "start": 991.6,
+      "end": 994.48,
+      "text": "And clearly, now we’re in a different moment for computing.",
+      "translation": "如今的计算能力，显然又到了另一个阶段。"
+    },
+    {
+      "id": "s031c04",
+      "speaker": "David Ricks",
+      "start": 995.52,
+      "end": 999.34,
+      "text": "Does that mean we can now suddenly eliminate disease?",
+      "translation": "那是不是意味着，我们现在一下就能把疾病消灭了？"
+    },
+    {
+      "id": "s031c05",
+      "speaker": "David Ricks",
+      "start": 999.48,
+      "end": 1001.6,
+      "text": "I think we’re actually quite a long way from that.",
+      "translation": "我觉得离那还远得很。"
+    },
+    {
+      "id": "s031c06",
+      "speaker": "David Ricks",
+      "start": 1002.54,
+      "end": 1007.74,
+      "text": "The promise of using AI tools to solve science problems is compelling.",
+      "translation": "用AI工具去解科学难题，这个前景确实很诱人。"
+    },
+    {
+      "id": "s031c07",
+      "speaker": "David Ricks",
+      "start": 1007.74,
+      "end": 1014.6,
+      "text": "And Demis invented this thing called AlphaFold, which is a Good example of both the constraint and possibility to me.",
+      "translation": "Demis做出来的AlphaFold（蛋白质结构预测模型），在我看来正好同时说明了限制和可能。"
+    },
+    {
+      "id": "s031c08",
+      "speaker": "David Ricks",
+      "start": 1014.6,
+      "end": 1018.24,
+      "text": "The possibility side is that here there was a discrete problem.",
+      "translation": "可能的一面在于，那是个边界清楚的问题。"
+    },
+    {
+      "id": "s031c09",
+      "speaker": "David Ricks",
+      "start": 1018.24,
+      "end": 1024.66,
+      "text": "There’s a fair amount of information about how amino acids configure themselves to create proteins and how proteins fold.",
+      "translation": "关于氨基酸怎么排成蛋白质、蛋白质又怎么折叠，已有相当多的资料。"
+    },
+    {
+      "id": "s031c10",
+      "speaker": "David Ricks",
+      "start": 1026.3,
+      "end": 1030.48,
+      "text": "By using neural networks and learning algorithms,",
+      "translation": "用上神经网络（neural networks）和学习算法，"
+    },
+    {
+      "id": "s031c11",
+      "speaker": "David Ricks",
+      "start": 1031.28,
+      "end": 1035.72,
+      "text": "we can create essentially a prediction machine that outperforms humans like to several orders of magnitude.",
+      "translation": "我们等于造出了一台预测机器，比人强了好几个数量级。"
+    },
+    {
+      "id": "s031c12",
+      "speaker": "David Ricks",
+      "start": 1039.28,
+      "end": 1047.9,
+      "text": "It requires a lot of data about the specific topic, and then also enough experience by human hands to say, okay,",
+      "translation": "但它需要围绕这个具体课题的大量数据，也需要人手积累足够的经验来判断：行，"
+    },
+    {
+      "id": "s031c13",
+      "speaker": "David Ricks",
+      "start": 1047.9,
+      "end": 1052.52,
+      "text": "we’re getting outputs that can rationally be predictive of physical experiments.",
+      "translation": "这个输出确实能合理预测真实实验的结果。"
+    },
+    {
+      "id": "s031c14",
+      "speaker": "David Ricks",
+      "start": 1052.52,
+      "end": 1059.28,
+      "text": "That is kind of a slice of the scientific process we run, and I am very bullish that we will see many,",
+      "translation": "这算是我们科研流程里的一小块，我非常看好后面会有很多、"
+    },
+    {
+      "id": "s031c15",
+      "speaker": "David Ricks",
+      "start": 1059.36,
+      "end": 1062.6,
+      "text": "many more slices like that solved with machines.",
+      "translation": "很多这样的小块被机器攻克。"
+    },
+    {
+      "id": "s031c16",
+      "speaker": "David Ricks",
+      "start": 1063.36,
+      "end": 1066.78,
+      "text": "Does that solve the problem of okay, I have an idea about a new target,",
+      "translation": "可这能不能解决另一个问题：我脑子里有个新靶点的想法，"
+    },
+    {
+      "id": "s031c17",
+      "speaker": "David Ricks",
+      "start": 1066.78,
+      "end": 1070.16,
+      "text": "and getting that to a First human dose?",
+      "translation": "怎么把它推到第一次用于人体？"
+    },
+    {
+      "id": "s031c18",
+      "speaker": "David Ricks",
+      "start": 1070.16,
+      "end": 1077.24,
+      "text": "No, there are hundreds of other steps where we have many, many constraints that would allow us to train a machine.",
+      "translation": "不能。中间还有几百步，每一步都有一大堆约束，根本没法拿来训练机器。"
+    },
+    {
+      "id": "s031c19",
+      "speaker": "David Ricks",
+      "start": 1077.6,
+      "end": 1079.58,
+      "text": "We don’t have data systematically organised.",
+      "translation": "数据没有被系统整理好。"
+    },
+    {
+      "id": "s031c20",
+      "speaker": "David Ricks",
+      "start": 1080.26,
+      "end": 1087.44,
+      "text": "We don’t fully understand even how the system works, and we have this analogies to use.",
+      "translation": "我们甚至连这套系统怎么运作都没完全搞明白，能拿来类比的东西也有限。"
+    },
+    {
+      "id": "s031c21",
+      "speaker": "David Ricks",
+      "start": 1087.64,
+      "end": 1093.74,
+      "text": "But until you actually put it in the petri dish, as it were, and run the experiment, you don’t know. It’s very empirical.",
+      "translation": "但说到底，不把它放进培养皿（petri dish）里真跑一遍实验，你就不知道结果。这行太靠实证了。"
+    },
+    {
+      "id": "s031c22",
+      "speaker": "David Ricks",
+      "start": 1094.4,
+      "end": 1096.18,
+      "text": "So that will need to be chipped away at.",
+      "translation": "所以这些得一点一点啃下来。"
+    },
+    {
+      "id": "s031c23",
+      "speaker": "David Ricks",
+      "start": 1096.32,
+      "end": 1098.04,
+      "text": "But there’s a version of this.",
+      "translation": "不过有一种版本是有可能成型的："
+    },
+    {
+      "id": "s031c24",
+      "speaker": "David Ricks",
+      "start": 1098.04,
+      "end": 1105.3,
+      "text": "Drug discovery in silica, or primarily in silica, that could assemble itself by getting what will be hundreds of these slices,",
+      "translation": "做计算机模拟药物发现（in silica），或主要靠模拟，把几百个像AlphaFold这样的"
+    },
+    {
+      "id": "s031c25",
+      "speaker": "David Ricks",
+      "start": 1105.3,
+      "end": 1111.28,
+      "text": "like AlphaFold, assembled together and orchestrated with agents, and really speed up drug discovery.",
+      "translation": "小块拼起来，再用智能体（agents）串起来调度，真能大幅加快找药的速度。"
+    },
+    {
+      "id": "s031c26",
+      "speaker": "David Ricks",
+      "start": 1111.6,
+      "end": 1114.88,
+      "text": "That will take some time and a lot of data development.",
+      "translation": "但这需要时间，也得先把数据攒起来。"
+    },
+    {
+      "id": "s032c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 1115.64,
+      "end": 1119.38,
+      "text": "Now, obviously, OpenAI, Anthropic, they have ambitions in life sciences.",
+      "translation": "显然，OpenAI、Anthropic 都盯上了生命科学。"
+    },
+    {
+      "id": "s032c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 1119.52,
+      "end": 1122.7,
+      "text": "They do want to get deeper into drug discovery.",
+      "translation": "它们确实想更深地插手药物发现。"
+    },
+    {
+      "id": "s032c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 1123.14,
+      "end": 1124.54,
+      "text": "How do you think this applies to pharma?",
+      "translation": "科技越往里走，你觉得这对制药业意味着什么？"
+    },
+    {
+      "id": "s032c04",
+      "speaker": "Shailesh Chitnis",
+      "start": 1124.54,
+      "end": 1126.56,
+      "text": "Now that tech is getting deeper and deeper into it.",
+      "translation": "现在科技已经越陷越深了。"
+    },
+    {
+      "id": "s033c01",
+      "speaker": "David Ricks",
+      "start": 1126.56,
+      "end": 1129.42,
+      "text": "Yeah, of course, we have partnerships with all these companies.",
+      "translation": "当然，我们跟这些公司都有合作。"
+    },
+    {
+      "id": "s033c02",
+      "speaker": "David Ricks",
+      "start": 1130.24,
+      "end": 1134.06,
+      "text": "We see this as early days, and it makes sense to stay in contact with everyone,",
+      "translation": "我觉得现在还只是开端，跟各方保持联系是合理的，"
+    },
+    {
+      "id": "s033c03",
+      "speaker": "David Ricks",
+      "start": 1134.38,
+      "end": 1137.14,
+      "text": "including OpenAI and Anthropic and Google and everyone else.",
+      "translation": "包括 OpenAI、Anthropic、Google 等等。"
+    },
+    {
+      "id": "s033c04",
+      "speaker": "David Ricks",
+      "start": 1137.14,
+      "end": 1144.28,
+      "text": "It’s interesting that some of these frontier labs have decided to make some proclamations about getting into drug discovery.",
+      "translation": "有意思的是，几家前沿AI实验室（frontier labs）居然公开宣称要进军药物发现。"
+    },
+    {
+      "id": "s033c05",
+      "speaker": "David Ricks",
+      "start": 1144.28,
+      "end": 1145.46,
+      "text": "I think it’s mostly good.",
+      "translation": "我觉得大体上是好事。"
+    },
+    {
+      "id": "s033c06",
+      "speaker": "David Ricks",
+      "start": 1145.46,
+      "end": 1150.22,
+      "text": "Yeah, I have a business model question for both of them and anyone else trying to do this, which is why.",
+      "translation": "不过我有个商业模式上的疑问，想问它们和所有想这么干的人：图什么？"
+    },
+    {
+      "id": "s033c07",
+      "speaker": "David Ricks",
+      "start": 1150.22,
+      "end": 1152.22,
+      "text": "I mean, they have a pretty good business as it is.",
+      "translation": "毕竟它们本来的生意已经挺赚钱了。"
+    },
+    {
+      "id": "s033c08",
+      "speaker": "David Ricks",
+      "start": 1152.32,
+      "end": 1153.5,
+      "text": "Do they want to be a drug company?",
+      "translation": "它们真想变成一家药厂吗？"
+    },
+    {
+      "id": "s033c09",
+      "speaker": "David Ricks",
+      "start": 1153.78,
+      "end": 1156.84,
+      "text": "They should look at the return on invested capital numbers of pharmaceutical.",
+      "translation": "真该看看制药业的投入资本回报率（return on invested capital）是多少。"
+    },
+    {
+      "id": "s033c10",
+      "speaker": "David Ricks",
+      "start": 1157.44,
+      "end": 1159.2,
+      "text": "If they did, they wouldn’t be that interested in this.",
+      "translation": "看一眼，大概就没这么大兴趣了。"
+    },
+    {
+      "id": "s033c11",
+      "speaker": "David Ricks",
+      "start": 1159.74,
+      "end": 1166.24,
+      "text": "I think what you’re seeing here is a real desire to make sure there’s a narrative that describes AI",
+      "translation": "我觉得这背后更像是一种愿望：想让大众相信AI"
+    },
+    {
+      "id": "s033c12",
+      "speaker": "David Ricks",
+      "start": 1166.24,
+      "end": 1168.26,
+      "text": "as a positive force for mankind.",
+      "translation": "是造福人类的正面力量。"
+    },
+    {
+      "id": "s033c13",
+      "speaker": "David Ricks",
+      "start": 1168.74,
+      "end": 1173.94,
+      "text": "There’s plenty of doomerism out there, and a lot of worry in young people.",
+      "translation": "现在外面唱衰AI的一大堆，年轻人也很焦虑。"
+    },
+    {
+      "id": "s033c14",
+      "speaker": "David Ricks",
+      "start": 1174.44,
+      "end": 1179.9,
+      "text": "We know, like at Eric Schmidt’s commencement address and being booed off the stage, so.",
+      "translation": "你看埃里克·施密特（Eric Schmidt）毕业典礼演讲时被嘘下台，就是例子。"
+    },
+    {
+      "id": "s033c15",
+      "speaker": "David Ricks",
+      "start": 1179.9,
+      "end": 1186.34,
+      "text": "This is not a clear-cut story, and one area where you could think of mostly only good things would be healthcare.",
+      "translation": "这事不是非黑即白，但要说哪一块几乎全是好处，大概就是医疗了。"
+    },
+    {
+      "id": "s033c16",
+      "speaker": "David Ricks",
+      "start": 1186.34,
+      "end": 1191.84,
+      "text": "My advice to these groups and any software VC or entrepreneur who I speak to is:",
+      "translation": "我对这些团队、还有我聊过的软件风投（VC）和创业者，建议都是："
+    },
+    {
+      "id": "s033c17",
+      "speaker": "David Ricks",
+      "start": 1191.84,
+      "end": 1194.04,
+      "text": "we’d love to work with you on drug discovery.",
+      "translation": "我们很乐意跟你们一起做药物发现。"
+    },
+    {
+      "id": "s033c18",
+      "speaker": "David Ricks",
+      "start": 1194.64,
+      "end": 1197.44,
+      "text": "Buckle up; it’s going to be a long and difficult ride.",
+      "translation": "不过系好安全带吧，这会是一段又长又难的路。"
+    },
+    {
+      "id": "s033c19",
+      "speaker": "David Ricks",
+      "start": 1198.24,
+      "end": 1202.44,
+      "text": "Science is hard, and we’re not assimilating knowledge together.",
+      "translation": "科学很难，而我们并不是在把已有知识拼起来。"
+    },
+    {
+      "id": "s033c20",
+      "speaker": "David Ricks",
+      "start": 1202.58,
+      "end": 1207.42,
+      "text": "That’s mostly what LMs do now; they integrate the Internet of all knowledge.",
+      "translation": "语言模型（LMs）现在主要干的是这个：把全网的知识整合起来。"
+    },
+    {
+      "id": "s033c21",
+      "speaker": "David Ricks",
+      "start": 1207.42,
+      "end": 1211.24,
+      "text": "And do it faster and better than search engines, and in more interesting ways.",
+      "translation": "而且比搜索引擎更快、更好，方式也更有意思。"
+    },
+    {
+      "id": "s033c22",
+      "speaker": "David Ricks",
+      "start": 1211.86,
+      "end": 1215.76,
+      "text": "We have to create new knowledge, and I don’t know how a machine does that right now.",
+      "translation": "但我们需要的是创造新知识，这一点机器现在怎么做到，我还真不知道。"
+    },
+    {
+      "id": "s034c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 1215.76,
+      "end": 1219.78,
+      "text": "And given these changes, how do you think the pharma company of the future looks like?",
+      "translation": "顺着这些变化，你觉得未来的药企会是什么样？"
+    },
+    {
+      "id": "s034c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 1220.06,
+      "end": 1224.42,
+      "text": "Does it look like what it is today, or is it going to be fundamentally different ten, fifteen years from now,",
+      "translation": "还跟今天差不多，还是十年、十五年后会彻底变个模样，"
+    },
+    {
+      "id": "s034c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 1224.42,
+      "end": 1227.76,
+      "text": "given this confluence of AI, tech, new business models that you talked about?",
+      "translation": "在你说的AI、科技和新商业模式叠加之下？"
+    },
+    {
+      "id": "s035c01",
+      "speaker": "David Ricks",
+      "start": 1228.18,
+      "end": 1230.2,
+      "text": "I don’t think anyone knows the answer to that. Frankly,",
+      "translation": "说实话，我觉得没人知道答案。"
+    },
+    {
+      "id": "s035c02",
+      "speaker": "David Ricks",
+      "start": 1230.6,
+      "end": 1237.56,
+      "text": "our version of this is to think more expansively at the edges of what we do about what a pharma company should be,",
+      "translation": "我们的做法是，在现有业务的边缘往更宽处想：药企到底该是什么？"
+    },
+    {
+      "id": "s035c03",
+      "speaker": "David Ricks",
+      "start": 1237.56,
+      "end": 1239.44,
+      "text": "and we call that a medicine company something different.",
+      "translation": "我们把它叫作“医药公司”，跟传统药企有所区别。"
+    },
+    {
+      "id": "s035c04",
+      "speaker": "David Ricks",
+      "start": 1240.06,
+      "end": 1246.84,
+      "text": "I mentioned those desires consumers have for prevention and cure, for easy access to healthcare,",
+      "translation": "前面说过消费者想要预防、想要治好、想要看病更方便，"
+    },
+    {
+      "id": "s035c05",
+      "speaker": "David Ricks",
+      "start": 1246.84,
+      "end": 1255.04,
+      "text": "and then to create medicines that create a net positive value to all actors that aren’t extractive or even arbitraging the system,",
+      "translation": "还想造出对各方都真正有好处的药，而不是光在系统里榨油水、甚至套利（arbitraging），"
+    },
+    {
+      "id": "s035c06",
+      "speaker": "David Ricks",
+      "start": 1255.08,
+      "end": 1256.88,
+      "text": "which is what happens a lot in healthcare.",
+      "translation": "而医疗里这种事太多了。"
+    },
+    {
+      "id": "s035c07",
+      "speaker": "David Ricks",
+      "start": 1257.7,
+      "end": 1264.28,
+      "text": "That’s our vision of where we should be going, and it pushes us to want to move closer to our customers,",
+      "translation": "这就是我们想去的方向，也推着我们离客户更近，"
+    },
+    {
+      "id": "s035c08",
+      "speaker": "David Ricks",
+      "start": 1264.28,
+      "end": 1266.72,
+      "text": "and then also go upstream.",
+      "translation": "同时往上游（upstream，指研发更早的阶段）走。"
+    },
+    {
+      "id": "s035c09",
+      "speaker": "David Ricks",
+      "start": 1267.44,
+      "end": 1273.7,
+      "text": "This industry has relied for a long time on about half of its invention coming from much smaller entities,",
+      "translation": "这个行业长期有一半的发明来自更小的机构，"
+    },
+    {
+      "id": "s035c10",
+      "speaker": "David Ricks",
+      "start": 1273.7,
+      "end": 1281.24,
+      "text": "and what pharma has done—probably Lilly less than others, to be honest—is partner or buy those entities early,",
+      "translation": "大药厂通常做的——说实话礼来比同行做得少些——是早早跟它们合作或买下来，"
+    },
+    {
+      "id": "s035c11",
+      "speaker": "David Ricks",
+      "start": 1281.24,
+      "end": 1284.18,
+      "text": "and then add value through clinical development, manufacturing, scale up, and globalisation.",
+      "translation": "再靠临床开发、生产制造、放大规模和全球化来增值。"
+    },
+    {
+      "id": "s035c12",
+      "speaker": "David Ricks",
+      "start": 1285.56,
+      "end": 1289.94,
+      "text": "I think those three things probably remain with big scale efficiency, whereas discovery has been—it’s really questionable whether size is helpful.",
+      "translation": "我觉得这三件事大概率还会留着，靠规模出效率；而“发现”这一环，体量大到底有没有用，真不好说。"
+    },
+    {
+      "id": "s035c13",
+      "speaker": "David Ricks",
+      "start": 1293.6,
+      "end": 1297.7,
+      "text": "But perhaps there’s new models to work with entrepreneurs and some of the tech tools",
+      "translation": "也许会出现跟创业者合作的新模式，加上正在冒出来的技术工具，"
+    },
+    {
+      "id": "s035c14",
+      "speaker": "David Ricks",
+      "start": 1297.7,
+      "end": 1302.4,
+      "text": "that are emerging could make it even cheaper and easier to start your own biotech company.",
+      "translation": "会让创办一家生物科技公司变得更便宜、更容易。"
+    },
+    {
+      "id": "s035c15",
+      "speaker": "David Ricks",
+      "start": 1302.84,
+      "end": 1305.64,
+      "text": "So we’re interested broadly in how we can change.",
+      "translation": "所以我们对“自己该怎么变”抱着开放态度。"
+    },
+    {
+      "id": "s035c16",
+      "speaker": "David Ricks",
+      "start": 1305.64,
+      "end": 1313.64,
+      "text": "Probably in ten years, the value pools within the pharmaceutical industry will shift because of technology, because of competition,",
+      "translation": "十年后，医药行业的利润池大概会因为技术、因为竞争而转移，"
+    },
+    {
+      "id": "s035c17",
+      "speaker": "David Ricks",
+      "start": 1313.64,
+      "end": 1315.16,
+      "text": "and particularly from China.",
+      "translation": "尤其是来自中国的竞争。"
+    },
+    {
+      "id": "s035c18",
+      "speaker": "David Ricks",
+      "start": 1315.16,
+      "end": 1317.76,
+      "text": "So we should be nimble and be prepared to shift with them.",
+      "translation": "所以我们得灵活，随时准备跟着挪。"
+    },
+    {
+      "id": "s036c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 1317.76,
+      "end": 1321.24,
+      "text": "I guess the final question I have for you is: You’ve been on many podcasts.",
+      "translation": "最后一个问题：你上过很多播客。"
+    },
+    {
+      "id": "s036c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 1321.24,
+      "end": 1326.28,
+      "text": "You’ve been very public in terms of talking about Lilly, which is, I think, a bit unusual for a pharma company.",
+      "translation": "你公开谈礼来谈得很多，对药企来说，这其实挺少见。"
+    },
+    {
+      "id": "s036c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 1326.6,
+      "end": 1329.5,
+      "text": "Is that a conscious decision in terms of being visible?",
+      "translation": "高调露面是有意决定的吗？"
+    },
+    {
+      "id": "s036c04",
+      "speaker": "Shailesh Chitnis",
+      "start": 1329.5,
+      "end": 1333.5,
+      "text": "And the reason I ask this question is: Pharma has a PR problem in terms of likability. Yes.",
+      "translation": "我问这个，是因为制药业在讨人喜欢这件事上口碑很差。对。"
+    },
+    {
+      "id": "s036c05",
+      "speaker": "Shailesh Chitnis",
+      "start": 1335.3,
+      "end": 1340.02,
+      "text": "I was looking at a survey by Pew, which said tech was number one, federal government was last,",
+      "translation": "我看过皮尤（Pew）的一项民调：科技业排第一，联邦政府垫底，"
+    },
+    {
+      "id": "s036c06",
+      "speaker": "Shailesh Chitnis",
+      "start": 1340.02,
+      "end": 1341.82,
+      "text": "and then pharma was one above that, right?",
+      "translation": "制药业就比它高一名，对吧？"
+    },
+    {
+      "id": "s036c07",
+      "speaker": "Shailesh Chitnis",
+      "start": 1342.3,
+      "end": 1347.24,
+      "text": "And so I just wanted to understand: Is that a conscious decision in terms of how you are now talking about it?",
+      "translation": "所以我想弄明白：现在这么对外讲话，是有意为之吗？"
+    },
+    {
+      "id": "s036c08",
+      "speaker": "Shailesh Chitnis",
+      "start": 1347.24,
+      "end": 1348.64,
+      "text": "How you’re presenting it.",
+      "translation": "包括怎么呈现公司形象。"
+    },
+    {
+      "id": "s037c01",
+      "speaker": "David Ricks",
+      "start": 1348.64,
+      "end": 1349.42,
+      "text": "I suppose it is.",
+      "translation": "我想大概是有意的吧。"
+    },
+    {
+      "id": "s037c02",
+      "speaker": "David Ricks",
+      "start": 1349.44,
+      "end": 1351.66,
+      "text": "I think there’s a couple things that play here.",
+      "translation": "这里头有几层原因。"
+    },
+    {
+      "id": "s037c03",
+      "speaker": "David Ricks",
+      "start": 1351.8,
+      "end": 1354.28,
+      "text": "One is we are the largest company in the industry now.",
+      "translation": "一是我们现在已经是行业里最大的公司。"
+    },
+    {
+      "id": "s037c04",
+      "speaker": "David Ricks",
+      "start": 1354.28,
+      "end": 1356.26,
+      "text": "We are the leader in pharmaceuticals,",
+      "translation": "是制药业的领头羊，"
+    },
+    {
+      "id": "s037c05",
+      "speaker": "David Ricks",
+      "start": 1356.26,
+      "end": 1363.9,
+      "text": "so there is a reason to have a point of view and lift up the industry where we can help people understand it better.",
+      "translation": "所以该有立场，也该在能帮大家搞懂这个行业的时候替它说说话。"
+    },
+    {
+      "id": "s037c06",
+      "speaker": "David Ricks",
+      "start": 1364.28,
+      "end": 1366.38,
+      "text": "Second is it’s a complicated thing.",
+      "translation": "第二是这事儿本来就挺复杂。"
+    },
+    {
+      "id": "s037c07",
+      "speaker": "David Ricks",
+      "start": 1366.78,
+      "end": 1370.94,
+      "text": "I think most people think of a pharmaceutical company as like this abstract thing.",
+      "translation": "多数人眼里的制药公司，像是个模糊的影子。"
+    },
+    {
+      "id": "s037c08",
+      "speaker": "David Ricks",
+      "start": 1371.24,
+      "end": 1376.88,
+      "text": "They go to the pharmacy for their medicine, and often then they don’t even know who makes it. Costs a lot.",
+      "translation": "去药店拿药，往往压根不知道是谁造的。还贵。"
+    },
+    {
+      "id": "s037c09",
+      "speaker": "David Ricks",
+      "start": 1376.88,
+      "end": 1378.9,
+      "text": "Isn’t a great experience, as we talked about.",
+      "translation": "体验也不好，前面聊过。"
+    },
+    {
+      "id": "s037c10",
+      "speaker": "David Ricks",
+      "start": 1378.9,
+      "end": 1380.72,
+      "text": "We take a lot of heat for all that.",
+      "translation": "这些骂名我们挨了不少。"
+    },
+    {
+      "id": "s037c11",
+      "speaker": "David Ricks",
+      "start": 1380.82,
+      "end": 1382.86,
+      "text": "I think very few people understand that.",
+      "translation": "可很少有人明白背后是什么。"
+    },
+    {
+      "id": "s037c12",
+      "speaker": "David Ricks",
+      "start": 1382.86,
+      "end": 1385.36,
+      "text": "Like, take Zepbound or Tirzepatide.",
+      "translation": "拿泽普邦、或者说替尔泊肽来说吧，"
+    },
+    {
+      "id": "s037c13",
+      "speaker": "David Ricks",
+      "start": 1385.36,
+      "end": 1389.44,
+      "text": "We had to make 720 different versions of that before we got to that one,",
+      "translation": "为了找到这一个够好的分子，我们前后做了720个不同版本，"
+    },
+    {
+      "id": "s037c14",
+      "speaker": "David Ricks",
+      "start": 1389.44,
+      "end": 1391.64,
+      "text": "to find something that would be that good.",
+      "translation": "才挑出它来。"
+    },
+    {
+      "id": "s037c15",
+      "speaker": "David Ricks",
+      "start": 1392.3,
+      "end": 1395.7,
+      "text": "That took dozens of years of accumulated experience, et cetera, by scientists.",
+      "translation": "这靠的是科学家几十年积累下来的经验。"
+    },
+    {
+      "id": "s037c16",
+      "speaker": "David Ricks",
+      "start": 1397.22,
+      "end": 1400.84,
+      "text": "People come to work every day, most of which never work on a drug that works.",
+      "translation": "每天来上班的人里，大多数一辈子都没做过一款真正成功的药。"
+    },
+    {
+      "id": "s037c17",
+      "speaker": "David Ricks",
+      "start": 1400.84,
+      "end": 1404.808369033048,
+      "text": "We have 8,000 people that do that. That commitment.",
+      "translation": "我们有8000号人在干这件事。这份坚持，"
+    },
+    {
+      "id": "s037c18",
+      "speaker": "David Ricks",
+      "start": 1404.808369033048,
+      "end": 1410.1,
+      "text": "That Cross-disciplinary work, that technical expertise, that needs to be talked about.",
+      "translation": "这种跨学科（cross-disciplinary）协作、这种技术功底，是值得讲出来的。"
+    },
+    {
+      "id": "s038c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 1410.1,
+      "end": 1411.66,
+      "text": "On that note, Dave, thank you for talking to us.",
+      "translation": "说到这儿，Dave，谢谢你来聊。"
+    },
+    {
+      "id": "s039c01",
+      "speaker": "David Ricks",
+      "start": 1411.66,
+      "end": 1417.02,
+      "text": "Yeah. Thanks.",
+      "translation": "不客气，谢谢。"
+    },
+    {
+      "id": "s040c01",
+      "speaker": "Alice Fulwood",
+      "start": 1417.02,
+      "end": 1419.06,
+      "text": "Shailesh, thank you so much for talking to David.",
+      "translation": "Shailesh，太感谢你采访 David。"
+    },
+    {
+      "id": "s040c02",
+      "speaker": "Alice Fulwood",
+      "start": 1419.06,
+      "end": 1425.02,
+      "text": "You covered a load of stuff: preventative medicine, AI, you know, pharma, big bad reputation.",
+      "translation": "你聊了一大圈：预防医学、AI，还有制药业那个不怎么好听的名声。"
+    },
+    {
+      "id": "s040c03",
+      "speaker": "Alice Fulwood",
+      "start": 1425.32,
+      "end": 1427.48,
+      "text": "What stood out most from your chat with David?",
+      "translation": "跟 David 这番对话，哪一点最让你印象深刻？"
+    },
+    {
+      "id": "s041c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 1427.96,
+      "end": 1433.02,
+      "text": "I think his view on AI’s impact on drug discovery was something that’s quite interesting to me because obviously",
+      "translation": "我觉得他对AI影响药物发现的看法特别有意思，因为显然"
+    },
+    {
+      "id": "s041c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 1433.02,
+      "end": 1435.32,
+      "text": "that is a topic of big interest right now.",
+      "translation": "这眼下正是大热门话题。"
+    },
+    {
+      "id": "s041c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 1435.32,
+      "end": 1439.34,
+      "text": "And here you have the head of a pharma company saying yes, it can definitely help in certain areas,",
+      "translation": "一位药企掌门人说，没错，AI在某些环节确实能帮上忙，"
+    },
+    {
+      "id": "s041c04",
+      "speaker": "Shailesh Chitnis",
+      "start": 1439.34,
+      "end": 1442.56,
+      "text": "but when it actually comes to the meat of drug discovery, which is human trials, clinical trials,",
+      "translation": "可真到了药物发现最核心的部分——人体试验、临床试验，"
+    },
+    {
+      "id": "s041c05",
+      "speaker": "Shailesh Chitnis",
+      "start": 1444.3,
+      "end": 1447.6,
+      "text": "which is the bulk of it, he did not think it’s going to have an immediate impact.",
+      "translation": "也就是工作量最大的那一块，他认为短期内不会有立竿见影的影响。"
+    },
+    {
+      "id": "s041c06",
+      "speaker": "Shailesh Chitnis",
+      "start": 1448.08,
+      "end": 1453.06,
+      "text": "And so I thought that was very interesting when you counter it to some of the predictions by heads of AI labs",
+      "translation": "再拿它跟一些AI实验室负责人说的"
+    },
+    {
+      "id": "s041c07",
+      "speaker": "Shailesh Chitnis",
+      "start": 1453.24,
+      "end": 1455.9,
+      "text": "saying within a decade we’ll have solved all kinds of diseases.",
+      "translation": "“十年内攻克各种疾病”比一比，就更耐人寻味了。"
+    },
+    {
+      "id": "s041c08",
+      "speaker": "Shailesh Chitnis",
+      "start": 1456.38,
+      "end": 1458.0,
+      "text": "Obviously I don’t know which side is right.",
+      "translation": "当然，我不知道谁对谁错。"
+    },
+    {
+      "id": "s041c09",
+      "speaker": "Shailesh Chitnis",
+      "start": 1458.0,
+      "end": 1464.12,
+      "text": "But the view from somebody that’s actually developing these drugs—that seems quite serious to take.",
+      "translation": "但这话出自真正在造药的人之口，听着挺值得认真对待。"
+    },
+    {
+      "id": "s042c01",
+      "speaker": "Mike Bird",
+      "start": 1464.12,
+      "end": 1466.56,
+      "text": "Yeah, it was really interesting hearing about AI-assisted drug development,",
+      "translation": "是的，聊AI辅助造药很有意思。"
+    },
+    {
+      "id": "s042c02",
+      "speaker": "Mike Bird",
+      "start": 1468.98,
+      "end": 1474.72,
+      "text": "and it seems like an obvious area you could get what people in AI refer to as recursive self-improvement,",
+      "translation": "这看起来正是AI圈所谓“递归自我改进”（recursive self-improvement）能派上用场的领域，"
+    },
+    {
+      "id": "s042c03",
+      "speaker": "Mike Bird",
+      "start": 1475.62,
+      "end": 1480.56,
+      "text": "where you set an extremely powerful AI model to a specific task,",
+      "translation": "就是你给一个很强的AI模型定个具体任务，"
+    },
+    {
+      "id": "s042c04",
+      "speaker": "Mike Bird",
+      "start": 1480.56,
+      "end": 1484.66,
+      "text": "and it’s able to constantly improve itself in the process of doing it.",
+      "translation": "它在做的过程中还能不断把自己改得更好。"
+    },
+    {
+      "id": "s042c05",
+      "speaker": "Mike Bird",
+      "start": 1484.96,
+      "end": 1493.66,
+      "text": "The interesting things there to me are how that interacts with the fairly heavily regulated drug development environment.",
+      "translation": "我感兴趣的是，这跟管得极严的药物研发环境会怎么撞上。"
+    },
+    {
+      "id": "s042c06",
+      "speaker": "Mike Bird",
+      "start": 1493.66,
+      "end": 1497.34,
+      "text": "Where there will probably be a low level of acceptance.",
+      "translation": "那边大概很难被接受。"
+    },
+    {
+      "id": "s042c07",
+      "speaker": "Mike Bird",
+      "start": 1497.9,
+      "end": 1502.14,
+      "text": "Okay, say you set an AI model to design a phone and to continually improve it.",
+      "translation": "比方说，你让AI设计一款手机、不断迭代，"
+    },
+    {
+      "id": "s042c08",
+      "speaker": "Mike Bird",
+      "start": 1502.14,
+      "end": 1508.28,
+      "text": "I don’t think anyone would care that we don’t necessarily know what the model is doing in the background.",
+      "translation": "没人会在意我们搞不清模型在后台到底干了什么。"
+    },
+    {
+      "id": "s042c09",
+      "speaker": "Mike Bird",
+      "start": 1508.28,
+      "end": 1515.12,
+      "text": "That no sort of person could accurately explain the thinking or reasoning process so much as that is happening,",
+      "translation": "也没人能准确讲出它的思考或推理过程，"
+    },
+    {
+      "id": "s042c10",
+      "speaker": "Mike Bird",
+      "start": 1515.12,
+      "end": 1516.72,
+      "text": "or whether it really is thinking or reasoning.",
+      "translation": "甚至说不清它到底算不算在思考、推理。"
+    },
+    {
+      "id": "s042c11",
+      "speaker": "Mike Bird",
+      "start": 1516.72,
+      "end": 1522.7,
+      "text": "With something like a drug development, not knowing all the steps involved in making it is a little bit more difficult.",
+      "translation": "但换成研发药物，搞不清中间每一步是怎么来的，就难办多了。"
+    },
+    {
+      "id": "s042c12",
+      "speaker": "Mike Bird",
+      "start": 1523.06,
+      "end": 1524.42,
+      "text": "So I was wondering about that.",
+      "translation": "所以这点我挺好奇。"
+    },
+    {
+      "id": "s042c13",
+      "speaker": "Mike Bird",
+      "start": 1524.68,
+      "end": 1530.8,
+      "text": "I’m also just extremely enthusiastic of the idea of cutting the healthcare industry out completely.",
+      "translation": "还有，我特别赞成干脆把整个医疗行业绕过去。"
+    },
+    {
+      "id": "s042c14",
+      "speaker": "Mike Bird",
+      "start": 1530.8,
+      "end": 1535.82,
+      "text": "I know we talked a little bit about pharma not always having the best reputation,",
+      "translation": "我知道我们刚聊过药企名声不总是好，"
+    },
+    {
+      "id": "s042c15",
+      "speaker": "Mike Bird",
+      "start": 1535.82,
+      "end": 1540.38,
+      "text": "but being able to go straight to the pharma company to get whatever I want from them and not having",
+      "translation": "但能直接找药企拿到想要的东西，不用再经过"
+    },
+    {
+      "id": "s042c16",
+      "speaker": "Mike Bird",
+      "start": 1540.38,
+      "end": 1544.64,
+      "text": "to go through the sort of broader usual healthcare industry sounds great to me.",
+      "translation": "那一整套常规医疗体系，我觉得太爽了。"
+    },
+    {
+      "id": "s043c01",
+      "speaker": "Alice Fulwood",
+      "start": 1545.04,
+      "end": 1548.24,
+      "text": "Just you know, diagnose and prescribe to yourself, Mike?",
+      "translation": "Mike，你是打算自己诊断、自己开药吗？"
+    },
+    {
+      "id": "s043c02",
+      "speaker": "Alice Fulwood",
+      "start": 1548.82,
+      "end": 1549.42,
+      "text": "Is that the plan?",
+      "translation": "这就是你的计划？"
+    },
+    {
+      "id": "s044c01",
+      "speaker": "Mike Bird",
+      "start": 1549.68,
+      "end": 1555.76,
+      "text": "I just think with the help of a couple of decent AI agents and a very large pharma company,",
+      "translation": "我觉得只要有俩靠谱的AI助手，再加上一家大药厂，"
+    },
+    {
+      "id": "s044c02",
+      "speaker": "Mike Bird",
+      "start": 1555.76,
+      "end": 1557.56,
+      "text": "I can do it myself. Basically, I think.",
+      "translation": "基本我自己就能搞定。我大概这么想。"
+    },
+    {
+      "id": "s045c01",
+      "speaker": "Alice Fulwood",
+      "start": 1557.86,
+      "end": 1562.04,
+      "text": "This is giving like I’ve watched one too many like MAHA reels on TikToks and it’s like I know",
+      "translation": "听着像你刷了太多TikTok上的MAHA（让美国再次健康运动）短视频，然后觉得"
+    },
+    {
+      "id": "s045c02",
+      "speaker": "Alice Fulwood",
+      "start": 1562.04,
+      "end": 1563.42,
+      "text": "that I need these peptides,",
+      "translation": "“我得补这些多肽（peptides）”，"
+    },
+    {
+      "id": "s045c03",
+      "speaker": "Alice Fulwood",
+      "start": 1563.58,
+      "end": 1566.4,
+      "text": "I know that I need these fibre gummies, and it’s all gonna be fine.",
+      "translation": "“我得吃这些膳食纤维软糖”，反正一切都会没事。"
+    },
+    {
+      "id": "s046c01",
+      "speaker": "Mike Bird",
+      "start": 1566.4,
+      "end": 1567.055,
+      "text": "Too harsh.",
+      "translation": "说得太狠了。"
+    },
+    {
+      "id": "s046c02",
+      "speaker": "Mike Bird",
+      "start": 1567.055,
+      "end": 1574.26,
+      "text": "I was going to say it’s almost the opposite of MAHA in that my trust in the the pharmaceutical industry to provide",
+      "translation": "我本来想说，这差不多正好跟MAHA相反：我对制药业给我提供药品"
+    },
+    {
+      "id": "s046c03",
+      "speaker": "Mike Bird",
+      "start": 1574.26,
+      "end": 1577.26,
+      "text": "for me is so extraordinarily high.",
+      "translation": "信任得不得了。"
+    },
+    {
+      "id": "s046c04",
+      "speaker": "Mike Bird",
+      "start": 1577.26,
+      "end": 1579.36,
+      "text": "I don’t want to be regulated out of it, basically.",
+      "translation": "说白了，我不想被监管挡在门外。"
+    },
+    {
+      "id": "s047c01",
+      "speaker": "Alice Fulwood",
+      "start": 1579.6,
+      "end": 1580.28,
+      "text": "Yeah, fair enough.",
+      "translation": "行吧，也有道理。"
+    },
+    {
+      "id": "s047c02",
+      "speaker": "Alice Fulwood",
+      "start": 1580.94,
+      "end": 1587.54,
+      "text": "I also thought the most interesting part of the conversation is about this interesting tension between pharma companies, drug development,",
+      "translation": "我也觉得这段对话最有意思的，是药企、药物研发、"
+    },
+    {
+      "id": "s047c03",
+      "speaker": "Alice Fulwood",
+      "start": 1587.64,
+      "end": 1592.28,
+      "text": "the healthcare industry, and some sort of potentially revolutionary technology like AI.",
+      "translation": "医疗行业，和AI这种可能颠覆一切的技术之间那种拉扯。"
+    },
+    {
+      "id": "s047c04",
+      "speaker": "Alice Fulwood",
+      "start": 1592.28,
+      "end": 1596.18,
+      "text": "Because in some ways, I mean, you saw it in some of the answers that he gave there.",
+      "translation": "某种程度上，从他的回答里就能看出来。"
+    },
+    {
+      "id": "s047c05",
+      "speaker": "Alice Fulwood",
+      "start": 1596.46,
+      "end": 1600.04,
+      "text": "It was like, oh, well, these companies are saying that they want to get into drug development themselves,",
+      "translation": "一边是这些AI公司说自己要亲自下场做药，"
+    },
+    {
+      "id": "s047c06",
+      "speaker": "Alice Fulwood",
+      "start": 1600.6,
+      "end": 1603.86,
+      "text": "and you’ve reached this interesting point with some of the frontier labs now,",
+      "translation": "而几家前沿实验室现在到了一个挺微妙的位置："
+    },
+    {
+      "id": "s047c07",
+      "speaker": "Alice Fulwood",
+      "start": 1603.86,
+      "end": 1608.54,
+      "text": "where companies are wary of giving them all their proprietary.",
+      "translation": "药企不太愿意把自家专有的"
+    },
+    {
+      "id": "s047c08",
+      "speaker": "Alice Fulwood",
+      "start": 1608.54,
+      "end": 1615.64,
+      "text": "Data because they are worried about being entirely cut out of this process, and with science in particular, you know,",
+      "translation": "数据全交出去，怕被彻底踢出局。科学尤其是这样，你想，"
+    },
+    {
+      "id": "s047c09",
+      "speaker": "Alice Fulwood",
+      "start": 1615.9,
+      "end": 1621.1,
+      "text": "like published scientific papers, they don’t always give you all the data underlying their research.",
+      "translation": "发表出来的论文，往往不会把研究背后的全部数据都给你，"
+    },
+    {
+      "id": "s047c10",
+      "speaker": "Alice Fulwood",
+      "start": 1621.28,
+      "end": 1623.78,
+      "text": "They give you like their synthesised thoughts about it.",
+      "translation": "只给你他们梳理过的结论和想法。"
+    },
+    {
+      "id": "s047c11",
+      "speaker": "Alice Fulwood",
+      "start": 1624.16,
+      "end": 1626.62,
+      "text": "So if you do want to cut pharma out, in some ways,",
+      "translation": "所以真要把药企绕开，有个麻烦是："
+    },
+    {
+      "id": "s047c12",
+      "speaker": "Alice Fulwood",
+      "start": 1626.98,
+      "end": 1630.0,
+      "text": "you have this issue that you need a lot of the intel that they have to be able",
+      "translation": "你得先拿到他们手里的大量内部信息（intel），"
+    },
+    {
+      "id": "s047c13",
+      "speaker": "Alice Fulwood",
+      "start": 1630.0,
+      "end": 1630.82,
+      "text": "to do what they do.",
+      "translation": "才有本事干他们干的活。"
+    },
+    {
+      "id": "s047c14",
+      "speaker": "Alice Fulwood",
+      "start": 1631.06,
+      "end": 1633.98,
+      "text": "It will be really interesting to see how that all shakes out.",
+      "translation": "最后这事怎么收场，肯定会很有看头。"
+    },
+    {
+      "id": "s048c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 1634.48,
+      "end": 1640.7,
+      "text": "I think there’s another objection in terms of like how far AI can go today, which is it does not understand biology.",
+      "translation": "我还有个质疑：按今天AI的水平，它不懂生物学。"
+    },
+    {
+      "id": "s048c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 1640.92,
+      "end": 1644.6,
+      "text": "So, for example, all these LLMs are trained on language or all these things,",
+      "translation": "比方说，这些大语言模型都是拿语言之类的数据训练的，"
+    },
+    {
+      "id": "s048c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 1644.6,
+      "end": 1647.94,
+      "text": "but really human biology is not something that it understands at that level.",
+      "translation": "可人体生物学，它真没弄懂到那个程度。"
+    },
+    {
+      "id": "s048c04",
+      "speaker": "Shailesh Chitnis",
+      "start": 1647.94,
+      "end": 1652.52,
+      "text": "And so, that is a frontier that needs to be cracked to be able to shorten, for example,",
+      "translation": "所以想缩短临床试验，就得先啃下这道坎。"
+    },
+    {
+      "id": "s048c05",
+      "speaker": "Shailesh Chitnis",
+      "start": 1652.72,
+      "end": 1656.78,
+      "text": "clinical trials because it’s really great at preclinical when you need to dream up all these different compounds,",
+      "translation": "它在临床前研究（preclinical，人体试验之前的阶段）很拿手，能天马行空地想出各种化合物，"
+    },
+    {
+      "id": "s048c06",
+      "speaker": "Shailesh Chitnis",
+      "start": 1657.3,
+      "end": 1662.24,
+      "text": "but when that interacts with the human body, that is when things start to Like Mike mentioned,",
+      "translation": "可一旦跟人体打交道，就像Mike刚说的，"
+    },
+    {
+      "id": "s048c07",
+      "speaker": "Shailesh Chitnis",
+      "start": 1662.26,
+      "end": 1665.7,
+      "text": "you just don’t know how things are going to be, and until you can actually crack that barrier,",
+      "translation": "你根本不知道会怎样；不突破这道屏障，"
+    },
+    {
+      "id": "s048c08",
+      "speaker": "Shailesh Chitnis",
+      "start": 1665.7,
+      "end": 1671.32,
+      "text": "I think the clinical trials and the time it takes, whatever eight to ten years, that will remain.",
+      "translation": "临床试验，还有那八到十年的时间，恐怕还是省不掉。"
+    },
+    {
+      "id": "s049c01",
+      "speaker": "Mike Bird",
+      "start": 1671.88,
+      "end": 1673.36,
+      "text": "This, I suppose, is why I’m a little bit.",
+      "translation": "所以我觉得我有点……"
+    },
+    {
+      "id": "s049c02",
+      "speaker": "Mike Bird",
+      "start": 1673.36,
+      "end": 1678.7904320840296,
+      "text": "When you hear stuff like Demis Hassabis saying, you know, we can conquer disease in a decade and stuff,",
+      "translation": "听 Demis Hassabis 说“十年内就能攻克疾病”这种话时，"
+    },
+    {
+      "id": "s049c03",
+      "speaker": "Mike Bird",
+      "start": 1678.7904320840296,
+      "end": 1684.22,
+      "text": "it’s like I’m not even sure we can get the regulatory approvals to consider conquering disease in a decade.",
+      "translation": "我甚至怀疑，我们连“用十年去攻克疾病”的审批都拿不下来。"
+    },
+    {
+      "id": "s049c04",
+      "speaker": "Mike Bird",
+      "start": 1684.22,
+      "end": 1687.96,
+      "text": "There’s one thing I actually wanted to ask Shailesh, which got a fairly short mention there,",
+      "translation": "我本来还想问 Shailesh 一件事，刚才只轻轻带过，"
+    },
+    {
+      "id": "s049c05",
+      "speaker": "Mike Bird",
+      "start": 1687.96,
+      "end": 1698.44,
+      "text": "but is about Chinese competition and development here, both because rapidly growing and advancing pharma industry and its own domestic AI industry,",
+      "translation": "是关于中国的竞争和发展：中国制药业长得又快又强，本土AI产业也是，"
+    },
+    {
+      "id": "s049c06",
+      "speaker": "Mike Bird",
+      "start": 1698.48,
+      "end": 1700.08,
+      "text": "which we often hear about.",
+      "translation": "这点我们常听说。"
+    },
+    {
+      "id": "s049c07",
+      "speaker": "Mike Bird",
+      "start": 1700.08,
+      "end": 1705.86,
+      "text": "The frontier models not being quite as good in China, but the integration into business and into industry maybe being better.",
+      "translation": "中国的前沿模型可能还稍逊一筹，但落地到商业和产业里，或许做得更好。"
+    },
+    {
+      "id": "s049c08",
+      "speaker": "Mike Bird",
+      "start": 1708.82,
+      "end": 1712.56,
+      "text": "What’s the sort of risk of competition from that side to a company like Eli Lilly?",
+      "translation": "这对礼来这样一家公司来说，竞争风险有多大？"
+    },
+    {
+      "id": "s050c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 1712.56,
+      "end": 1713.28,
+      "text": "Actually,",
+      "translation": "其实吧，"
+    },
+    {
+      "id": "s050c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 1713.28,
+      "end": 1716.94,
+      "text": "I think a company like Eli Lilly is well positioned to benefit from that because",
+      "translation": "我觉得像礼来这样的公司反而能从中受益，因为"
+    },
+    {
+      "id": "s050c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 1716.94,
+      "end": 1718.52,
+      "text": "if you look at the rise of Chinese pharma,",
+      "translation": "看中国制药业的崛起，"
+    },
+    {
+      "id": "s050c04",
+      "speaker": "Shailesh Chitnis",
+      "start": 1718.52,
+      "end": 1720.72,
+      "text": "it’s mostly been the rise of Chinese biotechs.",
+      "translation": "主要是中国生物科技公司在崛起。"
+    },
+    {
+      "id": "s050c05",
+      "speaker": "Shailesh Chitnis",
+      "start": 1720.72,
+      "end": 1723.56,
+      "text": "These are the smaller companies that come up with preclinical drugs,",
+      "translation": "这些小公司做出临床前阶段的药，"
+    },
+    {
+      "id": "s050c06",
+      "speaker": "Shailesh Chitnis",
+      "start": 1723.56,
+      "end": 1728.78,
+      "text": "and then they need a big pharma company like Eli Lilly to bring it to the U.S.",
+      "translation": "然后需要礼来这样的大药厂把它带到美国，"
+    },
+    {
+      "id": "s050c07",
+      "speaker": "Shailesh Chitnis",
+      "start": 1728.78,
+      "end": 1730.76,
+      "text": "To run it through a later stage clinical trial.",
+      "translation": "走完后期的临床试验。"
+    },
+    {
+      "id": "s050c08",
+      "speaker": "Shailesh Chitnis",
+      "start": 1731.32,
+      "end": 1733.28,
+      "text": "So, for Eli Lilly, I think it’s actually a good thing.",
+      "translation": "所以对礼来来说，这其实是好事。"
+    },
+    {
+      "id": "s050c09",
+      "speaker": "Shailesh Chitnis",
+      "start": 1733.28,
+      "end": 1736.52,
+      "text": "So earlier, your sources used to be biotechs in U.S.",
+      "translation": "以前找新药，来源主要是美国"
+    },
+    {
+      "id": "s050c10",
+      "speaker": "Shailesh Chitnis",
+      "start": 1736.52,
+      "end": 1741.22,
+      "text": "Or Europe, and now suddenly this has opened up another rich source of new drugs.",
+      "translation": "或者欧洲的生物科技公司，现在一下子多了一个富矿，"
+    },
+    {
+      "id": "s050c11",
+      "speaker": "Shailesh Chitnis",
+      "start": 1741.22,
+      "end": 1743.5,
+      "text": "That are frequently cheaper and faster.",
+      "translation": "而且往往更便宜、更快。"
+    },
+    {
+      "id": "s050c12",
+      "speaker": "Shailesh Chitnis",
+      "start": 1744.0,
+      "end": 1749.68,
+      "text": "The challenge is more for American biotechs or European biotechs, which is what I think is a bigger concern.",
+      "translation": "真正承压的是美国和欧洲的生物科技公司，我觉得那才更值得担心。"
+    },
+    {
+      "id": "s051c01",
+      "speaker": "Alice Fulwood",
+      "start": 1750.22,
+      "end": 1751.52,
+      "text": "Yeah, I guess it’s interesting, you know,",
+      "translation": "嗯，有意思。"
+    },
+    {
+      "id": "s051c02",
+      "speaker": "Alice Fulwood",
+      "start": 1751.56,
+      "end": 1756.46,
+      "text": "if the conclusion is that AI means that there are loads more interesting potential drugs invented,",
+      "translation": "如果照这个结论，AI会让冒出来的候选新药多出一大堆，"
+    },
+    {
+      "id": "s051c03",
+      "speaker": "Alice Fulwood",
+      "start": 1756.98,
+      "end": 1762.04,
+      "text": "how does a company like Eli Lilly pick which ones it’s going to take to the clinical trial stage?",
+      "translation": "那礼来这样的公司怎么挑哪些药值得推进到临床试验？"
+    },
+    {
+      "id": "s051c04",
+      "speaker": "Alice Fulwood",
+      "start": 1762.04,
+      "end": 1764.76,
+      "text": "But I guess that’s still like an important job that they might have a role to do.",
+      "translation": "不过我猜，这道筛选的活儿，它还是能派上用场。"
+    },
+    {
+      "id": "s052c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 1764.76,
+      "end": 1765.6,
+      "text": "Yeah, absolutely.",
+      "translation": "对，完全同意。"
+    },
+    {
+      "id": "s052c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 1765.6,
+      "end": 1771.16,
+      "text": "I think, and that’s where the Chinese biotechs are even more interesting because they’re able to do the early stage clinical trials,",
+      "translation": "而且中国生物科技公司在这儿更有意思，因为它们连早期临床试验都能做，"
+    },
+    {
+      "id": "s052c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 1771.18,
+      "end": 1773.98,
+      "text": "which is maybe the phase ones a lot more quickly and cheaper.",
+      "translation": "尤其是一期临床（phase one，首次在人体上试药），又快又便宜。"
+    },
+    {
+      "id": "s052c04",
+      "speaker": "Shailesh Chitnis",
+      "start": 1774.32,
+      "end": 1778.8,
+      "text": "So when you buy those assets, you at least have some early human data to be able to make that judgement.",
+      "translation": "所以你买下这些资产时，至少已经有了一些早期人体数据，可以拿来判断。"
+    },
+    {
+      "id": "s052c05",
+      "speaker": "Shailesh Chitnis",
+      "start": 1779.84,
+      "end": 1784.4,
+      "text": "So again, I think the Chinese biotech story can that’s probably a whole other episode, but it’s really interesting.",
+      "translation": "所以中国生物科技这个话题，大概能单独做一期，真的挺有意思。"
+    },
+    {
+      "id": "s053c01",
+      "speaker": "Mike Bird",
+      "start": 1784.98,
+      "end": 1786.82,
+      "text": "I do find one thing really interesting here,",
+      "translation": "有件事我觉得特别有意思，"
+    },
+    {
+      "id": "s053c02",
+      "speaker": "Mike Bird",
+      "start": 1786.82,
+      "end": 1795.4,
+      "text": "which is I think people consider pharma industry because of the regulatory elements and because of the the long trial times",
+      "translation": "大家总觉得制药业因为监管多、试验周期长这些，"
+    },
+    {
+      "id": "s053c03",
+      "speaker": "Mike Bird",
+      "start": 1795.4,
+      "end": 1796.28,
+      "text": "and things like that,",
+      "translation": "再加上诸如此类的原因，"
+    },
+    {
+      "id": "s053c04",
+      "speaker": "Mike Bird",
+      "start": 1796.3,
+      "end": 1800.44,
+      "text": "that it can be a bit of a stodgy, maybe slightly less competitive industry.",
+      "translation": "会显得有点沉闷（stodgy）、竞争没那么激烈。"
+    },
+    {
+      "id": "s053c05",
+      "speaker": "Mike Bird",
+      "start": 1801.0,
+      "end": 1806.42,
+      "text": "And I was thinking back to the episode that we did about Novo Nordisk and the Danish economy",
+      "translation": "我就想起我们之前做过的那期，讲诺和诺德和丹麦经济，"
+    },
+    {
+      "id": "s053c06",
+      "speaker": "Mike Bird",
+      "start": 1806.42,
+      "end": 1808.98,
+      "text": "and all the chat a few years ago about how.",
+      "translation": "还有几年前大家都在聊："
+    },
+    {
+      "id": "s053c07",
+      "speaker": "Mike Bird",
+      "start": 1808.98,
+      "end": 1815.3,
+      "text": "Novo Nordisk was doing so well as a stock that it was changing FX flows in and out of Denmark",
+      "translation": "诺和诺德股票涨得太好，甚至改变了进出丹麦的外汇流向（FX flows），"
+    },
+    {
+      "id": "s053c08",
+      "speaker": "Mike Bird",
+      "start": 1815.3,
+      "end": 1818.14,
+      "text": "and strengthening the currency and stuff like that.",
+      "translation": "把本国货币都推强了。"
+    },
+    {
+      "id": "s053c09",
+      "speaker": "Mike Bird",
+      "start": 1818.14,
+      "end": 1822.16,
+      "text": "And this all feels very otherworldly now because Novo Nordisk,",
+      "translation": "可现在回头看，简直像另一个世界：诺和诺德"
+    },
+    {
+      "id": "s053c10",
+      "speaker": "Mike Bird",
+      "start": 1822.2,
+      "end": 1830.44,
+      "text": "which was then considered either way ahead or doing incredibly well in these sort of areas, the stock has really, really collapsed.",
+      "translation": "当时还被看作遥遥领先、在这一行做得顺风顺水，股价却跌得惨不忍睹。"
+    },
+    {
+      "id": "s053c11",
+      "speaker": "Mike Bird",
+      "start": 1830.86,
+      "end": 1833.56,
+      "text": "And if you look at Novo Nordisk stock now,",
+      "translation": "你看看诺和诺德现在的股价，"
+    },
+    {
+      "id": "s053c12",
+      "speaker": "Mike Bird",
+      "start": 1833.56,
+      "end": 1838.54,
+      "text": "it’s basically wiped out everything that’s happened in the last five years or so.",
+      "translation": "基本把过去五年左右的涨幅全部抹掉了。"
+    },
+    {
+      "id": "s053c13",
+      "speaker": "Mike Bird",
+      "start": 1838.54,
+      "end": 1847.04,
+      "text": "It absolutely exploded through 2022, 2023 into the middle of 2024, and then it gave up everything.",
+      "translation": "2022年、2023年一路飙到2024年年中，然后全吐了回去。"
+    },
+    {
+      "id": "s053c14",
+      "speaker": "Mike Bird",
+      "start": 1847.04,
+      "end": 1850.92,
+      "text": "So these things aren’t set in stone in the way that you might think,",
+      "translation": "所以别以为药企这么大、研发周期这么长、政府管得这么多，"
+    },
+    {
+      "id": "s053c15",
+      "speaker": "Mike Bird",
+      "start": 1850.92,
+      "end": 1856.9,
+      "text": "from having such a large pharma company and such long lead times and all the government involvement and stuff.",
+      "translation": "格局就板上钉钉了，事实远不是这样。"
+    },
+    {
+      "id": "s054c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 1857.5,
+      "end": 1860.58,
+      "text": "Yeah, what I would say is this is also unusual for the pharma sector.",
+      "translation": "对，我觉得这在制药业也算少见。"
+    },
+    {
+      "id": "s054c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 1860.84,
+      "end": 1863.18,
+      "text": "Like the fact that you had one company come up with a blockbuster,",
+      "translation": "一家公司先做出一款重磅药（blockbuster），"
+    },
+    {
+      "id": "s054c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 1863.18,
+      "end": 1868.16,
+      "text": "and then very quickly you had another company come up with a very similar drug, and they were able to overtake it.",
+      "translation": "很快另一家又做出一款很相似的药，还能把它反超，"
+    },
+    {
+      "id": "s054c04",
+      "speaker": "Shailesh Chitnis",
+      "start": 1868.18,
+      "end": 1869.58,
+      "text": "I think that has been very unusual.",
+      "translation": "这在过去真不常见。"
+    },
+    {
+      "id": "s054c05",
+      "speaker": "Shailesh Chitnis",
+      "start": 1870.16,
+      "end": 1872.74,
+      "text": "The market for GLP drugs just continues to grow and grow.",
+      "translation": "而GLP药物的市场还在一直涨、一直涨。"
+    },
+    {
+      "id": "s054c06",
+      "speaker": "Shailesh Chitnis",
+      "start": 1872.92,
+      "end": 1875.78,
+      "text": "So initial estimates were something like 60 billion when it came out first.",
+      "translation": "刚推出时，最初的估计大概是600亿美元。"
+    },
+    {
+      "id": "s054c07",
+      "speaker": "Shailesh Chitnis",
+      "start": 1875.78,
+      "end": 1881.22,
+      "text": "That got bumped up to 80 billion, and now we are at around 120 billion in annual sales for weight loss drugs.",
+      "translation": "后来调到800亿，如今减肥药的年销售额已经到1200亿美元左右。"
+    },
+    {
+      "id": "s055c01",
+      "speaker": "Mike Bird",
+      "start": 1881.22,
+      "end": 1884.3,
+      "text": "I was actually wondering, Sharlesh, when we began this episode,",
+      "translation": "Shailesh，我刚一直在想，节目开头的时候，"
+    },
+    {
+      "id": "s055c02",
+      "speaker": "Mike Bird",
+      "start": 1884.38,
+      "end": 1888.24,
+      "text": "given that you went and actually tested some healthcare tech on the last episode,",
+      "translation": "你上期还真去试了医疗科技产品，"
+    },
+    {
+      "id": "s055c03",
+      "speaker": "Mike Bird",
+      "start": 1888.28,
+      "end": 1893.76,
+      "text": "whether we were going to have you going out and testing all of Eli Lilly’s weight loss drugs.",
+      "translation": "这期是不是也要你去把礼来的减肥药挨个试一遍。"
+    },
+    {
+      "id": "s055c04",
+      "speaker": "Mike Bird",
+      "start": 1893.82,
+      "end": 1895.24,
+      "text": "Not that you need to, but probably for the best.",
+      "translation": "倒不是非试不可，不过没试大概也好。"
+    },
+    {
+      "id": "s055c05",
+      "speaker": "Mike Bird",
+      "start": 1895.24,
+      "end": 1895.98,
+      "text": "Probably for the best,",
+      "translation": "也好，"
+    },
+    {
+      "id": "s055c06",
+      "speaker": "Mike Bird",
+      "start": 1896.78,
+      "end": 1900.92,
+      "text": "the episode that we are not using you as a guinea pig every time you come on the show.",
+      "translation": "总算有一期没拿你当小白鼠（guinea pig）使。"
+    },
+    {
+      "id": "s056c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 1901.28,
+      "end": 1902.74,
+      "text": "Yeah no, thank you for that.",
+      "translation": "对，谢了啊。"
+    },
+    {
+      "id": "s057c01",
+      "speaker": "Alice Fulwood",
+      "start": 1902.74,
+      "end": 1907.58,
+      "text": "We’ll we’ll use him as a guinea pig for all of these random molecules being invented by these Chinese biotechs.",
+      "translation": "下回可以把中国生物科技公司捣鼓出来的那些乱七八糟分子，全拿他试一遍。"
+    },
+    {
+      "id": "s057c02",
+      "speaker": "Alice Fulwood",
+      "start": 1907.58,
+      "end": 1908.96,
+      "text": "One episode, just see if he survives.",
+      "translation": "做一期，就看他能不能活着回来。"
+    },
+    {
+      "id": "s057c03",
+      "speaker": "Alice Fulwood",
+      "start": 1908.96,
+      "end": 1911.8,
+      "text": "That could be the Hunger Games edition of Money Talks, I guess.",
+      "translation": "那大概就是《Money Talks》之《饥饿游戏》（Hunger Games）特辑了。"
+    },
+    {
+      "id": "s058c01",
+      "speaker": "Mike Bird",
+      "start": 1912.08,
+      "end": 1914.08,
+      "text": "Yeah, unregulated Chinese peptides.",
+      "translation": "对，没监管的中国多肽。"
+    },
+    {
+      "id": "s058c02",
+      "speaker": "Mike Bird",
+      "start": 1914.14,
+      "end": 1916.84,
+      "text": "The next Money Talks episode, we can get you on for that.",
+      "translation": "下期《Money Talks》就请你来聊这个。"
+    },
+    {
+      "id": "s059c01",
+      "speaker": "Alice Fulwood",
+      "start": 1917.66,
+      "end": 1920.0,
+      "text": "Okay, well, I think we’ll have to leave it there for now.",
+      "translation": "好，咱们先聊到这儿。"
+    },
+    {
+      "id": "s059c02",
+      "speaker": "Alice Fulwood",
+      "start": 1920.0,
+      "end": 1923.9,
+      "text": "But all that’s left to do for this show is to turn to our stats of the week.",
+      "translation": "这期最后还剩一个环节：本周数字。"
+    },
+    {
+      "id": "s059c03",
+      "speaker": "Alice Fulwood",
+      "start": 1924.12,
+      "end": 1925.62,
+      "text": "Shailesh, what have you got for us?",
+      "translation": "Shailesh，你带什么来了？"
+    },
+    {
+      "id": "s060c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 1925.62,
+      "end": 1927.08,
+      "text": "Fifteen dollars.",
+      "translation": "15美元。"
+    },
+    {
+      "id": "s060c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 1927.08,
+      "end": 1931.6,
+      "text": "That is the cost of a generic weight loss medicine in India today.",
+      "translation": "这是如今印度一款仿制减肥药（generic，原研药专利到期后别家做的同款药）的价格。"
+    },
+    {
+      "id": "s060c03",
+      "speaker": "Shailesh Chitnis",
+      "start": 1932.48,
+      "end": 1935.56,
+      "text": "Semaglutide, which was Novo Nordisk’s version, has gone off patent in the country,",
+      "translation": "诺和诺德那款司美格鲁肽在印度已经专利到期（off patent），"
+    },
+    {
+      "id": "s060c04",
+      "speaker": "Shailesh Chitnis",
+      "start": 1936.02,
+      "end": 1940.1,
+      "text": "and you have at least twenty different drug makers coming up with generic versions.",
+      "translation": "至少有二十家药厂在出仿制药。"
+    },
+    {
+      "id": "s060c05",
+      "speaker": "Shailesh Chitnis",
+      "start": 1940.78,
+      "end": 1943.62,
+      "text": "And so, when you compare that to the cheapest version available in the U.S.,",
+      "translation": "跟美国能买到的最便宜版本一比，"
+    },
+    {
+      "id": "s060c06",
+      "speaker": "Shailesh Chitnis",
+      "start": 1943.62,
+      "end": 1947.38,
+      "text": "which is probably now around one hundred fifty or two hundred dollars, you’re seeing it’s the tenth off.",
+      "translation": "美国大概要150到200美元，等于便宜了九成，只剩十分之一。"
+    },
+    {
+      "id": "s060c07",
+      "speaker": "Shailesh Chitnis",
+      "start": 1947.38,
+      "end": 1949.68,
+      "text": "So that’s a huge drop in prices due to generics.",
+      "translation": "仿制药一上来，价格直接崩了这么多。"
+    },
+    {
+      "id": "s061c01",
+      "speaker": "Alice Fulwood",
+      "start": 1950.08,
+      "end": 1951.08,
+      "text": "Yeah, seems pretty cheap to me.",
+      "translation": "嗯，这价格在我看来真挺便宜。"
+    },
+    {
+      "id": "s061c02",
+      "speaker": "Alice Fulwood",
+      "start": 1951.14,
+      "end": 1953.88,
+      "text": "We could definitely get that through expenses if that’s where you want to go and try one.",
+      "translation": "你要真想试一针，走报销（expenses）肯定能报掉。"
+    },
+    {
+      "id": "s062c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 1953.88,
+      "end": 1955.02,
+      "text": "Try one of these drugs.",
+      "translation": "试一针这类药。"
+    },
+    {
+      "id": "s062c02",
+      "speaker": "Shailesh Chitnis",
+      "start": 1955.18,
+      "end": 1957.86,
+      "text": "I’m off to India, so I can bring some back in my suitcase for you guys.",
+      "translation": "我马上要去印度，塞行李箱给你们带点回来就行。"
+    },
+    {
+      "id": "s063c01",
+      "speaker": "Alice Fulwood",
+      "start": 1959.04,
+      "end": 1960.28,
+      "text": "My stat of the week this week is ninety-four percent.",
+      "translation": "我本周的数字是94%。"
+    },
+    {
+      "id": "s063c02",
+      "speaker": "Alice Fulwood",
+      "start": 1961.22,
+      "end": 1965.9,
+      "text": "That is the probability that a basketball player holding the ball at the end of the quarter will just have a go",
+      "translation": "这是说，篮球运动员在一节结束、手里还拿着球时，直接出手的比例，"
+    },
+    {
+      "id": "s063c03",
+      "speaker": "Alice Fulwood",
+      "start": 1965.9,
+      "end": 1969.5,
+      "text": "and try to shoot from wherever he is by heaving the ball towards the hoop.",
+      "translation": "不管站在哪儿，抡起球就往篮筐扔。"
+    },
+    {
+      "id": "s063c04",
+      "speaker": "Alice Fulwood",
+      "start": 1970.22,
+      "end": 1973.7,
+      "text": "And this comes from a new paper looking at the problem of measuring performance.",
+      "translation": "这个数字来自一篇研究“绩效考核怎么把人带偏”的新论文。"
+    },
+    {
+      "id": "s063c05",
+      "speaker": "Alice Fulwood",
+      "start": 1973.7,
+      "end": 1979.1,
+      "text": "That’s because ninety-four percent is the probability that the player will try this now, but a couple of years ago,",
+      "translation": "因为现在有94%的球员会这么干，但几年前，"
+    },
+    {
+      "id": "s063c06",
+      "speaker": "Alice Fulwood",
+      "start": 1979.22,
+      "end": 1982.76,
+      "text": "before a reform in how scores were calculated.",
+      "translation": "在计分规则改革之前，"
+    },
+    {
+      "id": "s063c07",
+      "speaker": "Alice Fulwood",
+      "start": 1983.2,
+      "end": 1983.46,
+      "text": "It was just fifty-eight percent.",
+      "translation": "这个比例只有58%。"
+    },
+    {
+      "id": "s063c08",
+      "speaker": "Alice Fulwood",
+      "start": 1984.38,
+      "end": 1990.04,
+      "text": "Basically, basketball players would jealously guard their scoring efficiency metrics because that’s how a lot of them were assessed.",
+      "translation": "说白了，球员以前死守自己的得分效率指标（scoring efficiency metrics），因为很多人就是靠这个被评价的。"
+    },
+    {
+      "id": "s063c09",
+      "speaker": "Alice Fulwood",
+      "start": 1990.04,
+      "end": 1991.76,
+      "text": "But there was a change in the rules in twenty twenty-five,",
+      "translation": "可2025年规则改了，"
+    },
+    {
+      "id": "s063c10",
+      "speaker": "Alice Fulwood",
+      "start": 1992.56,
+      "end": 1998.08,
+      "text": "which now sort of excludes those final buzzer of the quarter shots from counting for those scoring metrics.",
+      "translation": "节末蜂鸣器（buzzer）响前的压哨出手，不再计入这些指标。"
+    },
+    {
+      "id": "s063c11",
+      "speaker": "Alice Fulwood",
+      "start": 1998.08,
+      "end": 2001.74,
+      "text": "With the upshot that everyone’s now having a go, which is obviously good for the teams.",
+      "translation": "结果现在人人都敢扔了，这对球队当然是好事。"
+    },
+    {
+      "id": "s063c12",
+      "speaker": "Alice Fulwood",
+      "start": 2001.9,
+      "end": 2005.18,
+      "text": "And so it’s just an example of how if you start trying to measure things,",
+      "translation": "这就只是个例子：你一旦开始衡量某个东西，"
+    },
+    {
+      "id": "s063c13",
+      "speaker": "Alice Fulwood",
+      "start": 2005.26,
+      "end": 2007.82,
+      "text": "you can cause people to act in all kinds of strange ways you never expected.",
+      "translation": "就可能逼出各种你完全没料到的奇怪行为。"
+    },
+    {
+      "id": "s064c01",
+      "speaker": "Mike Bird",
+      "start": 2008.3,
+      "end": 2011.88,
+      "text": "So this, and I say this as not a huge basketball fan.",
+      "translation": "我先声明，我可不是什么篮球迷。"
+    },
+    {
+      "id": "s064c02",
+      "speaker": "Mike Bird",
+      "start": 2012.14,
+      "end": 2017.48,
+      "text": "So absent that point tracking element, that performance tracking element, full stop,",
+      "translation": "可要是把记分、绩效追踪这一套全拿掉，"
+    },
+    {
+      "id": "s064c03",
+      "speaker": "Mike Bird",
+      "start": 2017.56,
+      "end": 2022.7,
+      "text": "would the entire game just be everyone heaving the ball from wherever they’re stood?",
+      "translation": "整场比赛会不会变成所有人站在原地就近往篮筐里抡？"
+    },
+    {
+      "id": "s064c04",
+      "speaker": "Mike Bird",
+      "start": 2023.0,
+      "end": 2028.62,
+      "text": "Would there be essentially no gameplay, just like primary school level play across the board?",
+      "translation": "会不会压根没什么战术配合，跟小学体育课似的满场乱扔？"
+    },
+    {
+      "id": "s065c01",
+      "speaker": "Alice Fulwood",
+      "start": 2028.62,
+      "end": 2029.44,
+      "text": "No, no.",
+      "translation": "不会，不会。"
+    },
+    {
+      "id": "s065c02",
+      "speaker": "Alice Fulwood",
+      "start": 2029.44,
+      "end": 2032.0,
+      "text": "Basically, we’re trying to create the best points scoring opportunity you can.",
+      "translation": "说到底，大家还是要找最好的得分机会。"
+    },
+    {
+      "id": "s065c03",
+      "speaker": "Alice Fulwood",
+      "start": 2032.3,
+      "end": 2037.22,
+      "text": "Typically, that’s not just launching the ball at the hoop from wherever you happen to be standing.",
+      "translation": "通常这可不是站在哪儿就把球往篮筐一甩。"
+    },
+    {
+      "id": "s065c04",
+      "speaker": "Alice Fulwood",
+      "start": 2037.22,
+      "end": 2040.8870300333704,
+      "text": "It’s sort of clever construction of passing and all kinds of things.",
+      "translation": "得靠巧妙的传球和一堆配合才跑得出来。"
+    },
+    {
+      "id": "s065c05",
+      "speaker": "Alice Fulwood",
+      "start": 2040.8870300333704,
+      "end": 2044.86,
+      "text": "It’s only if like the buzzer’s already gone, you can’t do anything else.",
+      "translation": "只有蜂鸣器已经响了、实在没工夫做别的，"
+    },
+    {
+      "id": "s065c06",
+      "speaker": "Alice Fulwood",
+      "start": 2044.86,
+      "end": 2049.18,
+      "text": "You might as well chuck the ball at the hoop and see what happens because you might.",
+      "translation": "才干脆把球往篮筐一扔碰碰运气，万一进了呢。"
+    },
+    {
+      "id": "s066c01",
+      "speaker": "Mike Bird",
+      "start": 2050.02,
+      "end": 2051.58,
+      "text": "Because honestly, I’d probably watch that.",
+      "translation": "说实话，那种我倒挺爱看。"
+    },
+    {
+      "id": "s066c02",
+      "speaker": "Mike Bird",
+      "start": 2051.58,
+      "end": 2054.4,
+      "text": "Just everyone hooffing it constantly.",
+      "translation": "所有人一刻不停地瞎抡。"
+    },
+    {
+      "id": "s066c03",
+      "speaker": "Mike Bird",
+      "start": 2054.74,
+      "end": 2056.74,
+      "text": "That’d be a fun change, at least for a bit.",
+      "translation": "至少看一阵子还挺有意思。"
+    },
+    {
+      "id": "s067c01",
+      "speaker": "Alice Fulwood",
+      "start": 2057.02,
+      "end": 2058.4,
+      "text": "Well, yeah, there we go.",
+      "translation": "嗯，行吧。"
+    },
+    {
+      "id": "s067c02",
+      "speaker": "Alice Fulwood",
+      "start": 2058.48,
+      "end": 2059.6,
+      "text": "Maybe you stick to football, Mike.",
+      "translation": "Mike，你还是老老实实看足球吧。"
+    },
+    {
+      "id": "s068c01",
+      "speaker": "Mike Bird",
+      "start": 2059.8,
+      "end": 2063.74,
+      "text": "Yeah, if anyone for the NBA is listening, you got that one for free from me.",
+      "translation": "对，NBA（美国职业篮球联赛）要是有谁在听，这主意我免费送你们了。"
+    },
+    {
+      "id": "s068c02",
+      "speaker": "Mike Bird",
+      "start": 2064.44,
+      "end": 2069.54,
+      "text": "My stat of the week, because a real treat for everyone, I think, because it’s one I’ve invented myself.",
+      "translation": "我这周的数字，保证让大家都乐一下，因为是我自己算出来的。"
+    },
+    {
+      "id": "s068c03",
+      "speaker": "Mike Bird",
+      "start": 2069.54,
+      "end": 2072.14,
+      "text": "It’s four point two billion dollars.",
+      "translation": "42亿美元。"
+    },
+    {
+      "id": "s068c04",
+      "speaker": "Mike Bird",
+      "start": 2072.14,
+      "end": 2081.66,
+      "text": "Now, this relates to a bill passed by Congress to make permanent daylight savings time,",
+      "translation": "这跟国会（Congress）通过的一项法案有关：把夏令时（daylight savings time）永久固定下来，"
+    },
+    {
+      "id": "s068c05",
+      "speaker": "Mike Bird",
+      "start": 2081.66,
+      "end": 2089.16,
+      "text": "so there will be no change in the clocks in the spring and in the autumn in the United States.",
+      "translation": "这样美国春天和秋天就都不用调表了。"
+    },
+    {
+      "id": "s068c06",
+      "speaker": "Mike Bird",
+      "start": 2089.52,
+      "end": 2091.84,
+      "text": "This passed pretty overwhelmingly in the house.",
+      "translation": "众议院（House）压倒性通过了。"
+    },
+    {
+      "id": "s068c07",
+      "speaker": "Mike Bird",
+      "start": 2092.1,
+      "end": 2093.36,
+      "text": "Still has to go through the senate.",
+      "translation": "还得过参议院（Senate）这关。"
+    },
+    {
+      "id": "s068c08",
+      "speaker": "Mike Bird",
+      "start": 2094.06,
+      "end": 2097.82,
+      "text": "In 2007, an economist called William F.",
+      "translation": "2007年，有位经济学家叫 William F."
+    },
+    {
+      "id": "s068c09",
+      "speaker": "Mike Bird",
+      "start": 2097.82,
+      "end": 2103.74,
+      "text": "Shughart said that there was a 1.7 billion dollar opportunity cost,",
+      "translation": "Shughart，算出过17亿美元的机会成本（opportunity cost），"
+    },
+    {
+      "id": "s068c10",
+      "speaker": "Mike Bird",
+      "start": 2104.32,
+      "end": 2111.76,
+      "text": "which he calculated as the idea of basically every American having to spend 10 minutes twice a year adjusting all their clocks",
+      "translation": "他的算法是：每个美国人一年两次、每次花十分钟调钟，"
+    },
+    {
+      "id": "s068c11",
+      "speaker": "Mike Bird",
+      "start": 2111.76,
+      "end": 2113.4,
+      "text": "and watches and stuff.",
+      "translation": "调闹钟、调手表什么的。"
+    },
+    {
+      "id": "s068c12",
+      "speaker": "Mike Bird",
+      "start": 2113.9,
+      "end": 2119.18,
+      "text": "I updated that figure for the change in the American population and the change in the American average wage,",
+      "translation": "我按美国人口和平均工资的变化把这个数更新了一下，"
+    },
+    {
+      "id": "s068c13",
+      "speaker": "Mike Bird",
+      "start": 2119.22,
+      "end": 2120.26,
+      "text": "and it comes out at 4.2 billion dollars.",
+      "translation": "算出来是42亿美元。"
+    },
+    {
+      "id": "s068c14",
+      "speaker": "Mike Bird",
+      "start": 2121.8,
+      "end": 2126.88,
+      "text": "I realised while constructing it that most people don’t have clocks or watches to change anymore.",
+      "translation": "算的时候我才意识到，现在大多数人压根没有钟表和手表可调了。"
+    },
+    {
+      "id": "s068c15",
+      "speaker": "Mike Bird",
+      "start": 2127.6,
+      "end": 2130.82,
+      "text": "That said, I think it is slightly disruptive,",
+      "translation": "话虽如此，我觉得换时间还是有点折腾，"
+    },
+    {
+      "id": "s068c16",
+      "speaker": "Mike Bird",
+      "start": 2130.82,
+      "end": 2137.22,
+      "text": "and I expect the actual opportunity cost is higher through people just being confused about losing an hour of their time or",
+      "translation": "而且真正的机会成本大概更高，因为大家会被“少了一小时”或"
+    },
+    {
+      "id": "s068c17",
+      "speaker": "Mike Bird",
+      "start": 2137.22,
+      "end": 2138.44,
+      "text": "gaining an hour of their time.",
+      "translation": "“多了一小时”搞得迷迷糊糊。"
+    },
+    {
+      "id": "s068c18",
+      "speaker": "Mike Bird",
+      "start": 2139.02,
+      "end": 2141.5,
+      "text": "I’m a backer of keeping the time the same.",
+      "translation": "我支持时间别再改了。"
+    },
+    {
+      "id": "s068c19",
+      "speaker": "Mike Bird",
+      "start": 2142.02,
+      "end": 2143.56,
+      "text": "Sorry to those of you who are farmers,",
+      "translation": "各位真农场主，不好意思了，"
+    },
+    {
+      "id": "s068c20",
+      "speaker": "Mike Bird",
+      "start": 2143.62,
+      "end": 2146.94,
+      "text": "but I just don’t want to change the time based on what’s useful to you.",
+      "translation": "但我就是不想按你们方便不方便来调时间。"
+    },
+    {
+      "id": "s069c01",
+      "speaker": "Alice Fulwood",
+      "start": 2147.28,
+      "end": 2153.76,
+      "text": "I think anyone who has a small child hates the changing of the clocks with like a deep and fierce passion,",
+      "translation": "我觉得家里有小娃的人，没有不恨调表的，恨得咬牙切齿，"
+    },
+    {
+      "id": "s069c02",
+      "speaker": "Alice Fulwood",
+      "start": 2153.76,
+      "end": 2155.84,
+      "text": "which Mike, you’ll soon understand why.",
+      "translation": "Mike，你很快就会懂为什么了。"
+    },
+    {
+      "id": "s069c03",
+      "speaker": "Alice Fulwood",
+      "start": 2155.84,
+      "end": 2158.9,
+      "text": "So yeah, I think the cost of this is enormous, and I would support this bill.",
+      "translation": "所以是啊，我觉得这成本大得很，我支持这项法案。"
+    },
+    {
+      "id": "s069c04",
+      "speaker": "Alice Fulwood",
+      "start": 2159.24,
+      "end": 2162.36,
+      "text": "I feel like this isn’t the first time Congress have been like, yeah, let’s get rid of it. Yeah.",
+      "translation": "感觉国会也不是头一回说“行，把这套取消了吧”。对。"
+    },
+    {
+      "id": "s069c05",
+      "speaker": "Alice Fulwood",
+      "start": 2162.82,
+      "end": 2165.12,
+      "text": "Apparently, Trump backs it, so maybe this will actually happen.",
+      "translation": "据说特朗普也挺支持，这回也许真能成。"
+    },
+    {
+      "id": "s069c06",
+      "speaker": "Alice Fulwood",
+      "start": 2165.44,
+      "end": 2166.8,
+      "text": "I think we should just stick to it.",
+      "translation": "我觉得干脆定下来就别动了。"
+    },
+    {
+      "id": "s069c07",
+      "speaker": "Alice Fulwood",
+      "start": 2166.8,
+      "end": 2168.54,
+      "text": "Stick to the time. Pick a time.",
+      "translation": "认准一个时间，定死它。"
+    },
+    {
+      "id": "s070c01",
+      "speaker": "Mike Bird",
+      "start": 2168.9,
+      "end": 2170.16,
+      "text": "Yeah. Exactly. Exactly.",
+      "translation": "对，正是这个意思。"
+    },
+    {
+      "id": "s071c01",
+      "speaker": "Alice Fulwood",
+      "start": 2171.08,
+      "end": 2176.68,
+      "text": "With that, all that there’s left to do is to say a very big thank you to Shailesh Chitnis for joining us.",
+      "translation": "到这里，最后只剩一句话：特别感谢 Shailesh Chitnis 来参加节目。"
+    },
+    {
+      "id": "s072c01",
+      "speaker": "Shailesh Chitnis",
+      "start": 2176.92,
+      "end": 2180.8,
+      "text": "Thanks for having me, and thanks also to David Ricks of Eli Lilly for speaking to us.",
+      "translation": "谢谢邀请我，也谢谢礼来的 David Ricks 接受采访。"
+    },
+    {
+      "id": "s073c01",
+      "speaker": "Mike Bird",
+      "start": 2181.06,
+      "end": 2183.28,
+      "text": "And thank you for listening to Money Talks.",
+      "translation": "也谢谢你收听《Money Talks》。"
+    },
+    {
+      "id": "s073c02",
+      "speaker": "Mike Bird",
+      "start": 2183.28,
+      "end": 2189.02,
+      "text": "If you know someone who might enjoy this podcast who is not already a subscriber to the Economist,",
+      "translation": "如果你身边有还没订阅《经济学人》、但可能喜欢这档播客的人，"
+    },
+    {
+      "id": "s073c03",
+      "speaker": "Mike Bird",
+      "start": 2189.38,
+      "end": 2190.84,
+      "text": "you can share it with them.",
+      "translation": "就把这期分享给他们吧。"
+    },
+    {
+      "id": "s073c04",
+      "speaker": "Mike Bird",
+      "start": 2190.98,
+      "end": 2196.48,
+      "text": "If you find the episode on the Economist app, click the share button and select Give Us a Gift.",
+      "translation": "在《经济学人》App上找到这期，点分享按钮，选 Give Us a Gift（赠送订阅）。"
+    },
+    {
+      "id": "s073c05",
+      "speaker": "Mike Bird",
+      "start": 2197.02,
+      "end": 2199.4,
+      "text": "You can always write to us at podcasts at economist. Dot com.",
+      "translation": "也随时欢迎写信到 podcasts at economist.com。"
+    },
+    {
+      "id": "s073c06",
+      "speaker": "Mike Bird",
+      "start": 2200.5,
+      "end": 2203.38,
+      "text": "Today’s show was produced by Tom Wolfenden and Tamara Gilksport.",
+      "translation": "本期由 Tom Wolfenden 和 Tamara Gilksport 制作。"
+    },
+    {
+      "id": "s074c01",
+      "speaker": "Alice Fulwood",
+      "start": 2204.44,
+      "end": 2206.66,
+      "text": "Our sound engineer is Tingly Lim.",
+      "translation": "音效工程师是 Tingly Lim。"
+    },
+    {
+      "id": "s075c01",
+      "speaker": "Mike Bird",
+      "start": 2207.0,
+      "end": 2210.96,
+      "text": "Dan Asher is our editor, and the executive producer is Hannah Mourinho.",
+      "translation": "编辑是 Dan Asher，执行制片人是 Hannah Mourinho。"
+    },
+    {
+      "id": "s076c01",
+      "speaker": "Alice Fulwood",
+      "start": 2210.96,
+      "end": 2213.28,
+      "text": "I’m Alice Fulwood. I’m Mike Bird.",
+      "translation": "我是 Alice Fulwood。我是 Mike Bird。"
+    },
+    {
+      "id": "s076c02",
+      "speaker": "Alice Fulwood",
+      "start": 2213.28,
+      "end": 2214.96,
+      "text": "And this is the Economist.",
+      "translation": "这里是《经济学人》。"
+    }
+  ]
+}

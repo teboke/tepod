@@ -1,6 +1,120 @@
 {
   "episodes": [
     {
+      "id": "reinventing-a-trillion-dollar-drugmaker",
+      "meta": {
+        "id": "reinventing-a-trillion-dollar-drugmaker",
+        "title": "Reinventing a trillion-dollar drugmaker: a 2026 highlight",
+        "show": "Money Talks · The Economist",
+        "audioSrc": "./audio/reinventing-a-trillion-dollar-drugmaker.mp3",
+        "date": "2026-12-31",
+        "summary": "晚两年上市却反超诺和诺德，礼来凭什么值一万亿？",
+        "duration": 2234.618,
+        "speakers": [
+          {
+            "name": "Alice Fulwood",
+            "color": "#fed370"
+          },
+          {
+            "name": "Newsreel",
+            "color": "#7fb2d9"
+          },
+          {
+            "name": "Mike Bird",
+            "color": "#b9a7d8"
+          },
+          {
+            "name": "Shailesh Chitnis",
+            "color": "#d99a8f"
+          },
+          {
+            "name": "David Ricks",
+            "color": "#8fbfa8"
+          }
+        ]
+      },
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "从新闻片到万亿药企",
+          "start": 0,
+          "end": 133
+        },
+        {
+          "id": "ch02",
+          "title": "GLP-1改写制药业",
+          "start": 133,
+          "end": 282
+        },
+        {
+          "id": "ch03",
+          "title": "礼来如何反超诺和诺德",
+          "start": 282,
+          "end": 469
+        },
+        {
+          "id": "ch04",
+          "title": "晚两年上市却赢下市场",
+          "start": 469,
+          "end": 608
+        },
+        {
+          "id": "ch05",
+          "title": "百款竞品与产能豪赌",
+          "start": 608,
+          "end": 699
+        },
+        {
+          "id": "ch06",
+          "title": "从治病转向防病",
+          "start": 699,
+          "end": 842
+        },
+        {
+          "id": "ch07",
+          "title": "药企向科技业学什么",
+          "start": 842,
+          "end": 960
+        },
+        {
+          "id": "ch08",
+          "title": "AI离终结疾病有多远",
+          "start": 960,
+          "end": 1115
+        },
+        {
+          "id": "ch09",
+          "title": "谁来打造未来的药企",
+          "start": 1115,
+          "end": 1416
+        },
+        {
+          "id": "ch10",
+          "title": "AI卡在人体临床试验",
+          "start": 1416,
+          "end": 1671
+        },
+        {
+          "id": "ch11",
+          "title": "中国生物科技与股价反转",
+          "start": 1671,
+          "end": 1917
+        },
+        {
+          "id": "ch12",
+          "title": "本周数字：药价与篮球",
+          "start": 1917,
+          "end": 2059
+        },
+        {
+          "id": "ch13",
+          "title": "本周数字：夏令时成本",
+          "start": 2059,
+          "end": 2234.618
+        }
+      ]
+    },
+    {
       "id": "the-real-stephen-hawking",
       "meta": {
         "id": "the-real-stephen-hawking",
